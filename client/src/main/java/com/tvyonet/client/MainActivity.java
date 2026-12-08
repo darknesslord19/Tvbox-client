@@ -12,7 +12,6 @@ import android.os.Bundle;
 import android.os.PowerManager;
 import android.provider.Settings;
 import android.widget.EditText;
-import com.tvyonet.ui.Config;
 import com.tvyonet.ui.Ui;
 
 public class MainActivity extends Activity {
@@ -25,21 +24,17 @@ public class MainActivity extends Activity {
 
     private void draw() {
         SharedPreferences p = getSharedPreferences("cfg", MODE_PRIVATE);
-        boolean connected = !p.getString("url", "").isEmpty();
         Ui ui = new Ui(this, "TV Yonetim Client");
-
-        ui.section(connected ? "Baglanti: ayarli" : "Baglanti");
-        EditText url = ui.field("Sunucu adresi", p.getString("url", Config.DEFAULT_URL));
-        EditText key = ui.field("Cihaz anahtari", p.getString("key", Config.DEFAULT_DEVICE_KEY));
-        EditText name = ui.field("Bu TV'nin adi (orn: Ev1-Salon)", p.getString("name", Build.MODEL));
-        ui.button(connected ? "Yeniden kaydet" : "Kaydet ve baglan", () -> {
+        ui.section("Baglanti");
+        EditText url = ui.field("Sunucu adresi (http://192.168.1.10:8080)", p.getString("url", ""));
+        EditText key = ui.field("Cihaz anahtari", p.getString("key", ""));
+        EditText name = ui.field("Cihaz adi", p.getString("name", Build.MODEL));
+        ui.button("Kaydet ve baglan", () -> {
             String u = url.getText().toString().trim().replaceAll("/+$", "");
-            if (!u.isEmpty() && !u.startsWith("http")) u = "https://" + u;
+            if (!u.isEmpty() && !u.startsWith("http")) u = "http://" + u;
             p.edit().putString("url", u)
                     .putString("key", key.getText().toString().trim())
                     .putString("name", name.getText().toString().trim()).apply();
-            if (Build.VERSION.SDK_INT >= 33)
-                requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
             AgentService.start(this);
             ui.toast("Servis baslatildi");
         });
@@ -62,7 +57,7 @@ public class MainActivity extends Activity {
 
         ui.section("Sessiz kurulum / silme");
         boolean owner = getSystemService(DevicePolicyManager.class).isDeviceOwnerApp(getPackageName());
-        ui.text(owner ? "Etkin" : "Uygulama icinden verilemez. Bir kez ADB ile:\n"
+        ui.text(owner ? "✅ Etkin" : "Uygulama icinden verilemez. Bir kez ADB ile:\n"
                 + "adb shell dpm set-device-owner com.tvyonet.client/.AdminReceiver", 14, Color.LTGRAY);
     }
 
