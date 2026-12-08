@@ -21,8 +21,9 @@ public class MainActivity extends Activity {
 
     private void draw() {
         Ui ui = new Ui(this, "TV Yonetim Sunucu");
-        ui.section(ServerService.running ? "Durum: calisiyor" : "Durum: kapali");
-        ui.button(ServerService.running ? "Sunucuyu durdur" : "Sunucuyu baslat", () -> {
+        ui.section("Durum");
+        ui.permission(ServerService.running ? "Calisiyor" : "Kapali", ServerService.running, () -> { });
+        ui.button(ServerService.running ? "Sunucuyu durdur" : "Sunucuyu baslat", true, () -> {
             Intent i = new Intent(this, ServerService.class);
             if (ServerService.running) stopService(i);
             else if (Build.VERSION.SDK_INT >= 26) startForegroundService(i);
@@ -35,10 +36,10 @@ public class MainActivity extends Activity {
         });
 
         ui.section("Client'a girilecek bilgiler");
-        ui.text("Adres:\n" + addresses(), 17, Color.WHITE).setTextIsSelectable(true);
-        ui.text("Cihaz anahtari: " + ServerService.secret(this, "device"), 17, Color.WHITE)
+        ui.text("Adres:\n" + addresses(), 15, Color.rgb(235, 238, 245)).setTextIsSelectable(true);
+        ui.text("Cihaz anahtari: " + ServerService.secret(this, "device"), 15, Color.rgb(235, 238, 245))
                 .setTextIsSelectable(true);
-        ui.text("Panel sifresi: " + ServerService.secret(this, "admin"), 17, Color.WHITE)
+        ui.text("Panel sifresi: " + ServerService.secret(this, "admin"), 15, Color.rgb(235, 238, 245))
                 .setTextIsSelectable(true);
 
         ui.section("Izinler");

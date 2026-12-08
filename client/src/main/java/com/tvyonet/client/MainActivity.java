@@ -26,10 +26,10 @@ public class MainActivity extends Activity {
         SharedPreferences p = getSharedPreferences("cfg", MODE_PRIVATE);
         Ui ui = new Ui(this, "TV Yonetim Client");
         ui.section("Baglanti");
-        EditText url = ui.field("Sunucu adresi (http://192.168.1.10:8080)", p.getString("url", ""));
+        EditText url = ui.field("Sunucu adresi (orn: http://100.x.x.x:8080)", p.getString("url", ""));
         EditText key = ui.field("Cihaz anahtari", p.getString("key", ""));
-        EditText name = ui.field("Cihaz adi", p.getString("name", Build.MODEL));
-        ui.button("Kaydet ve baglan", () -> {
+        EditText name = ui.field("Cihaz adi (orn: Ev1-Salon)", p.getString("name", Build.MODEL));
+        ui.button("Kaydet ve baglan", true, () -> {
             String u = url.getText().toString().trim().replaceAll("/+$", "");
             if (!u.isEmpty() && !u.startsWith("http")) u = "http://" + u;
             p.edit().putString("url", u)
