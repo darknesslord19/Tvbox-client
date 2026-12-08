@@ -192,5 +192,56 @@ public final class Ui {
         addToTarget(row, target() == card && card.getChildCount() > 0 ? dp(10) : 0);
     }
 
+    /** Etiket + deger + saginda "KOPYALA" dugmesi olan satir. Baska bir cihaza elle yazmak
+     * yerine kopyala-yapistir icin kullanilir. */
+    public void copyable(String label, String value) {
+        LinearLayout box = new LinearLayout(a);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setBackground(shape(CARD_ALT, 12));
+        box.setPadding(dp(12), dp(10), dp(12), dp(10));
+
+        TextView l = new TextView(a);
+        l.setText(label);
+        l.setTextSize(12.5f);
+        l.setTextColor(MUTED);
+        box.addView(l);
+
+        LinearLayout row = new LinearLayout(a);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
+        LinearLayout.LayoutParams rowLp = new LinearLayout.LayoutParams(-1, -2);
+        rowLp.topMargin = dp(4);
+        row.setLayoutParams(rowLp);
+
+        TextView v = new TextView(a);
+        v.setText(value);
+        v.setTextSize(16.5f);
+        v.setTypeface(Typeface.DEFAULT_BOLD);
+        v.setTextColor(TEXT);
+        v.setTextIsSelectable(true);
+        LinearLayout.LayoutParams vLp = new LinearLayout.LayoutParams(0, -2, 1f);
+        row.addView(v, vLp);
+
+        TextView copy = new TextView(a);
+        copy.setText("KOPYALA");
+        copy.setTextSize(12.5f);
+        copy.setTypeface(Typeface.DEFAULT_BOLD);
+        copy.setTextColor(Color.rgb(10, 14, 20));
+        copy.setBackground(shape(ACCENT, 10));
+        copy.setPadding(dp(14), dp(8), dp(14), dp(8));
+        copy.setOnClickListener(view -> {
+            android.content.ClipboardManager cm =
+                    (android.content.ClipboardManager) a.getSystemService(Activity.CLIPBOARD_SERVICE);
+            cm.setPrimaryClip(android.content.ClipData.newPlainText(label, value));
+            toast("Kopyalandi: " + label);
+        });
+        LinearLayout.LayoutParams copyLp = new LinearLayout.LayoutParams(-2, -2);
+        copyLp.leftMargin = dp(10);
+        row.addView(copy, copyLp);
+
+        box.addView(row);
+        addToTarget(box, target() == card && card.getChildCount() > 0 ? dp(10) : 0);
+    }
+
     public void toast(String s) { Toast.makeText(a, s, Toast.LENGTH_LONG).show(); }
 }

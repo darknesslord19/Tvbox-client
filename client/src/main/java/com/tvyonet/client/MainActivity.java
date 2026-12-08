@@ -26,6 +26,8 @@ public class MainActivity extends Activity {
         SharedPreferences p = getSharedPreferences("cfg", MODE_PRIVATE);
         Ui ui = new Ui(this, "TV Yonetim Client");
         ui.section("Baglanti");
+        ui.text("Bu 3 bilgiyi telefondaki TV-Sunucu uygulamasindan KOPYALA diyerek al, buraya yapistir.",
+                13, Color.rgb(150, 158, 175));
         EditText url = ui.field("Sunucu adresi (orn: http://100.x.x.x:8080)", p.getString("url", ""));
         EditText key = ui.field("Cihaz anahtari", p.getString("key", ""));
         EditText name = ui.field("Cihaz adi (orn: Ev1-Salon)", p.getString("name", Build.MODEL));
