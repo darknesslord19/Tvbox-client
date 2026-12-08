@@ -7,12 +7,15 @@ android {
         minSdk 23
         targetSdk 33
         versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int)
-        versionName "1.${System.getenv('GITHUB_RUN_NUMBER') ?: '0'}"
+        versionName "1.\${System.getenv('GITHUB_RUN_NUMBER') ?: '0'}"
+        // CI'da repository secret'lardan, yerel derlemede bos (kullanici kendi elle girer) gelir.
+        buildConfigField "String", "SERVER_URL", "\"${(findProperty('serverUrl') ?: '').toString()}\""
+        buildConfigField "String", "DEVICE_KEY", "\"${(findProperty('deviceKey') ?: '').toString()}\""
     }
     sourceSets { main { java.srcDirs += '../common' } }
+    buildFeatures { buildConfig true }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
 }
-

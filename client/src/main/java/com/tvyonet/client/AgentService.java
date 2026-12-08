@@ -87,6 +87,11 @@ public class AgentService extends Service {
 
                 JSONArray cmds = new JSONObject(buf.toString("UTF-8")).getJSONArray("commands");
                 for (int i = 0; i < cmds.length(); i++) run(cmds.getJSONObject(i));
+                // Sunucu artik beklemeden hemen cevap veriyor (PythonAnywhere tek worker
+                // kullanir), bu yuzden bekleme burada, client tarafinda yapilir.
+                Thread.sleep(15000);
+            } catch (InterruptedException x) {
+                return;
             } catch (Exception e) {
                 try { Thread.sleep(5000); } catch (InterruptedException x) { return; }
             }

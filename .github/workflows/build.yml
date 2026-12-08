@@ -23,7 +23,11 @@ jobs:
           mkdir -p ~/.android
           keytool -genkeypair -keystore ~/.android/debug.keystore -storepass android -keypass android \
             -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug"
-      - run: gradle assembleDebug
+      - env:
+          SERVER_URL: ${{ secrets.SERVER_URL }}
+          DEVICE_KEY: ${{ secrets.DEVICE_KEY }}
+        run: |
+          gradle assembleDebug -PserverUrl="$SERVER_URL" -PdeviceKey="$DEVICE_KEY"
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -31,4 +35,4 @@ jobs:
           cp client/build/outputs/apk/debug/client-debug.apk TV-Client.apk
           cp server/build/outputs/apk/debug/server-debug.apk TV-Sunucu.apk
           gh release create "v1.${{ github.run_number }}" TV-Client.apk TV-Sunucu.apk \
-            --title "TV Yonetim v1.${{ github.run_number }}" --notes "TV-Client: TV box. TV-Sunucu: telefon veya yonetici cihaz."
+            --title "TV Yonetim v1.${{ github.run_number }}" --notes "TV-Client: TV box (sunucu adresi onceden gomulu). TV-Sunucu: eski yontem, telefonda calisir (opsiyonel)."
