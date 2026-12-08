@@ -1,0 +1,38 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TV Box Panel</title>
+<style>
+body{font-family:sans-serif;background:#111;color:#eee;margin:0 auto;padding:12px;max-width:640px}
+button,input,select{font-size:15px;padding:9px;margin:3px;border-radius:8px;border:1px solid #444;background:#222;color:#eee}
+.card{background:#1b1b1b;border-radius:12px;padding:10px;margin:10px 0}
+.row{display:flex;align-items:center;gap:4px;border-top:1px solid #333}.row span{flex:1;word-break:break-all}
+.pad{display:grid;grid-template-columns:repeat(3,80px);justify-content:center}
+small{color:#999}
+</style>
+<h2>TV Box Panel</h2>
+<div id="login"><input id="pw" type="password" placeholder="Panel şifresi"><button onclick="login()">Giriş</button></div>
+<div id="main" hidden>
+ <select id="dev" onchange="draw()"></select> <div id="info"></div>
+ <div class="card"><b>Kumanda</b><div class="pad" id="pad"></div></div>
+ <div class="card"><b>APK kur</b><br><input type="file" id="file" accept=".apk"><button onclick="upload()">Yükle</button><div id="apks"></div></div>
+ <div class="card"><b>Yüklü uygulamalar</b> <button onclick="cmd('apps')">Yenile</button><br><input id="find" placeholder="Ara" oninput="draw()"><div id="apps"></div></div>
+ <div class="card"><b>Sonuçlar</b><div id="log"></div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);let token='',st={devices:[],apks:[]};
+const api=async(url,opt={})=>{const r=await fetch(url,{...opt,headers:{'X-Admin-Token':token}});if(!r.ok)throw new Error((await r.json()).error);return r.json()};
+async function login(){token=$('pw').value;try{await load()}catch(e){return alert(e.message)}$('login').hidden=true;$('main').hidden=false;setInterval(load,3000)}
+async function load(){st=await api('/api/admin/state');const s=$('dev'),old=s.value;
+ s.replaceChildren(...st.devices.map(d=>new Option((d.online?'🟢 ':'🔴 ')+d.name,d.id)));if(st.devices.some(d=>d.id==old))s.value=old;draw()}
+const cur=()=>st.devices.find(d=>d.id==$('dev').value);
+function cmd(type,arg=''){const d=cur();if(!d)return alert('Cihaz yok');api('/api/admin/command',{method:'POST',body:JSON.stringify({device:d.id,type,arg})}).catch(e=>alert(e.message))}
+const el=(tag,text,fn)=>{const e=document.createElement(tag);e.textContent=text;if(fn)e.onclick=fn;return e};
+function row(text,buttons){const r=el('div','');r.className='row';r.append(el('span',text),...buttons.map(b=>el('button',b[0],b[1])));return r}
+function draw(){const d=cur()||{apps:[],log:[]},q=$('find').value.toLowerCase();
+ $('info').textContent=d.id?`${d.model} · API ${d.sdk} · Sessiz kurulum: ${d.owner?'var':'yok'} · Kumanda izni: ${d.accessibility?'var':'yok'}`:'Bağlı cihaz yok';
+ $('apps').replaceChildren(...d.apps.filter(a=>(a.label+a.pkg).toLowerCase().includes(q)).map(a=>row(`${a.label} (${a.version}) ${a.pkg}`,[['Aç',()=>cmd('open',a.pkg)],['Sil',()=>confirm(a.label+' silinsin mi?')&&cmd('uninstall',a.pkg)]])));
+ $('apks').replaceChildren(...st.apks.map(n=>row(n,[["TV'ye kur",()=>cmd('install',n)]])));
+ $('log').replaceChildren(...d.log.map(l=>el('div',l)))}
+async function upload(){const f=$('file').files[0];if(!f)return;try{await api('/api/admin/upload?name='+encodeURIComponent(f.name),{method:'POST',body:f});load()}catch(e){alert(e.message)}}
+[['',''],['▲','up'],['',''],['◀','left'],['OK','ok'],['▶','right'],['',''],['▼','down'],['',''],['Geri','back'],['Ana','home'],['Son','recents'],['Ses −','voldown'],['Sessiz','mute'],['Ses +','volup']]
+ .forEach(([t,k])=>$('pad').append(k?el('button',t,()=>cmd('key',k)):el('i','')));
+</script></html>
