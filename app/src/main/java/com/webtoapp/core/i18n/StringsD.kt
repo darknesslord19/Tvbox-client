@@ -96,7 +96,8 @@ object StringsD {
 
     val userScripts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "User script"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "User Scripts"
+        AppLanguage.TURKISH -> "Kullanıcı Betikleri"
+        AppLanguage.ENGLISH -> "User Scripts"
         AppLanguage.ARABIC -> "سكريبتات المستخدم"
         AppLanguage.PORTUGUESE -> "Scripts de Usuário"
         AppLanguage.SPANISH -> "Scripts de Usuario"
@@ -109,7 +110,8 @@ object StringsD {
 
     val userScriptsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "类似油猴脚本，注入自定义 JavaScript 代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tampermonkey-like custom JavaScript injection"
+        AppLanguage.TURKISH -> "Tampermonkey benzeri özel JavaScript ekleme"
+        AppLanguage.ENGLISH -> "Tampermonkey-like custom JavaScript injection"
         AppLanguage.ARABIC -> "حقن كود JavaScript مخصص مثل Tampermonkey"
         AppLanguage.PORTUGUESE -> "Injeção de JavaScript personalizada estilo Tampermonkey"
         AppLanguage.SPANISH -> "Inyección de JavaScript personalizada estilo Tampermonkey"
@@ -122,7 +124,8 @@ object StringsD {
 
     val addScript: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add Script"
+        AppLanguage.TURKISH -> "Betik Ekle"
+        AppLanguage.ENGLISH -> "Add Script"
         AppLanguage.ARABIC -> "إضافة سكريبت"
         AppLanguage.PORTUGUESE -> "Adicionar Script"
         AppLanguage.SPANISH -> "Añadir Script"
@@ -135,7 +138,8 @@ object StringsD {
 
     val editScript: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit Script"
+        AppLanguage.TURKISH -> "Betiği Düzenle"
+        AppLanguage.ENGLISH -> "Edit Script"
         AppLanguage.ARABIC -> "تعديل السكريبت"
         AppLanguage.PORTUGUESE -> "Editar Script"
         AppLanguage.SPANISH -> "Editar Script"
@@ -148,7 +152,8 @@ object StringsD {
 
     val scriptName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "脚本名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Script Name"
+        AppLanguage.TURKISH -> "Betik Adı"
+        AppLanguage.ENGLISH -> "Script Name"
         AppLanguage.ARABIC -> "اسم السكريبت"
         AppLanguage.PORTUGUESE -> "Nome do Script"
         AppLanguage.SPANISH -> "Nombre del Script"
@@ -161,7 +166,8 @@ object StringsD {
 
     val scriptNamePlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入脚本名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter script name"
+        AppLanguage.TURKISH -> "Betik adı girin"
+        AppLanguage.ENGLISH -> "Enter script name"
         AppLanguage.ARABIC -> "أدخل اسم السكريبت"
         AppLanguage.PORTUGUESE -> "Digite o nome do script"
         AppLanguage.SPANISH -> "Introducir el nombre del script"
@@ -174,7 +180,8 @@ object StringsD {
 
     val scriptCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "脚本代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Script Code"
+        AppLanguage.TURKISH -> "Betik Kodu"
+        AppLanguage.ENGLISH -> "Script Code"
         AppLanguage.ARABIC -> "كود السكريبت"
         AppLanguage.PORTUGUESE -> "Código do Script"
         AppLanguage.SPANISH -> "Código del Script"
@@ -187,7 +194,8 @@ object StringsD {
 
     val scriptCodePlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入 JavaScript 代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter JavaScript code"
+        AppLanguage.TURKISH -> "JavaScript kodu girin"
+        AppLanguage.ENGLISH -> "Enter JavaScript code"
         AppLanguage.ARABIC -> "أدخل كود JavaScript"
         AppLanguage.PORTUGUESE -> "Digite o código JavaScript"
         AppLanguage.SPANISH -> "Introducir el código JavaScript"
@@ -200,7 +208,8 @@ object StringsD {
 
     val scriptRunAt: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Run at"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run At"
+        AppLanguage.TURKISH -> "Çalışma Zamanı"
+        AppLanguage.ENGLISH -> "Run At"
         AppLanguage.ARABIC -> "وقت التشغيل"
         AppLanguage.PORTUGUESE -> "Executar Em"
         AppLanguage.SPANISH -> "Ejecutar En"
@@ -213,7 +222,8 @@ object StringsD {
 
     val scriptEnabled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启用脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enable Script"
+        AppLanguage.TURKISH -> "Betiği Etkinleştir"
+        AppLanguage.ENGLISH -> "Enable Script"
         AppLanguage.ARABIC -> "تفعيل السكريبت"
         AppLanguage.PORTUGUESE -> "Ativar Script"
         AppLanguage.SPANISH -> "Activar Script"
@@ -226,7 +236,8 @@ object StringsD {
 
     val scriptNameRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入脚本名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please enter script name"
+        AppLanguage.TURKISH -> "Lütfen betik adı girin"
+        AppLanguage.ENGLISH -> "Please enter script name"
         AppLanguage.ARABIC -> "الرجاء إدخال اسم السكريبت"
         AppLanguage.PORTUGUESE -> "Por favor, digite o nome do script"
         AppLanguage.SPANISH -> "Por favor, introducir el nombre del script"
@@ -239,7 +250,8 @@ object StringsD {
 
     val scriptCodeRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入脚本代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please enter script code"
+        AppLanguage.TURKISH -> "Lütfen betik kodu girin"
+        AppLanguage.ENGLISH -> "Please enter script code"
         AppLanguage.ARABIC -> "الرجاء إدخال كود السكريبت"
         AppLanguage.PORTUGUESE -> "Por favor, digite o código do script"
         AppLanguage.SPANISH -> "Por favor, introducir el código del script"
@@ -252,7 +264,8 @@ object StringsD {
 
     val scriptImportFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入 JS 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import JS File"
+        AppLanguage.TURKISH -> "JS Dosyası İçe Aktar"
+        AppLanguage.ENGLISH -> "Import JS File"
         AppLanguage.ARABIC -> "استيراد ملف JS"
         AppLanguage.PORTUGUESE -> "Importar Arquivo JS"
         AppLanguage.SPANISH -> "Importar Archivo JS"
@@ -265,7 +278,8 @@ object StringsD {
 
     val scriptFileLoaded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已导入文件 · %d 行 · %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File imported · %d lines · %s"
+        AppLanguage.TURKISH -> "Dosya içe aktarıldı · %d satır · %s"
+        AppLanguage.ENGLISH -> "File imported · %d lines · %s"
         AppLanguage.ARABIC -> "تم استيراد الملف · %d سطر · %s"
         AppLanguage.PORTUGUESE -> "Arquivo importado · %d linhas · %s"
         AppLanguage.SPANISH -> "Archivo importado · %d líneas · %s"
@@ -278,7 +292,8 @@ object StringsD {
 
     val scriptClearCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清除代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear Code"
+        AppLanguage.TURKISH -> "Kodu Temizle"
+        AppLanguage.ENGLISH -> "Clear Code"
         AppLanguage.ARABIC -> "مسح الكود"
         AppLanguage.PORTUGUESE -> "Limpar Código"
         AppLanguage.SPANISH -> "Limpiar Código"
@@ -291,7 +306,8 @@ object StringsD {
 
     val scriptViewCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View Code"
+        AppLanguage.TURKISH -> "Kodu Gör"
+        AppLanguage.ENGLISH -> "View Code"
         AppLanguage.ARABIC -> "عرض الكود"
         AppLanguage.PORTUGUESE -> "Ver Código"
         AppLanguage.SPANISH -> "Ver Código"
@@ -881,7 +897,8 @@ object StringsD {
 
     val longPressMenuSettings: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "长按菜单"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Long Press Menu"
+        AppLanguage.TURKISH -> "Uzun Basma Menüsü"
+        AppLanguage.ENGLISH -> "Long Press Menu"
         AppLanguage.ARABIC -> "قائمة الضغط المطول"
         AppLanguage.PORTUGUESE -> "Menu de Pressão Longa"
         AppLanguage.SPANISH -> "Menú de Pulsación Larga"
@@ -894,7 +911,8 @@ object StringsD {
 
     val longPressHapticOnActionOnly: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "空长按时不震动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No haptic on an empty long-press"
+        AppLanguage.TURKISH -> "Boş alana uzun basınca titreşme"
+        AppLanguage.ENGLISH -> "No haptic on an empty long-press"
         AppLanguage.ARABIC -> "بدون اهتزاز للضغط المطول الفارغ"
         AppLanguage.PORTUGUESE -> "Sem vibração num toque longo vazio"
         AppLanguage.SPANISH -> "Sin vibración en una pulsación larga vacía"
@@ -907,7 +925,8 @@ object StringsD {
 
     val longPressHapticOnActionOnlyDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "菜单弹出，或网页自己处理时，仍然震动。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "A menu, or a press the page handles, still vibrates."
+        AppLanguage.TURKISH -> "Menü açılırsa veya basışı sayfa işlerse yine titreşir."
+        AppLanguage.ENGLISH -> "A menu, or a press the page handles, still vibrates."
         AppLanguage.ARABIC -> "القائمة، أو الضغط الذي تتعامل معه الصفحة، يهتز."
         AppLanguage.PORTUGUESE -> "Um menu, ou um toque que a página trata, vibra."
         AppLanguage.SPANISH -> "Un menú, o una pulsación que la página gestiona, vibra."
@@ -920,7 +939,8 @@ object StringsD {
 
     val longPressMenuStyleSimple: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "简洁"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Simple"
+        AppLanguage.TURKISH -> "Basit"
+        AppLanguage.ENGLISH -> "Simple"
         AppLanguage.ARABIC -> "بسيط"
         AppLanguage.PORTUGUESE -> "Simples"
         AppLanguage.SPANISH -> "Simple"
@@ -933,7 +953,8 @@ object StringsD {
 
     val longPressMenuStyleSimpleDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "仅显示保存图片和复制链接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Only save image and copy link"
+        AppLanguage.TURKISH -> "Yalnızca resmi kaydet ve bağlantıyı kopyala"
+        AppLanguage.ENGLISH -> "Only save image and copy link"
         AppLanguage.ARABIC -> "حفظ الصورة ونسخ الرابط فقط"
         AppLanguage.PORTUGUESE -> "Apenas salvar imagem e copiar link"
         AppLanguage.SPANISH -> "Solo guardar imagen y copiar enlace"
@@ -946,7 +967,8 @@ object StringsD {
 
     val longPressMenuStyleFull: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完整"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Full"
+        AppLanguage.TURKISH -> "Tam"
+        AppLanguage.ENGLISH -> "Full"
         AppLanguage.ARABIC -> "كامل"
         AppLanguage.PORTUGUESE -> "Completo"
         AppLanguage.SPANISH -> "Completo"
@@ -959,7 +981,8 @@ object StringsD {
 
     val longPressMenuStyleFullDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示所有可用操作"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show all available actions"
+        AppLanguage.TURKISH -> "Tüm işlemleri göster"
+        AppLanguage.ENGLISH -> "Show all available actions"
         AppLanguage.ARABIC -> "عرض جميع الإجراءات المتاحة"
         AppLanguage.PORTUGUESE -> "Mostrar todas as ações disponíveis"
         AppLanguage.SPANISH -> "Mostrar todas las acciones disponibles"
@@ -972,7 +995,8 @@ object StringsD {
 
     val longPressMenuStyleIos: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "iOS 风格"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "iOS Style"
+        AppLanguage.TURKISH -> "iOS Stili"
+        AppLanguage.ENGLISH -> "iOS Style"
         AppLanguage.ARABIC -> "نمط iOS"
         AppLanguage.PORTUGUESE -> "Estilo iOS"
         AppLanguage.SPANISH -> "Estilo iOS"
@@ -985,7 +1009,8 @@ object StringsD {
 
     val longPressMenuStyleIosDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "毛玻璃背景，类似 iPhone 体验"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Frosted glass background, iPhone-like"
+        AppLanguage.TURKISH -> "Buzlu cam arka plan, iPhone benzeri"
+        AppLanguage.ENGLISH -> "Frosted glass background, iPhone-like"
         AppLanguage.ARABIC -> "خلفية زجاجية مصقولة، مثل iPhone"
         AppLanguage.PORTUGUESE -> "Fundo de vidro fosco, estilo iPhone"
         AppLanguage.SPANISH -> "Fondo de vidrio esmerilado, estilo iPhone"
@@ -998,7 +1023,8 @@ object StringsD {
 
     val longPressMenuStyleFloating: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮气泡"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating Bubble"
+        AppLanguage.TURKISH -> "Yüzen Balon"
+        AppLanguage.ENGLISH -> "Floating Bubble"
         AppLanguage.ARABIC -> "فقاعة عائمة"
         AppLanguage.PORTUGUESE -> "Bolha Flutuante"
         AppLanguage.SPANISH -> "Burbuja Flotante"
@@ -1011,7 +1037,8 @@ object StringsD {
 
     val longPressMenuStyleFloatingDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在点击位置显示圆形气泡菜单"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Circular bubble menu at tap position"
+        AppLanguage.TURKISH -> "Dokunulan yerde yuvarlak balon menü"
+        AppLanguage.ENGLISH -> "Circular bubble menu at tap position"
         AppLanguage.ARABIC -> "قائمة فقاعات دائرية في موضع النقر"
         AppLanguage.PORTUGUESE -> "Menu de bolha circular na posição do toque"
         AppLanguage.SPANISH -> "Menú de burbuja circular en la posición del toque"
@@ -1024,7 +1051,8 @@ object StringsD {
 
     val longPressMenuStyleContext: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "右键菜单"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Context Menu"
+        AppLanguage.TURKISH -> "Bağlam Menüsü"
+        AppLanguage.ENGLISH -> "Context Menu"
         AppLanguage.ARABIC -> "قائمة السياق"
         AppLanguage.PORTUGUESE -> "Menu de Contexto"
         AppLanguage.SPANISH -> "Menú Contextual"
@@ -1037,7 +1065,8 @@ object StringsD {
 
     val longPressMenuStyleContextDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "类似桌面端右键菜单，紧凑高效"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Desktop-like right-click menu, compact"
+        AppLanguage.TURKISH -> "Masaüstü benzeri, derli toplu sağ tık menüsü"
+        AppLanguage.ENGLISH -> "Desktop-like right-click menu, compact"
         AppLanguage.ARABIC -> "قائمة نقر يمين مثل سطح المكتب، مضغوطة"
         AppLanguage.PORTUGUESE -> "Menu de clique direito estilo desktop, compacto"
         AppLanguage.SPANISH -> "Menú de clic derecho estilo escritorio, compacto"
@@ -1768,7 +1797,8 @@ object StringsD {
 
     val hostsRulesCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 条规则"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d rules"
+        AppLanguage.TURKISH -> "%d kural"
+        AppLanguage.ENGLISH -> "%d rules"
         AppLanguage.ARABIC -> "%d قواعد"
         AppLanguage.PORTUGUESE -> "%d regras"
         AppLanguage.SPANISH -> "%d reglas"
@@ -2026,7 +2056,8 @@ object StringsD {
     }
     val hostsFilterNotDownloaded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Not downloaded"
+        AppLanguage.TURKISH -> "İndirilmedi"
+        AppLanguage.ENGLISH -> "Not downloaded"
         AppLanguage.ARABIC -> "غير مُنزّل"
         AppLanguage.PORTUGUESE -> "Não baixadas"
         AppLanguage.SPANISH -> "No descargadas"
@@ -2074,7 +2105,8 @@ object StringsD {
     }
     val hostsSourceDisabled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已停用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disabled"
+        AppLanguage.TURKISH -> "Kapalı"
+        AppLanguage.ENGLISH -> "Disabled"
         AppLanguage.ARABIC -> "مُعطّل"
         AppLanguage.PORTUGUESE -> "Desativado"
         AppLanguage.SPANISH -> "Desactivado"
@@ -2086,7 +2118,8 @@ object StringsD {
     }
     val hostsSourceRuleCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 条规则"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d rules"
+        AppLanguage.TURKISH -> "%d kural"
+        AppLanguage.ENGLISH -> "%d rules"
         AppLanguage.ARABIC -> "%d قواعد"
         AppLanguage.PORTUGUESE -> "%d regras"
         AppLanguage.SPANISH -> "%d reglas"
@@ -2940,7 +2973,8 @@ object StringsD {
 
     val providerCustom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Custom"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom"
+        AppLanguage.TURKISH -> "Özel"
+        AppLanguage.ENGLISH -> "Custom"
         AppLanguage.ARABIC -> "مخصص"
         AppLanguage.PORTUGUESE -> "Custom"
         AppLanguage.SPANISH -> "Custom"
@@ -3037,7 +3071,8 @@ object StringsD {
     }
     val providerCategoryCustom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom"
+        AppLanguage.TURKISH -> "Özel"
+        AppLanguage.ENGLISH -> "Custom"
         AppLanguage.ARABIC -> "مخصص"
         AppLanguage.PORTUGUESE -> "Personalizado"
         AppLanguage.SPANISH -> "Personalizado"
@@ -4083,7 +4118,8 @@ object StringsD {
     }
     val engineDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default"
+        AppLanguage.TURKISH -> "Varsayılan"
+        AppLanguage.ENGLISH -> "Default"
         AppLanguage.ARABIC -> "افتراضي"
         AppLanguage.PORTUGUESE -> "Padrão"
         AppLanguage.SPANISH -> "Predeterminado"
@@ -4144,7 +4180,8 @@ object StringsD {
 
     val deepLinkSetting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "链接打开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deep Link"
+        AppLanguage.TURKISH -> "Derin Bağlantı"
+        AppLanguage.ENGLISH -> "Deep Link"
         AppLanguage.ARABIC -> "الرابط العميق"
         AppLanguage.PORTUGUESE -> "Enlace Profundo"
         AppLanguage.SPANISH -> "Enlace Profundo"
@@ -4157,7 +4194,8 @@ object StringsD {
 
     val deepLinkSettingHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许从外部打开匹配的链接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow opening matching links from external apps"
+        AppLanguage.TURKISH -> "Eşleşen bağlantılar diğer uygulamalardan açılabilsin"
+        AppLanguage.ENGLISH -> "Allow opening matching links from external apps"
         AppLanguage.ARABIC -> "السماح بفتح الروابط المطابقة من التطبيقات الخارجية"
         AppLanguage.PORTUGUESE -> "Permitir abrir links correspondentes de apps externos"
         AppLanguage.SPANISH -> "Permitir abrir enlaces coincidentes desde apps externas"
@@ -4170,7 +4208,8 @@ object StringsD {
 
     val deepLinkCustomHostsLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "额外匹配域名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Additional Domains"
+        AppLanguage.TURKISH -> "Ek Alan Adları"
+        AppLanguage.ENGLISH -> "Additional Domains"
         AppLanguage.ARABIC -> "نطاقات إضافية"
         AppLanguage.PORTUGUESE -> "Domínios Adicionais"
         AppLanguage.SPANISH -> "Dominios Adicionales"
@@ -4183,7 +4222,8 @@ object StringsD {
 
     val deepLinkCustomHostsHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "主域名和 www 子域名会自动匹配，此处可添加其他需要拦截的域名（每行一个）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Main domain and www subdomain are auto-matched. Add extra domains here (one per line)"
+        AppLanguage.TURKISH -> "Ana alan adı ve www alt alanı otomatik eşleşir. Ek alan adlarını buraya yazın (her satıra bir tane)"
+        AppLanguage.ENGLISH -> "Main domain and www subdomain are auto-matched. Add extra domains here (one per line)"
         AppLanguage.ARABIC -> "يتم مطابقة النطاق الرئيسي والنطاق الفرعي www تلقائيًا. أضف نطاقات إضافية هنا (واحد لكل سطر)"
         AppLanguage.PORTUGUESE -> "Domínio principal e subdomínio www são correspondidos automaticamente. Adicione domínios extras aqui (um por linha)"
         AppLanguage.SPANISH -> "El dominio principal y el subdominio www se coinciden automáticamente. Añade dominios extra aquí (uno por línea)"

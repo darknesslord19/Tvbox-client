@@ -2384,7 +2384,8 @@ object StringsA {
 
     val previewValueDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default"
+        AppLanguage.TURKISH -> "Varsayılan"
+        AppLanguage.ENGLISH -> "Default"
         AppLanguage.ARABIC -> "افتراضي"
         AppLanguage.PORTUGUESE -> "Padrão"
         AppLanguage.SPANISH -> "Predeterminado"
@@ -3820,7 +3821,8 @@ object StringsA {
 
     val btnImport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import"
+        AppLanguage.TURKISH -> "İçe Aktar"
+        AppLanguage.ENGLISH -> "Import"
         AppLanguage.ARABIC -> "استيراد"
         AppLanguage.PORTUGUESE -> "Importar"
         AppLanguage.SPANISH -> "Importar"
@@ -3903,7 +3905,8 @@ object StringsA {
 
     val btnConfirm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确认"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Confirm"
+        AppLanguage.TURKISH -> "Onayla"
+        AppLanguage.ENGLISH -> "Confirm"
         AppLanguage.ARABIC -> "تأكيد"
         AppLanguage.PORTUGUESE -> "Confirmar"
         AppLanguage.SPANISH -> "Confirmar"
@@ -4438,7 +4441,8 @@ object StringsA {
 
     val portManagerPort: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "端口"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Port"
+        AppLanguage.TURKISH -> "Port"
+        AppLanguage.ENGLISH -> "Port"
         AppLanguage.ARABIC -> "المنفذ"
         AppLanguage.PORTUGUESE -> "Porta"
         AppLanguage.SPANISH -> "Puerto"
@@ -4607,7 +4611,8 @@ object StringsA {
 
     val portManagerAutoRefresh: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动刷新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto Refresh"
+        AppLanguage.TURKISH -> "Otomatik Yenileme"
+        AppLanguage.ENGLISH -> "Auto Refresh"
         AppLanguage.ARABIC -> "تحديث تلقائي"
         AppLanguage.PORTUGUESE -> "Atualização Automática"
         AppLanguage.SPANISH -> "Actualización Automática"
@@ -6224,7 +6229,8 @@ object StringsA {
 
     val selectImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择图片"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Image"
+        AppLanguage.TURKISH -> "Resim Seç"
+        AppLanguage.ENGLISH -> "Select Image"
         AppLanguage.ARABIC -> "اختيار صورة"
         AppLanguage.PORTUGUESE -> "Selecionar Imagem"
         AppLanguage.SPANISH -> "Seleccionar Imagen"
@@ -6237,7 +6243,8 @@ object StringsA {
 
     val selectVideo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择视频"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Video"
+        AppLanguage.TURKISH -> "Video Seç"
+        AppLanguage.ENGLISH -> "Select Video"
         AppLanguage.ARABIC -> "اختيار فيديو"
         AppLanguage.PORTUGUESE -> "Selecionar Vídeo"
         AppLanguage.SPANISH -> "Seleccionar Video"
@@ -6289,7 +6296,8 @@ object StringsA {
 
     val fillScreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "铺满屏幕"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fill Screen"
+        AppLanguage.TURKISH -> "Ekranı Doldur"
+        AppLanguage.ENGLISH -> "Fill Screen"
         AppLanguage.ARABIC -> "ملء الشاشة"
         AppLanguage.PORTUGUESE -> "Preencher Tela"
         AppLanguage.SPANISH -> "Llenar Pantalla"
@@ -6302,7 +6310,8 @@ object StringsA {
 
     val fillScreenHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动裁剪以填满整个屏幕"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto crop to fill entire screen"
+        AppLanguage.TURKISH -> "Tüm ekranı kaplayacak şekilde otomatik kırp"
+        AppLanguage.ENGLISH -> "Auto crop to fill entire screen"
         AppLanguage.ARABIC -> "قص تلقائي لملء الشاشة بالكامل"
         AppLanguage.PORTUGUESE -> "Recortar automaticamente para preencher toda a tela"
         AppLanguage.SPANISH -> "Recortar automáticamente para llenar toda la pantalla"
@@ -6341,7 +6350,8 @@ object StringsA {
 
     val enableAudio: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启用音频"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enable Audio"
+        AppLanguage.TURKISH -> "Sesi Aç"
+        AppLanguage.ENGLISH -> "Enable Audio"
         AppLanguage.ARABIC -> "تفعيل الصوت"
         AppLanguage.PORTUGUESE -> "Ativar Áudio"
         AppLanguage.SPANISH -> "Activar Audio"
@@ -6354,7 +6364,8 @@ object StringsA {
 
     val enableAudioHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "播放视频时包含声音"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Include sound when playing video"
+        AppLanguage.TURKISH -> "Video oynatılırken sesi de çal"
+        AppLanguage.ENGLISH -> "Include sound when playing video"
         AppLanguage.ARABIC -> "تضمين الصوت عند تشغيل الفيديو"
         AppLanguage.PORTUGUESE -> "Incluir som ao reproduzir vídeo"
         AppLanguage.SPANISH -> "Incluir sonido al reproducir video"
@@ -6536,7 +6547,8 @@ object StringsA {
 
     val enableJavaScript: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启用 JavaScript"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enable JavaScript"
+        AppLanguage.TURKISH -> "JavaScript'i Etkinleştir"
+        AppLanguage.ENGLISH -> "Enable JavaScript"
         AppLanguage.ARABIC -> "تفعيل JavaScript"
         AppLanguage.PORTUGUESE -> "Ativar JavaScript"
         AppLanguage.SPANISH -> "Activar JavaScript"
@@ -7200,7 +7212,8 @@ object StringsA {
 
     val screenBrightnessAuto: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跟随系统"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "System Default"
+        AppLanguage.TURKISH -> "Sistem Varsayılanı"
+        AppLanguage.ENGLISH -> "System Default"
         AppLanguage.ARABIC -> "افتراضي النظام"
         AppLanguage.PORTUGUESE -> "Padrão do sistema"
         AppLanguage.SPANISH -> "Predeterminado del sistema"
@@ -7213,7 +7226,8 @@ object StringsA {
 
     val screenBrightnessManual: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义亮度"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom"
+        AppLanguage.TURKISH -> "Özel"
+        AppLanguage.ENGLISH -> "Custom"
         AppLanguage.ARABIC -> "مخصص"
         AppLanguage.PORTUGUESE -> "Personalizado"
         AppLanguage.SPANISH -> "Personalizado"
@@ -7330,7 +7344,8 @@ object StringsA {
 
     val showFloatingBackButtonLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮返回按钮"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating Back Button"
+        AppLanguage.TURKISH -> "Yüzen Geri Düğmesi"
+        AppLanguage.ENGLISH -> "Floating Back Button"
         AppLanguage.ARABIC -> "زر العودة العائم"
         AppLanguage.PORTUGUESE -> "Botão voltar flutuante"
         AppLanguage.SPANISH -> "Botón atrás flotante"
@@ -7343,7 +7358,8 @@ object StringsA {
 
     val showFloatingBackButtonHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全屏模式下在左上角显示悬浮返回按钮。如果与网页 UI 冲突，可关闭此选项"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show a floating back button at top-left in fullscreen mode. Disable if it conflicts with web page UI"
+        AppLanguage.TURKISH -> "Tam ekranda sol üstte yüzen geri düğmesi gösterir. Sayfa arayüzüyle çakışırsa kapatın"
+        AppLanguage.ENGLISH -> "Show a floating back button at top-left in fullscreen mode. Disable if it conflicts with web page UI"
         AppLanguage.ARABIC -> "عرض زر عودة عائم في الزاوية العلوية اليسرى في وضع ملء الشاشة. قم بتعطيله إذا تعارض مع واجهة صفحة الويب"
         AppLanguage.PORTUGUESE -> "Mostrar botão voltar flutuante no canto superior esquerdo em tela cheia. Desative se conflitar com a UI da página"
         AppLanguage.SPANISH -> "Mostrar botón atrás flotante en esquina superior izquierda en pantalla completa. Desactivar si conflictúa con la UI de la página"
@@ -7408,7 +7424,8 @@ object StringsA {
 
     val viewAnalysisResult: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看详情"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View Details"
+        AppLanguage.TURKISH -> "Ayrıntıları Gör"
+        AppLanguage.ENGLISH -> "View Details"
         AppLanguage.ARABIC -> "عرض التفاصيل"
         AppLanguage.PORTUGUESE -> "Ver detalhes"
         AppLanguage.SPANISH -> "Ver detalles"
@@ -7983,7 +8000,8 @@ object StringsA {
 
     val announcementTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "公告标题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Announcement Title"
+        AppLanguage.TURKISH -> "Duyuru Başlığı"
+        AppLanguage.ENGLISH -> "Announcement Title"
         AppLanguage.ARABIC -> "عنوان الإعلان"
         AppLanguage.PORTUGUESE -> "Título do anúncio"
         AppLanguage.SPANISH -> "Título del anuncio"
@@ -7996,7 +8014,8 @@ object StringsA {
 
     val announcementContent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "公告内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Announcement Content"
+        AppLanguage.TURKISH -> "Duyuru İçeriği"
+        AppLanguage.ENGLISH -> "Announcement Content"
         AppLanguage.ARABIC -> "محتوى الإعلان"
         AppLanguage.PORTUGUESE -> "Conteúdo do anúncio"
         AppLanguage.SPANISH -> "Contenido del anuncio"
@@ -8009,7 +8028,8 @@ object StringsA {
 
     val announcementContentHtml: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内容使用 HTML"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Content as HTML"
+        AppLanguage.TURKISH -> "İçerik HTML olsun"
+        AppLanguage.ENGLISH -> "Content as HTML"
         AppLanguage.ARABIC -> "المحتوى بصيغة HTML"
         AppLanguage.PORTUGUESE -> "Conteúdo como HTML"
         AppLanguage.SPANISH -> "Contenido como HTML"
@@ -8022,7 +8042,8 @@ object StringsA {
 
     val announcementContentHtmlDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将公告内容作为 HTML 渲染，获得更高的排版自由度。弹窗外框与关闭按钮不变。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Render the announcement content as HTML for richer layout. The popup frame and close button stay the same."
+        AppLanguage.TURKISH -> "Daha zengin bir düzen için duyuru içeriğini HTML olarak işler. Pencere çerçevesi ve kapatma düğmesi aynı kalır."
+        AppLanguage.ENGLISH -> "Render the announcement content as HTML for richer layout. The popup frame and close button stay the same."
         AppLanguage.ARABIC -> "عرض محتوى الإعلان بصيغة HTML لمزيد من حرية التنسيق. يبقى إطار النافذة وزر الإغلاق كما هو."
         AppLanguage.PORTUGUESE -> "Renderizar o conteúdo do anúncio como HTML para layout mais rico. O quadro popup e o botão fechar permanecem os mesmos."
         AppLanguage.SPANISH -> "Renderizar el contenido del anuncio como HTML para un layout más rico. El marco emergente y el botón de cierre permanecen igual."
@@ -8035,7 +8056,8 @@ object StringsA {
 
     val linkUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "链接地址（可选）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Link URL (optional)"
+        AppLanguage.TURKISH -> "Bağlantı Adresi (isteğe bağlı)"
+        AppLanguage.ENGLISH -> "Link URL (optional)"
         AppLanguage.ARABIC -> "رابط URL (اختياري)"
         AppLanguage.PORTUGUESE -> "URL do link (opcional)"
         AppLanguage.SPANISH -> "URL del enlace (opcional)"
@@ -8048,7 +8070,8 @@ object StringsA {
 
     val linkButtonText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "链接按钮文字"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Link Button Text"
+        AppLanguage.TURKISH -> "Bağlantı Düğmesi Metni"
+        AppLanguage.ENGLISH -> "Link Button Text"
         AppLanguage.ARABIC -> "نص زر الرابط"
         AppLanguage.PORTUGUESE -> "Texto do botão de link"
         AppLanguage.SPANISH -> "Texto del botón de enlace"
@@ -8061,7 +8084,8 @@ object StringsA {
 
     val viewDetails: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看详情"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View Details"
+        AppLanguage.TURKISH -> "Ayrıntıları Gör"
+        AppLanguage.ENGLISH -> "View Details"
         AppLanguage.ARABIC -> "عرض التفاصيل"
         AppLanguage.PORTUGUESE -> "Ver detalhes"
         AppLanguage.SPANISH -> "Ver detalles"
@@ -8074,7 +8098,8 @@ object StringsA {
 
     val displayFrequency: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示频率"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Display Frequency"
+        AppLanguage.TURKISH -> "Gösterim Sıklığı"
+        AppLanguage.ENGLISH -> "Display Frequency"
         AppLanguage.ARABIC -> "تكرار العرض"
         AppLanguage.PORTUGUESE -> "Frequência de exibição"
         AppLanguage.SPANISH -> "Frecuencia de visualización"
@@ -8087,7 +8112,8 @@ object StringsA {
 
     val showOnce: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "仅显示一次"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Once Only"
+        AppLanguage.TURKISH -> "Yalnızca Bir Kez"
+        AppLanguage.ENGLISH -> "Show Once Only"
         AppLanguage.ARABIC -> "عرض مرة واحدة فقط"
         AppLanguage.PORTUGUESE -> "Mostrar apenas uma vez"
         AppLanguage.SPANISH -> "Mostrar solo una vez"
@@ -8100,7 +8126,8 @@ object StringsA {
 
     val everyLaunch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每次启动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Every Launch"
+        AppLanguage.TURKISH -> "Her Açılışta"
+        AppLanguage.ENGLISH -> "Every Launch"
         AppLanguage.ARABIC -> "كل تشغيل"
         AppLanguage.PORTUGUESE -> "A cada inicialização"
         AppLanguage.SPANISH -> "Cada inicio"
@@ -8113,7 +8140,8 @@ object StringsA {
 
     val announcementTriggerSettings: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "触发机制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Trigger Settings"
+        AppLanguage.TURKISH -> "Tetikleme Ayarları"
+        AppLanguage.ENGLISH -> "Trigger Settings"
         AppLanguage.ARABIC -> "إعدادات التشغيل"
         AppLanguage.PORTUGUESE -> "Configurações de gatilho"
         AppLanguage.SPANISH -> "Configuración de disparador"
@@ -8126,7 +8154,8 @@ object StringsA {
 
     val announcementTriggerOnLaunch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动时显示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show on Launch"
+        AppLanguage.TURKISH -> "Açılışta Göster"
+        AppLanguage.ENGLISH -> "Show on Launch"
         AppLanguage.ARABIC -> "عرض عند التشغيل"
         AppLanguage.PORTUGUESE -> "Mostrar na inicialização"
         AppLanguage.SPANISH -> "Mostrar al iniciar"
@@ -8139,7 +8168,8 @@ object StringsA {
 
     val announcementTriggerOnLaunchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用启动时显示公告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show announcement when app launches"
+        AppLanguage.TURKISH -> "Uygulama açılırken duyuruyu göster"
+        AppLanguage.ENGLISH -> "Show announcement when app launches"
         AppLanguage.ARABIC -> "عرض الإعلان عند تشغيل التطبيق"
         AppLanguage.PORTUGUESE -> "Mostrar anúncio quando o app inicia"
         AppLanguage.SPANISH -> "Mostrar anuncio cuando la app inicia"
@@ -8152,7 +8182,8 @@ object StringsA {
 
     val announcementTriggerOnNoNetwork: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无网络时显示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show When Offline"
+        AppLanguage.TURKISH -> "Çevrimdışıyken Göster"
+        AppLanguage.ENGLISH -> "Show When Offline"
         AppLanguage.ARABIC -> "عرض عند انقطاع الاتصال"
         AppLanguage.PORTUGUESE -> "Mostrar quando offline"
         AppLanguage.SPANISH -> "Mostrar sin conexión"
@@ -8165,7 +8196,8 @@ object StringsA {
 
     val announcementTriggerOnNoNetworkHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到网络连接断开时显示公告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show announcement when network connection is lost"
+        AppLanguage.TURKISH -> "Ağ bağlantısı kesildiğinde duyuruyu göster"
+        AppLanguage.ENGLISH -> "Show announcement when network connection is lost"
         AppLanguage.ARABIC -> "عرض الإعلان عند فقدان الاتصال بالشبكة"
         AppLanguage.PORTUGUESE -> "Mostrar anúncio quando a conexão de rede é perdida"
         AppLanguage.SPANISH -> "Mostrar anuncio cuando se pierde la conexión de red"
@@ -8178,7 +8210,8 @@ object StringsA {
 
     val announcementTriggerInterval: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "定时弹窗"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Timed Popup"
+        AppLanguage.TURKISH -> "Zamanlı Açılır Pencere"
+        AppLanguage.ENGLISH -> "Timed Popup"
         AppLanguage.ARABIC -> "نافذة منبثقة مؤقتة"
         AppLanguage.PORTUGUESE -> "Popup temporizado"
         AppLanguage.SPANISH -> "Popup temporizado"
@@ -8191,7 +8224,8 @@ object StringsA {
 
     val announcementTriggerIntervalHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每隔指定时间自动显示公告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto show announcement at specified intervals"
+        AppLanguage.TURKISH -> "Duyuruyu belirli aralıklarla otomatik göster"
+        AppLanguage.ENGLISH -> "Auto show announcement at specified intervals"
         AppLanguage.ARABIC -> "عرض الإعلان تلقائيًا على فترات محددة"
         AppLanguage.PORTUGUESE -> "Mostrar anúncio automaticamente em intervalos especificados"
         AppLanguage.SPANISH -> "Mostrar anuncio automáticamente en intervalos especificados"
@@ -8204,7 +8238,8 @@ object StringsA {
 
     val announcementIntervalDisabled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "禁用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disabled"
+        AppLanguage.TURKISH -> "Kapalı"
+        AppLanguage.ENGLISH -> "Disabled"
         AppLanguage.ARABIC -> "معطل"
         AppLanguage.PORTUGUESE -> "Desativado"
         AppLanguage.SPANISH -> "Desactivado"
@@ -8217,7 +8252,8 @@ object StringsA {
 
     val announcementTriggerIntervalIncludeLaunch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动时也立即弹窗一次"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Also show immediately on launch"
+        AppLanguage.TURKISH -> "Açılışta da hemen göster"
+        AppLanguage.ENGLISH -> "Also show immediately on launch"
         AppLanguage.ARABIC -> "عرض فورًا عند التشغيل أيضًا"
         AppLanguage.PORTUGUESE -> "Também mostrar imediatamente na inicialização"
         AppLanguage.SPANISH -> "También mostrar inmediatamente al iniciar"
@@ -8230,7 +8266,8 @@ object StringsA {
 
     val announcementAdvancedOptions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "高级选项"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Advanced Options"
+        AppLanguage.TURKISH -> "Gelişmiş Seçenekler"
+        AppLanguage.ENGLISH -> "Advanced Options"
         AppLanguage.ARABIC -> "خيارات متقدمة"
         AppLanguage.PORTUGUESE -> "Opções avançadas"
         AppLanguage.SPANISH -> "Opciones avanzadas"
@@ -8243,7 +8280,8 @@ object StringsA {
 
     val announcementRequireConfirmLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需确认"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Require Confirm"
+        AppLanguage.TURKISH -> "Onay İste"
+        AppLanguage.ENGLISH -> "Require Confirm"
         AppLanguage.ARABIC -> "تأكيد مطلوب"
         AppLanguage.PORTUGUESE -> "Exigir confirmação"
         AppLanguage.SPANISH -> "Requerir confirmación"
@@ -8256,7 +8294,8 @@ object StringsA {
 
     val announcementRequireConfirmHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户必须点击确认按钮才能关闭公告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Users must click confirm to dismiss the announcement"
+        AppLanguage.TURKISH -> "Duyuruyu kapatmak için kullanıcının onaya basması gerekir"
+        AppLanguage.ENGLISH -> "Users must click confirm to dismiss the announcement"
         AppLanguage.ARABIC -> "يجب على المستخدمين النقر على تأكيد لإغلاق الإعلان"
         AppLanguage.PORTUGUESE -> "Usuários devem clicar em confirmar para dispensar o anúncio"
         AppLanguage.SPANISH -> "Los usuarios deben hacer clic en confirmar para cerrar el anuncio"
@@ -8269,7 +8308,8 @@ object StringsA {
 
     val announcementAllowNeverShowLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可关闭"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow Dismiss"
+        AppLanguage.TURKISH -> "Kapatmaya İzin Ver"
+        AppLanguage.ENGLISH -> "Allow Dismiss"
         AppLanguage.ARABIC -> "السماح بالإغلاق"
         AppLanguage.PORTUGUESE -> "Permitir dispensar"
         AppLanguage.SPANISH -> "Permitir cerrar"
@@ -8282,7 +8322,8 @@ object StringsA {
 
     val announcementAllowNeverShowHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许用户选择不再显示此公告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow users to permanently dismiss this announcement"
+        AppLanguage.TURKISH -> "Kullanıcılar bu duyuruyu kalıcı olarak kapatabilsin"
+        AppLanguage.ENGLISH -> "Allow users to permanently dismiss this announcement"
         AppLanguage.ARABIC -> "السماح للمستخدمين بإغلاق هذا الإعلان نهائيًا"
         AppLanguage.PORTUGUESE -> "Permitir que usuários dispensem permanentemente este anúncio"
         AppLanguage.SPANISH -> "Permitir a los usuarios cerrar permanentemente este anuncio"
@@ -8309,7 +8350,8 @@ object StringsA {
 
     val fullscreenMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全屏模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fullscreen Mode"
+        AppLanguage.TURKISH -> "Tam Ekran Modu"
+        AppLanguage.ENGLISH -> "Fullscreen Mode"
         AppLanguage.ARABIC -> "وضع ملء الشاشة"
         AppLanguage.PORTUGUESE -> "Modo Tela Cheia"
         AppLanguage.SPANISH -> "Modo Pantalla Completa"
@@ -8322,7 +8364,8 @@ object StringsA {
 
     val splashScreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动画面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Splash Screen"
+        AppLanguage.TURKISH -> "Açılış Ekranı"
+        AppLanguage.ENGLISH -> "Splash Screen"
         AppLanguage.ARABIC -> "شاشة البداية"
         AppLanguage.PORTUGUESE -> "Tela de Abertura"
         AppLanguage.SPANISH -> "Pantalla de Inicio"
@@ -9048,7 +9091,8 @@ object StringsA {
 
     val cancel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "取消"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cancel"
+        AppLanguage.TURKISH -> "İptal"
+        AppLanguage.ENGLISH -> "Cancel"
         AppLanguage.ARABIC -> "إلغاء"
         AppLanguage.PORTUGUESE -> "Cancelar"
         AppLanguage.SPANISH -> "Cancelar"
@@ -9100,7 +9144,8 @@ object StringsA {
 
     val remove: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "移除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remove"
+        AppLanguage.TURKISH -> "Kaldır"
+        AppLanguage.ENGLISH -> "Remove"
         AppLanguage.ARABIC -> "إزالة"
         AppLanguage.PORTUGUESE -> "Remover"
         AppLanguage.SPANISH -> "Eliminar"
@@ -9127,7 +9172,8 @@ object StringsA {
 
     val add: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add"
+        AppLanguage.TURKISH -> "Ekle"
+        AppLanguage.ENGLISH -> "Add"
         AppLanguage.ARABIC -> "إضافة"
         AppLanguage.PORTUGUESE -> "Adicionar"
         AppLanguage.SPANISH -> "Añadir"
@@ -12764,7 +12810,8 @@ object StringsA {
 
     val copiedToClipboard: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已复制到剪贴板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copied to clipboard"
+        AppLanguage.TURKISH -> "Panoya kopyalandı"
+        AppLanguage.ENGLISH -> "Copied to clipboard"
         AppLanguage.ARABIC -> "تم النسخ إلى الحافظة"
         AppLanguage.PORTUGUESE -> "Copiado para a área de transferência"
         AppLanguage.SPANISH -> "Copiado al portapapeles"
@@ -12933,7 +12980,8 @@ object StringsA {
 
     val previewAnnouncementEffect: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "预览公告效果"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preview announcement style"
+        AppLanguage.TURKISH -> "Duyuru stilini önizle"
+        AppLanguage.ENGLISH -> "Preview announcement style"
         AppLanguage.ARABIC -> "معاينة تأثير الإعلان"
         AppLanguage.PORTUGUESE -> "Visualizar estilo do anúncio"
         AppLanguage.SPANISH -> "Vista previa del estilo del anuncio"
@@ -13024,7 +13072,8 @@ object StringsA {
 
     val deleteAction: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete"
+        AppLanguage.TURKISH -> "Sil"
+        AppLanguage.ENGLISH -> "Delete"
         AppLanguage.ARABIC -> "حذف"
         AppLanguage.PORTUGUESE -> "Excluir"
         AppLanguage.SPANISH -> "Eliminar"
@@ -13220,7 +13269,8 @@ object StringsA {
 
     val webTextSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页字体大小"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Webpage Text Size"
+        AppLanguage.TURKISH -> "Sayfa Yazı Boyutu"
+        AppLanguage.ENGLISH -> "Webpage Text Size"
         AppLanguage.ARABIC -> "حجم نص صفحة الويب"
         AppLanguage.PORTUGUESE -> "Tamanho do texto da página"
         AppLanguage.SPANISH -> "Tamaño del texto de la página"
@@ -13233,7 +13283,8 @@ object StringsA {
 
     val webTextSizeHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可与初始页面缩放同时使用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Works together with initial page zoom"
+        AppLanguage.TURKISH -> "Başlangıç yakınlaştırmasıyla birlikte çalışır"
+        AppLanguage.ENGLISH -> "Works together with initial page zoom"
         AppLanguage.ARABIC -> "يعمل مع التكبير المبدئي للصفحة"
         AppLanguage.PORTUGUESE -> "Funciona junto com o zoom inicial da página"
         AppLanguage.SPANISH -> "Funciona junto con el zoom inicial de la página"
@@ -13246,7 +13297,8 @@ object StringsA {
 
     val pageZoomSettingLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "初始页面缩放"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Initial Page Zoom"
+        AppLanguage.TURKISH -> "Başlangıç Sayfa Yakınlaştırması"
+        AppLanguage.ENGLISH -> "Initial Page Zoom"
         AppLanguage.ARABIC -> "تكبير الصفحة الابتدائي"
         AppLanguage.PORTUGUESE -> "Zoom Inicial da Página"
         AppLanguage.SPANISH -> "Zoom inicial de página"
@@ -13259,7 +13311,8 @@ object StringsA {
 
     val pageZoomSettingHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用启动时应用的页面缩放比例，无需退出全屏使用工具栏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Page zoom applied at app start — no need to leave fullscreen for the toolbar"
+        AppLanguage.TURKISH -> "Uygulama açılırken uygulanır; araç çubuğu için tam ekrandan çıkmaya gerek kalmaz"
+        AppLanguage.ENGLISH -> "Page zoom applied at app start — no need to leave fullscreen for the toolbar"
         AppLanguage.ARABIC -> "تكبير الصفحة المطبق عند بدء التطبيق — لا حاجة لمغادرة ملء الشاشة لاستخدام شريط الأدوات"
         AppLanguage.PORTUGUESE -> "Zoom de página aplicado ao iniciar o aplicativo — sem precisar sair da tela cheia para usar a barra de ferramentas"
         AppLanguage.SPANISH -> "Zoom de página aplicado al iniciar la aplicación; no hace falta salir de pantalla completa para usar la barra de herramientas"
@@ -13545,7 +13598,8 @@ object StringsA {
 
     val save: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save"
+        AppLanguage.TURKISH -> "Kaydet"
+        AppLanguage.ENGLISH -> "Save"
         AppLanguage.ARABIC -> "حفظ"
         AppLanguage.PORTUGUESE -> "Salvar"
         AppLanguage.SPANISH -> "Guardar"
@@ -13558,7 +13612,8 @@ object StringsA {
 
     val delete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete"
+        AppLanguage.TURKISH -> "Sil"
+        AppLanguage.ENGLISH -> "Delete"
         AppLanguage.ARABIC -> "حذف"
         AppLanguage.PORTUGUESE -> "Excluir"
         AppLanguage.SPANISH -> "Eliminar"

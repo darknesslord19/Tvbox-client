@@ -196,7 +196,8 @@ object StringsE {
 
     val cwsCategoryDeveloper: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开发者"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Developer"
+        AppLanguage.TURKISH -> "Geliştirici"
+        AppLanguage.ENGLISH -> "Developer"
         AppLanguage.ARABIC -> "المطوّرون"
         AppLanguage.PORTUGUESE -> "Desenvolvedor"
         AppLanguage.SPANISH -> "Desarrollador"
@@ -502,7 +503,8 @@ object StringsE {
     }
     val cwsTagPassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密码管理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Password"
+        AppLanguage.TURKISH -> "Parola"
+        AppLanguage.ENGLISH -> "Password"
         AppLanguage.ARABIC -> "كلمات المرور"
         AppLanguage.PORTUGUESE -> "Senha"
         AppLanguage.SPANISH -> "Contraseña"
@@ -550,7 +552,8 @@ object StringsE {
     }
     val cwsTagDeveloper: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开发工具"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Developer"
+        AppLanguage.TURKISH -> "Geliştirici"
+        AppLanguage.ENGLISH -> "Developer"
         AppLanguage.ARABIC -> "أدوات مطور"
         AppLanguage.PORTUGUESE -> "Desenvolvedor"
         AppLanguage.SPANISH -> "Desarrollador"
@@ -902,7 +905,8 @@ object StringsE {
     }
     val performanceOptimization: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "性能优化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Performance Optimization"
+        AppLanguage.TURKISH -> "Performans İyileştirme"
+        AppLanguage.ENGLISH -> "Performance Optimization"
         AppLanguage.ARABIC -> "تحسين الأداء"
         AppLanguage.PORTUGUESE -> "Otimização de Desempenho"
         AppLanguage.SPANISH -> "Optimización de Rendimiento"
@@ -914,7 +918,8 @@ object StringsE {
     }
     val perfEnabled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已启用性能优化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Performance optimization enabled"
+        AppLanguage.TURKISH -> "Performans iyileştirme açık"
+        AppLanguage.ENGLISH -> "Performance optimization enabled"
         AppLanguage.ARABIC -> "تم تفعيل تحسين الأداء"
         AppLanguage.PORTUGUESE -> "Otimização de desempenho ativada"
         AppLanguage.SPANISH -> "Optimización de rendimiento activada"
@@ -926,7 +931,8 @@ object StringsE {
     }
     val perfDisabled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未启用性能优化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Performance optimization disabled"
+        AppLanguage.TURKISH -> "Performans iyileştirme kapalı"
+        AppLanguage.ENGLISH -> "Performance optimization disabled"
         AppLanguage.ARABIC -> "تحسين الأداء معطل"
         AppLanguage.PORTUGUESE -> "Otimização de desempenho desativada"
         AppLanguage.SPANISH -> "Optimización de rendimiento desactivada"
@@ -939,7 +945,8 @@ object StringsE {
 
     val perfResourceOptimize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "资源优化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resource Optimization"
+        AppLanguage.TURKISH -> "Kaynak İyileştirme"
+        AppLanguage.ENGLISH -> "Resource Optimization"
         AppLanguage.ARABIC -> "تحسين الموارد"
         AppLanguage.PORTUGUESE -> "Otimização de Recursos"
         AppLanguage.SPANISH -> "Optimización de Recursos"
@@ -951,7 +958,8 @@ object StringsE {
     }
     val perfCompressImages: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图片压缩"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image Compression"
+        AppLanguage.TURKISH -> "Resim Sıkıştırma"
+        AppLanguage.ENGLISH -> "Image Compression"
         AppLanguage.ARABIC -> "ضغط الصور"
         AppLanguage.PORTUGUESE -> "Compressão de Imagem"
         AppLanguage.SPANISH -> "Compresión de Imagen"
@@ -963,7 +971,8 @@ object StringsE {
     }
     val perfCompressImagesHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩 PNG/JPEG 图片，支持 WebP 转换"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compress PNG/JPEG images, supports WebP conversion"
+        AppLanguage.TURKISH -> "PNG/JPEG resimleri sıkıştırır, WebP dönüştürmeyi destekler"
+        AppLanguage.ENGLISH -> "Compress PNG/JPEG images, supports WebP conversion"
         AppLanguage.ARABIC -> "ضغط صور PNG/JPEG، يدعم تحويل WebP"
         AppLanguage.PORTUGUESE -> "Comprimir imagens PNG/JPEG, suporta conversão WebP"
         AppLanguage.SPANISH -> "Comprimir imágenes PNG/JPEG, soporta conversión WebP"
@@ -975,7 +984,8 @@ object StringsE {
     }
     val perfMinifyCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代码压缩"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Code Minification"
+        AppLanguage.TURKISH -> "Kod Küçültme"
+        AppLanguage.ENGLISH -> "Code Minification"
         AppLanguage.ARABIC -> "ضغط الكود"
         AppLanguage.PORTUGUESE -> "Minificação de Código"
         AppLanguage.SPANISH -> "Minificación de Código"
@@ -987,7 +997,8 @@ object StringsE {
     }
     val perfMinifyCodeHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩 JS/CSS/SVG，移除注释和多余空白"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minify JS/CSS/SVG, remove comments and whitespace"
+        AppLanguage.TURKISH -> "JS/CSS/SVG dosyalarını küçültür, yorum ve boşlukları siler"
+        AppLanguage.ENGLISH -> "Minify JS/CSS/SVG, remove comments and whitespace"
         AppLanguage.ARABIC -> "ضغط JS/CSS/SVG، إزالة التعليقات والمسافات"
         AppLanguage.PORTUGUESE -> "Minificar JS/CSS/SVG, remover comentários e espaços"
         AppLanguage.SPANISH -> "Minificar JS/CSS/SVG, eliminar comentarios y espacios"
@@ -999,7 +1010,8 @@ object StringsE {
     }
     val perfConvertWebP: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebP 转换"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebP Conversion"
+        AppLanguage.TURKISH -> "WebP Dönüştürme"
+        AppLanguage.ENGLISH -> "WebP Conversion"
         AppLanguage.ARABIC -> "تحويل WebP"
         AppLanguage.PORTUGUESE -> "Conversão WebP"
         AppLanguage.SPANISH -> "Conversión WebP"
@@ -1011,7 +1023,8 @@ object StringsE {
     }
     val perfConvertWebPHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将 PNG/JPEG 转为 WebP 格式，体积减少 30-50%"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Convert PNG/JPEG to WebP, 30-50% size reduction"
+        AppLanguage.TURKISH -> "PNG/JPEG'i WebP'ye dönüştürür, boyutu %30-50 küçültür"
+        AppLanguage.ENGLISH -> "Convert PNG/JPEG to WebP, 30-50% size reduction"
         AppLanguage.ARABIC -> "تحويل PNG/JPEG إلى WebP، تقليل الحجم 30-50%"
         AppLanguage.PORTUGUESE -> "Converter PNG/JPEG para WebP, redução de 30-50% no tamanho"
         AppLanguage.SPANISH -> "Convertir PNG/JPEG a WebP, reducción de tamaño 30-50%"
@@ -1023,7 +1036,8 @@ object StringsE {
     }
     val perfRemoveUnused: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清理无用资源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remove Unused Resources"
+        AppLanguage.TURKISH -> "Kullanılmayan Kaynakları Kaldır"
+        AppLanguage.ENGLISH -> "Remove Unused Resources"
         AppLanguage.ARABIC -> "إزالة الموارد غير المستخدمة"
         AppLanguage.PORTUGUESE -> "Remover Recursos Não Utilizados"
         AppLanguage.SPANISH -> "Eliminar Recursos No Utilizados"
@@ -1035,7 +1049,8 @@ object StringsE {
     }
     val perfRemoveUnusedHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "移除模板 APK 中不需要的语言包和默认资源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remove unnecessary language packs and default resources from template"
+        AppLanguage.TURKISH -> "Şablondaki gereksiz dil paketlerini ve varsayılan kaynakları kaldırır"
+        AppLanguage.ENGLISH -> "Remove unnecessary language packs and default resources from template"
         AppLanguage.ARABIC -> "إزالة حزم اللغات والموارد الافتراضية غير الضرورية"
         AppLanguage.PORTUGUESE -> "Remover pacotes de idioma desnecessários e recursos padrão do template"
         AppLanguage.SPANISH -> "Eliminar paquetes de idioma innecesarios y recursos predeterminados de la plantilla"
@@ -2654,7 +2669,8 @@ object StringsE {
 
     val pwaOfflineTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PWA 离线支持"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PWA Offline Support"
+        AppLanguage.TURKISH -> "PWA Çevrimdışı Desteği"
+        AppLanguage.ENGLISH -> "PWA Offline Support"
         AppLanguage.ARABIC -> "دعم PWA بدون اتصال"
         AppLanguage.PORTUGUESE -> "Suporte PWA Offline"
         AppLanguage.SPANISH -> "Soporte PWA Sin Conexión"
@@ -2666,7 +2682,8 @@ object StringsE {
     }
     val freshSessionModeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每次打开都是新会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fresh Session on Launch"
+        AppLanguage.TURKISH -> "Her Açılışta Temiz Oturum"
+        AppLanguage.ENGLISH -> "Fresh Session on Launch"
         AppLanguage.ARABIC -> "جلسة جديدة عند التشغيل"
         AppLanguage.PORTUGUESE -> "Sessão Nova ao Iniciar"
         AppLanguage.SPANISH -> "Sesión Nueva al Iniciar"
@@ -2678,7 +2695,8 @@ object StringsE {
     }
     val freshSessionModeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动生成的 APK 时清除 Cookie、站点存储和网页缓存。开启后登录状态、本地存档和离线缓存都会被重置。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear cookies, site storage, and web cache when the generated APK launches. Login state, local saves, and offline cache will reset when enabled."
+        AppLanguage.TURKISH -> "Üretilen APK açılırken çerezleri, site depolamasını ve web önbelleğini temizler. Açıkken oturum, yerel kayıtlar ve çevrimdışı önbellek sıfırlanır."
+        AppLanguage.ENGLISH -> "Clear cookies, site storage, and web cache when the generated APK launches. Login state, local saves, and offline cache will reset when enabled."
         AppLanguage.ARABIC -> "مسح ملفات تعريف الارتباط وتخزين الموقع وذاكرة الويب عند تشغيل ملف APK الناتج. عند التفعيل ستتم إعادة ضبط حالة تسجيل الدخول والحفظ المحلي وذاكرة التخزين دون اتصال."
         AppLanguage.PORTUGUESE -> "Limpa cookies, armazenamento do site e cache web quando o APK gerado inicia. Estado de login, salvamentos locais e cache offline serão redefinidos quando ativado."
         AppLanguage.SPANISH -> "Borra cookies, almacenamiento del sitio y caché web cuando el APK generado se inicia. El estado de inicio de sesión, los guardados locales y la caché sin conexión se restablecerán al activarse."
@@ -2690,7 +2708,8 @@ object StringsE {
     }
     val pwaOfflineSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "注入 Service Worker 缓存层，支持离线浏览已访问页面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Inject Service Worker cache layer for offline browsing of visited pages"
+        AppLanguage.TURKISH -> "Ziyaret edilen sayfalar çevrimdışı gezilebilsin diye Service Worker önbellek katmanı ekler"
+        AppLanguage.ENGLISH -> "Inject Service Worker cache layer for offline browsing of visited pages"
         AppLanguage.ARABIC -> "حقن طبقة تخزين Service Worker للتصفح بدون اتصال"
         AppLanguage.PORTUGUESE -> "Injeta camada de cache Service Worker para navegação offline de páginas visitadas"
         AppLanguage.SPANISH -> "Inyecta capa de caché Service Worker para navegación sin conexión de páginas visitadas"
@@ -2702,7 +2721,8 @@ object StringsE {
     }
     val pwaOfflineStrategyLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "缓存策略"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cache Strategy"
+        AppLanguage.TURKISH -> "Önbellek Stratejisi"
+        AppLanguage.ENGLISH -> "Cache Strategy"
         AppLanguage.ARABIC -> "استراتيجية التخزين المؤقت"
         AppLanguage.PORTUGUESE -> "Estratégia de Cache"
         AppLanguage.SPANISH -> "Estrategia de Caché"
@@ -2714,7 +2734,8 @@ object StringsE {
     }
     val staticAssetPackTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "静态资源打包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Static Asset Pack"
+        AppLanguage.TURKISH -> "Statik Varlık Paketi"
+        AppLanguage.ENGLISH -> "Static Asset Pack"
         AppLanguage.ARABIC -> "حزمة الأصول الثابتة"
         AppLanguage.PORTUGUESE -> "Pacote de Recursos Estáticos"
         AppLanguage.SPANISH -> "Paquete de Recursos Estáticos"
@@ -2726,7 +2747,8 @@ object StringsE {
     }
     val staticAssetPackSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建时将网站的静态资源（CSS/JS/字体/图标）打包进 APK，启动时本地加载，动态内容仍走网络。首启更快、更省流量。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package the site's static assets (CSS/JS/fonts/icons) into the APK at build time; load them locally on launch while dynamic content stays online. Faster first launch, lower traffic."
+        AppLanguage.TURKISH -> "Sitenin statik dosyalarını (CSS/JS/yazı tipi/simge) derlerken APK'ya paketler; açılışta yerelden yüklenir, dinamik içerik çevrimiçi kalır. İlk açılış hızlanır, veri kullanımı azalır."
+        AppLanguage.ENGLISH -> "Package the site's static assets (CSS/JS/fonts/icons) into the APK at build time; load them locally on launch while dynamic content stays online. Faster first launch, lower traffic."
         AppLanguage.ARABIC -> "قم بتعبئة أصول الموقع الثابتة (CSS/JS/الخطوط/الأيقونات) في APK وقت البناء؛ يتم تحميلها محليًا عند التشغيل بينما يبقى المحتوى الديناميكي عبر الإنترنت. تشغيل أول أسرع واستهلاك أقل للبيانات."
         AppLanguage.PORTUGUESE -> "Empacota os recursos estáticos do site (CSS/JS/fontes/ícones) no APK durante a build; carrega-os localmente ao iniciar enquanto o conteúdo dinâmico permanece online. Início mais rápido, menos tráfego."
         AppLanguage.SPANISH -> "Empaqueta los recursos estáticos del sitio (CSS/JS/fuentes/iconos) en el APK durante la compilación; cárgalos localmente al iniciar mientras el contenido dinámico permanece en línea. Inicio más rápido, menos tráfico."
@@ -2738,7 +2760,8 @@ object StringsE {
     }
     val staticAssetPackMaxAgeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "缓存有效期（天）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cache validity (days)"
+        AppLanguage.TURKISH -> "Önbellek geçerliliği (gün)"
+        AppLanguage.ENGLISH -> "Cache validity (days)"
         AppLanguage.ARABIC -> "صلاحية التخزين المؤقت (أيام)"
         AppLanguage.PORTUGUESE -> "Validade do cache (dias)"
         AppLanguage.SPANISH -> "Validez de la caché (días)"
@@ -2750,7 +2773,8 @@ object StringsE {
     }
     val staticAssetPackIncludeImagesTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包含图片"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Include images"
+        AppLanguage.TURKISH -> "Resimleri dahil et"
+        AppLanguage.ENGLISH -> "Include images"
         AppLanguage.ARABIC -> "تضمين الصور"
         AppLanguage.PORTUGUESE -> "Incluir imagens"
         AppLanguage.SPANISH -> "Incluir imágenes"
@@ -2762,7 +2786,8 @@ object StringsE {
     }
     val staticAssetPackIncludeCdnTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包含 CDN 资源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Include CDN resources"
+        AppLanguage.TURKISH -> "CDN kaynaklarını dahil et"
+        AppLanguage.ENGLISH -> "Include CDN resources"
         AppLanguage.ARABIC -> "تضمين موارد CDN"
         AppLanguage.PORTUGUESE -> "Incluir recursos de CDN"
         AppLanguage.SPANISH -> "Incluir recursos de CDN"
@@ -2774,7 +2799,8 @@ object StringsE {
     }
     val backButtonBehaviorLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "返回键行为"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Back Button Behavior"
+        AppLanguage.TURKISH -> "Geri Tuşu Davranışı"
+        AppLanguage.ENGLISH -> "Back Button Behavior"
         AppLanguage.ARABIC -> "سلوك زر الرجوع"
         AppLanguage.PORTUGUESE -> "Comportamento do Botão Voltar"
         AppLanguage.SPANISH -> "Comportamiento del Botón Atrás"
@@ -2786,7 +2812,8 @@ object StringsE {
     }
     val backButtonBehaviorHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "返回上一页会沿历史返回，到首页后再按一次才退出。首页一次退出同样沿历史返回，没有上一页时按一次就离开。直接退出应用会立刻离开。执行 JS 会先派发 wta:back，网页 preventDefault 后停在页面里，没人处理时仍按返回上一页。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go back in history walks pages, then asks for a second press on the first page. Exit at first page walks pages and leaves on one press when nothing is left. Exit app leaves immediately. Run JavaScript dispatches wta:back first. preventDefault stays on the page. If nothing handles it, Back still walks history."
+        AppLanguage.TURKISH -> "Geçmişte geri git: sayfalarda geri gider, ilk sayfada ikinci basış ister. İlk sayfada çık: sayfalarda geri gider, geçmiş bitince tek basışla çıkar. Uygulamadan çık: hemen çıkar. JavaScript çalıştır: önce wta:back olayını gönderir. preventDefault sayfada kalır. Olayı kimse işlemezse Geri yine geçmişte ilerler."
+        AppLanguage.ENGLISH -> "Go back in history walks pages, then asks for a second press on the first page. Exit at first page walks pages and leaves on one press when nothing is left. Exit app leaves immediately. Run JavaScript dispatches wta:back first. preventDefault stays on the page. If nothing handles it, Back still walks history."
         AppLanguage.ARABIC -> "الرجوع في السجل يتنقل بين الصفحات، ثم يطلب ضغطة ثانية في الصفحة الأولى. الخروج من الصفحة الأولى يتنقل كذلك ويغادر بضغطة واحدة عند عدم وجود صفحة سابقة. الخروج من التطبيق يغادر فورًا. تنفيذ جافاسكربت يرسل wta:back أولًا. preventDefault يُبقي الصفحة. إذا لم يعالجه أحد، يستمر الرجوع في السجل."
         AppLanguage.PORTUGUESE -> "Voltar no histórico percorre as páginas e pede um segundo toque na primeira. Sair na primeira página percorre o histórico e sai com um toque quando não há para onde voltar. Sair do app sai na hora. Executar JavaScript dispara wta:back primeiro. preventDefault fica na página. Se ninguém tratar, o Voltar ainda percorre o histórico."
         AppLanguage.SPANISH -> "Retroceder en el historial recorre las páginas y pide una segunda pulsación en la primera. Salir en la primera página recorre el historial y sale con una pulsación cuando no queda nada atrás. Salir de la app sale al instante. Ejecutar JavaScript envía wta:back primero. preventDefault se queda en la página. Si nadie lo atiende, Atrás sigue recorriendo el historial."
@@ -2798,7 +2825,8 @@ object StringsE {
     }
     val backButtonGoBack: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "返回上一页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go back in history"
+        AppLanguage.TURKISH -> "Geçmişte geri git"
+        AppLanguage.ENGLISH -> "Go back in history"
         AppLanguage.ARABIC -> "الرجوع في السجل"
         AppLanguage.PORTUGUESE -> "Voltar no histórico"
         AppLanguage.SPANISH -> "Retroceder en el historial"
@@ -2810,7 +2838,8 @@ object StringsE {
     }
     val backButtonExitAtRoot: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "首页一次退出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exit at first page"
+        AppLanguage.TURKISH -> "İlk sayfada çık"
+        AppLanguage.ENGLISH -> "Exit at first page"
         AppLanguage.ARABIC -> "الخروج من الصفحة الأولى"
         AppLanguage.PORTUGUESE -> "Sair na primeira página"
         AppLanguage.SPANISH -> "Salir en la primera página"
@@ -2822,7 +2851,8 @@ object StringsE {
     }
     val backButtonExitApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "直接退出应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exit app"
+        AppLanguage.TURKISH -> "Uygulamadan çık"
+        AppLanguage.ENGLISH -> "Exit app"
         AppLanguage.ARABIC -> "الخروج من التطبيق"
         AppLanguage.PORTUGUESE -> "Sair do app"
         AppLanguage.SPANISH -> "Salir de la app"
@@ -2834,7 +2864,8 @@ object StringsE {
     }
     val backButtonRunJs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "执行 JS"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run JavaScript"
+        AppLanguage.TURKISH -> "JavaScript çalıştır"
+        AppLanguage.ENGLISH -> "Run JavaScript"
         AppLanguage.ARABIC -> "تنفيذ جافاسكربت"
         AppLanguage.PORTUGUESE -> "Executar JavaScript"
         AppLanguage.SPANISH -> "Ejecutar JavaScript"
@@ -2846,7 +2877,8 @@ object StringsE {
     }
     val forwardVolumeKeysLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "把音量键交给网页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Send volume keys to the page"
+        AppLanguage.TURKISH -> "Ses tuşlarını sayfaya ilet"
+        AppLanguage.ENGLISH -> "Send volume keys to the page"
         AppLanguage.ARABIC -> "إرسال مفاتيح الصوت إلى الصفحة"
         AppLanguage.PORTUGUESE -> "Enviar as teclas de volume à página"
         AppLanguage.SPANISH -> "Enviar las teclas de volumen a la página"
@@ -2858,7 +2890,8 @@ object StringsE {
     }
     val forwardVolumeKeysHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "按下音量加、减或静音时，网页会收到 wta:volume，detail.key 为 VolumeUp、VolumeDown 或 VolumeMute。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Volume up, down, and mute dispatch wta:volume. detail.key is VolumeUp, VolumeDown, or VolumeMute."
+        AppLanguage.TURKISH -> "Ses açma, kısma ve sessize alma wta:volume olayını gönderir. detail.key değeri VolumeUp, VolumeDown veya VolumeMute olur."
+        AppLanguage.ENGLISH -> "Volume up, down, and mute dispatch wta:volume. detail.key is VolumeUp, VolumeDown, or VolumeMute."
         AppLanguage.ARABIC -> "ترسل مفاتيح رفع الصوت وخفضه وكتمه الحدث wta:volume. قيمة detail.key هي VolumeUp أو VolumeDown أو VolumeMute."
         AppLanguage.PORTUGUESE -> "Aumentar, diminuir e silenciar disparam wta:volume. detail.key é VolumeUp, VolumeDown ou VolumeMute."
         AppLanguage.SPANISH -> "Subir, bajar y silenciar envían wta:volume. detail.key es VolumeUp, VolumeDown o VolumeMute."
@@ -2870,7 +2903,8 @@ object StringsE {
     }
     val consumeVolumeKeysLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "接管时不改系统音量"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Do not change the system volume"
+        AppLanguage.TURKISH -> "Sistem ses düzeyini değiştirme"
+        AppLanguage.ENGLISH -> "Do not change the system volume"
         AppLanguage.ARABIC -> "عدم تغيير صوت النظام"
         AppLanguage.PORTUGUESE -> "Não alterar o volume do sistema"
         AppLanguage.SPANISH -> "No cambiar el volumen del sistema"
@@ -2882,7 +2916,8 @@ object StringsE {
     }
     val consumeVolumeKeysHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关掉时，网页仍能收到事件，系统音量也会跟着变。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When this is off, the page still receives the event and the system volume still changes."
+        AppLanguage.TURKISH -> "Bu kapalıyken sayfa olayı yine alır ve sistem sesi de değişir."
+        AppLanguage.ENGLISH -> "When this is off, the page still receives the event and the system volume still changes."
         AppLanguage.ARABIC -> "عند الإيقاف، تستقبل الصفحة الحدث ويتغير صوت النظام أيضًا."
         AppLanguage.PORTUGUESE -> "Desligado, a página ainda recebe o evento e o volume do sistema também muda."
         AppLanguage.SPANISH -> "Apagado, la página sigue recibiendo el evento y el volumen del sistema también cambia."
@@ -2918,7 +2953,8 @@ object StringsE {
     }
     val pwaStrategyNetworkFirst: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络优先（推荐）— 优先使用最新内容，离线时用缓存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network First (Recommended) — Use latest content, fallback to cache offline"
+        AppLanguage.TURKISH -> "Önce Ağ (Önerilir): güncel içeriği kullanır, çevrimdışıyken önbelleğe döner"
+        AppLanguage.ENGLISH -> "Network First (Recommended) — Use latest content, fallback to cache offline"
         AppLanguage.ARABIC -> "الشبكة أولاً (موصى به) — استخدام أحدث المحتويات"
         AppLanguage.PORTUGUESE -> "Rede Primeiro (Recomendado) — Usa conteúdo mais recente, recorre ao cache offline"
         AppLanguage.SPANISH -> "Red Primero (Recomendado) — Usa el contenido más reciente, recurre a la caché sin conexión"
@@ -2930,7 +2966,8 @@ object StringsE {
     }
     val pwaStrategyCacheFirst: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "缓存优先 — 最快速度加载，内容可能过时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cache First — Fastest loading, content may be stale"
+        AppLanguage.TURKISH -> "Önce Önbellek: en hızlı yükleme, içerik eski olabilir"
+        AppLanguage.ENGLISH -> "Cache First — Fastest loading, content may be stale"
         AppLanguage.ARABIC -> "التخزين المؤقت أولاً — أسرع تحميل، قد يكون المحتوى قديماً"
         AppLanguage.PORTUGUESE -> "Cache Primeiro — Carregamento mais rápido, conteúdo pode estar desatualizado"
         AppLanguage.SPANISH -> "Caché Primero — Carga más rápida, el contenido puede estar obsoleto"
@@ -2942,7 +2979,8 @@ object StringsE {
     }
     val pwaStrategyStaleWhileRevalidate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "先缓存后更新 — 立即显示缓存，后台静默更新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Stale While Revalidate — Show cache instantly, update in background"
+        AppLanguage.TURKISH -> "Eskiyi Gösterip Yenile: önbelleği anında gösterir, arka planda günceller"
+        AppLanguage.ENGLISH -> "Stale While Revalidate — Show cache instantly, update in background"
         AppLanguage.ARABIC -> "عرض التخزين المؤقت فوراً مع التحديث في الخلفية"
         AppLanguage.PORTUGUESE -> "Stale While Revalidate — Mostra o cache instantaneamente, atualiza em segundo plano"
         AppLanguage.SPANISH -> "Stale While Revalidate — Muestra la caché al instante, actualiza en segundo plano"
@@ -3160,7 +3198,8 @@ object StringsE {
     }
     val clearText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear"
+        AppLanguage.TURKISH -> "Temizle"
+        AppLanguage.ENGLISH -> "Clear"
         AppLanguage.ARABIC -> "مسح"
         AppLanguage.PORTUGUESE -> "Limpar"
         AppLanguage.SPANISH -> "Borrar"
@@ -4790,7 +4829,8 @@ object StringsE {
     }
     val errorPageClearMedia: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear"
+        AppLanguage.TURKISH -> "Temizle"
+        AppLanguage.ENGLISH -> "Clear"
         AppLanguage.ARABIC -> "مسح"
         AppLanguage.PORTUGUESE -> "Limpar"
         AppLanguage.SPANISH -> "Limpiar"
@@ -5193,7 +5233,8 @@ object StringsE {
     }
     val deviceTypeDesktop: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "桌面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Desktop"
+        AppLanguage.TURKISH -> "Masaüstü"
+        AppLanguage.ENGLISH -> "Desktop"
         AppLanguage.ARABIC -> "سطح المكتب"
         AppLanguage.PORTUGUESE -> "Computador"
         AppLanguage.SPANISH -> "Escritorio"
@@ -5401,7 +5442,8 @@ object StringsE {
 
     val tlsFingerprintTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "TLS 指纹伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "TLS Fingerprint Spoofing"
+        AppLanguage.TURKISH -> "TLS Parmak İzi Taklidi"
+        AppLanguage.ENGLISH -> "TLS Fingerprint Spoofing"
         AppLanguage.ARABIC -> "انتحال بصمة TLS"
         AppLanguage.PORTUGUESE -> "Falsificação de Impressão Digital TLS"
         AppLanguage.SPANISH -> "Falsificación de Huella TLS"
@@ -5465,7 +5507,8 @@ object StringsE {
 
     val tlsFingerprintDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通过本地 MITM 桥终止并重新发起 TLS 握手，模拟目标浏览器的 TLS 指纹。会增加约 50-100ms 连接延迟。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Terminates and re-initiates TLS handshake via a local MITM bridge to simulate the target browser's TLS fingerprint. Adds ~50-100ms connection latency."
+        AppLanguage.TURKISH -> "Hedef tarayıcının TLS parmak izini taklit etmek için TLS el sıkışmasını yerel bir MITM köprüsünde sonlandırıp yeniden başlatır. Bağlantıya ~50-100 ms gecikme ekler."
+        AppLanguage.ENGLISH -> "Terminates and re-initiates TLS handshake via a local MITM bridge to simulate the target browser's TLS fingerprint. Adds ~50-100ms connection latency."
         AppLanguage.ARABIC -> "ينهي ويعيد بدء مصافحة TLS عبر جسر MITM محلي لمحاكاة بصمة TLS للمتصفح المستهدف. يضيف حوالي ٥٠-١٠٠ مللي ثانية تأخير."
         AppLanguage.PORTUGUESE -> "Termina e reinicia o handshake TLS via uma ponte MITM local para simular a impressão digital TLS do navegador alvo. Adiciona ~50-100ms de latência de conexão."
         AppLanguage.SPANISH -> "Termina y reinicia el handshake TLS mediante un puente MITM local para simular la huella TLS del navegador objetivo. Añade ~50-100ms de latencia de conexión."
@@ -5477,7 +5520,8 @@ object StringsE {
     }
     val tlsFingerprintTemplateLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "指纹模板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fingerprint Template"
+        AppLanguage.TURKISH -> "Parmak İzi Şablonu"
+        AppLanguage.ENGLISH -> "Fingerprint Template"
         AppLanguage.ARABIC -> "قالب البصمة"
         AppLanguage.PORTUGUESE -> "Modelo de Impressão Digital"
         AppLanguage.SPANISH -> "Plantilla de Huella"
@@ -5489,7 +5533,8 @@ object StringsE {
     }
     val tlsFingerprintCustomCiphersLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 Cipher Suite"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom Cipher Suites"
+        AppLanguage.TURKISH -> "Özel Şifre Takımları"
+        AppLanguage.ENGLISH -> "Custom Cipher Suites"
         AppLanguage.ARABIC -> "مجموعات تشفير مخصصة"
         AppLanguage.PORTUGUESE -> "Conjuntos de Cifra Personalizados"
         AppLanguage.SPANISH -> "Conjuntos de Cifrado Personalizados"
@@ -5501,7 +5546,8 @@ object StringsE {
     }
     val tlsFingerprintCustomCiphersHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每行一个，如 TLS_AES_128_GCM_SHA256"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "One per line, e.g. TLS_AES_128_GCM_SHA256"
+        AppLanguage.TURKISH -> "Her satıra bir tane, ör. TLS_AES_128_GCM_SHA256"
+        AppLanguage.ENGLISH -> "One per line, e.g. TLS_AES_128_GCM_SHA256"
         AppLanguage.ARABIC -> "واحد في كل سطر، مثال TLS_AES_128_GCM_SHA256"
         AppLanguage.PORTUGUESE -> "Um por linha, ex. TLS_AES_128_GCM_SHA256"
         AppLanguage.SPANISH -> "Uno por línea, ej. TLS_AES_128_GCM_SHA256"
@@ -5513,7 +5559,8 @@ object StringsE {
     }
     val tlsFingerprintGeckoWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "GeckoView 引擎下证书信任可能不完全生效，建议使用系统 WebView 引擎"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Certificate trust may not fully work with GeckoView engine. System WebView engine is recommended."
+        AppLanguage.TURKISH -> "GeckoView motorunda sertifika güveni tam çalışmayabilir. Sistem WebView motoru önerilir."
+        AppLanguage.ENGLISH -> "Certificate trust may not fully work with GeckoView engine. System WebView engine is recommended."
         AppLanguage.ARABIC -> "قد لا يعمل信任 الشهادة بشكل كامل مع محرك GeckoView. يُوصى بمحرك WebView للنظام."
         AppLanguage.PORTUGUESE -> "A confiança de certificados pode não funcionar totalmente com o engine GeckoView. Recomenda-se o engine WebView do sistema."
         AppLanguage.SPANISH -> "La confianza de certificados puede no funcionar completamente con el motor GeckoView. Se recomienda el motor WebView del sistema."
@@ -5525,7 +5572,8 @@ object StringsE {
     }
     val tlsFingerprintProxyIntegration: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "与 SOCKS5 代理组合使用时，TLS 重握手将通过代理隧道进行"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When combined with SOCKS5 proxy, TLS re-handshake goes through the proxy tunnel"
+        AppLanguage.TURKISH -> "SOCKS5 vekil sunucuyla birlikte kullanılınca TLS yeniden el sıkışması vekil tünelinden geçer"
+        AppLanguage.ENGLISH -> "When combined with SOCKS5 proxy, TLS re-handshake goes through the proxy tunnel"
         AppLanguage.ARABIC -> "عند الدمج مع وكيل SOCKS5، تتم إعادة مصافحة TLS عبر نفق الوكيل"
         AppLanguage.PORTUGUESE -> "Quando combinado com proxy SOCKS5, o re-handshake TLS passa pelo túnel do proxy"
         AppLanguage.SPANISH -> "Cuando se combina con proxy SOCKS5, el re-handshake TLS pasa por el túnel del proxy"
@@ -5537,7 +5585,8 @@ object StringsE {
     }
     val forceHttp3Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "强制 HTTP/3 (QUIC)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Force HTTP/3 (QUIC)"
+        AppLanguage.TURKISH -> "HTTP/3'ü (QUIC) Zorla"
+        AppLanguage.ENGLISH -> "Force HTTP/3 (QUIC)"
         AppLanguage.ARABIC -> "فرض HTTP/3 (QUIC)"
         AppLanguage.PORTUGUESE -> "Forçar HTTP/3 (QUIC)"
         AppLanguage.SPANISH -> "Forzar HTTP/3 (QUIC)"
@@ -5549,7 +5598,8 @@ object StringsE {
     }
     val forceHttp3Description: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "流量经真实 Chromium 网络栈传输，对每个站点从首个请求起优先尝试 QUIC"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Traffic rides the real Chromium network stack; every host tries QUIC from the first request"
+        AppLanguage.TURKISH -> "Trafik gerçek Chromium ağ yığınından geçer; her sunucu ilk istekten itibaren QUIC dener"
+        AppLanguage.ENGLISH -> "Traffic rides the real Chromium network stack; every host tries QUIC from the first request"
         AppLanguage.ARABIC -> "يستخدم حركة البيانات مكدس الشبكة الحقيقي لـ Chromium؛ كل موقع يجرب QUIC من الطلب الأول"
         AppLanguage.PORTUGUESE -> "O tráfego usa a pilha de rede real do Chromium; cada host tenta QUIC desde a primeira solicitação"
         AppLanguage.SPANISH -> "El tráfico usa la pila de red real de Chromium; cada host prueba QUIC desde la primera solicitud"
@@ -5561,7 +5611,8 @@ object StringsE {
     }
     val forceHttp3Note: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "经本地桥将请求转发到内置的 Chromium 网络组件 (Cronet)：对每个目标站点从首个请求起优先建立 HTTP/3 (QUIC/UDP) 连接，不支持的站点自动回退到真实 Chrome 的 TLS 通道，出口指纹即真实 Chromium，无需另行伪装。首次使用会自动下载网络组件（约 14MB），导出的 APK 将内置该组件。与 SOCKS 上游代理互斥：配置 SOCKS 时本开关不生效。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The local bridge forwards requests to the embedded Chromium network stack (Cronet): every target site is preferred over HTTP/3 (QUIC/UDP) from its first request, sites without h3 fall back to a genuine Chrome TLS path, and the outbound fingerprint is real Chromium — no spoofing needed. First use auto-downloads the network component (~14 MB); exported APKs embed it. Mutually exclusive with a SOCKS upstream: the switch is inert while SOCKS is configured."
+        AppLanguage.TURKISH -> "Yerel köprü istekleri gömülü Chromium ağ yığınına (Cronet) iletir: her hedef sitede ilk istekten itibaren HTTP/3 (QUIC/UDP) tercih edilir, h3 desteklemeyen siteler gerçek Chrome TLS yoluna döner ve giden parmak izi gerçek Chromium olur; taklit gerekmez. İlk kullanımda ağ bileşeni (~14 MB) otomatik indirilir; dışa aktarılan APK'lar bunu içerir. SOCKS üst sunucusuyla birlikte kullanılamaz: SOCKS ayarlıyken bu anahtar etkisizdir."
+        AppLanguage.ENGLISH -> "The local bridge forwards requests to the embedded Chromium network stack (Cronet): every target site is preferred over HTTP/3 (QUIC/UDP) from its first request, sites without h3 fall back to a genuine Chrome TLS path, and the outbound fingerprint is real Chromium — no spoofing needed. First use auto-downloads the network component (~14 MB); exported APKs embed it. Mutually exclusive with a SOCKS upstream: the switch is inert while SOCKS is configured."
         AppLanguage.ARABIC -> "يعيد الجسر المحلي توجيه الطلبات إلى مكدس شبكة Chromium المدمج (Cronet): يُفضَّل HTTP/3 (QUIC/UDP) لكل موقع مستهدف من طلبه الأول، وتتراجع المواقع بدون h3 إلى مسار TLS حقيقي من Chrome، وبصمة الخروج هي Chromium حقيقي — لا حاجة للانتحال. الاستخدام الأول ينزّل مكوّن الشبكة تلقائيًا (حوالي 14 ميغابايت)؛ وتُدمج ملفات APK المصدَّرة المكوّن. حصري بشكل متبادل مع وكيل SOCKS: لا يعمل المفتاح عند تهيئة SOCKS."
         AppLanguage.PORTUGUESE -> "A ponte local encaminha as solicitações para a pilha de rede Chromium integrada (Cronet): cada site de destino prefere HTTP/3 (QUIC/UDP) desde a primeira solicitação, sites sem h3 recuam para um caminho TLS genuíno do Chrome, e a impressão digital de saída é o Chromium real — sem necessidade de falsificação. O primeiro uso baixa automaticamente o componente de rede (~14 MB); APKs exportados o incorporam. Mutuamente exclusivo com um proxy SOCKS: a opção fica inerte com o SOCKS configurado."
         AppLanguage.SPANISH -> "El puente local reenvía las solicitudes a la pila de red Chromium integrada (Cronet): cada sitio de destino prefiere HTTP/3 (QUIC/UDP) desde su primera solicitud, los sitios sin h3 retroceden a una ruta TLS genuina de Chrome, y la huella de salida es Chromium real, sin necesidad de suplantación. El primer uso descarga automáticamente el componente de red (~14 MB); los APK exportados lo incorporan. Mutuamente excluyente con un proxy SOCKS: la opción queda inerte con SOCKS configurado."
@@ -5573,7 +5624,8 @@ object StringsE {
     }
     val proxyModeNone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无代理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No Proxy"
+        AppLanguage.TURKISH -> "Vekil Sunucu Yok"
+        AppLanguage.ENGLISH -> "No Proxy"
         AppLanguage.ARABIC -> "بدون وكيل"
         AppLanguage.PORTUGUESE -> "Sem Proxy"
         AppLanguage.SPANISH -> "Sin Proxy"
@@ -5585,7 +5637,8 @@ object StringsE {
     }
     val proxyModeStatic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "固定代理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Static Proxy"
+        AppLanguage.TURKISH -> "Sabit Vekil Sunucu"
+        AppLanguage.ENGLISH -> "Static Proxy"
         AppLanguage.ARABIC -> "وكيل ثابت"
         AppLanguage.PORTUGUESE -> "Proxy Estático"
         AppLanguage.SPANISH -> "Proxy Estático"
@@ -5597,7 +5650,8 @@ object StringsE {
     }
     val proxyModePac: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PAC 脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PAC Script"
+        AppLanguage.TURKISH -> "PAC Betiği"
+        AppLanguage.ENGLISH -> "PAC Script"
         AppLanguage.ARABIC -> "سكربت PAC"
         AppLanguage.PORTUGUESE -> "Script PAC"
         AppLanguage.SPANISH -> "Script PAC"
@@ -5609,7 +5663,8 @@ object StringsE {
     }
     val proxyHostLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代理主机"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Proxy Host"
+        AppLanguage.TURKISH -> "Vekil Sunucu Adresi"
+        AppLanguage.ENGLISH -> "Proxy Host"
         AppLanguage.ARABIC -> "مضيف الوكيل"
         AppLanguage.PORTUGUESE -> "Host do Proxy"
         AppLanguage.SPANISH -> "Host del Proxy"
@@ -5621,7 +5676,8 @@ object StringsE {
     }
     val proxyHostHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "如 proxy.example.com 或 192.168.1.1"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "e.g. proxy.example.com or 192.168.1.1"
+        AppLanguage.TURKISH -> "ör. proxy.example.com veya 192.168.1.1"
+        AppLanguage.ENGLISH -> "e.g. proxy.example.com or 192.168.1.1"
         AppLanguage.ARABIC -> "مثال: proxy.example.com أو 192.168.1.1"
         AppLanguage.PORTUGUESE -> "ex. proxy.example.com ou 192.168.1.1"
         AppLanguage.SPANISH -> "ej. proxy.example.com o 192.168.1.1"
@@ -5633,7 +5689,8 @@ object StringsE {
     }
     val proxyPortLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "端口"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Port"
+        AppLanguage.TURKISH -> "Port"
+        AppLanguage.ENGLISH -> "Port"
         AppLanguage.ARABIC -> "المنفذ"
         AppLanguage.PORTUGUESE -> "Porta"
         AppLanguage.SPANISH -> "Puerto"
@@ -5645,7 +5702,8 @@ object StringsE {
     }
     val proxyPortHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "如 8080"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "e.g. 8080"
+        AppLanguage.TURKISH -> "ör. 8080"
+        AppLanguage.ENGLISH -> "e.g. 8080"
         AppLanguage.ARABIC -> "مثال: 8080"
         AppLanguage.PORTUGUESE -> "ex. 8080"
         AppLanguage.SPANISH -> "ej. 8080"
@@ -5657,7 +5715,8 @@ object StringsE {
     }
     val proxyTypeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "协议"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Protocol"
+        AppLanguage.TURKISH -> "Protokol"
+        AppLanguage.ENGLISH -> "Protocol"
         AppLanguage.ARABIC -> "البروتوكول"
         AppLanguage.PORTUGUESE -> "Protocolo"
         AppLanguage.SPANISH -> "Protocolo"
@@ -5669,7 +5728,8 @@ object StringsE {
     }
     val pacUrlLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PAC 脚本地址"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PAC Script URL"
+        AppLanguage.TURKISH -> "PAC Betiği Adresi"
+        AppLanguage.ENGLISH -> "PAC Script URL"
         AppLanguage.ARABIC -> "عنوان سكربت PAC"
         AppLanguage.PORTUGUESE -> "URL do Script PAC"
         AppLanguage.SPANISH -> "URL del Script PAC"
@@ -5681,7 +5741,8 @@ object StringsE {
     }
     val pacUrlHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "http://proxy.example.com/proxy.pac"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "http://proxy.example.com/proxy.pac"
+        AppLanguage.TURKISH -> "http://proxy.example.com/proxy.pac"
+        AppLanguage.ENGLISH -> "http://proxy.example.com/proxy.pac"
         AppLanguage.ARABIC -> "http://proxy.example.com/proxy.pac"
         AppLanguage.PORTUGUESE -> "http://proxy.example.com/proxy.pac"
         AppLanguage.SPANISH -> "http://proxy.example.com/proxy.pac"
@@ -5693,7 +5754,8 @@ object StringsE {
     }
     val proxyBypassLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "绕过规则"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bypass Rules"
+        AppLanguage.TURKISH -> "Atlama Kuralları"
+        AppLanguage.ENGLISH -> "Bypass Rules"
         AppLanguage.ARABIC -> "قواعد التجاوز"
         AppLanguage.PORTUGUESE -> "Regras de Bypass"
         AppLanguage.SPANISH -> "Reglas de Omisión"
@@ -5705,7 +5767,8 @@ object StringsE {
     }
     val proxyBypassHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "一行一个，如 *.example.com 或 192.168.0.0/16"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "One per line, e.g. *.example.com or 192.168.0.0/16"
+        AppLanguage.TURKISH -> "Her satıra bir tane, ör. *.example.com veya 192.168.0.0/16"
+        AppLanguage.ENGLISH -> "One per line, e.g. *.example.com or 192.168.0.0/16"
         AppLanguage.ARABIC -> "واحد لكل سطر، مثال: *.example.com أو 192.168.0.0/16"
         AppLanguage.PORTUGUESE -> "Um por linha, ex. *.example.com ou 192.168.0.0/16"
         AppLanguage.SPANISH -> "Uno por línea, ej. *.example.com o 192.168.0.0/16"
@@ -5717,7 +5780,8 @@ object StringsE {
     }
     val proxyModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代理模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Proxy Mode"
+        AppLanguage.TURKISH -> "Vekil Sunucu Modu"
+        AppLanguage.ENGLISH -> "Proxy Mode"
         AppLanguage.ARABIC -> "وضع الوكيل"
         AppLanguage.PORTUGUESE -> "Modo de Proxy"
         AppLanguage.SPANISH -> "Modo de Proxy"
@@ -5729,7 +5793,8 @@ object StringsE {
     }
     val proxyAuthLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代理认证"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Proxy Authentication"
+        AppLanguage.TURKISH -> "Vekil Sunucu Kimlik Doğrulaması"
+        AppLanguage.ENGLISH -> "Proxy Authentication"
         AppLanguage.ARABIC -> "مصادقة الوكيل"
         AppLanguage.PORTUGUESE -> "Autenticação de Proxy"
         AppLanguage.SPANISH -> "Autenticación de Proxy"
@@ -5741,7 +5806,8 @@ object StringsE {
     }
     val proxyUsernameLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Username"
+        AppLanguage.TURKISH -> "Kullanıcı Adı"
+        AppLanguage.ENGLISH -> "Username"
         AppLanguage.ARABIC -> "اسم المستخدم"
         AppLanguage.PORTUGUESE -> "Nome de Usuário"
         AppLanguage.SPANISH -> "Nombre de Usuario"
@@ -5753,7 +5819,8 @@ object StringsE {
     }
     val proxyPasswordLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Password"
+        AppLanguage.TURKISH -> "Parola"
+        AppLanguage.ENGLISH -> "Password"
         AppLanguage.ARABIC -> "كلمة المرور"
         AppLanguage.PORTUGUESE -> "Senha"
         AppLanguage.SPANISH -> "Contraseña"
@@ -5765,7 +5832,8 @@ object StringsE {
     }
     val hostsMappingTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Hosts 映射"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Hosts Mapping"
+        AppLanguage.TURKISH -> "Hosts Eşlemesi"
+        AppLanguage.ENGLISH -> "Hosts Mapping"
         AppLanguage.ARABIC -> "تعيين hosts"
         AppLanguage.PORTUGUESE -> "Mapeamento de Hosts"
         AppLanguage.SPANISH -> "Mapeo de Hosts"
@@ -5777,7 +5845,8 @@ object StringsE {
     }
     val hostsMappingSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "把指定域名定向到固定 IP，类似 hosts 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Route selected domains to fixed IPs like a hosts file"
+        AppLanguage.TURKISH -> "Seçilen alan adlarını hosts dosyası gibi sabit IP'lere yönlendir"
+        AppLanguage.ENGLISH -> "Route selected domains to fixed IPs like a hosts file"
         AppLanguage.ARABIC -> "وجّه نطاقات محددة إلى عناوين IP ثابتة مثل ملف hosts"
         AppLanguage.PORTUGUESE -> "Direciona domínios selecionados para IPs fixos, como um arquivo hosts"
         AppLanguage.SPANISH -> "Dirige dominios seleccionados a IPs fijos, como un archivo hosts"
@@ -5789,7 +5858,8 @@ object StringsE {
     }
     val hostsMappingDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "仅影响 WebView 内请求，保留原始域名与 Host 头。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Only affects WebView requests and preserves the original hostname and Host header."
+        AppLanguage.TURKISH -> "Yalnızca WebView isteklerini etkiler; özgün ana makine adını ve Host başlığını korur."
+        AppLanguage.ENGLISH -> "Only affects WebView requests and preserves the original hostname and Host header."
         AppLanguage.ARABIC -> "يؤثر فقط على طلبات WebView مع الاحتفاظ باسم المضيف الأصلي وترويسة Host."
         AppLanguage.PORTUGUESE -> "Afeta apenas requisições do WebView e preserva o hostname original e o cabeçalho Host."
         AppLanguage.SPANISH -> "Solo afecta a las solicitudes de WebView y conserva el nombre de host original y el encabezado Host."
@@ -5801,7 +5871,8 @@ object StringsE {
     }
     val hostsMappingHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每行一条，支持 `1.2.3.4 example.com` 或 `example.com 1.2.3.4`，可用 # 注释"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "One per line. Supports `1.2.3.4 example.com` or `example.com 1.2.3.4`. `#` comments are ignored."
+        AppLanguage.TURKISH -> "Her satıra bir tane. `1.2.3.4 example.com` veya `example.com 1.2.3.4` desteklenir. `#` yorumları yok sayılır."
+        AppLanguage.ENGLISH -> "One per line. Supports `1.2.3.4 example.com` or `example.com 1.2.3.4`. `#` comments are ignored."
         AppLanguage.ARABIC -> "واحد لكل سطر. يدعم `1.2.3.4 example.com` أو `example.com 1.2.3.4` ويتم تجاهل تعليقات `#`."
         AppLanguage.PORTUGUESE -> "Um por linha. Suporta `1.2.3.4 example.com` ou `example.com 1.2.3.4`. Comentários `#` são ignorados."
         AppLanguage.SPANISH -> "Uno por línea. Soporta `1.2.3.4 example.com` o `example.com 1.2.3.4`. Los comentarios `#` se ignoran."
@@ -5813,7 +5884,8 @@ object StringsE {
     }
     val hostsMappingWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTTPS 仍会校验证书；如果目标 IP 与证书或 CDN 节点不匹配，页面可能加载失败。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTTPS certificates are still validated. Requests may fail if the mapped IP does not match the certificate or CDN edge."
+        AppLanguage.TURKISH -> "HTTPS sertifikaları yine doğrulanır. Eşlenen IP sertifikayla veya CDN ucuyla uyuşmazsa istekler başarısız olabilir."
+        AppLanguage.ENGLISH -> "HTTPS certificates are still validated. Requests may fail if the mapped IP does not match the certificate or CDN edge."
         AppLanguage.ARABIC -> "ما زال يتم التحقق من شهادات HTTPS. قد تفشل الطلبات إذا لم يطابق عنوان IP المعيّن الشهادة أو عقدة CDN."
         AppLanguage.PORTUGUESE -> "Os certificados HTTPS ainda são validados. As requisições podem falhar se o IP mapeado não corresponder ao certificado ou ao edge da CDN."
         AppLanguage.SPANISH -> "Los certificados HTTPS siguen validándose. Las solicitudes pueden fallar si la IP mapeada no coincide con el certificado o el nodo CDN."
@@ -5825,7 +5897,8 @@ object StringsE {
     }
     val hostsMappingProxyConflict: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前已启用代理。Hosts 映射暂不支持与外部代理叠加。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "A proxy is already enabled. Hosts mapping does not currently stack with external proxies."
+        AppLanguage.TURKISH -> "Zaten bir vekil sunucu açık. Hosts eşlemesi şu an harici vekil sunucularla birlikte çalışmıyor."
+        AppLanguage.ENGLISH -> "A proxy is already enabled. Hosts mapping does not currently stack with external proxies."
         AppLanguage.ARABIC -> "هناك وكيل مفعّل بالفعل. تعيين hosts لا يعمل حالياً مع الوكلاء الخارجيين معاً."
         AppLanguage.PORTUGUESE -> "Um proxy já está ativado. O mapeamento de hosts atualmente não suporta empilhamento com proxies externos."
         AppLanguage.SPANISH -> "Ya hay un proxy activado. El mapeo de hosts actualmente no se combina con proxies externos."
@@ -5837,7 +5910,8 @@ object StringsE {
     }
     fun hostsMappingParsedCount(count: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "已解析 $count 条映射"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$count mappings parsed"
+        AppLanguage.TURKISH -> "$count eşleme çözümlendi"
+        AppLanguage.ENGLISH -> "$count mappings parsed"
         AppLanguage.ARABIC -> "تم تحليل $count من التعيينات"
         AppLanguage.PORTUGUESE -> "$count mapeamentos analisados"
         AppLanguage.SPANISH -> "$count mapeos analizados"
@@ -6468,7 +6542,8 @@ object StringsE {
     }
     val permissionPresetFull: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完整"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Full"
+        AppLanguage.TURKISH -> "Tam"
+        AppLanguage.ENGLISH -> "Full"
         AppLanguage.ARABIC -> "كامل"
         AppLanguage.PORTUGUESE -> "Completo"
         AppLanguage.SPANISH -> "Completo"
@@ -9411,7 +9486,8 @@ object StringsE {
     }
     val geolocationLocationOffCancel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "取消"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cancel"
+        AppLanguage.TURKISH -> "İptal"
+        AppLanguage.ENGLISH -> "Cancel"
         AppLanguage.ARABIC -> "إلغاء"
         AppLanguage.PORTUGUESE -> "Cancelar"
         AppLanguage.SPANISH -> "Cancelar"
@@ -10274,7 +10350,8 @@ object StringsE {
     }
     val fileManagerClear: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear"
+        AppLanguage.TURKISH -> "Temizle"
+        AppLanguage.ENGLISH -> "Clear"
         AppLanguage.ARABIC -> "مسح"
         AppLanguage.PORTUGUESE -> "Limpar"
         AppLanguage.SPANISH -> "Vaciar"
@@ -13061,7 +13138,8 @@ object StringsE {
 
     val depClearRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear"
+        AppLanguage.TURKISH -> "Temizle"
+        AppLanguage.ENGLISH -> "Clear"
         AppLanguage.ARABIC -> "مسح"
         AppLanguage.PORTUGUESE -> "Limpar"
         AppLanguage.SPANISH -> "Borrar"
@@ -15137,7 +15215,8 @@ object StringsE {
 
     val entryStyleToolbar: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "工具栏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Toolbar"
+        AppLanguage.TURKISH -> "Araç Çubuğu"
+        AppLanguage.ENGLISH -> "Toolbar"
         AppLanguage.ARABIC -> "شريط الأدوات"
         AppLanguage.PORTUGUESE -> "Barra de ferramentas"
         AppLanguage.SPANISH -> "Barra de herramientas"
@@ -15736,7 +15815,8 @@ object StringsE {
 
     val appListSortCustom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom"
+        AppLanguage.TURKISH -> "Özel"
+        AppLanguage.ENGLISH -> "Custom"
         AppLanguage.ARABIC -> "مخصص"
         AppLanguage.PORTUGUESE -> "Personalizado"
         AppLanguage.SPANISH -> "Personalizado"
