@@ -1819,7 +1819,8 @@ internal fun Context.openUrl(url: String) {
 @Composable
 private fun aboutAuthorByLine(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "开发者 Shiaho"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "by Shiaho"
+    AppLanguage.TURKISH -> "Shiaho tarafından"
+    AppLanguage.ENGLISH -> "by Shiaho"
     AppLanguage.ARABIC -> "بواسطة Shiaho"
     AppLanguage.PORTUGUESE -> "by Shiaho"
     AppLanguage.SPANISH -> "by Shiaho"
@@ -1833,7 +1834,8 @@ private fun aboutAuthorByLine(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun aboutPreferencesTitle(): String = when (Strings.lang) {
     AppLanguage.CHINESE -> "应用设置"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App settings"
+    AppLanguage.TURKISH -> "Uygulama ayarları"
+    AppLanguage.ENGLISH -> "App settings"
     AppLanguage.ARABIC -> "إعدادات التطبيق"
     AppLanguage.PORTUGUESE -> "Configurações do app"
     AppLanguage.SPANISH -> "Ajustes de la aplicación"
@@ -1847,7 +1849,8 @@ private fun aboutPreferencesTitle(): String = when (Strings.lang) {
 @Composable
 private fun contactSectionTitle(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "联系作者"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Get in touch"
+    AppLanguage.TURKISH -> "İletişime geçin"
+    AppLanguage.ENGLISH -> "Get in touch"
     AppLanguage.ARABIC -> "تواصل مع المؤلف"
     AppLanguage.PORTUGUESE -> "Get in touch"
     AppLanguage.SPANISH -> "Get in touch"
@@ -1861,7 +1864,8 @@ private fun contactSectionTitle(): String = when (Strings.currentLanguage.value)
 @Composable
 private fun docsLabel(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "官方文档"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Docs"
+    AppLanguage.TURKISH -> "Belgeler"
+    AppLanguage.ENGLISH -> "Docs"
     AppLanguage.ARABIC -> "الوثائق"
     AppLanguage.PORTUGUESE -> "Docs"
     AppLanguage.SPANISH -> "Docs"
@@ -1875,7 +1879,8 @@ private fun docsLabel(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun authorLabel(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "其他项目"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "More projects"
+    AppLanguage.TURKISH -> "Diğer projeler"
+    AppLanguage.ENGLISH -> "More projects"
     AppLanguage.ARABIC -> "مشاريع أخرى"
     AppLanguage.PORTUGUESE -> "More projects"
     AppLanguage.SPANISH -> "More projects"
@@ -1889,7 +1894,8 @@ private fun authorLabel(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun groupWord(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "群"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Group"
+    AppLanguage.TURKISH -> "Grup"
+    AppLanguage.ENGLISH -> "Group"
     AppLanguage.ARABIC -> "مجموعة"
     AppLanguage.PORTUGUESE -> "Group"
     AppLanguage.SPANISH -> "Group"
@@ -1903,7 +1909,8 @@ private fun groupWord(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun qqCopiedToast(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "QQ 群号已复制"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "QQ group number copied"
+    AppLanguage.TURKISH -> "QQ grup numarası kopyalandı"
+    AppLanguage.ENGLISH -> "QQ group number copied"
     AppLanguage.ARABIC -> "تم نسخ رقم مجموعة QQ"
     AppLanguage.PORTUGUESE -> "QQ group number copied"
     AppLanguage.SPANISH -> "QQ group number copied"
@@ -1917,7 +1924,8 @@ private fun qqCopiedToast(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun versionCopiedToast(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "版本号已复制"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Version copied"
+    AppLanguage.TURKISH -> "Sürüm kopyalandı"
+    AppLanguage.ENGLISH -> "Version copied"
     AppLanguage.ARABIC -> "تم نسخ الإصدار"
     AppLanguage.PORTUGUESE -> "Version copied"
     AppLanguage.SPANISH -> "Version copied"
@@ -2371,7 +2379,8 @@ private fun languageColor(name: String): Color = when (name) {
 @Composable
 private fun otherProjectsTitle(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "作者的其他项目"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "More projects"
+    AppLanguage.TURKISH -> "Diğer projeler"
+    AppLanguage.ENGLISH -> "More projects"
     AppLanguage.ARABIC -> "مشاريع أخرى"
     AppLanguage.PORTUGUESE -> "Mais projetos"
     AppLanguage.SPANISH -> "Más proyectos"
@@ -2385,7 +2394,8 @@ private fun otherProjectsTitle(): String = when (Strings.currentLanguage.value) 
 @Composable
 private fun sortByStarsLabel(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "按星标"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Stars"
+    AppLanguage.TURKISH -> "Yıldız"
+    AppLanguage.ENGLISH -> "Stars"
     AppLanguage.ARABIC -> "بالنجوم"
     AppLanguage.PORTUGUESE -> "Estrelas"
     AppLanguage.SPANISH -> "Estrellas"
@@ -2399,7 +2409,8 @@ private fun sortByStarsLabel(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun sortByUpdatedLabel(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "按更新"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Latest"
+    AppLanguage.TURKISH -> "En son"
+    AppLanguage.ENGLISH -> "Latest"
     AppLanguage.ARABIC -> "الأحدث"
     AppLanguage.PORTUGUESE -> "Recentes"
     AppLanguage.SPANISH -> "Recientes"
@@ -2413,7 +2424,8 @@ private fun sortByUpdatedLabel(): String = when (Strings.currentLanguage.value) 
 @Composable
 private fun otherProjectsLoading(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "正在加载项目…"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Loading projects…"
+    AppLanguage.TURKISH -> "Projeler yükleniyor…"
+    AppLanguage.ENGLISH -> "Loading projects…"
     AppLanguage.ARABIC -> "جارٍ تحميل المشاريع…"
     AppLanguage.PORTUGUESE -> "Carregando projetos…"
     AppLanguage.SPANISH -> "Cargando proyectos…"
@@ -2427,7 +2439,8 @@ private fun otherProjectsLoading(): String = when (Strings.currentLanguage.value
 @Composable
 private fun otherProjectsFailed(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "项目加载失败"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to load projects"
+    AppLanguage.TURKISH -> "Projeler yüklenemedi"
+    AppLanguage.ENGLISH -> "Failed to load projects"
     AppLanguage.ARABIC -> "فشل تحميل المشاريع"
     AppLanguage.PORTUGUESE -> "Falha ao carregar projetos"
     AppLanguage.SPANISH -> "Error al cargar proyectos"
@@ -2441,7 +2454,8 @@ private fun otherProjectsFailed(): String = when (Strings.currentLanguage.value)
 @Composable
 private fun otherProjectsEmpty(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "暂无其他公开项目"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No other public projects"
+    AppLanguage.TURKISH -> "Başka herkese açık proje yok"
+    AppLanguage.ENGLISH -> "No other public projects"
     AppLanguage.ARABIC -> "لا توجد مشاريع عامة أخرى"
     AppLanguage.PORTUGUESE -> "Nenhum outro projeto público"
     AppLanguage.SPANISH -> "No hay otros proyectos públicos"
@@ -2455,7 +2469,8 @@ private fun otherProjectsEmpty(): String = when (Strings.currentLanguage.value) 
 @Composable
 private fun repoNoDescription(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "暂无简介"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No description"
+    AppLanguage.TURKISH -> "Açıklama yok"
+    AppLanguage.ENGLISH -> "No description"
     AppLanguage.ARABIC -> "بدون وصف"
     AppLanguage.PORTUGUESE -> "Sem descrição"
     AppLanguage.SPANISH -> "Sin descripción"
@@ -2469,7 +2484,8 @@ private fun repoNoDescription(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun viewAllOnGitHub(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "在 GitHub 查看全部"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View all on GitHub"
+    AppLanguage.TURKISH -> "Tümünü GitHub'da görüntüle"
+    AppLanguage.ENGLISH -> "View all on GitHub"
     AppLanguage.ARABIC -> "عرض الكل على GitHub"
     AppLanguage.PORTUGUESE -> "Ver tudo no GitHub"
     AppLanguage.SPANISH -> "Ver todo en GitHub"
@@ -2483,7 +2499,8 @@ private fun viewAllOnGitHub(): String = when (Strings.currentLanguage.value) {
 @Composable
 private fun showMoreProjectsLabel(count: Int): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "展开其余 $count 个项目"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show $count more"
+    AppLanguage.TURKISH -> "$count tane daha göster"
+    AppLanguage.ENGLISH -> "Show $count more"
     AppLanguage.ARABIC -> "عرض $count إضافية"
     AppLanguage.PORTUGUESE -> "Mostrar mais $count"
     AppLanguage.SPANISH -> "Mostrar $count más"
@@ -2497,7 +2514,8 @@ private fun showMoreProjectsLabel(count: Int): String = when (Strings.currentLan
 @Composable
 private fun showLessProjectsLabel(): String = when (Strings.currentLanguage.value) {
     AppLanguage.CHINESE -> "收起"
-    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show less"
+    AppLanguage.TURKISH -> "Daha az göster"
+    AppLanguage.ENGLISH -> "Show less"
     AppLanguage.ARABIC -> "عرض أقل"
     AppLanguage.PORTUGUESE -> "Mostrar menos"
     AppLanguage.SPANISH -> "Mostrar menos"

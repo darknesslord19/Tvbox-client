@@ -7,7 +7,8 @@ import androidx.compose.ui.platform.LocalContext
 object StringsE {
     val previewNeedsUpdatedWebView: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请更新 Android 系统 WebView，以使用此项目的证书信任设置进行预览。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Update Android System WebView to preview this project with its certificate trust settings."
+        AppLanguage.TURKISH -> "Bu projeyi sertifika güven ayarlarıyla önizlemek için Android System WebView bileşenini güncelleyin."
+        AppLanguage.ENGLISH -> "Update Android System WebView to preview this project with its certificate trust settings."
         AppLanguage.ARABIC -> "حدّث Android System WebView لمعاينة المشروع باستخدام إعدادات الثقة بالشهادات الخاصة به."
         AppLanguage.PORTUGUESE -> "Atualize o Android System WebView para pré-visualizar este projeto com as configurações de confiança de certificados escolhidas."
         AppLanguage.SPANISH -> "Actualiza Android System WebView para previsualizar este proyecto con sus ajustes de confianza en certificados."
@@ -20,7 +21,8 @@ object StringsE {
 
     val communityExtStoreTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "插件市场"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plugin Market"
+        AppLanguage.TURKISH -> "Eklenti Mağazası"
+        AppLanguage.ENGLISH -> "Plugin Market"
         AppLanguage.ARABIC -> "سوق الإضافات"
         AppLanguage.PORTUGUESE -> "Mercado de Plugins"
         AppLanguage.SPANISH -> "Mercado de Plugins"
@@ -32,7 +34,8 @@ object StringsE {
     }
     val browserExtTab: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览器扩展"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browser Extensions"
+        AppLanguage.TURKISH -> "Tarayıcı Uzantıları"
+        AppLanguage.ENGLISH -> "Browser Extensions"
         AppLanguage.ARABIC -> "إضافات المتصفح"
         AppLanguage.PORTUGUESE -> "Extensões do Navegador"
         AppLanguage.SPANISH -> "Extensiones del Navegador"
@@ -44,7 +47,8 @@ object StringsE {
     }
     val browserExtStoreInstallByIdHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "或粘贴 Chrome 网上应用店链接 / 扩展 ID 安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Or paste a Chrome Web Store link / extension ID to install"
+        AppLanguage.TURKISH -> "Veya yüklemek için bir Chrome Web Mağazası bağlantısı / uzantı kimliği yapıştırın"
+        AppLanguage.ENGLISH -> "Or paste a Chrome Web Store link / extension ID to install"
         AppLanguage.ARABIC -> "أو الصق رابط متجر Chrome / معرف الإضافة للتثبيت"
         AppLanguage.PORTUGUESE -> "Ou cole um link da Chrome Web Store / ID da extensão para instalar"
         AppLanguage.SPANISH -> "O pega un enlace de Chrome Web Store / ID de extensión para instalar"
@@ -56,7 +60,8 @@ object StringsE {
     }
     val cwsSearchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索 Chrome 网上应用店"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search the Chrome Web Store"
+        AppLanguage.TURKISH -> "Chrome Web Mağazası'nda ara"
+        AppLanguage.ENGLISH -> "Search the Chrome Web Store"
         AppLanguage.ARABIC -> "ابحث في متجر إضافات Chrome"
         AppLanguage.PORTUGUESE -> "Pesquisar na Chrome Web Store"
         AppLanguage.SPANISH -> "Buscar en la Chrome Web Store"
@@ -68,7 +73,8 @@ object StringsE {
     }
     val cwsSearching: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在搜索 Chrome 网上应用店…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Searching the Chrome Web Store…"
+        AppLanguage.TURKISH -> "Chrome Web Mağazası'nda aranıyor…"
+        AppLanguage.ENGLISH -> "Searching the Chrome Web Store…"
         AppLanguage.ARABIC -> "جارٍ البحث في متجر إضافات Chrome…"
         AppLanguage.PORTUGUESE -> "Pesquisando na Chrome Web Store…"
         AppLanguage.SPANISH -> "Buscando en la Chrome Web Store…"
@@ -80,7 +86,8 @@ object StringsE {
     }
     val cwsNoResults: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有找到相关扩展"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No extensions found"
+        AppLanguage.TURKISH -> "Uzantı bulunamadı"
+        AppLanguage.ENGLISH -> "No extensions found"
         AppLanguage.ARABIC -> "لم يتم العثور على إضافات"
         AppLanguage.PORTUGUESE -> "Nenhuma extensão encontrada"
         AppLanguage.SPANISH -> "No se encontraron extensiones"
@@ -92,7 +99,8 @@ object StringsE {
     }
     val cwsSearchFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "商店搜索暂不可用，可粘贴扩展 ID 直装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Store search is unavailable. Paste an extension ID to install directly"
+        AppLanguage.TURKISH -> "Mağaza araması kullanılamıyor. Doğrudan yüklemek için bir uzantı kimliği yapıştırın"
+        AppLanguage.ENGLISH -> "Store search is unavailable. Paste an extension ID to install directly"
         AppLanguage.ARABIC -> "بحث المتجر غير متاح. الصق معرف إضافة للتثبيت المباشر"
         AppLanguage.PORTUGUESE -> "A pesquisa da loja está indisponível. Cole um ID de extensão para instalar diretamente"
         AppLanguage.SPANISH -> "La búsqueda de la tienda no está disponible. Pega un ID de extensión para instalar directamente"
@@ -105,7 +113,8 @@ object StringsE {
 
     val cwsBrowseIntro: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览精选扩展，或搜索 Chrome 网上应用店（搜索需可访问 Google）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browse featured extensions, or search the Chrome Web Store (search needs Google access)"
+        AppLanguage.TURKISH -> "Öne çıkan uzantılara göz atın veya Chrome Web Mağazası'nda arayın (arama için Google erişimi gerekir)"
+        AppLanguage.ENGLISH -> "Browse featured extensions, or search the Chrome Web Store (search needs Google access)"
         AppLanguage.ARABIC -> "تصفّح الإضافات المميزة أو ابحث في متجر Chrome (البحث يتطلب الوصول إلى Google)"
         AppLanguage.PORTUGUESE -> "Navegue pelas extensões em destaque ou pesquise na Chrome Web Store (a pesquisa precisa de acesso ao Google)"
         AppLanguage.SPANISH -> "Explora extensiones destacadas o busca en la Chrome Web Store (la búsqueda necesita acceso a Google)"
@@ -118,7 +127,8 @@ object StringsE {
 
     val cwsFeaturedTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "精选扩展"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Featured"
+        AppLanguage.TURKISH -> "Öne Çıkanlar"
+        AppLanguage.ENGLISH -> "Featured"
         AppLanguage.ARABIC -> "مميزة"
         AppLanguage.PORTUGUESE -> "Em destaque"
         AppLanguage.SPANISH -> "Destacadas"
@@ -131,7 +141,8 @@ object StringsE {
 
     val cwsCategoryFeatured: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "精选"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Featured"
+        AppLanguage.TURKISH -> "Öne Çıkanlar"
+        AppLanguage.ENGLISH -> "Featured"
         AppLanguage.ARABIC -> "مميزة"
         AppLanguage.PORTUGUESE -> "Destaques"
         AppLanguage.SPANISH -> "Destacadas"
@@ -144,7 +155,8 @@ object StringsE {
 
     val cwsCategoryAdBlocking: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "广告拦截"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ad blocking"
+        AppLanguage.TURKISH -> "Reklam engelleme"
+        AppLanguage.ENGLISH -> "Ad blocking"
         AppLanguage.ARABIC -> "حظر الإعلانات"
         AppLanguage.PORTUGUESE -> "Bloqueio de anúncios"
         AppLanguage.SPANISH -> "Bloqueo de anuncios"
@@ -157,7 +169,8 @@ object StringsE {
 
     val cwsCategoryPrivacy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "隐私"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Privacy"
+        AppLanguage.TURKISH -> "Gizlilik"
+        AppLanguage.ENGLISH -> "Privacy"
         AppLanguage.ARABIC -> "الخصوصية"
         AppLanguage.PORTUGUESE -> "Privacidade"
         AppLanguage.SPANISH -> "Privacidad"
@@ -170,7 +183,8 @@ object StringsE {
 
     val cwsCategoryYoutube: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "YouTube"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "YouTube"
+        AppLanguage.TURKISH -> "YouTube"
+        AppLanguage.ENGLISH -> "YouTube"
         AppLanguage.ARABIC -> "YouTube"
         AppLanguage.PORTUGUESE -> "YouTube"
         AppLanguage.SPANISH -> "YouTube"
@@ -183,7 +197,8 @@ object StringsE {
 
     val cwsCategoryProductivity: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "效率"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Productivity"
+        AppLanguage.TURKISH -> "Üretkenlik"
+        AppLanguage.ENGLISH -> "Productivity"
         AppLanguage.ARABIC -> "الإنتاجية"
         AppLanguage.PORTUGUESE -> "Produtividade"
         AppLanguage.SPANISH -> "Productividad"
@@ -210,7 +225,8 @@ object StringsE {
 
     val cwsCategoryStyling: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "外观"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Styling"
+        AppLanguage.TURKISH -> "Stil"
+        AppLanguage.ENGLISH -> "Styling"
         AppLanguage.ARABIC -> "المظهر"
         AppLanguage.PORTUGUESE -> "Estilo"
         AppLanguage.SPANISH -> "Estilo"
@@ -223,7 +239,8 @@ object StringsE {
 
     val greasyForkTab: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "GreasyFork"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "GreasyFork"
+        AppLanguage.TURKISH -> "GreasyFork"
+        AppLanguage.ENGLISH -> "GreasyFork"
         AppLanguage.ARABIC -> "GreasyFork"
         AppLanguage.PORTUGUESE -> "GreasyFork"
         AppLanguage.SPANISH -> "GreasyFork"
@@ -236,7 +253,8 @@ object StringsE {
 
     val gfSearchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索 GreasyFork 脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search GreasyFork scripts"
+        AppLanguage.TURKISH -> "GreasyFork betiklerinde ara"
+        AppLanguage.ENGLISH -> "Search GreasyFork scripts"
         AppLanguage.ARABIC -> "ابحث في سكربتات GreasyFork"
         AppLanguage.PORTUGUESE -> "Pesquisar scripts GreasyFork"
         AppLanguage.SPANISH -> "Buscar scripts GreasyFork"
@@ -248,7 +266,8 @@ object StringsE {
     }
     val gfSearching: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在搜索 GreasyFork…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Searching GreasyFork…"
+        AppLanguage.TURKISH -> "GreasyFork'ta aranıyor…"
+        AppLanguage.ENGLISH -> "Searching GreasyFork…"
         AppLanguage.ARABIC -> "جارٍ البحث في GreasyFork…"
         AppLanguage.PORTUGUESE -> "Pesquisando GreasyFork…"
         AppLanguage.SPANISH -> "Buscando en GreasyFork…"
@@ -260,7 +279,8 @@ object StringsE {
     }
     val gfNoResults: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有找到匹配的脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No matching scripts found"
+        AppLanguage.TURKISH -> "Eşleşen betik bulunamadı"
+        AppLanguage.ENGLISH -> "No matching scripts found"
         AppLanguage.ARABIC -> "لم يتم العثور على سكربتات مطابقة"
         AppLanguage.PORTUGUESE -> "Nenhum script correspondente encontrado"
         AppLanguage.SPANISH -> "No se encontraron scripts coincidentes"
@@ -272,7 +292,8 @@ object StringsE {
     }
     val gfSearchFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索 GreasyFork 失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "GreasyFork search failed"
+        AppLanguage.TURKISH -> "GreasyFork araması başarısız"
+        AppLanguage.ENGLISH -> "GreasyFork search failed"
         AppLanguage.ARABIC -> "فشل البحث في GreasyFork"
         AppLanguage.PORTUGUESE -> "Falha na pesquisa do GreasyFork"
         AppLanguage.SPANISH -> "Error en la búsqueda de GreasyFork"
@@ -285,7 +306,8 @@ object StringsE {
 
     val gfBrowseIntro: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览热门用户脚本，或搜索 GreasyFork 社区（需可访问 greasyfork.org）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browse popular user scripts, or search the GreasyFork community (requires access to greasyfork.org)"
+        AppLanguage.TURKISH -> "Popüler kullanıcı betiklerine göz atın veya GreasyFork topluluğunda arayın (greasyfork.org erişimi gerekir)"
+        AppLanguage.ENGLISH -> "Browse popular user scripts, or search the GreasyFork community (requires access to greasyfork.org)"
         AppLanguage.ARABIC -> "تصفّح سكربتات المستخدم الشائعة، أو ابحث في مجتمع GreasyFork (يتطلب الوصول إلى greasyfork.org)"
         AppLanguage.PORTUGUESE -> "Navegue por scripts populares ou pesquise na comunidade GreasyFork (requer acesso a greasyfork.org)"
         AppLanguage.SPANISH -> "Explora scripts populares o busca en la comunidad GreasyFork (requiere acceso a greasyfork.org)"
@@ -297,7 +319,8 @@ object StringsE {
     }
     val gfHotTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "热门脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Popular scripts"
+        AppLanguage.TURKISH -> "Popüler betikler"
+        AppLanguage.ENGLISH -> "Popular scripts"
         AppLanguage.ARABIC -> "السكربتات الشائعة"
         AppLanguage.PORTUGUESE -> "Scripts populares"
         AppLanguage.SPANISH -> "Scripts populares"
@@ -309,7 +332,8 @@ object StringsE {
     }
     val gfCategoryHot: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "热门"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Popular"
+        AppLanguage.TURKISH -> "Popüler"
+        AppLanguage.ENGLISH -> "Popular"
         AppLanguage.ARABIC -> "شائع"
         AppLanguage.PORTUGUESE -> "Populares"
         AppLanguage.SPANISH -> "Popular"
@@ -321,7 +345,8 @@ object StringsE {
     }
     val gfSortLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "排序"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sort"
+        AppLanguage.TURKISH -> "Sırala"
+        AppLanguage.ENGLISH -> "Sort"
         AppLanguage.ARABIC -> "ترتيب"
         AppLanguage.PORTUGUESE -> "Ordenar"
         AppLanguage.SPANISH -> "Ordenar"
@@ -333,7 +358,8 @@ object StringsE {
     }
     val gfSortDaily: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "今日安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Daily installs"
+        AppLanguage.TURKISH -> "Günlük yükleme"
+        AppLanguage.ENGLISH -> "Daily installs"
         AppLanguage.ARABIC -> "تثبيتات اليوم"
         AppLanguage.PORTUGUESE -> "Instalações diárias"
         AppLanguage.SPANISH -> "Instalaciones diarias"
@@ -345,7 +371,8 @@ object StringsE {
     }
     val gfSortTotal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "总安装量"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Total installs"
+        AppLanguage.TURKISH -> "Toplam yükleme"
+        AppLanguage.ENGLISH -> "Total installs"
         AppLanguage.ARABIC -> "إجمالي التثبيتات"
         AppLanguage.PORTUGUESE -> "Instalações totais"
         AppLanguage.SPANISH -> "Instalaciones totales"
@@ -357,7 +384,8 @@ object StringsE {
     }
     val gfSortScore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "社区评分"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fan score"
+        AppLanguage.TURKISH -> "Hayran puanı"
+        AppLanguage.ENGLISH -> "Fan score"
         AppLanguage.ARABIC -> "نقاط المعجبين"
         AppLanguage.PORTUGUESE -> "Pontuação de fãs"
         AppLanguage.SPANISH -> "Puntuación de fans"
@@ -369,7 +397,8 @@ object StringsE {
     }
     val gfSortRatings: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "好评数"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ratings"
+        AppLanguage.TURKISH -> "Değerlendirmeler"
+        AppLanguage.ENGLISH -> "Ratings"
         AppLanguage.ARABIC -> "التقييمات"
         AppLanguage.PORTUGUESE -> "Avaliações"
         AppLanguage.SPANISH -> "Valoraciones"
@@ -381,7 +410,8 @@ object StringsE {
     }
     val gfSortUpdated: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最近更新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Recently updated"
+        AppLanguage.TURKISH -> "Son güncellenen"
+        AppLanguage.ENGLISH -> "Recently updated"
         AppLanguage.ARABIC -> "تحديث مؤخرًا"
         AppLanguage.PORTUGUESE -> "Atualizado recentemente"
         AppLanguage.SPANISH -> "Actualizado recientemente"
@@ -393,7 +423,8 @@ object StringsE {
     }
     val gfInstallFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install failed"
+        AppLanguage.TURKISH -> "Yükleme başarısız"
+        AppLanguage.ENGLISH -> "Install failed"
         AppLanguage.ARABIC -> "فشل التثبيت"
         AppLanguage.PORTUGUESE -> "Falha na instalação"
         AppLanguage.SPANISH -> "Error de instalación"
@@ -406,7 +437,8 @@ object StringsE {
 
     val cwsDlModule: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在下载扩展"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading extension"
+        AppLanguage.TURKISH -> "Uzantı indiriliyor"
+        AppLanguage.ENGLISH -> "Downloading extension"
         AppLanguage.ARABIC -> "جارٍ تنزيل الإضافة"
         AppLanguage.PORTUGUESE -> "Baixando extensão"
         AppLanguage.SPANISH -> "Descargando extensión"
@@ -419,7 +451,8 @@ object StringsE {
 
     val cwsDlTags: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在生成特征标签"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Generating feature tags"
+        AppLanguage.TURKISH -> "Özellik etiketleri oluşturuluyor"
+        AppLanguage.ENGLISH -> "Generating feature tags"
         AppLanguage.ARABIC -> "جارٍ إنشاء العلامات"
         AppLanguage.PORTUGUESE -> "Gerando etiquetas de recursos"
         AppLanguage.SPANISH -> "Generando etiquetas de funciones"
@@ -431,7 +464,8 @@ object StringsE {
     }
     val cwsAdBlockTip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要广告拦截？试试内置广告过滤（hosts 规则 + 23 个过滤列表），无需安装扩展"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Need ad blocking? Try the built-in ad blocker (hosts rules + 23 filter lists) instead of an extension"
+        AppLanguage.TURKISH -> "Reklam engelleme mi gerekiyor? Uzantı yerine yerleşik reklam engelleyiciyi deneyin (hosts kuralları + 23 filtre listesi)"
+        AppLanguage.ENGLISH -> "Need ad blocking? Try the built-in ad blocker (hosts rules + 23 filter lists) instead of an extension"
         AppLanguage.ARABIC -> "تحتاج إلى حظر الإعلانات؟ جرّب مانع الإعلانات المدمج (قواعد hosts + 23 قائمة تصفية) بدلاً من الإضافة"
         AppLanguage.PORTUGUESE -> "Precisa bloquear anúncios? Experimente o bloqueador de anúncios integrado (regras hosts + 23 listas de filtros) em vez de uma extensão"
         AppLanguage.SPANISH -> "¿Necesitas bloquear anuncios? Prueba el bloqueador integrado (reglas hosts + 23 listas de filtros) en lugar de una extensión"
@@ -443,7 +477,8 @@ object StringsE {
     }
     val cwsTagAdBlocking: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "广告拦截"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ad Blocking"
+        AppLanguage.TURKISH -> "Reklam Engelleme"
+        AppLanguage.ENGLISH -> "Ad Blocking"
         AppLanguage.ARABIC -> "حظر الإعلانات"
         AppLanguage.PORTUGUESE -> "Bloqueio de Anúncios"
         AppLanguage.SPANISH -> "Bloqueo de Anuncios"
@@ -455,7 +490,8 @@ object StringsE {
     }
     val cwsTagTranslate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "翻译"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Translate"
+        AppLanguage.TURKISH -> "Çeviri"
+        AppLanguage.ENGLISH -> "Translate"
         AppLanguage.ARABIC -> "ترجمة"
         AppLanguage.PORTUGUESE -> "Traduzir"
         AppLanguage.SPANISH -> "Traducir"
@@ -467,7 +503,8 @@ object StringsE {
     }
     val cwsTagDarkMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暗色模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark Mode"
+        AppLanguage.TURKISH -> "Koyu Mod"
+        AppLanguage.ENGLISH -> "Dark Mode"
         AppLanguage.ARABIC -> "الوضع الداكن"
         AppLanguage.PORTUGUESE -> "Modo Escuro"
         AppLanguage.SPANISH -> "Modo Oscuro"
@@ -479,7 +516,8 @@ object StringsE {
     }
     val cwsTagDownloader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载工具"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloader"
+        AppLanguage.TURKISH -> "İndirici"
+        AppLanguage.ENGLISH -> "Downloader"
         AppLanguage.ARABIC -> "أداة تنزيل"
         AppLanguage.PORTUGUESE -> "Baixador"
         AppLanguage.SPANISH -> "Descargador"
@@ -491,7 +529,8 @@ object StringsE {
     }
     val cwsTagScreenshot: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "截图录屏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Screenshot"
+        AppLanguage.TURKISH -> "Ekran Görüntüsü"
+        AppLanguage.ENGLISH -> "Screenshot"
         AppLanguage.ARABIC -> "لقطة شاشة"
         AppLanguage.PORTUGUESE -> "Captura de Tela"
         AppLanguage.SPANISH -> "Captura de Pantalla"
@@ -516,7 +555,8 @@ object StringsE {
     }
     val cwsTagVpn: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络代理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "VPN / Proxy"
+        AppLanguage.TURKISH -> "VPN / Vekil Sunucu"
+        AppLanguage.ENGLISH -> "VPN / Proxy"
         AppLanguage.ARABIC -> "VPN / وكيل"
         AppLanguage.PORTUGUESE -> "VPN / Proxy"
         AppLanguage.SPANISH -> "VPN / Proxy"
@@ -528,7 +568,8 @@ object StringsE {
     }
     val cwsTagNotes: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "笔记"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notes"
+        AppLanguage.TURKISH -> "Notlar"
+        AppLanguage.ENGLISH -> "Notes"
         AppLanguage.ARABIC -> "ملاحظات"
         AppLanguage.PORTUGUESE -> "Notas"
         AppLanguage.SPANISH -> "Notas"
@@ -540,7 +581,8 @@ object StringsE {
     }
     val cwsTagTabManager: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "标签管理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tab Manager"
+        AppLanguage.TURKISH -> "Sekme Yöneticisi"
+        AppLanguage.ENGLISH -> "Tab Manager"
         AppLanguage.ARABIC -> "إدارة التبويبات"
         AppLanguage.PORTUGUESE -> "Gerenciador de Abas"
         AppLanguage.SPANISH -> "Gestor de Pestañas"
@@ -565,7 +607,8 @@ object StringsE {
     }
     val cwsTagColorTool: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "取色配色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Color Tool"
+        AppLanguage.TURKISH -> "Renk Aracı"
+        AppLanguage.ENGLISH -> "Color Tool"
         AppLanguage.ARABIC -> "أداة الألوان"
         AppLanguage.PORTUGUESE -> "Ferramenta de Cor"
         AppLanguage.SPANISH -> "Herramienta de Color"
@@ -577,7 +620,8 @@ object StringsE {
     }
     val cwsTagReading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "阅读增强"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reading"
+        AppLanguage.TURKISH -> "Okuma"
+        AppLanguage.ENGLISH -> "Reading"
         AppLanguage.ARABIC -> "قراءة"
         AppLanguage.PORTUGUESE -> "Leitura"
         AppLanguage.SPANISH -> "Lectura"
@@ -589,7 +633,8 @@ object StringsE {
     }
     val cwsTagVideoTool: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频工具"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Video Tool"
+        AppLanguage.TURKISH -> "Video Aracı"
+        AppLanguage.ENGLISH -> "Video Tool"
         AppLanguage.ARABIC -> "أداة فيديو"
         AppLanguage.PORTUGUESE -> "Ferramenta de Vídeo"
         AppLanguage.SPANISH -> "Herramienta de Vídeo"
@@ -601,7 +646,8 @@ object StringsE {
     }
     val cwsTagPrivacy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "隐私防护"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Privacy"
+        AppLanguage.TURKISH -> "Gizlilik"
+        AppLanguage.ENGLISH -> "Privacy"
         AppLanguage.ARABIC -> "الخصوصية"
         AppLanguage.PORTUGUESE -> "Privacidade"
         AppLanguage.SPANISH -> "Privacidad"
@@ -613,7 +659,8 @@ object StringsE {
     }
     val cwsTagWriting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "写作校对"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Writing"
+        AppLanguage.TURKISH -> "Yazma"
+        AppLanguage.ENGLISH -> "Writing"
         AppLanguage.ARABIC -> "كتابة"
         AppLanguage.PORTUGUESE -> "Escrita"
         AppLanguage.SPANISH -> "Escritura"
@@ -625,7 +672,8 @@ object StringsE {
     }
     val cwsTagStyling: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "美化主题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Styling"
+        AppLanguage.TURKISH -> "Stil"
+        AppLanguage.ENGLISH -> "Styling"
         AppLanguage.ARABIC -> "تنسيق"
         AppLanguage.PORTUGUESE -> "Estilização"
         AppLanguage.SPANISH -> "Estilismo"
@@ -637,7 +685,8 @@ object StringsE {
     }
     val cwsTagMail: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "邮件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mail"
+        AppLanguage.TURKISH -> "Posta"
+        AppLanguage.ENGLISH -> "Mail"
         AppLanguage.ARABIC -> "بريد"
         AppLanguage.PORTUGUESE -> "E-mail"
         AppLanguage.SPANISH -> "Correo"
@@ -649,7 +698,8 @@ object StringsE {
     }
     val cwsTagShortcuts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "快捷操作"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shortcuts"
+        AppLanguage.TURKISH -> "Kısayollar"
+        AppLanguage.ENGLISH -> "Shortcuts"
         AppLanguage.ARABIC -> "اختصارات"
         AppLanguage.PORTUGUESE -> "Atalhos"
         AppLanguage.SPANISH -> "Atajos"
@@ -662,7 +712,8 @@ object StringsE {
 
     val installChromeExtension: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装 Chrome 扩展"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install Chrome Extension"
+        AppLanguage.TURKISH -> "Chrome Uzantısı Yükle"
+        AppLanguage.ENGLISH -> "Install Chrome Extension"
         AppLanguage.ARABIC -> "تثبيت إضافة Chrome"
         AppLanguage.PORTUGUESE -> "Instalar Extensão do Chrome"
         AppLanguage.SPANISH -> "Instalar Extensión de Chrome"
@@ -675,7 +726,8 @@ object StringsE {
 
     val totalSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "总大小"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "total"
+        AppLanguage.TURKISH -> "toplam"
+        AppLanguage.ENGLISH -> "total"
         AppLanguage.ARABIC -> "الحجم الإجمالي"
         AppLanguage.PORTUGUESE -> "total"
         AppLanguage.SPANISH -> "total"
@@ -687,7 +739,8 @@ object StringsE {
     }
     val extensionName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "扩展名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extension Name"
+        AppLanguage.TURKISH -> "Uzantı Adı"
+        AppLanguage.ENGLISH -> "Extension Name"
         AppLanguage.ARABIC -> "اسم الإضافة"
         AppLanguage.PORTUGUESE -> "Nome da Extensão"
         AppLanguage.SPANISH -> "Nombre de la Extensión"
@@ -699,7 +752,8 @@ object StringsE {
     }
     val install: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install"
+        AppLanguage.TURKISH -> "Yükle"
+        AppLanguage.ENGLISH -> "Install"
         AppLanguage.ARABIC -> "تثبيت"
         AppLanguage.PORTUGUESE -> "Instalar"
         AppLanguage.SPANISH -> "Instalar"
@@ -711,7 +765,8 @@ object StringsE {
     }
     val launchInstalledApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Launch"
+        AppLanguage.TURKISH -> "Başlat"
+        AppLanguage.ENGLISH -> "Launch"
         AppLanguage.ARABIC -> "تشغيل"
         AppLanguage.PORTUGUESE -> "Abrir"
         AppLanguage.SPANISH -> "Abrir"
@@ -723,7 +778,8 @@ object StringsE {
     }
     val launchInstalledAppFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法启动该应用，请确认它已安装且有桌面图标"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not launch the app. Check that it is installed and has a launcher icon."
+        AppLanguage.TURKISH -> "Uygulama başlatılamadı. Yüklü olduğunu ve bir başlatıcı simgesi bulunduğunu kontrol edin."
+        AppLanguage.ENGLISH -> "Could not launch the app. Check that it is installed and has a launcher icon."
         AppLanguage.ARABIC -> "تعذر تشغيل التطبيق. تأكد من أنه مثبت وله أيقونة في الشاشة الرئيسية."
         AppLanguage.PORTUGUESE -> "Não foi possível abrir o aplicativo. Verifique se ele está instalado e tem um ícone."
         AppLanguage.SPANISH -> "No se pudo abrir la aplicación. Comprueba que esté instalada y tenga un icono."
@@ -736,7 +792,8 @@ object StringsE {
 
     val contentScripts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内容脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "content scripts"
+        AppLanguage.TURKISH -> "içerik betikleri"
+        AppLanguage.ENGLISH -> "content scripts"
         AppLanguage.ARABIC -> "سكريبتات المحتوى"
         AppLanguage.PORTUGUESE -> "scripts de conteúdo"
         AppLanguage.SPANISH -> "scripts de contenido"
@@ -748,7 +805,8 @@ object StringsE {
     }
     val unsupportedApis: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "不支持的 API"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unsupported APIs"
+        AppLanguage.TURKISH -> "Desteklenmeyen API'ler"
+        AppLanguage.ENGLISH -> "Unsupported APIs"
         AppLanguage.ARABIC -> "واجهات غير مدعومة"
         AppLanguage.PORTUGUESE -> "APIs não suportadas"
         AppLanguage.SPANISH -> "APIs no compatibles"
@@ -761,7 +819,8 @@ object StringsE {
 
     val optimizeCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代码优化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Code Optimization"
+        AppLanguage.TURKISH -> "Kod Optimizasyonu"
+        AppLanguage.ENGLISH -> "Code Optimization"
         AppLanguage.ARABIC -> "تحسين الكود"
         AppLanguage.PORTUGUESE -> "Otimização de Código"
         AppLanguage.SPANISH -> "Optimización de Código"
@@ -773,7 +832,8 @@ object StringsE {
     }
     val optimizeCodeHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用构建工具压缩 JS/CSS、编译 TypeScript，减小应用体积"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minify JS/CSS, compile TypeScript to reduce app size"
+        AppLanguage.TURKISH -> "Uygulama boyutunu küçültmek için JS/CSS küçült, TypeScript derle"
+        AppLanguage.ENGLISH -> "Minify JS/CSS, compile TypeScript to reduce app size"
         AppLanguage.ARABIC -> "ضغط JS/CSS وتجميع TypeScript لتقليل حجم التطبيق"
         AppLanguage.PORTUGUESE -> "Minificar JS/CSS, compilar TypeScript para reduzir o tamanho do app"
         AppLanguage.SPANISH -> "Minificar JS/CSS, compilar TypeScript para reducir el tamaño de la app"
@@ -785,7 +845,8 @@ object StringsE {
     }
     val optimizeJsSkippedNoEsbuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未安装 esbuild 运行时，JS 压缩已跳过（避免压坏代码）；仅压缩 CSS/图片"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "esbuild runtime not installed; JS minification skipped (avoids corrupting code), only CSS/images are optimized"
+        AppLanguage.TURKISH -> "esbuild çalışma zamanı yüklü değil; JS küçültme atlandı (kodun bozulmasını önler), yalnızca CSS/görseller optimize ediliyor"
+        AppLanguage.ENGLISH -> "esbuild runtime not installed; JS minification skipped (avoids corrupting code), only CSS/images are optimized"
         AppLanguage.ARABIC -> "وقت تشغيل esbuild غير مثبت؛ تم تخطّي ضغط JS (لتجنّب إفساد الكود)، ويتم تحسين CSS/الصور فقط"
         AppLanguage.PORTUGUESE -> "Runtime do esbuild não instalado; minificação de JS ignorada (evita corromper o código), apenas CSS/imagens são otimizados"
         AppLanguage.SPANISH -> "Runtime de esbuild no instalado; minificación de JS omitida (evita corromper el código), solo se optimizan CSS/imágenes"
@@ -797,7 +858,8 @@ object StringsE {
     }
     val optimizing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "优化中..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optimizing..."
+        AppLanguage.TURKISH -> "Optimize ediliyor..."
+        AppLanguage.ENGLISH -> "Optimizing..."
         AppLanguage.ARABIC -> "جارٍ التحسين..."
         AppLanguage.PORTUGUESE -> "Otimizando..."
         AppLanguage.SPANISH -> "Optimizando..."
@@ -809,7 +871,8 @@ object StringsE {
     }
     val optimizeComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "优化完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optimization complete"
+        AppLanguage.TURKISH -> "Optimizasyon tamamlandı"
+        AppLanguage.ENGLISH -> "Optimization complete"
         AppLanguage.ARABIC -> "اكتمل التحسين"
         AppLanguage.PORTUGUESE -> "Otimização concluída"
         AppLanguage.SPANISH -> "Optimización completa"
@@ -821,7 +884,8 @@ object StringsE {
     }
     val optimizeResultJs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "JS 文件压缩: %d 个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "JS files minified: %d"
+        AppLanguage.TURKISH -> "Küçültülen JS dosyası: %d"
+        AppLanguage.ENGLISH -> "JS files minified: %d"
         AppLanguage.ARABIC -> "ملفات JS مضغوطة: %d"
         AppLanguage.PORTUGUESE -> "Arquivos JS minificados: %d"
         AppLanguage.SPANISH -> "Archivos JS minificados: %d"
@@ -833,7 +897,8 @@ object StringsE {
     }
     val optimizeResultCss: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "CSS 文件压缩: %d 个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "CSS files minified: %d"
+        AppLanguage.TURKISH -> "Küçültülen CSS dosyası: %d"
+        AppLanguage.ENGLISH -> "CSS files minified: %d"
         AppLanguage.ARABIC -> "ملفات CSS مضغوطة: %d"
         AppLanguage.PORTUGUESE -> "Arquivos CSS minificados: %d"
         AppLanguage.SPANISH -> "Archivos CSS minificados: %d"
@@ -845,7 +910,8 @@ object StringsE {
     }
     val optimizeResultTs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "TypeScript 编译: %d 个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "TypeScript compiled: %d"
+        AppLanguage.TURKISH -> "Derlenen TypeScript: %d"
+        AppLanguage.ENGLISH -> "TypeScript compiled: %d"
         AppLanguage.ARABIC -> "ملفات TypeScript مجمعة: %d"
         AppLanguage.PORTUGUESE -> "TypeScript compilado: %d"
         AppLanguage.SPANISH -> "TypeScript compilado: %d"
@@ -857,7 +923,8 @@ object StringsE {
     }
     val optimizeResultSaved: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "节省空间: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Space saved: %s"
+        AppLanguage.TURKISH -> "Kazanılan alan: %s"
+        AppLanguage.ENGLISH -> "Space saved: %s"
         AppLanguage.ARABIC -> "المساحة الموفرة: %s"
         AppLanguage.PORTUGUESE -> "Espaço economizado: %s"
         AppLanguage.SPANISH -> "Espacio ahorrado: %s"
@@ -869,7 +936,8 @@ object StringsE {
     }
     val optimizeFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "优化失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optimization failed: %s"
+        AppLanguage.TURKISH -> "Optimizasyon başarısız: %s"
+        AppLanguage.ENGLISH -> "Optimization failed: %s"
         AppLanguage.ARABIC -> "فشل التحسين: %s"
         AppLanguage.PORTUGUESE -> "Otimização falhou: %s"
         AppLanguage.SPANISH -> "Optimización fallida: %s"
@@ -881,7 +949,8 @@ object StringsE {
     }
     val tsPreCompile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "TypeScript 预编译"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "TypeScript Pre-compilation"
+        AppLanguage.TURKISH -> "TypeScript Ön Derlemesi"
+        AppLanguage.ENGLISH -> "TypeScript Pre-compilation"
         AppLanguage.ARABIC -> "تجميع TypeScript المسبق"
         AppLanguage.PORTUGUESE -> "Pré-compilação TypeScript"
         AppLanguage.SPANISH -> "Precompilación TypeScript"
@@ -893,7 +962,8 @@ object StringsE {
     }
     val tsPreCompileHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动前使用 esbuild 将 TypeScript 编译为 JavaScript，提升运行速度"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compile TypeScript to JavaScript with esbuild before launch for faster startup"
+        AppLanguage.TURKISH -> "Daha hızlı açılış için TypeScript kodunu başlatmadan önce esbuild ile JavaScript'e derle"
+        AppLanguage.ENGLISH -> "Compile TypeScript to JavaScript with esbuild before launch for faster startup"
         AppLanguage.ARABIC -> "تجميع TypeScript إلى JavaScript باستخدام esbuild قبل التشغيل لبدء أسرع"
         AppLanguage.PORTUGUESE -> "Compilar TypeScript para JavaScript com esbuild antes da inicialização para início mais rápido"
         AppLanguage.SPANISH -> "Compilar TypeScript a JavaScript con esbuild antes del lanzamiento para un inicio más rápido"
@@ -1063,7 +1133,8 @@ object StringsE {
 
     val threatResponse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "威胁响应策略"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Threat Response Strategy"
+        AppLanguage.TURKISH -> "Tehdit Yanıt Stratejisi"
+        AppLanguage.ENGLISH -> "Threat Response Strategy"
         AppLanguage.ARABIC -> "استراتيجية الاستجابة للتهديدات"
         AppLanguage.PORTUGUESE -> "Estratégia de Resposta a Ameaças"
         AppLanguage.SPANISH -> "Estrategia de Respuesta a Amenazas"
@@ -1075,7 +1146,8 @@ object StringsE {
     }
     val threatResponseLogOnly: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "仅记录日志"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Log Only"
+        AppLanguage.TURKISH -> "Yalnızca Günlüğe Kaydet"
+        AppLanguage.ENGLISH -> "Log Only"
         AppLanguage.ARABIC -> "تسجيل فقط"
         AppLanguage.PORTUGUESE -> "Apenas Registrar"
         AppLanguage.SPANISH -> "Solo Registrar"
@@ -1087,7 +1159,8 @@ object StringsE {
     }
     val threatResponseSilentExit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "静默退出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Silent Exit"
+        AppLanguage.TURKISH -> "Sessizce Çık"
+        AppLanguage.ENGLISH -> "Silent Exit"
         AppLanguage.ARABIC -> "خروج صامت"
         AppLanguage.PORTUGUESE -> "Saída Silenciosa"
         AppLanguage.SPANISH -> "Salida Silenciosa"
@@ -1099,7 +1172,8 @@ object StringsE {
     }
     val threatResponseCrashRandom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "随机崩溃"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Random Crash"
+        AppLanguage.TURKISH -> "Rastgele Çökme"
+        AppLanguage.ENGLISH -> "Random Crash"
         AppLanguage.ARABIC -> "انهيار عشوائي"
         AppLanguage.PORTUGUESE -> "Falha Aleatória"
         AppLanguage.SPANISH -> "Cierre Aleatorio"
@@ -1111,7 +1185,8 @@ object StringsE {
     }
     val threatResponseDataWipe: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "数据擦除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Data Wipe"
+        AppLanguage.TURKISH -> "Veri Silme"
+        AppLanguage.ENGLISH -> "Data Wipe"
         AppLanguage.ARABIC -> "مسح البيانات"
         AppLanguage.PORTUGUESE -> "Apagar Dados"
         AppLanguage.SPANISH -> "Borrado de Datos"
@@ -1123,7 +1198,8 @@ object StringsE {
     }
     val threatResponseFakeData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "假数据注入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fake Data Injection"
+        AppLanguage.TURKISH -> "Sahte Veri Enjeksiyonu"
+        AppLanguage.ENGLISH -> "Fake Data Injection"
         AppLanguage.ARABIC -> "حقن بيانات مزيفة"
         AppLanguage.PORTUGUESE -> "Injeção de Dados Falsos"
         AppLanguage.SPANISH -> "Inyección de Datos Falsos"
@@ -1136,7 +1212,8 @@ object StringsE {
 
     val editCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit Code"
+        AppLanguage.TURKISH -> "Kodu Düzenle"
+        AppLanguage.ENGLISH -> "Edit Code"
         AppLanguage.ARABIC -> "تحرير الكود"
         AppLanguage.PORTUGUESE -> "Editar Código"
         AppLanguage.SPANISH -> "Editar Código"
@@ -1148,7 +1225,8 @@ object StringsE {
     }
     val saveFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save File"
+        AppLanguage.TURKISH -> "Dosyayı Kaydet"
+        AppLanguage.ENGLISH -> "Save File"
         AppLanguage.ARABIC -> "حفظ الملف"
         AppLanguage.PORTUGUESE -> "Salvar Arquivo"
         AppLanguage.SPANISH -> "Guardar Archivo"
@@ -1161,7 +1239,8 @@ object StringsE {
 
     val shareImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享图片"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Share Image"
+        AppLanguage.TURKISH -> "Görseli Paylaş"
+        AppLanguage.ENGLISH -> "Share Image"
         AppLanguage.ARABIC -> "مشاركة الصورة"
         AppLanguage.PORTUGUESE -> "Compartilhar Imagem"
         AppLanguage.SPANISH -> "Compartir Imagen"
@@ -1174,7 +1253,8 @@ object StringsE {
 
     val saveFailedCannotProcessHtml: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存失败：无法处理 HTML 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save failed: cannot process HTML file"
+        AppLanguage.TURKISH -> "Kaydetme başarısız: HTML dosyası işlenemiyor"
+        AppLanguage.ENGLISH -> "Save failed: cannot process HTML file"
         AppLanguage.ARABIC -> "فشل الحفظ: لا يمكن معالجة ملف HTML"
         AppLanguage.PORTUGUESE -> "Falha ao salvar: não é possível processar o arquivo HTML"
         AppLanguage.SPANISH -> "Error al guardar: no se puede procesar el archivo HTML"
@@ -1187,7 +1267,8 @@ object StringsE {
 
     val phpStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP 运行时 (libphp.so) 未安装 — PHP 运行时未初始化；请打开设置 → 运行时引擎 → PHP 8.4，点击下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP runtime (libphp.so) not installed — PHP runtime not initialized; open Settings → Runtime Engines → PHP 8.4 and tap Download"
+        AppLanguage.TURKISH -> "PHP çalışma zamanı (libphp.so) yüklü değil — PHP çalışma zamanı başlatılmadı; Ayarlar → Çalışma Zamanı Motorları → PHP 8.4 bölümünü açıp İndir'e dokunun"
+        AppLanguage.ENGLISH -> "PHP runtime (libphp.so) not installed — PHP runtime not initialized; open Settings → Runtime Engines → PHP 8.4 and tap Download"
         AppLanguage.ARABIC -> "PHP runtime (libphp.so) not installed — PHP runtime not initialized; افتح الإعدادات → محركات التشغيل → PHP 8.4 وانقر تنزيل"
         AppLanguage.PORTUGUESE -> "Runtime PHP (libphp.so) não instalado — runtime PHP não inicializado; abra Configurações → Motores de Runtime → PHP 8.4 e toque em Baixar"
         AppLanguage.SPANISH -> "Runtime de PHP (libphp.so) no instalado — runtime de PHP no inicializado; abre Configuración → Motores de Runtime → PHP 8.4 y toca Descargar"
@@ -1200,7 +1281,8 @@ object StringsE {
 
     val wpInstallFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WordPress 自动安装失败，请重试；若持续失败，站点将停留在安装向导页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WordPress auto-install failed. Retry; if it keeps failing, the site stays on the install wizard page"
+        AppLanguage.TURKISH -> "WordPress otomatik kurulumu başarısız. Yeniden deneyin; sorun sürerse site kurulum sihirbazı sayfasında kalır"
+        AppLanguage.ENGLISH -> "WordPress auto-install failed. Retry; if it keeps failing, the site stays on the install wizard page"
         AppLanguage.ARABIC -> "فشل التثبيت التلقائي لـ WordPress. أعد المحاولة؛ إذا استمر الفشل فسيبقى الموقع على صفحة معالج التثبيت"
         AppLanguage.PORTUGUESE -> "Falha na instalação automática do WordPress. Tente novamente; se persistir, o site permanecerá na página do assistente de instalação"
         AppLanguage.SPANISH -> "Falló la instalación automática de WordPress. Reintenta; si persiste, el sitio quedará en la página del asistente de instalación"
@@ -1213,7 +1295,8 @@ object StringsE {
 
     val nodeRuntimeNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 运行时 (libnode.so) 未安装 — Node.js 运行时未下载；请打开设置 → 运行时引擎，下载 Node.js"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js runtime (libnode.so) not installed — Node.js runtime not downloaded; open Settings → Runtime Engines and download Node.js"
+        AppLanguage.TURKISH -> "Node.js çalışma zamanı (libnode.so) yüklü değil — Node.js çalışma zamanı indirilmemiş; Ayarlar → Çalışma Zamanı Motorları bölümünü açıp Node.js indirin"
+        AppLanguage.ENGLISH -> "Node.js runtime (libnode.so) not installed — Node.js runtime not downloaded; open Settings → Runtime Engines and download Node.js"
         AppLanguage.ARABIC -> "Node.js runtime (libnode.so) not installed — Node.js runtime not downloaded; افتح الإعدادات → محركات التشغيل ونزّل Node.js"
         AppLanguage.PORTUGUESE -> "Runtime Node.js (libnode.so) não instalado — runtime Node.js não baixado; abra Configurações → Motores de Runtime e baixe Node.js"
         AppLanguage.SPANISH -> "Runtime de Node.js (libnode.so) no instalado — runtime de Node.js no descargado; abre Configuración → Motores de Runtime y descarga Node.js"
@@ -1226,7 +1309,8 @@ object StringsE {
 
     val nodeServerStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 服务器启动失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js server failed to start"
+        AppLanguage.TURKISH -> "Node.js sunucusu başlatılamadı"
+        AppLanguage.ENGLISH -> "Node.js server failed to start"
         AppLanguage.ARABIC -> "فشل تشغيل خادم Node.js"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar o servidor Node.js"
         AppLanguage.SPANISH -> "Error al iniciar el servidor Node.js"
@@ -1239,7 +1323,8 @@ object StringsE {
 
     val nodeStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 启动失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js failed to start"
+        AppLanguage.TURKISH -> "Node.js başlatılamadı"
+        AppLanguage.ENGLISH -> "Node.js failed to start"
         AppLanguage.ARABIC -> "فشل تشغيل Node.js"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar Node.js"
         AppLanguage.SPANISH -> "Error al iniciar Node.js"
@@ -1252,7 +1337,8 @@ object StringsE {
 
     val preparingNodeEnv: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在准备 Node.js 环境..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preparing Node.js environment..."
+        AppLanguage.TURKISH -> "Node.js ortamı hazırlanıyor..."
+        AppLanguage.ENGLISH -> "Preparing Node.js environment..."
         AppLanguage.ARABIC -> "جاري تحضير بيئة Node.js..."
         AppLanguage.PORTUGUESE -> "Preparando ambiente Node.js..."
         AppLanguage.SPANISH -> "Preparando entorno Node.js..."
@@ -1265,7 +1351,8 @@ object StringsE {
 
     val startingNodeServer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在启动 Node.js 服务器..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Starting Node.js server..."
+        AppLanguage.TURKISH -> "Node.js sunucusu başlatılıyor..."
+        AppLanguage.ENGLISH -> "Starting Node.js server..."
         AppLanguage.ARABIC -> "جاري تشغيل خادم Node.js..."
         AppLanguage.PORTUGUESE -> "Iniciando servidor Node.js..."
         AppLanguage.SPANISH -> "Iniciando servidor Node.js..."
@@ -1278,7 +1365,8 @@ object StringsE {
 
     val pythonRuntimeNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python 运行时未找到。请使用最新版 WebToApp 重新构建此应用，并确保已下载 Python 运行时依赖。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python runtime not found. Please rebuild this app with the latest WebToApp and ensure Python runtime dependency is downloaded."
+        AppLanguage.TURKISH -> "Python çalışma zamanı bulunamadı. Lütfen bu uygulamayı en son WebToApp ile yeniden derleyin ve Python çalışma zamanı bağımlılığının indirildiğinden emin olun."
+        AppLanguage.ENGLISH -> "Python runtime not found. Please rebuild this app with the latest WebToApp and ensure Python runtime dependency is downloaded."
         AppLanguage.ARABIC -> "لم يتم العثور على وقت تشغيل Python. يرجى إعادة بناء هذا التطبيق باستخدام أحدث إصدار من WebToApp والتأكد من تنزيل تبعيات وقت تشغيل Python."
         AppLanguage.PORTUGUESE -> "Runtime Python não encontrado. Reconstrua este app com o WebToApp mais recente e certifique-se de que a dependência do runtime Python foi baixada."
         AppLanguage.SPANISH -> "Runtime de Python no encontrado. Reconstruye esta app con el WebToApp más reciente y asegúrate de que la dependencia del runtime de Python esté descargada."
@@ -1291,7 +1379,8 @@ object StringsE {
 
     val pythonServerStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python 服务器启动失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python server failed to start"
+        AppLanguage.TURKISH -> "Python sunucusu başlatılamadı"
+        AppLanguage.ENGLISH -> "Python server failed to start"
         AppLanguage.ARABIC -> "فشل تشغيل خادم Python"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar o servidor Python"
         AppLanguage.SPANISH -> "Error al iniciar el servidor Python"
@@ -1304,7 +1393,8 @@ object StringsE {
 
     fun pythonProcessExited(exitCode: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python 进程已退出 (exitCode=$exitCode)，请查看日志后重新启动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python process exited (exitCode=$exitCode). Check the logs and start again"
+        AppLanguage.TURKISH -> "Python işlemi sonlandı (exitCode=$exitCode). Günlükleri kontrol edip yeniden başlatın"
+        AppLanguage.ENGLISH -> "Python process exited (exitCode=$exitCode). Check the logs and start again"
         AppLanguage.ARABIC -> "خرجت عملية Python (exitCode=$exitCode). راجع السجلات ثم أعد التشغيل"
         AppLanguage.PORTUGUESE -> "O processo Python saiu (exitCode=$exitCode). Verifique os logs e inicie novamente"
         AppLanguage.SPANISH -> "El proceso Python salió (exitCode=$exitCode). Revisa los registros y vuelve a iniciar"
@@ -1317,7 +1407,8 @@ object StringsE {
 
     val pythonStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python 启动失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python failed to start"
+        AppLanguage.TURKISH -> "Python başlatılamadı"
+        AppLanguage.ENGLISH -> "Python failed to start"
         AppLanguage.ARABIC -> "فشل تشغيل Python"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar Python"
         AppLanguage.SPANISH -> "Error al iniciar Python"
@@ -1330,7 +1421,8 @@ object StringsE {
 
     val preparingPythonEnv: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在准备 Python 环境..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preparing Python environment..."
+        AppLanguage.TURKISH -> "Python ortamı hazırlanıyor..."
+        AppLanguage.ENGLISH -> "Preparing Python environment..."
         AppLanguage.ARABIC -> "جاري تحضير بيئة Python..."
         AppLanguage.PORTUGUESE -> "Preparando ambiente Python..."
         AppLanguage.SPANISH -> "Preparando entorno Python..."
@@ -1343,7 +1435,8 @@ object StringsE {
 
     val startingPythonServer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在启动 Python 服务器..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Starting Python server..."
+        AppLanguage.TURKISH -> "Python sunucusu başlatılıyor..."
+        AppLanguage.ENGLISH -> "Starting Python server..."
         AppLanguage.ARABIC -> "جاري تشغيل خادم Python..."
         AppLanguage.PORTUGUESE -> "Iniciando servidor Python..."
         AppLanguage.SPANISH -> "Iniciando servidor Python..."
@@ -1356,7 +1449,8 @@ object StringsE {
 
     val goBinaryNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到可执行的 Go 二进制文件。请先为目标 ABI 构建预编译二进制，再导入或导出此项目。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No executable Go binary was found. Build a prebuilt binary for the target ABI before importing or exporting this project."
+        AppLanguage.TURKISH -> "Çalıştırılabilir Go ikili dosyası bulunamadı. Bu projeyi içe veya dışa aktarmadan önce hedef ABI için önceden derlenmiş bir ikili dosya derleyin."
+        AppLanguage.ENGLISH -> "No executable Go binary was found. Build a prebuilt binary for the target ABI before importing or exporting this project."
         AppLanguage.ARABIC -> "لم يتم العثور على ملف Go ثنائي قابل للتنفيذ. أنشئ ملفًا ثنائيًا جاهزًا متوافقًا مع ABI الهدف قبل استيراد هذا المشروع أو تصديره."
         AppLanguage.PORTUGUESE -> "Nenhum binário Go executável foi encontrado. Compile um binário pré-compilado para o ABI alvo antes de importar ou exportar este projeto."
         AppLanguage.SPANISH -> "No se encontró ningún binario Go ejecutable. Compila un binario precompilado para el ABI objetivo antes de importar o exportar este proyecto."
@@ -1369,7 +1463,8 @@ object StringsE {
 
     val goBinaryPendingBuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂未检出预编译二进制。可在下面「应用内构建」一键编译。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No prebuilt binary detected. Use 'Build in app' below to compile."
+        AppLanguage.TURKISH -> "Önceden derlenmiş ikili dosya algılanmadı. Derlemek için aşağıdaki 'Uygulamada derle' seçeneğini kullanın."
+        AppLanguage.ENGLISH -> "No prebuilt binary detected. Use 'Build in app' below to compile."
         AppLanguage.ARABIC -> "لم يتم اكتشاف ملف ثنائي مُجمَّع مسبقًا. استخدم «البناء في التطبيق» أدناه."
         AppLanguage.PORTUGUESE -> "Nenhum binário pré-compilado detectado. Use 'Compilar no app' abaixo para compilar."
         AppLanguage.SPANISH -> "No se detectó ningún binario precompilado. Usa 'Compilar en la app' a continuación para compilar."
@@ -1382,7 +1477,8 @@ object StringsE {
 
     val goServerStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go 服务器启动失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go server failed to start"
+        AppLanguage.TURKISH -> "Go sunucusu başlatılamadı"
+        AppLanguage.ENGLISH -> "Go server failed to start"
         AppLanguage.ARABIC -> "فشل تشغيل خادم Go"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar o servidor Go"
         AppLanguage.SPANISH -> "Error al iniciar el servidor Go"
@@ -1395,7 +1491,8 @@ object StringsE {
 
     val goStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go 运行时（预编译二进制）未找到 — Go 应用需要目标 ABI 的预编译二进制文件；请在项目设置中先构建二进制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go runtime (prebuilt binary) not found — Go app needs a prebuilt binary for the target ABI; build the binary first in the project settings"
+        AppLanguage.TURKISH -> "Go çalışma zamanı (önceden derlenmiş ikili dosya) bulunamadı — Go uygulaması hedef ABI için önceden derlenmiş bir ikili dosya gerektirir; önce proje ayarlarından ikili dosyayı derleyin"
+        AppLanguage.ENGLISH -> "Go runtime (prebuilt binary) not found — Go app needs a prebuilt binary for the target ABI; build the binary first in the project settings"
         AppLanguage.ARABIC -> "Go runtime (prebuilt binary) not found — تطبيق Go يحتاج إلى ملف ثنائي مُجمَّع مسبقًا لـ ABI الهدف؛ ابنِ الملف الثنائي أولًا في إعدادات المشروع"
         AppLanguage.PORTUGUESE -> "Runtime Go (binário pré-compilado) não encontrado — app Go precisa de um binário pré-compilado para o ABI alvo; compile o binário primeiro nas configurações do projeto"
         AppLanguage.SPANISH -> "Runtime de Go (binario precompilado) no encontrado — la app Go necesita un binario precompilado para el ABI objetivo; compila el binario primero en la configuración del proyecto"
@@ -1408,7 +1505,8 @@ object StringsE {
 
     val startingGoServer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在启动 Go 服务器..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Starting Go server..."
+        AppLanguage.TURKISH -> "Go sunucusu başlatılıyor..."
+        AppLanguage.ENGLISH -> "Starting Go server..."
         AppLanguage.ARABIC -> "جاري تشغيل خادم Go..."
         AppLanguage.PORTUGUESE -> "Iniciando servidor Go..."
         AppLanguage.SPANISH -> "Iniciando servidor Go..."
@@ -1421,7 +1519,8 @@ object StringsE {
 
     val wpStartFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WordPress 启动失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WordPress failed to start"
+        AppLanguage.TURKISH -> "WordPress başlatılamadı"
+        AppLanguage.ENGLISH -> "WordPress failed to start"
         AppLanguage.ARABIC -> "فشل تشغيل WordPress"
         AppLanguage.PORTUGUESE -> "WordPress falhou ao iniciar"
         AppLanguage.SPANISH -> "WordPress no pudo iniciarse"
@@ -1434,7 +1533,8 @@ object StringsE {
 
     val appRunningInBackground: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在后台运行"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Running in background"
+        AppLanguage.TURKISH -> "Arka planda çalışıyor"
+        AppLanguage.ENGLISH -> "Running in background"
         AppLanguage.ARABIC -> "يعمل في الخلفية"
         AppLanguage.PORTUGUESE -> "Executando em segundo plano"
         AppLanguage.SPANISH -> "Ejecutándose en segundo plano"
@@ -1447,7 +1547,8 @@ object StringsE {
 
     val tapToReturnToApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击返回应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tap to return to app"
+        AppLanguage.TURKISH -> "Uygulamaya dönmek için dokunun"
+        AppLanguage.ENGLISH -> "Tap to return to app"
         AppLanguage.ARABIC -> "اضغط للعودة إلى التطبيق"
         AppLanguage.PORTUGUESE -> "Toque para voltar ao app"
         AppLanguage.SPANISH -> "Toca para volver a la app"
@@ -1460,7 +1561,8 @@ object StringsE {
 
     val runtimeDownloadChannel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime Download"
+        AppLanguage.TURKISH -> "Çalışma Zamanı İndirme"
+        AppLanguage.ENGLISH -> "Runtime Download"
         AppLanguage.ARABIC -> "تنزيل وقت التشغيل"
         AppLanguage.PORTUGUESE -> "Download de Runtime"
         AppLanguage.SPANISH -> "Descarga de Runtime"
@@ -1473,7 +1575,8 @@ object StringsE {
 
     val runtimeDownloadChannelDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示运行时依赖下载进度"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shows runtime dependency download progress"
+        AppLanguage.TURKISH -> "Çalışma zamanı bağımlılıklarının indirme ilerlemesini gösterir"
+        AppLanguage.ENGLISH -> "Shows runtime dependency download progress"
         AppLanguage.ARABIC -> "يعرض تقدم تنزيل التبعيات"
         AppLanguage.PORTUGUESE -> "Mostra o progresso de download das dependências de runtime"
         AppLanguage.SPANISH -> "Muestra el progreso de descarga de dependencias de runtime"
@@ -1486,7 +1589,8 @@ object StringsE {
 
     val depDownloadRemaining: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "剩余"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remaining"
+        AppLanguage.TURKISH -> "Kalan"
+        AppLanguage.ENGLISH -> "Remaining"
         AppLanguage.ARABIC -> "المتبقي"
         AppLanguage.PORTUGUESE -> "Restante"
         AppLanguage.SPANISH -> "Restante"
@@ -1499,7 +1603,8 @@ object StringsE {
 
     val depDownloadStarted: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开始"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Started"
+        AppLanguage.TURKISH -> "Başlatıldı"
+        AppLanguage.ENGLISH -> "Started"
         AppLanguage.ARABIC -> "بدأ"
         AppLanguage.PORTUGUESE -> "Iniciado"
         AppLanguage.SPANISH -> "Iniciado"
@@ -1512,7 +1617,8 @@ object StringsE {
 
     val depDownloadPause: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂停"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pause"
+        AppLanguage.TURKISH -> "Duraklat"
+        AppLanguage.ENGLISH -> "Pause"
         AppLanguage.ARABIC -> "إيقاف مؤقت"
         AppLanguage.PORTUGUESE -> "Pausar"
         AppLanguage.SPANISH -> "Pausar"
@@ -1525,7 +1631,8 @@ object StringsE {
 
     val depDownloadResume: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "继续"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resume"
+        AppLanguage.TURKISH -> "Sürdür"
+        AppLanguage.ENGLISH -> "Resume"
         AppLanguage.ARABIC -> "استئناف"
         AppLanguage.PORTUGUESE -> "Retomar"
         AppLanguage.SPANISH -> "Reanudar"
@@ -1538,7 +1645,8 @@ object StringsE {
 
     val depDownloadPaused: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已暂停"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Paused"
+        AppLanguage.TURKISH -> "Duraklatıldı"
+        AppLanguage.ENGLISH -> "Paused"
         AppLanguage.ARABIC -> "متوقف مؤقتًا"
         AppLanguage.PORTUGUESE -> "Pausado"
         AppLanguage.SPANISH -> "Pausado"
@@ -1551,7 +1659,8 @@ object StringsE {
 
     val depDownloadExtracting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在解压"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extracting"
+        AppLanguage.TURKISH -> "Çıkarılıyor"
+        AppLanguage.ENGLISH -> "Extracting"
         AppLanguage.ARABIC -> "جارٍ الاستخراج"
         AppLanguage.PORTUGUESE -> "Extraindo"
         AppLanguage.SPANISH -> "Extrayendo"
@@ -1564,7 +1673,8 @@ object StringsE {
 
     val grant: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "授权"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Grant"
+        AppLanguage.TURKISH -> "İzin Ver"
+        AppLanguage.ENGLISH -> "Grant"
         AppLanguage.ARABIC -> "منح"
         AppLanguage.PORTUGUESE -> "Conceder"
         AppLanguage.SPANISH -> "Conceder"
@@ -1577,7 +1687,8 @@ object StringsE {
 
     val granted: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已授权"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Granted"
+        AppLanguage.TURKISH -> "İzin Verildi"
+        AppLanguage.ENGLISH -> "Granted"
         AppLanguage.ARABIC -> "تم المنح"
         AppLanguage.PORTUGUESE -> "Concedido"
         AppLanguage.SPANISH -> "Concedido"
@@ -1590,7 +1701,8 @@ object StringsE {
 
     val start: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开始"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Start"
+        AppLanguage.TURKISH -> "Başlat"
+        AppLanguage.ENGLISH -> "Start"
         AppLanguage.ARABIC -> "بدء"
         AppLanguage.PORTUGUESE -> "Iniciar"
         AppLanguage.SPANISH -> "Iniciar"
@@ -1603,7 +1715,8 @@ object StringsE {
 
     val htmlFileTooLarge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTML 文件较大（%sMB），已跳过内容分析"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTML file is large (%sMB), content analysis skipped"
+        AppLanguage.TURKISH -> "HTML dosyası büyük (%sMB), içerik analizi atlandı"
+        AppLanguage.ENGLISH -> "HTML file is large (%sMB), content analysis skipped"
         AppLanguage.ARABIC -> "ملف HTML كبير (%sMB)، تم تخطي تحليل المحتوى"
         AppLanguage.PORTUGUESE -> "Arquivo HTML grande (%sMB), análise de conteúdo ignorada"
         AppLanguage.SPANISH -> "Archivo HTML grande (%sMB), análisis de contenido omitido"
@@ -1616,7 +1729,8 @@ object StringsE {
 
     val resourceReferenceIssue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "资源引用问题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resource reference issue"
+        AppLanguage.TURKISH -> "Kaynak başvurusu sorunu"
+        AppLanguage.ENGLISH -> "Resource reference issue"
         AppLanguage.ARABIC -> "مشكلة في مرجع المورد"
         AppLanguage.PORTUGUESE -> "Problema de referência de recurso"
         AppLanguage.SPANISH -> "Problema de referencia de recurso"
@@ -1629,7 +1743,8 @@ object StringsE {
 
     val htmlFileNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTML 文件不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTML file not found"
+        AppLanguage.TURKISH -> "HTML dosyası bulunamadı"
+        AppLanguage.ENGLISH -> "HTML file not found"
         AppLanguage.ARABIC -> "ملف HTML غير موجود"
         AppLanguage.PORTUGUESE -> "Arquivo HTML não encontrado"
         AppLanguage.SPANISH -> "Archivo HTML no encontrado"
@@ -1642,7 +1757,8 @@ object StringsE {
 
     val cssEncodingWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "CSS 文件编码为 %s，建议使用 UTF-8"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "CSS file encoding is %s, UTF-8 recommended"
+        AppLanguage.TURKISH -> "CSS dosyasının kodlaması %s, UTF-8 önerilir"
+        AppLanguage.ENGLISH -> "CSS file encoding is %s, UTF-8 recommended"
         AppLanguage.ARABIC -> "ترميز ملف CSS هو %s، يوصى باستخدام UTF-8"
         AppLanguage.PORTUGUESE -> "Codificação do arquivo CSS é %s, recomenda-se UTF-8"
         AppLanguage.SPANISH -> "La codificación del archivo CSS es %s, se recomienda UTF-8"
@@ -1655,7 +1771,8 @@ object StringsE {
 
     val documentWriteWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用了 document.write()，可能导致页面加载问题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Uses document.write(), may cause page loading issues"
+        AppLanguage.TURKISH -> "document.write() kullanılıyor, sayfa yükleme sorunlarına yol açabilir"
+        AppLanguage.ENGLISH -> "Uses document.write(), may cause page loading issues"
         AppLanguage.ARABIC -> "يستخدم document.write()، قد يسبب مشاكل في تحميل الصفحة"
         AppLanguage.PORTUGUESE -> "Usa document.write(), pode causar problemas de carregamento de página"
         AppLanguage.SPANISH -> "Usa document.write(), puede causar problemas de carga de página"
@@ -1668,7 +1785,8 @@ object StringsE {
 
     val gameScore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "得分"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Score"
+        AppLanguage.TURKISH -> "Skor"
+        AppLanguage.ENGLISH -> "Score"
         AppLanguage.ARABIC -> "النتيجة"
         AppLanguage.PORTUGUESE -> "Pontuação"
         AppLanguage.SPANISH -> "Puntuación"
@@ -1681,7 +1799,8 @@ object StringsE {
 
     val gameLives: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "生命"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lives"
+        AppLanguage.TURKISH -> "Can"
+        AppLanguage.ENGLISH -> "Lives"
         AppLanguage.ARABIC -> "الأرواح"
         AppLanguage.PORTUGUESE -> "Vidas"
         AppLanguage.SPANISH -> "Vidas"
@@ -1694,7 +1813,8 @@ object StringsE {
 
     val gameOver: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "游戏结束"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Game Over"
+        AppLanguage.TURKISH -> "Oyun Bitti"
+        AppLanguage.ENGLISH -> "Game Over"
         AppLanguage.ARABIC -> "انتهت اللعبة"
         AppLanguage.PORTUGUESE -> "Fim de Jogo"
         AppLanguage.SPANISH -> "Fin del Juego"
@@ -1707,7 +1827,8 @@ object StringsE {
 
     val gameYouWin: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "恭喜通关！"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "You Win!"
+        AppLanguage.TURKISH -> "Kazandınız!"
+        AppLanguage.ENGLISH -> "You Win!"
         AppLanguage.ARABIC -> "فزت!"
         AppLanguage.PORTUGUESE -> "Você Venceu!"
         AppLanguage.SPANISH -> "¡Ganaste!"
@@ -1720,7 +1841,8 @@ object StringsE {
 
     val gameTapToRestart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击重新开始"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tap to restart"
+        AppLanguage.TURKISH -> "Yeniden başlamak için dokunun"
+        AppLanguage.ENGLISH -> "Tap to restart"
         AppLanguage.ARABIC -> "اضغط لإعادة البدء"
         AppLanguage.PORTUGUESE -> "Toque para reiniciar"
         AppLanguage.SPANISH -> "Toca para reiniciar"
@@ -1733,7 +1855,8 @@ object StringsE {
 
     val gameMazeComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "迷宫通关！"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Maze Complete!"
+        AppLanguage.TURKISH -> "Labirent Tamamlandı!"
+        AppLanguage.ENGLISH -> "Maze Complete!"
         AppLanguage.ARABIC -> "اكتملت المتاهة!"
         AppLanguage.PORTUGUESE -> "Labirinto Concluído!"
         AppLanguage.SPANISH -> "¡Laberinto Completado!"
@@ -1746,7 +1869,8 @@ object StringsE {
 
     val gameSteps: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "步数"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Steps"
+        AppLanguage.TURKISH -> "Adım"
+        AppLanguage.ENGLISH -> "Steps"
         AppLanguage.ARABIC -> "الخطوات"
         AppLanguage.PORTUGUESE -> "Passos"
         AppLanguage.SPANISH -> "Pasos"
@@ -1759,7 +1883,8 @@ object StringsE {
 
     val gameCollected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "收集"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Collected"
+        AppLanguage.TURKISH -> "Toplanan"
+        AppLanguage.ENGLISH -> "Collected"
         AppLanguage.ARABIC -> "تم جمع"
         AppLanguage.PORTUGUESE -> "Coletado"
         AppLanguage.SPANISH -> "Recogido"
@@ -1772,7 +1897,8 @@ object StringsE {
 
     val gameTouchToPaint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "触摸屏幕，随心落墨"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Touch to paint freely"
+        AppLanguage.TURKISH -> "Özgürce boyamak için dokunun"
+        AppLanguage.ENGLISH -> "Touch to paint freely"
         AppLanguage.ARABIC -> "المس للرسم بحرية"
         AppLanguage.PORTUGUESE -> "Toque para pintar livremente"
         AppLanguage.SPANISH -> "Toca para pintar libremente"
@@ -1785,7 +1911,8 @@ object StringsE {
 
     val gameZen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "— 禅 —"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "— Zen —"
+        AppLanguage.TURKISH -> "— Zen —"
+        AppLanguage.ENGLISH -> "— Zen —"
         AppLanguage.ARABIC -> "— زن —"
         AppLanguage.PORTUGUESE -> "— Zen —"
         AppLanguage.SPANISH -> "— Zen —"
@@ -1798,7 +1925,8 @@ object StringsE {
 
     val downloadFailedHttp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载失败: HTTP %d"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download failed: HTTP %d"
+        AppLanguage.TURKISH -> "İndirme başarısız: HTTP %d"
+        AppLanguage.ENGLISH -> "Download failed: HTTP %d"
         AppLanguage.ARABIC -> "فشل التنزيل: HTTP %d"
         AppLanguage.PORTUGUESE -> "Download falhou: HTTP %d"
         AppLanguage.SPANISH -> "Descarga fallida: HTTP %d"
@@ -1811,7 +1939,8 @@ object StringsE {
 
     val downloadReturnedEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载返回空内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download returned empty content"
+        AppLanguage.TURKISH -> "İndirme boş içerik döndürdü"
+        AppLanguage.ENGLISH -> "Download returned empty content"
         AppLanguage.ARABIC -> "التنزيل أرجع محتوى فارغ"
         AppLanguage.PORTUGUESE -> "Download retornou conteúdo vazio"
         AppLanguage.SPANISH -> "La descarga devolvió contenido vacío"
@@ -1824,7 +1953,8 @@ object StringsE {
 
     val downloadNameFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载 %s 失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download %s failed: %s"
+        AppLanguage.TURKISH -> "%s indirilemedi: %s"
+        AppLanguage.ENGLISH -> "Download %s failed: %s"
         AppLanguage.ARABIC -> "فشل تنزيل %s: %s"
         AppLanguage.PORTUGUESE -> "Download %s falhou: %s"
         AppLanguage.SPANISH -> "Descarga %s fallida: %s"
@@ -1837,7 +1967,8 @@ object StringsE {
 
     val downloadIntegrityFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载 %s 失败: 完整性校验未通过 (SHA-256 不匹配)，已丢弃文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download %s failed: integrity check failed (SHA-256 mismatch), file discarded"
+        AppLanguage.TURKISH -> "%s indirilemedi: bütünlük denetimi başarısız (SHA-256 uyuşmazlığı), dosya atıldı"
+        AppLanguage.ENGLISH -> "Download %s failed: integrity check failed (SHA-256 mismatch), file discarded"
         AppLanguage.ARABIC -> "فشل تنزيل %s: فشل التحقق من السلامة (عدم تطابق SHA-256)، تم حذف الملف"
         AppLanguage.PORTUGUESE -> "Download %s falhou: verificação de integridade falhou (SHA-256 divergente), arquivo descartado"
         AppLanguage.SPANISH -> "Descarga de %s fallida: la verificación de integridad falló (SHA-256 no coincide), archivo descartado"
@@ -1850,7 +1981,8 @@ object StringsE {
 
     val sizeUnknown: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未知"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unknown"
+        AppLanguage.TURKISH -> "Bilinmiyor"
+        AppLanguage.ENGLISH -> "Unknown"
         AppLanguage.ARABIC -> "غير معروف"
         AppLanguage.PORTUGUESE -> "Desconhecido"
         AppLanguage.SPANISH -> "Desconocido"
@@ -1863,7 +1995,8 @@ object StringsE {
 
     val saveFailedNoHtmlInZip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存失败：ZIP 中未找到 HTML 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save failed: no HTML file found in ZIP"
+        AppLanguage.TURKISH -> "Kaydetme başarısız: ZIP içinde HTML dosyası bulunamadı"
+        AppLanguage.ENGLISH -> "Save failed: no HTML file found in ZIP"
         AppLanguage.ARABIC -> "فشل الحفظ: لم يتم العثور على ملف HTML في ZIP"
         AppLanguage.PORTUGUESE -> "Falha ao salvar: nenhum arquivo HTML encontrado no ZIP"
         AppLanguage.SPANISH -> "Error al guardar: ningún archivo HTML encontrado en el ZIP"
@@ -1876,7 +2009,8 @@ object StringsE {
 
     val suggestUseRelativePath: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "建议使用相对路径，如 './style.css' 而非 '/style.css'"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use relative paths, e.g. './style.css' instead of '/style.css'"
+        AppLanguage.TURKISH -> "Göreli yollar kullanın, örn. '/style.css' yerine './style.css'"
+        AppLanguage.ENGLISH -> "Use relative paths, e.g. './style.css' instead of '/style.css'"
         AppLanguage.ARABIC -> "استخدم مسارات نسبية، مثل './style.css' بدلاً من '/style.css'"
         AppLanguage.PORTUGUESE -> "Use caminhos relativos, ex. './style.css' em vez de '/style.css'"
         AppLanguage.SPANISH -> "Usa rutas relativas, ej. './style.css' en lugar de '/style.css'"
@@ -1889,7 +2023,8 @@ object StringsE {
 
     val suggestEnsureFileImported: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请确保引用的文件 '%s' 已导入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ensure the referenced file '%s' has been imported"
+        AppLanguage.TURKISH -> "Başvurulan '%s' dosyasının içe aktarıldığından emin olun"
+        AppLanguage.ENGLISH -> "Ensure the referenced file '%s' has been imported"
         AppLanguage.ARABIC -> "تأكد من استيراد الملف المُشار إليه '%s'"
         AppLanguage.PORTUGUESE -> "Garanta que o arquivo referenciado '%s' foi importado"
         AppLanguage.SPANISH -> "Asegúrate de que el archivo referenciado '%s' haya sido importado"
@@ -1902,7 +2037,8 @@ object StringsE {
 
     val suggestSaveAsUtf8: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将文件另存为 UTF-8 编码可避免乱码问题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save the file as UTF-8 encoding to avoid character encoding issues"
+        AppLanguage.TURKISH -> "Karakter kodlama sorunlarını önlemek için dosyayı UTF-8 kodlamasıyla kaydedin"
+        AppLanguage.ENGLISH -> "Save the file as UTF-8 encoding to avoid character encoding issues"
         AppLanguage.ARABIC -> "احفظ الملف بترميز UTF-8 لتجنب مشاكل الترميز"
         AppLanguage.PORTUGUESE -> "Salve o arquivo com codificação UTF-8 para evitar problemas de codificação"
         AppLanguage.SPANISH -> "Guarda el archivo con codificación UTF-8 para evitar problemas de codificación"
@@ -1915,7 +2051,8 @@ object StringsE {
 
     val suggestExternalFilesDetected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTML 引用了本地 CSS/JS，请确认相关文件已导入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTML references local CSS/JS. Make sure those files are included."
+        AppLanguage.TURKISH -> "HTML, yerel CSS/JS dosyalarına başvuruyor. Bu dosyaların eklendiğinden emin olun."
+        AppLanguage.ENGLISH -> "HTML references local CSS/JS. Make sure those files are included."
         AppLanguage.ARABIC -> "يشير HTML إلى CSS/JS محلي. تأكد من تضمين هذه الملفات."
         AppLanguage.PORTUGUESE -> "HTML referencia CSS/JS local. Certifique-se de que esses arquivos estão incluídos."
         AppLanguage.SPANISH -> "HTML referencia CSS/JS local. Asegúrate de que esos archivos estén incluidos."
@@ -1928,7 +2065,8 @@ object StringsE {
 
     val suggestUseRelativePathsForAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "建议将所有资源路径改为相对路径，以确保在应用中正常加载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use relative paths for all resources to ensure proper loading in the app"
+        AppLanguage.TURKISH -> "Uygulamada düzgün yüklenmesi için tüm kaynaklarda göreli yollar kullanın"
+        AppLanguage.ENGLISH -> "Use relative paths for all resources to ensure proper loading in the app"
         AppLanguage.ARABIC -> "استخدم مسارات نسبية لجميع الموارد لضمان التحميل الصحيح في التطبيق"
         AppLanguage.PORTUGUESE -> "Use caminhos relativos para todos os recursos para garantir carregamento adequado no app"
         AppLanguage.SPANISH -> "Usa rutas relativas para todos los recursos para asegurar la carga correcta en la app"
@@ -1941,7 +2079,8 @@ object StringsE {
 
     val absolutePathWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用了绝对路径，可能导致资源无法加载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Absolute path used, resource may fail to load"
+        AppLanguage.TURKISH -> "Mutlak yol kullanılmış, kaynak yüklenemeyebilir"
+        AppLanguage.ENGLISH -> "Absolute path used, resource may fail to load"
         AppLanguage.ARABIC -> "تم استخدام مسار مطلق، قد يفشل تحميل المورد"
         AppLanguage.PORTUGUESE -> "Caminho absoluto usado, o recurso pode falhar ao carregar"
         AppLanguage.SPANISH -> "Ruta absoluta usada, el recurso puede no cargarse"
@@ -1954,7 +2093,8 @@ object StringsE {
 
     val referencedFileNotExist: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "引用的文件不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Referenced file does not exist"
+        AppLanguage.TURKISH -> "Başvurulan dosya mevcut değil"
+        AppLanguage.ENGLISH -> "Referenced file does not exist"
         AppLanguage.ARABIC -> "الملف المُشار إليه غير موجود"
         AppLanguage.PORTUGUESE -> "Arquivo referenciado não existe"
         AppLanguage.SPANISH -> "El archivo referenciado no existe"
@@ -1967,7 +2107,8 @@ object StringsE {
 
     val suggestUseDomMethods: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "建议使用 DOM 操作方法替代 document.write()"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use DOM manipulation methods instead of document.write()"
+        AppLanguage.TURKISH -> "document.write() yerine DOM işleme yöntemlerini kullanın"
+        AppLanguage.ENGLISH -> "Use DOM manipulation methods instead of document.write()"
         AppLanguage.ARABIC -> "استخدم طرق معالجة DOM بدلاً من document.write()"
         AppLanguage.PORTUGUESE -> "Use métodos de manipulação DOM em vez de document.write()"
         AppLanguage.SPANISH -> "Usa métodos de manipulación DOM en lugar de document.write()"
@@ -1980,7 +2121,8 @@ object StringsE {
 
     val possiblyUnclosedBraces: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可能存在未闭合的大括号"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Possibly unclosed braces detected"
+        AppLanguage.TURKISH -> "Kapatılmamış olabilecek küme ayraçları algılandı"
+        AppLanguage.ENGLISH -> "Possibly unclosed braces detected"
         AppLanguage.ARABIC -> "تم اكتشاف أقواس ربما غير مغلقة"
         AppLanguage.PORTUGUESE -> "Possivelmente chaves não fechadas detectadas"
         AppLanguage.SPANISH -> "Posiblemente llaves sin cerrar detectadas"
@@ -1993,7 +2135,8 @@ object StringsE {
 
     val suggestCheckBracesPaired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请检查 JS 代码中的大括号是否正确配对"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Check that braces in JS code are properly paired"
+        AppLanguage.TURKISH -> "JS kodundaki küme ayraçlarının doğru eşleştiğini kontrol edin"
+        AppLanguage.ENGLISH -> "Check that braces in JS code are properly paired"
         AppLanguage.ARABIC -> "تحقق من أن الأقواس في كود JS مقترنة بشكل صحيح"
         AppLanguage.PORTUGUESE -> "Verifique se as chaves no código JS estão corretamente pareadas"
         AppLanguage.SPANISH -> "Comprueba que las llaves en el código JS estén correctamente emparejadas"
@@ -2006,7 +2149,8 @@ object StringsE {
 
     val notifDownloadChannel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloads"
+        AppLanguage.TURKISH -> "İndirmeler"
+        AppLanguage.ENGLISH -> "Downloads"
         AppLanguage.ARABIC -> "التنزيلات"
         AppLanguage.PORTUGUESE -> "Transferências"
         AppLanguage.SPANISH -> "Descargas"
@@ -2019,7 +2163,8 @@ object StringsE {
 
     val notifDownloadChannelDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示文件下载进度和完成通知"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show file download progress and completion notifications"
+        AppLanguage.TURKISH -> "Dosya indirme ilerlemesi ve tamamlanma bildirimlerini göster"
+        AppLanguage.ENGLISH -> "Show file download progress and completion notifications"
         AppLanguage.ARABIC -> "عرض تقدم تنزيل الملفات وإشعارات الاكتمال"
         AppLanguage.PORTUGUESE -> "Mostra o progresso de download de arquivos e notificações de conclusão"
         AppLanguage.SPANISH -> "Muestra el progreso de descarga de archivos y notificaciones de finalización"
@@ -2032,7 +2177,8 @@ object StringsE {
 
     val notifDownloadComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download complete"
+        AppLanguage.TURKISH -> "İndirme tamamlandı"
+        AppLanguage.ENGLISH -> "Download complete"
         AppLanguage.ARABIC -> "اكتمل التنزيل"
         AppLanguage.PORTUGUESE -> "Download concluído"
         AppLanguage.SPANISH -> "Descarga completa"
@@ -2045,7 +2191,8 @@ object StringsE {
 
     val notifDownloadFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download failed"
+        AppLanguage.TURKISH -> "İndirme başarısız"
+        AppLanguage.ENGLISH -> "Download failed"
         AppLanguage.ARABIC -> "فشل التنزيل"
         AppLanguage.PORTUGUESE -> "Download falhou"
         AppLanguage.SPANISH -> "Descarga fallida"
@@ -2058,7 +2205,8 @@ object StringsE {
 
     val notifDownloadEmptyResponse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "服务器返回了空的 APK"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The server returned an empty APK"
+        AppLanguage.TURKISH -> "Sunucu boş bir APK döndürdü"
+        AppLanguage.ENGLISH -> "The server returned an empty APK"
         AppLanguage.ARABIC -> "أعاد الخادم ملف APK فارغًا"
         AppLanguage.PORTUGUESE -> "O servidor retornou um APK vazio"
         AppLanguage.SPANISH -> "El servidor devolvió un APK vacío"
@@ -2071,7 +2219,8 @@ object StringsE {
 
     val notifDownloadQueued: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "等待开始"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Queued"
+        AppLanguage.TURKISH -> "Sırada"
+        AppLanguage.ENGLISH -> "Queued"
         AppLanguage.ARABIC -> "في قائمة الانتظار"
         AppLanguage.PORTUGUESE -> "Na fila"
         AppLanguage.SPANISH -> "En cola"
@@ -2084,7 +2233,8 @@ object StringsE {
 
     val notifDownloadRetrying: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "等待重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Waiting to retry"
+        AppLanguage.TURKISH -> "Yeniden deneme bekleniyor"
+        AppLanguage.ENGLISH -> "Waiting to retry"
         AppLanguage.ARABIC -> "بانتظار إعادة المحاولة"
         AppLanguage.PORTUGUESE -> "Aguardando nova tentativa"
         AppLanguage.SPANISH -> "Esperando para reintentar"
@@ -2097,7 +2247,8 @@ object StringsE {
 
     val notifDownloadWaitingNetwork: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "等待网络"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Waiting for network"
+        AppLanguage.TURKISH -> "Ağ bekleniyor"
+        AppLanguage.ENGLISH -> "Waiting for network"
         AppLanguage.ARABIC -> "بانتظار الشبكة"
         AppLanguage.PORTUGUESE -> "Aguardando rede"
         AppLanguage.SPANISH -> "Esperando la red"
@@ -2110,7 +2261,8 @@ object StringsE {
 
     val notifDownloadWaitingWifi: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "等待 Wi-Fi"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Waiting for Wi-Fi"
+        AppLanguage.TURKISH -> "Wi-Fi bekleniyor"
+        AppLanguage.ENGLISH -> "Waiting for Wi-Fi"
         AppLanguage.ARABIC -> "بانتظار Wi-Fi"
         AppLanguage.PORTUGUESE -> "Aguardando Wi-Fi"
         AppLanguage.SPANISH -> "Esperando Wi-Fi"
@@ -2123,7 +2275,8 @@ object StringsE {
 
     val notifDownloading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading"
+        AppLanguage.TURKISH -> "İndiriliyor"
+        AppLanguage.ENGLISH -> "Downloading"
         AppLanguage.ARABIC -> "جاري التنزيل"
         AppLanguage.PORTUGUESE -> "Baixando"
         AppLanguage.SPANISH -> "Descargando"
@@ -2136,7 +2289,8 @@ object StringsE {
 
     val notifDownloadingFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载中：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading: %s"
+        AppLanguage.TURKISH -> "İndiriliyor: %s"
+        AppLanguage.ENGLISH -> "Downloading: %s"
         AppLanguage.ARABIC -> "جارٍ تنزيل: %s"
         AppLanguage.PORTUGUESE -> "Baixando: %s"
         AppLanguage.SPANISH -> "Descargando: %s"
@@ -2149,7 +2303,8 @@ object StringsE {
 
     val notifDownloadingMultipleFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在下载 %d 个文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading %d files"
+        AppLanguage.TURKISH -> "%d dosya indiriliyor"
+        AppLanguage.ENGLISH -> "Downloading %d files"
         AppLanguage.ARABIC -> "جارٍ تنزيل %d ملفات"
         AppLanguage.PORTUGUESE -> "Baixando %d arquivos"
         AppLanguage.SPANISH -> "Descargando %d archivos"
@@ -2162,7 +2317,8 @@ object StringsE {
 
     val cannotWriteFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法写入文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot write file"
+        AppLanguage.TURKISH -> "Dosya yazılamıyor"
+        AppLanguage.ENGLISH -> "Cannot write file"
         AppLanguage.ARABIC -> "تعذر كتابة الملف"
         AppLanguage.PORTUGUESE -> "Não é possível gravar o arquivo"
         AppLanguage.SPANISH -> "No se puede escribir el archivo"
@@ -2175,7 +2331,8 @@ object StringsE {
 
     val notifSaveFailedWithReason: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%s：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%s: %s"
+        AppLanguage.TURKISH -> "%s: %s"
+        AppLanguage.ENGLISH -> "%s: %s"
         AppLanguage.ARABIC -> "%s: %s"
         AppLanguage.PORTUGUESE -> "%s: %s"
         AppLanguage.SPANISH -> "%s: %s"
@@ -2188,7 +2345,8 @@ object StringsE {
 
     val notifShare: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Share"
+        AppLanguage.TURKISH -> "Paylaş"
+        AppLanguage.ENGLISH -> "Share"
         AppLanguage.ARABIC -> "مشاركة"
         AppLanguage.PORTUGUESE -> "Compartilhar"
         AppLanguage.SPANISH -> "Compartir"
@@ -2201,7 +2359,8 @@ object StringsE {
 
     val notifOpen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open"
+        AppLanguage.TURKISH -> "Aç"
+        AppLanguage.ENGLISH -> "Open"
         AppLanguage.ARABIC -> "فتح"
         AppLanguage.PORTUGUESE -> "Abrir"
         AppLanguage.SPANISH -> "Abrir"
@@ -2214,7 +2373,8 @@ object StringsE {
 
     val failedSaveIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图标保存失败，请重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to save icon, please retry"
+        AppLanguage.TURKISH -> "Simge kaydedilemedi, lütfen yeniden deneyin"
+        AppLanguage.ENGLISH -> "Failed to save icon, please retry"
         AppLanguage.ARABIC -> "فشل حفظ الأيقونة، يرجى المحاولة مرة أخرى"
         AppLanguage.PORTUGUESE -> "Falha ao salvar o ícone, tente novamente"
         AppLanguage.SPANISH -> "Error al guardar el icono, inténtalo de nuevo"
@@ -2227,7 +2387,8 @@ object StringsE {
 
     val failedSaveSplash: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动画面保存失败，请重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to save splash, please retry"
+        AppLanguage.TURKISH -> "Açılış ekranı kaydedilemedi, lütfen yeniden deneyin"
+        AppLanguage.ENGLISH -> "Failed to save splash, please retry"
         AppLanguage.ARABIC -> "فشل حفظ شاشة البداية، يرجى المحاولة مرة أخرى"
         AppLanguage.PORTUGUESE -> "Falha ao salvar a splash, tente novamente"
         AppLanguage.SPANISH -> "Error al guardar la splash, inténtalo de nuevo"
@@ -2240,7 +2401,8 @@ object StringsE {
 
     val appSavedSuccessfully: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用保存成功"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App saved successfully"
+        AppLanguage.TURKISH -> "Uygulama başarıyla kaydedildi"
+        AppLanguage.ENGLISH -> "App saved successfully"
         AppLanguage.ARABIC -> "تم حفظ التطبيق بنجاح"
         AppLanguage.PORTUGUESE -> "App salva com sucesso"
         AppLanguage.SPANISH -> "App guardada con éxito"
@@ -2253,7 +2415,8 @@ object StringsE {
 
     val appDeleted: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用已删除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App deleted"
+        AppLanguage.TURKISH -> "Uygulama silindi"
+        AppLanguage.ENGLISH -> "App deleted"
         AppLanguage.ARABIC -> "تم حذف التطبيق"
         AppLanguage.PORTUGUESE -> "App excluída"
         AppLanguage.SPANISH -> "App eliminada"
@@ -2266,7 +2429,8 @@ object StringsE {
 
     val deleteFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete failed"
+        AppLanguage.TURKISH -> "Silme başarısız"
+        AppLanguage.ENGLISH -> "Delete failed"
         AppLanguage.ARABIC -> "فشل الحذف"
         AppLanguage.PORTUGUESE -> "Exclusão falhou"
         AppLanguage.SPANISH -> "Eliminación fallida"
@@ -2279,7 +2443,8 @@ object StringsE {
 
     val pleaseEnterAppName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入应用名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please enter app name"
+        AppLanguage.TURKISH -> "Lütfen uygulama adını girin"
+        AppLanguage.ENGLISH -> "Please enter app name"
         AppLanguage.ARABIC -> "يرجى إدخال اسم التطبيق"
         AppLanguage.PORTUGUESE -> "Por favor, insira o nome do app"
         AppLanguage.SPANISH -> "Por favor, ingresa el nombre de la app"
@@ -2292,7 +2457,8 @@ object StringsE {
 
     val pleaseEnterWebsiteUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入网站 URL"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please enter website URL"
+        AppLanguage.TURKISH -> "Lütfen web sitesi URL'sini girin"
+        AppLanguage.ENGLISH -> "Please enter website URL"
         AppLanguage.ARABIC -> "يرجى إدخال عنوان URL للموقع"
         AppLanguage.PORTUGUESE -> "Por favor, insira a URL do site"
         AppLanguage.SPANISH -> "Por favor, ingresa la URL del sitio web"
@@ -2305,7 +2471,8 @@ object StringsE {
 
     val pleaseEnterValidUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入有效的 URL"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please enter a valid URL"
+        AppLanguage.TURKISH -> "Lütfen geçerli bir URL girin"
+        AppLanguage.ENGLISH -> "Please enter a valid URL"
         AppLanguage.ARABIC -> "يرجى إدخال عنوان URL صالح"
         AppLanguage.PORTUGUESE -> "Por favor, insira uma URL válida"
         AppLanguage.SPANISH -> "Por favor, ingresa una URL válida"
@@ -2318,7 +2485,8 @@ object StringsE {
 
     val pleaseSelectHtmlFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请选择 HTML 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please select HTML file"
+        AppLanguage.TURKISH -> "Lütfen HTML dosyası seçin"
+        AppLanguage.ENGLISH -> "Please select HTML file"
         AppLanguage.ARABIC -> "يرجى اختيار ملف HTML"
         AppLanguage.PORTUGUESE -> "Por favor, selecione o arquivo HTML"
         AppLanguage.SPANISH -> "Por favor, selecciona el archivo HTML"
@@ -2331,7 +2499,8 @@ object StringsE {
 
     val mediaFilePathEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体文件路径不能为空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media file path cannot be empty"
+        AppLanguage.TURKISH -> "Medya dosyası yolu boş olamaz"
+        AppLanguage.ENGLISH -> "Media file path cannot be empty"
         AppLanguage.ARABIC -> "مسار ملف الوسائط لا يمكن أن يكون فارغاً"
         AppLanguage.PORTUGUESE -> "O caminho do arquivo de mídia não pode estar vazio"
         AppLanguage.SPANISH -> "La ruta del archivo multimedia no puede estar vacía"
@@ -2344,7 +2513,8 @@ object StringsE {
 
     val failedSaveMediaFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体文件保存失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to save media file"
+        AppLanguage.TURKISH -> "Medya dosyası kaydedilemedi"
+        AppLanguage.ENGLISH -> "Failed to save media file"
         AppLanguage.ARABIC -> "فشل حفظ ملف الوسائط"
         AppLanguage.PORTUGUESE -> "Falha ao salvar o arquivo de mídia"
         AppLanguage.SPANISH -> "Error al guardar el archivo multimedia"
@@ -2357,7 +2527,8 @@ object StringsE {
 
     val appCreatedSuccessfully: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%s 应用创建成功"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%s app created successfully"
+        AppLanguage.TURKISH -> "%s uygulaması başarıyla oluşturuldu"
+        AppLanguage.ENGLISH -> "%s app created successfully"
         AppLanguage.ARABIC -> "تم إنشاء تطبيق %s بنجاح"
         AppLanguage.PORTUGUESE -> "App %s criada com sucesso"
         AppLanguage.SPANISH -> "App %s creada con éxito"
@@ -2370,7 +2541,8 @@ object StringsE {
 
     val creationFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "创建失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Creation failed: %s"
+        AppLanguage.TURKISH -> "Oluşturma başarısız: %s"
+        AppLanguage.ENGLISH -> "Creation failed: %s"
         AppLanguage.ARABIC -> "فشل الإنشاء: %s"
         AppLanguage.PORTUGUESE -> "Criação falhou: %s"
         AppLanguage.SPANISH -> "Creación fallida: %s"
@@ -2383,7 +2555,8 @@ object StringsE {
 
     val pleaseAddMediaFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请至少添加一个媒体文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please add at least one media file"
+        AppLanguage.TURKISH -> "Lütfen en az bir medya dosyası ekleyin"
+        AppLanguage.ENGLISH -> "Please add at least one media file"
         AppLanguage.ARABIC -> "يرجى إضافة ملف وسائط واحد على الأقل"
         AppLanguage.PORTUGUESE -> "Adicione pelo menos um arquivo de mídia"
         AppLanguage.SPANISH -> "Añade al menos un archivo multimedia"
@@ -2396,7 +2569,8 @@ object StringsE {
 
     val appUpdatedSuccessfully: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%s 应用更新成功"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%s app updated successfully"
+        AppLanguage.TURKISH -> "%s uygulaması başarıyla güncellendi"
+        AppLanguage.ENGLISH -> "%s app updated successfully"
         AppLanguage.ARABIC -> "تم تحديث تطبيق %s بنجاح"
         AppLanguage.PORTUGUESE -> "App %s atualizada com sucesso"
         AppLanguage.SPANISH -> "App %s actualizada con éxito"
@@ -2409,7 +2583,8 @@ object StringsE {
 
     val updateFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "更新失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Update failed: %s"
+        AppLanguage.TURKISH -> "Güncelleme başarısız: %s"
+        AppLanguage.ENGLISH -> "Update failed: %s"
         AppLanguage.ARABIC -> "فشل التحديث: %s"
         AppLanguage.PORTUGUESE -> "Atualização falhou: %s"
         AppLanguage.SPANISH -> "Actualización fallida: %s"
@@ -2422,7 +2597,8 @@ object StringsE {
 
     val failedCreateCategory: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "创建分类失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to create category: %s"
+        AppLanguage.TURKISH -> "Kategori oluşturulamadı: %s"
+        AppLanguage.ENGLISH -> "Failed to create category: %s"
         AppLanguage.ARABIC -> "فشل إنشاء الفئة: %s"
         AppLanguage.PORTUGUESE -> "Falha ao criar categoria: %s"
         AppLanguage.SPANISH -> "Error al crear categoría: %s"
@@ -2435,7 +2611,8 @@ object StringsE {
 
     val failedUpdateCategory: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "更新分类失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to update category: %s"
+        AppLanguage.TURKISH -> "Kategori güncellenemedi: %s"
+        AppLanguage.ENGLISH -> "Failed to update category: %s"
         AppLanguage.ARABIC -> "فشل تحديث الفئة: %s"
         AppLanguage.PORTUGUESE -> "Falha ao atualizar categoria: %s"
         AppLanguage.SPANISH -> "Error al actualizar categoría: %s"
@@ -2448,7 +2625,8 @@ object StringsE {
 
     val failedDeleteCategory: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除分类失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to delete category: %s"
+        AppLanguage.TURKISH -> "Kategori silinemedi: %s"
+        AppLanguage.ENGLISH -> "Failed to delete category: %s"
         AppLanguage.ARABIC -> "فشل حذف الفئة: %s"
         AppLanguage.PORTUGUESE -> "Falha ao excluir categoria: %s"
         AppLanguage.SPANISH -> "Error al eliminar categoría: %s"
@@ -2461,7 +2639,8 @@ object StringsE {
 
     val moveFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "移动失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Move failed: %s"
+        AppLanguage.TURKISH -> "Taşıma başarısız: %s"
+        AppLanguage.ENGLISH -> "Move failed: %s"
         AppLanguage.ARABIC -> "فشل النقل: %s"
         AppLanguage.PORTUGUESE -> "Movimentação falhou: %s"
         AppLanguage.SPANISH -> "Movimiento fallido: %s"
@@ -2474,7 +2653,8 @@ object StringsE {
 
     val cdBack: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "返回"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Back"
+        AppLanguage.TURKISH -> "Geri"
+        AppLanguage.ENGLISH -> "Back"
         AppLanguage.ARABIC -> "رجوع"
         AppLanguage.PORTUGUESE -> "Voltar"
         AppLanguage.SPANISH -> "Atrás"
@@ -2487,7 +2667,8 @@ object StringsE {
 
     val cdForward: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "前进"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Forward"
+        AppLanguage.TURKISH -> "İleri"
+        AppLanguage.ENGLISH -> "Forward"
         AppLanguage.ARABIC -> "للأمام"
         AppLanguage.PORTUGUESE -> "Avançar"
         AppLanguage.SPANISH -> "Adelante"
@@ -2500,7 +2681,8 @@ object StringsE {
 
     val cdRefresh: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "刷新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Refresh"
+        AppLanguage.TURKISH -> "Yenile"
+        AppLanguage.ENGLISH -> "Refresh"
         AppLanguage.ARABIC -> "تحديث"
         AppLanguage.PORTUGUESE -> "Atualizar"
         AppLanguage.SPANISH -> "Actualizar"
@@ -2513,7 +2695,8 @@ object StringsE {
 
     val cdHome: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "主页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Home"
+        AppLanguage.TURKISH -> "Ana Sayfa"
+        AppLanguage.ENGLISH -> "Home"
         AppLanguage.ARABIC -> "الصفحة الرئيسية"
         AppLanguage.PORTUGUESE -> "Início"
         AppLanguage.SPANISH -> "Inicio"
@@ -2526,7 +2709,8 @@ object StringsE {
 
     val cdPause: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂停"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pause"
+        AppLanguage.TURKISH -> "Duraklat"
+        AppLanguage.ENGLISH -> "Pause"
         AppLanguage.ARABIC -> "إيقاف مؤقت"
         AppLanguage.PORTUGUESE -> "Pausar"
         AppLanguage.SPANISH -> "Pausar"
@@ -2539,7 +2723,8 @@ object StringsE {
 
     val cdPlay: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "播放"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Play"
+        AppLanguage.TURKISH -> "Oynat"
+        AppLanguage.ENGLISH -> "Play"
         AppLanguage.ARABIC -> "تشغيل"
         AppLanguage.PORTUGUESE -> "Reproduzir"
         AppLanguage.SPANISH -> "Reproducir"
@@ -2552,7 +2737,8 @@ object StringsE {
 
     val cdPrevious: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上一个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Previous"
+        AppLanguage.TURKISH -> "Önceki"
+        AppLanguage.ENGLISH -> "Previous"
         AppLanguage.ARABIC -> "السابق"
         AppLanguage.PORTUGUESE -> "Anterior"
         AppLanguage.SPANISH -> "Anterior"
@@ -2565,7 +2751,8 @@ object StringsE {
 
     val cdNext: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下一个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Next"
+        AppLanguage.TURKISH -> "Sonraki"
+        AppLanguage.ENGLISH -> "Next"
         AppLanguage.ARABIC -> "التالي"
         AppLanguage.PORTUGUESE -> "Próximo"
         AppLanguage.SPANISH -> "Siguiente"
@@ -2578,7 +2765,8 @@ object StringsE {
 
     val cdSeekBack: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "快退"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Seek Back"
+        AppLanguage.TURKISH -> "Geri Sar"
+        AppLanguage.ENGLISH -> "Seek Back"
         AppLanguage.ARABIC -> "ترجيع"
         AppLanguage.PORTUGUESE -> "Retroceder"
         AppLanguage.SPANISH -> "Retroceder"
@@ -2591,7 +2779,8 @@ object StringsE {
 
     val cdSeekForward: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "快进"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Seek Forward"
+        AppLanguage.TURKISH -> "İleri Sar"
+        AppLanguage.ENGLISH -> "Seek Forward"
         AppLanguage.ARABIC -> "تقديم"
         AppLanguage.PORTUGUESE -> "Avançar"
         AppLanguage.SPANISH -> "Avanzar"
@@ -2604,7 +2793,8 @@ object StringsE {
 
     val cdSplashScreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动画面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Splash screen"
+        AppLanguage.TURKISH -> "Açılış ekranı"
+        AppLanguage.ENGLISH -> "Splash screen"
         AppLanguage.ARABIC -> "شاشة البداية"
         AppLanguage.PORTUGUESE -> "Tela inicial"
         AppLanguage.SPANISH -> "Pantalla de inicio"
@@ -2617,7 +2807,8 @@ object StringsE {
 
     val cdMediaContent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media content"
+        AppLanguage.TURKISH -> "Medya içeriği"
+        AppLanguage.ENGLISH -> "Media content"
         AppLanguage.ARABIC -> "محتوى الوسائط"
         AppLanguage.PORTUGUESE -> "Conteúdo de mídia"
         AppLanguage.SPANISH -> "Contenido multimedia"
@@ -2630,7 +2821,8 @@ object StringsE {
 
     val cdCover: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "封面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cover"
+        AppLanguage.TURKISH -> "Kapak"
+        AppLanguage.ENGLISH -> "Cover"
         AppLanguage.ARABIC -> "غلاف"
         AppLanguage.PORTUGUESE -> "Capa"
         AppLanguage.SPANISH -> "Portada"
@@ -2643,7 +2835,8 @@ object StringsE {
 
     val cdClose: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Close"
+        AppLanguage.TURKISH -> "Kapat"
+        AppLanguage.ENGLISH -> "Close"
         AppLanguage.ARABIC -> "إغلاق"
         AppLanguage.PORTUGUESE -> "Fechar"
         AppLanguage.SPANISH -> "Cerrar"
@@ -2656,7 +2849,8 @@ object StringsE {
 
     val verifyingFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "验证中: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Verifying: %s"
+        AppLanguage.TURKISH -> "Doğrulanıyor: %s"
+        AppLanguage.ENGLISH -> "Verifying: %s"
         AppLanguage.ARABIC -> "جاري التحقق: %s"
         AppLanguage.PORTUGUESE -> "Verificando: %s"
         AppLanguage.SPANISH -> "Verificando: %s"
@@ -2929,7 +3123,8 @@ object StringsE {
     }
     val mediaAlbumNameLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "相册子目录"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Gallery folder"
+        AppLanguage.TURKISH -> "Galeri klasörü"
+        AppLanguage.ENGLISH -> "Gallery folder"
         AppLanguage.ARABIC -> "مجلد المعرض"
         AppLanguage.PORTUGUESE -> "Pasta da galeria"
         AppLanguage.SPANISH -> "Carpeta de la galería"
@@ -2941,7 +3136,8 @@ object StringsE {
     }
     val mediaAlbumNameHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "系统下载进相册时用的子目录名。留空则是 WebToApp。自定义文件夹里的图片、视频和音频会单独登记进相册。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Subfolder used when a system download is saved to the gallery. Blank stays WebToApp. Pictures, video, and audio saved to a custom folder are registered with the gallery too."
+        AppLanguage.TURKISH -> "Bir sistem indirmesi galeriye kaydedildiğinde kullanılan alt klasör. Boş bırakılırsa WebToApp kalır. Özel klasöre kaydedilen resim, video ve ses dosyaları da galeriye kaydedilir."
+        AppLanguage.ENGLISH -> "Subfolder used when a system download is saved to the gallery. Blank stays WebToApp. Pictures, video, and audio saved to a custom folder are registered with the gallery too."
         AppLanguage.ARABIC -> "المجلد الفرعي المستخدم عند حفظ تنزيل النظام في المعرض. الفراغ يبقى WebToApp. الصور والفيديو والصوت في مجلد مخصص تُسجَّل أيضًا في المعرض."
         AppLanguage.PORTUGUESE -> "Subpasta usada quando um download do sistema vai para a galeria. Em branco continua WebToApp. Imagens, vídeo e áudio numa pasta personalizada também entram na galeria."
         AppLanguage.SPANISH -> "Subcarpeta usada cuando una descarga del sistema va a la galería. En blanco sigue siendo WebToApp. Las imágenes, el vídeo y el audio de una carpeta personalizada también se registran en la galería."
@@ -2993,7 +3189,8 @@ object StringsE {
 
     val playbackFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "播放失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Playback failed"
+        AppLanguage.TURKISH -> "Oynatma başarısız"
+        AppLanguage.ENGLISH -> "Playback failed"
         AppLanguage.ARABIC -> "فشل التشغيل"
         AppLanguage.PORTUGUESE -> "Reprodução falhou"
         AppLanguage.SPANISH -> "Reproducción fallida"
@@ -3005,7 +3202,8 @@ object StringsE {
     }
     val playbackFailedWithCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "播放失败 (错误码: %d)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Playback failed (error: %d)"
+        AppLanguage.TURKISH -> "Oynatma başarısız (hata: %d)"
+        AppLanguage.ENGLISH -> "Playback failed (error: %d)"
         AppLanguage.ARABIC -> "فشل التشغيل (خطأ: %d)"
         AppLanguage.PORTUGUESE -> "Reprodução falhou (erro: %d)"
         AppLanguage.SPANISH -> "Reproducción fallida (error: %d)"
@@ -3017,7 +3215,8 @@ object StringsE {
     }
     val loadingTimeout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加载超时，请重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Loading timeout, please retry"
+        AppLanguage.TURKISH -> "Yükleme zaman aşımına uğradı, lütfen yeniden deneyin"
+        AppLanguage.ENGLISH -> "Loading timeout, please retry"
         AppLanguage.ARABIC -> "انتهت المهلة، يرجى المحاولة مرة أخرى"
         AppLanguage.PORTUGUESE -> "Tempo limite de carregamento, tente novamente"
         AppLanguage.SPANISH -> "Tiempo de carga agotado, inténtalo de nuevo"
@@ -3030,7 +3229,8 @@ object StringsE {
 
     val musicChannelLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "音乐渠道"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Music channel"
+        AppLanguage.TURKISH -> "Müzik kanalı"
+        AppLanguage.ENGLISH -> "Music channel"
         AppLanguage.ARABIC -> "قناة الموسيقى"
         AppLanguage.PORTUGUESE -> "Canal de música"
         AppLanguage.SPANISH -> "Canal de música"
@@ -3042,7 +3242,8 @@ object StringsE {
     }
     val gettingMusicDetails: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在获取音乐详情..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Getting music details..."
+        AppLanguage.TURKISH -> "Müzik ayrıntıları alınıyor..."
+        AppLanguage.ENGLISH -> "Getting music details..."
         AppLanguage.ARABIC -> "جاري الحصول على تفاصيل الموسيقى..."
         AppLanguage.PORTUGUESE -> "Obtendo detalhes da música..."
         AppLanguage.SPANISH -> "Obteniendo detalles de la música..."
@@ -3054,7 +3255,8 @@ object StringsE {
     }
     val getPlayUrlFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "获取播放链接失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to get play URL"
+        AppLanguage.TURKISH -> "Oynatma URL'si alınamadı"
+        AppLanguage.ENGLISH -> "Failed to get play URL"
         AppLanguage.ARABIC -> "فشل الحصول على رابط التشغيل"
         AppLanguage.PORTUGUESE -> "Falha ao obter a URL de reprodução"
         AppLanguage.SPANISH -> "Error al obtener la URL de reproducción"
@@ -3066,7 +3268,8 @@ object StringsE {
     }
     val getPlayUrlSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "播放链接获取成功"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Play URL obtained"
+        AppLanguage.TURKISH -> "Oynatma URL'si alındı"
+        AppLanguage.ENGLISH -> "Play URL obtained"
         AppLanguage.ARABIC -> "تم الحصول على رابط التشغيل"
         AppLanguage.PORTUGUESE -> "URL de reprodução obtida"
         AppLanguage.SPANISH -> "URL de reproducción obtenida"
@@ -3078,7 +3281,8 @@ object StringsE {
     }
     val startDownloadMusic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开始下载音乐文件..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading music file..."
+        AppLanguage.TURKISH -> "Müzik dosyası indiriliyor..."
+        AppLanguage.ENGLISH -> "Downloading music file..."
         AppLanguage.ARABIC -> "جاري تنزيل ملف الموسيقى..."
         AppLanguage.PORTUGUESE -> "Baixando arquivo de música..."
         AppLanguage.SPANISH -> "Descargando archivo de música..."
@@ -3090,7 +3294,8 @@ object StringsE {
     }
     val musicDownloading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "音乐文件下载中..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading music..."
+        AppLanguage.TURKISH -> "Müzik indiriliyor..."
+        AppLanguage.ENGLISH -> "Downloading music..."
         AppLanguage.ARABIC -> "جاري تنزيل الموسيقى..."
         AppLanguage.PORTUGUESE -> "Baixando música..."
         AppLanguage.SPANISH -> "Descargando música..."
@@ -3102,7 +3307,8 @@ object StringsE {
     }
     val downloadingCoverImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在下载封面图片..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading cover image..."
+        AppLanguage.TURKISH -> "Kapak görseli indiriliyor..."
+        AppLanguage.ENGLISH -> "Downloading cover image..."
         AppLanguage.ARABIC -> "جاري تنزيل صورة الغلاف..."
         AppLanguage.PORTUGUESE -> "Baixando imagem da capa..."
         AppLanguage.SPANISH -> "Descargando imagen de portada..."
@@ -3114,7 +3320,8 @@ object StringsE {
     }
     val coverDownloading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "封面下载中..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cover downloading..."
+        AppLanguage.TURKISH -> "Kapak indiriliyor..."
+        AppLanguage.ENGLISH -> "Cover downloading..."
         AppLanguage.ARABIC -> "جاري تنزيل الغلاف..."
         AppLanguage.PORTUGUESE -> "Baixando capa..."
         AppLanguage.SPANISH -> "Descargando portada..."
@@ -3126,7 +3333,8 @@ object StringsE {
     }
     val finishing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在完成..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Finishing..."
+        AppLanguage.TURKISH -> "Tamamlanıyor..."
+        AppLanguage.ENGLISH -> "Finishing..."
         AppLanguage.ARABIC -> "جاري الانتهاء..."
         AppLanguage.PORTUGUESE -> "Finalizando..."
         AppLanguage.SPANISH -> "Finalizando..."
@@ -3138,7 +3346,8 @@ object StringsE {
     }
     val downloadCompleteSaved: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载完成！文件已保存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download complete! File saved"
+        AppLanguage.TURKISH -> "İndirme tamamlandı! Dosya kaydedildi"
+        AppLanguage.ENGLISH -> "Download complete! File saved"
         AppLanguage.ARABIC -> "اكتمل التنزيل! تم حفظ الملف"
         AppLanguage.PORTUGUESE -> "Download concluído! Arquivo salvo"
         AppLanguage.SPANISH -> "¡Descarga completa! Archivo guardado"
@@ -3150,7 +3359,8 @@ object StringsE {
     }
     val coverImageSaved: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "封面图片已保存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cover image saved"
+        AppLanguage.TURKISH -> "Kapak görseli kaydedildi"
+        AppLanguage.ENGLISH -> "Cover image saved"
         AppLanguage.ARABIC -> "تم حفظ صورة الغلاف"
         AppLanguage.PORTUGUESE -> "Imagem da capa salva"
         AppLanguage.SPANISH -> "Imagen de portada guardada"
@@ -3162,7 +3372,8 @@ object StringsE {
     }
     val downloadError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载出错"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download error"
+        AppLanguage.TURKISH -> "İndirme hatası"
+        AppLanguage.ENGLISH -> "Download error"
         AppLanguage.ARABIC -> "خطأ في التنزيل"
         AppLanguage.PORTUGUESE -> "Erro de download"
         AppLanguage.SPANISH -> "Error de descarga"
@@ -3174,7 +3385,8 @@ object StringsE {
     }
     val downloadLog: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载日志"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download Log"
+        AppLanguage.TURKISH -> "İndirme Günlüğü"
+        AppLanguage.ENGLISH -> "Download Log"
         AppLanguage.ARABIC -> "سجل التنزيل"
         AppLanguage.PORTUGUESE -> "Log de Download"
         AppLanguage.SPANISH -> "Registro de Descarga"
@@ -3186,7 +3398,8 @@ object StringsE {
     }
     val searchingText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在搜索..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Searching..."
+        AppLanguage.TURKISH -> "Aranıyor..."
+        AppLanguage.ENGLISH -> "Searching..."
         AppLanguage.ARABIC -> "جاري البحث..."
         AppLanguage.PORTUGUESE -> "Pesquisando..."
         AppLanguage.SPANISH -> "Buscando..."
@@ -3211,7 +3424,8 @@ object StringsE {
     }
     val collapseText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "收起"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Collapse"
+        AppLanguage.TURKISH -> "Daralt"
+        AppLanguage.ENGLISH -> "Collapse"
         AppLanguage.ARABIC -> "طي"
         AppLanguage.PORTUGUESE -> "Recolher"
         AppLanguage.SPANISH -> "Contraer"
@@ -3406,7 +3620,8 @@ object StringsE {
     }
     val goBinarySize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "二进制大小"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Binary Size"
+        AppLanguage.TURKISH -> "İkili Dosya Boyutu"
+        AppLanguage.ENGLISH -> "Binary Size"
         AppLanguage.ARABIC -> "حجم الملف الثنائي"
         AppLanguage.PORTUGUESE -> "Tamanho do Binário"
         AppLanguage.SPANISH -> "Tamaño del Binario"
@@ -3419,7 +3634,8 @@ object StringsE {
 
     val legalDisclaimerTitle1: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "一、软件性质与用途"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "1. Nature and Purpose of Software"
+        AppLanguage.TURKISH -> "1. Yazılımın Niteliği ve Amacı"
+        AppLanguage.ENGLISH -> "1. Nature and Purpose of Software"
         AppLanguage.ARABIC -> "أولاً: طبيعة وغرض البرنامج"
         AppLanguage.PORTUGUESE -> "1. Natureza e Finalidade do Software"
         AppLanguage.SPANISH -> "1. Naturaleza y Propósito del Software"
@@ -3432,7 +3648,8 @@ object StringsE {
 
     val legalDisclaimerContent1: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "本软件用于开源研究与演示，请勿用于非法用途。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This software is for open-source research and demonstration. Do not use it illegally."
+        AppLanguage.TURKISH -> "Bu yazılım açık kaynaklı araştırma ve tanıtım amaçlıdır. Yasa dışı amaçlarla kullanmayın."
+        AppLanguage.ENGLISH -> "This software is for open-source research and demonstration. Do not use it illegally."
         AppLanguage.ARABIC -> "هذا البرنامج هو أداة بحث وتقنية تعليمية مفتوحة المصدر. جميع الميزات مطبقة بناءً على واجهات برمجة التطبيقات العامة لنظام Android لإظهار تقنية تطوير التطبيقات المحمولة. هذا البرنامج لا يشجع أو يدعم أي استخدام غير قانوني."
         AppLanguage.PORTUGUESE -> "Este software é para pesquisa e demonstração de código aberto. Não o use ilegalmente."
         AppLanguage.SPANISH -> "Este software es para investigación y demostración de código abierto. No lo uses de forma ilegal."
@@ -3445,7 +3662,8 @@ object StringsE {
 
     val legalDisclaimerTitle2: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "二、用户责任与义务"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "2. User Responsibilities and Obligations"
+        AppLanguage.TURKISH -> "2. Kullanıcı Sorumlulukları ve Yükümlülükleri"
+        AppLanguage.ENGLISH -> "2. User Responsibilities and Obligations"
         AppLanguage.ARABIC -> "ثانياً: مسؤوليات والتزامات المستخدم"
         AppLanguage.PORTUGUESE -> "2. Responsabilidades e Obrigações do Usuário"
         AppLanguage.SPANISH -> "2. Responsabilidades y Obligaciones del Usuario"
@@ -3458,7 +3676,8 @@ object StringsE {
 
     val legalDisclaimerContent2: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "仅限合法场景使用，禁止侵害他人自由、隐私或财产。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use it only for lawful purposes. Do not infringe others' freedom, privacy, or property."
+        AppLanguage.TURKISH -> "Yalnızca yasal amaçlarla kullanın. Başkalarının özgürlüğünü, gizliliğini veya mülkiyetini ihlal etmeyin."
+        AppLanguage.ENGLISH -> "Use it only for lawful purposes. Do not infringe others' freedom, privacy, or property."
         AppLanguage.ARABIC -> "يجب على المستخدمين ضمان استخدام هذا البرنامج في سيناريوهات قانونية ومناسبة، بما في ذلك على سبيل المثال لا الحصر: الإدارة الذاتية للتدريب على التركيز الشخصي وإدارة وقت التعلم؛ عرض المؤسسات للمعارض ومراكز التسوق؛ إشراف الوالدين بموافقة قاصر؛ البحث التعليمي لتعلم التعلم والأمن البحثي. يمنع منعا باتا استخدام هذا البرنامج لأي أفعال تنتهك الحقوق المشروعة للآخرين مثل الحرية الشخصية والخصوصية وحقوق الملكية."
         AppLanguage.PORTUGUESE -> "Use apenas para fins legais. Não infrinja a liberdade, privacidade ou propriedade de terceiros."
         AppLanguage.SPANISH -> "Úsalo solo para fines legales. No infrinjas la libertad, privacidad o propiedad de otros."
@@ -3471,7 +3690,8 @@ object StringsE {
 
     val legalDisclaimerTitle3: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "三、免责条款"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "3. Disclaimer Clauses"
+        AppLanguage.TURKISH -> "3. Sorumluluk Reddi Hükümleri"
+        AppLanguage.ENGLISH -> "3. Disclaimer Clauses"
         AppLanguage.ARABIC -> "ثالثاً: بنود إخلاء المسؤولية"
         AppLanguage.PORTUGUESE -> "3. Cláusulas de Isenção de Responsabilidade"
         AppLanguage.SPANISH -> "3. Cláusulas de Exención de Responsabilidad"
@@ -3484,7 +3704,8 @@ object StringsE {
 
     val legalDisclaimerContent3: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "软件按现状提供。因违规或不当使用产生的责任由使用者承担。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The software is provided as is. Liability from misuse or illegal use belongs to the user."
+        AppLanguage.TURKISH -> "Yazılım olduğu gibi sunulur. Kötüye veya yasa dışı kullanımdan doğan sorumluluk kullanıcıya aittir."
+        AppLanguage.ENGLISH -> "The software is provided as is. Liability from misuse or illegal use belongs to the user."
         AppLanguage.ARABIC -> "1. يتم توفير هذا البرنامج 'كما هو'، لا يقدم المطورون أي ضمانات صريحة أو ضمنية فيما يتعلق بملاءمة أو موثوقية أو أمان البرنامج؛ 2. جميع المسؤوليات القانونية الناشئة عن استخدام المستخدمين لهذا البرنامج انتهاكاً للقوانين واللوائح أو هذا الإعلان يتحملها المستخدمون أنفسهم وليس لها علاقة بالمطورين؛ 3. المطورون ليسوا مسؤولين عن أي أضرار مباشرة أو غير مباشرة أو عرضية أو خاصة أو عقابية ناجمة عن استخدام هذا البرنامج؛ 4. أي تعديل أو توزيع من قبل أطراف ثالثة باستخدام الكود المصدري لهذا البرنامج يتحمل الطرف الثالث نفسه."
         AppLanguage.PORTUGUESE -> "O software é fornecido \"como está\". A responsabilidade por uso indevido ou ilegal pertence ao usuário."
         AppLanguage.SPANISH -> "El software se proporciona \"tal cual\". La responsabilidad por uso indebido o ilegal corresponde al usuario."
@@ -3497,7 +3718,8 @@ object StringsE {
 
     val legalDisclaimerTitle4: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "四、合规使用指引"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "4. Compliance Usage Guidelines"
+        AppLanguage.TURKISH -> "4. Uyumlu Kullanım Yönergeleri"
+        AppLanguage.ENGLISH -> "4. Compliance Usage Guidelines"
         AppLanguage.ARABIC -> "رابعاً: إرشادات الاستخدام المتوافق"
         AppLanguage.PORTUGUESE -> "4. Diretrizes de Uso em Conformidade"
         AppLanguage.SPANISH -> "4. Directrices de Uso Cumplimiento"
@@ -3510,7 +3732,8 @@ object StringsE {
 
     val legalDisclaimerContent4: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "为确保合法合规使用，建议用户：\n• 使用前取得实际设备使用者的书面或电子同意\n• 在企业场景中建立适当的使用规范和管理流程\n• 在教育场景中确保符合相关教育法律法规\n• 定期查阅并遵守最新适用的当地法律法规"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "To ensure lawful and compliant use, it is recommended that users:\n• Obtain written or electronic consent from the actual device user before use\n• Establish appropriate usage policies and management procedures in enterprise scenarios\n• Ensure compliance with relevant education laws and regulations in educational scenarios\n• Regularly review and comply with the latest applicable local laws and regulations"
+        AppLanguage.TURKISH -> "Yasal ve mevzuata uygun kullanım için kullanıcılara şunlar önerilir:\n• Kullanımdan önce cihazın gerçek kullanıcısından yazılı veya elektronik onay alın\n• Kurumsal senaryolarda uygun kullanım politikaları ve yönetim prosedürleri oluşturun\n• Eğitim senaryolarında ilgili eğitim yasa ve yönetmeliklerine uyulmasını sağlayın\n• Yürürlükteki en güncel yerel yasa ve yönetmelikleri düzenli olarak inceleyip bunlara uyun"
+        AppLanguage.ENGLISH -> "To ensure lawful and compliant use, it is recommended that users:\n• Obtain written or electronic consent from the actual device user before use\n• Establish appropriate usage policies and management procedures in enterprise scenarios\n• Ensure compliance with relevant education laws and regulations in educational scenarios\n• Regularly review and comply with the latest applicable local laws and regulations"
         AppLanguage.ARABIC -> "لضمان الاستخدام القانوني والمتوافق، يُنصح المستخدمون بما يلي:\n• الحصول على موافقة خطية أو إلكترونية من مستخدم الجهاز الفعلي قبل الاستخدام\n• وضع سياسات استخدام وإجراءات إدارة مناسبة في سيناريوهات المؤسسات\n• ضمان الامتثال للقوانين واللوائح التعليمية ذات الصلة في السيناريوهات التعليمية\n• مراجعة أحدث القوانين واللوائح المحلية المعمول بها والامتثال لها بانتظام"
         AppLanguage.PORTUGUESE -> "Para garantir uso legal e em conformidade, recomenda-se que os usuários:\n• Obtenham consentimento escrito ou eletrônico do usuário real do dispositivo antes do uso\n• Estabeleçam políticas de uso e procedimentos de gestão adequados em cenários empresariais\n• Garantam conformidade com leis e regulamentos educacionais relevantes em cenários educacionais\n• Revisem e cumpram regularmente as leis e regulamentos locais aplicáveis mais recentes"
         AppLanguage.SPANISH -> "Para garantizar un uso legal y cumplido, se recomienda que los usuarios:\n• Obtengan consentimiento escrito o electrónico del usuario real del dispositivo antes de usarlo\n• Establezcan políticas de uso y procedimientos de gestión adecuados en escenarios empresariales\n• Garanticen el cumplimiento de las leyes y regulaciones educativas relevantes en escenarios educativos\n• Revisen y cumplan regularmente las leyes y regulaciones locales aplicables más recientes"
@@ -3523,7 +3746,8 @@ object StringsE {
 
     val legalDisclaimerTitle5: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "五、知识产权声明"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "5. Intellectual Property Declaration"
+        AppLanguage.TURKISH -> "5. Fikri Mülkiyet Bildirimi"
+        AppLanguage.ENGLISH -> "5. Intellectual Property Declaration"
         AppLanguage.ARABIC -> "خامساً: إعلان الملكية الفكرية"
         AppLanguage.PORTUGUESE -> "5. Declaração de Propriedade Intelectual"
         AppLanguage.SPANISH -> "5. Declaración de Propiedad Intelectual"
@@ -3536,7 +3760,8 @@ object StringsE {
 
     val legalDisclaimerContent5: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "本软件基于 The Unlicense（公共领域）发布，已无条件放弃版权，可自由使用、修改和分发，无需保留版权声明。基于本软件进行二次开发所产生的任何法律责任，由相关衍生作品的开发者自行承担。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This software is released under The Unlicense (public domain). Copyright has been unconditionally waived, so it may be freely used, modified, and distributed with no obligation to retain a copyright notice. Any legal responsibilities arising from derivative works based on this software are borne solely by the developer of such derivative works."
+        AppLanguage.TURKISH -> "Bu yazılım The Unlicense (kamu malı) kapsamında yayımlanmıştır. Telif hakkından koşulsuz olarak feragat edilmiştir; bu nedenle telif hakkı bildirimini koruma yükümlülüğü olmaksızın serbestçe kullanılabilir, değiştirilebilir ve dağıtılabilir. Bu yazılıma dayanan türev çalışmalardan doğan her türlü yasal sorumluluk yalnızca ilgili türev çalışmanın geliştiricisine aittir."
+        AppLanguage.ENGLISH -> "This software is released under The Unlicense (public domain). Copyright has been unconditionally waived, so it may be freely used, modified, and distributed with no obligation to retain a copyright notice. Any legal responsibilities arising from derivative works based on this software are borne solely by the developer of such derivative works."
         AppLanguage.ARABIC -> "تم إصدار هذا البرنامج بموجب ترخيص The Unlicense (النطاق العام). وقد تم التنازل عن حقوق النشر دون قيد أو شرط، فيجوز استخدامه وتعديله وتوزيعه بحرية دون الحاجة إلى الاحتفاظ بإشعار حقوق النشر. يتحمل مطور الأعمال المشتقة وحده أي مسؤوليات قانونية تنشأ عن الأعمال المبنية على هذا البرنامج."
         AppLanguage.PORTUGUESE -> "Este software é lançado sob The Unlicense (domínio público). Os direitos autorais foram renunciados incondicionalmente, podendo ser usado, modificado e distribuído livremente sem a obrigação de manter o aviso de direitos autorais. Quaisquer responsabilidades legais decorrentes de trabalhos derivados baseados neste software são suportadas exclusivamente pelo desenvolvedor de tais trabalhos derivados."
         AppLanguage.SPANISH -> "Este software se publica bajo The Unlicense (dominio público). Los derechos de autor se han renunciado incondicionalmente, por lo que puede usarse, modificarse y distribuirse libremente sin obligación de conservar el aviso de copyright. Cualquier responsabilidad legal derivada de trabajos basados en este software es asumida únicamente por el desarrollador de dichos trabajos derivados."
@@ -3549,7 +3774,8 @@ object StringsE {
 
     val thirdPartyLicenses: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "第三方许可"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Third-party licenses"
+        AppLanguage.TURKISH -> "Üçüncü taraf lisansları"
+        AppLanguage.ENGLISH -> "Third-party licenses"
         AppLanguage.ARABIC -> "تراخيص الطرف الثالث"
         AppLanguage.PORTUGUESE -> "Licenças de terceiros"
         AppLanguage.SPANISH -> "Licencias de terceros"
@@ -3562,7 +3788,8 @@ object StringsE {
 
     val thirdPartyLicensesDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "本项目使用的开源组件与运行时许可"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Licenses of the open-source components and runtimes used by this project"
+        AppLanguage.TURKISH -> "Bu projede kullanılan açık kaynaklı bileşenlerin ve çalışma zamanlarının lisansları"
+        AppLanguage.ENGLISH -> "Licenses of the open-source components and runtimes used by this project"
         AppLanguage.ARABIC -> "تراخيص المكونات مفتوحة المصدر وبيئات التشغيل المستخدمة في هذا المشروع"
         AppLanguage.PORTUGUESE -> "Licenças dos componentes de código aberto e runtimes usados por este projeto"
         AppLanguage.SPANISH -> "Licencias de los componentes de código abierto y runtimes que usa este proyecto"
@@ -3575,7 +3802,8 @@ object StringsE {
 
     val licensesLoadFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "许可信息加载失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to load license information"
+        AppLanguage.TURKISH -> "Lisans bilgileri yüklenemedi"
+        AppLanguage.ENGLISH -> "Failed to load license information"
         AppLanguage.ARABIC -> "فشل تحميل معلومات الترخيص"
         AppLanguage.PORTUGUESE -> "Falha ao carregar as informações de licença"
         AppLanguage.SPANISH -> "No se pudo cargar la información de licencias"
@@ -3588,7 +3816,8 @@ object StringsE {
 
     val projectLicenseSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "本项目许可"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project license"
+        AppLanguage.TURKISH -> "Proje lisansı"
+        AppLanguage.ENGLISH -> "Project license"
         AppLanguage.ARABIC -> "ترخيص المشروع"
         AppLanguage.PORTUGUESE -> "Licença do projeto"
         AppLanguage.SPANISH -> "Licencia del proyecto"
@@ -3601,7 +3830,8 @@ object StringsE {
 
     val bundledLibrariesSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内置开源库"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bundled open-source libraries"
+        AppLanguage.TURKISH -> "Paketle gelen açık kaynaklı kitaplıklar"
+        AppLanguage.ENGLISH -> "Bundled open-source libraries"
         AppLanguage.ARABIC -> "المكتبات مفتوحة المصدر المضمنة"
         AppLanguage.PORTUGUESE -> "Bibliotecas de código aberto incluídas"
         AppLanguage.SPANISH -> "Bibliotecas de código abierto incluidas"
@@ -3614,7 +3844,8 @@ object StringsE {
 
     val runtimeLicensesSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打包与下载的运行时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Packaged and downloaded runtimes"
+        AppLanguage.TURKISH -> "Paketlenen ve indirilen çalışma zamanları"
+        AppLanguage.ENGLISH -> "Packaged and downloaded runtimes"
         AppLanguage.ARABIC -> "بيئات التشغيل المضمنة والتي يتم تنزيلها"
         AppLanguage.PORTUGUESE -> "Runtimes empacotados e baixados"
         AppLanguage.SPANISH -> "Runtimes empaquetados y descargados"
@@ -3627,7 +3858,8 @@ object StringsE {
 
     val licenseFullTextSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "许可全文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Full license texts"
+        AppLanguage.TURKISH -> "Tam lisans metinleri"
+        AppLanguage.ENGLISH -> "Full license texts"
         AppLanguage.ARABIC -> "نصوص التراخيص الكاملة"
         AppLanguage.PORTUGUESE -> "Textos completos das licenças"
         AppLanguage.SPANISH -> "Textos completos de las licencias"
@@ -3640,7 +3872,8 @@ object StringsE {
 
     val viewLicenseText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看许可原文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View license text"
+        AppLanguage.TURKISH -> "Lisans metnini görüntüle"
+        AppLanguage.ENGLISH -> "View license text"
         AppLanguage.ARABIC -> "عرض نص الترخيص"
         AppLanguage.PORTUGUESE -> "Ver texto da licença"
         AppLanguage.SPANISH -> "Ver texto de la licencia"
@@ -3653,7 +3886,8 @@ object StringsE {
 
     val runtimeLicenseNote: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时按需下载或随应用打包，其内部捆绑的第三方组件遵循各自的许可。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtimes are downloaded on demand or packaged with the app; third-party components bundled inside them keep their own licenses."
+        AppLanguage.TURKISH -> "Çalışma zamanları istendiğinde indirilir veya uygulamayla paketlenir; içlerinde bulunan üçüncü taraf bileşenler kendi lisanslarını korur."
+        AppLanguage.ENGLISH -> "Runtimes are downloaded on demand or packaged with the app; third-party components bundled inside them keep their own licenses."
         AppLanguage.ARABIC -> "يتم تنزيل بيئات التشغيل عند الطلب أو تضمينها مع التطبيق؛ وتحتفظ المكونات الخارجية المدمجة داخلها بتراخيصها الخاصة."
         AppLanguage.PORTUGUESE -> "Os runtimes são baixados sob demanda ou empacotados com o app; os componentes de terceiros incluídos neles mantêm suas próprias licenças."
         AppLanguage.SPANISH -> "Los runtimes se descargan bajo demanda o se empaquetan con la app; los componentes de terceros incluidos en ellos conservan sus propias licencias."
@@ -3666,7 +3900,8 @@ object StringsE {
 
     val privacyStatement: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "隐私声明"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Privacy statement"
+        AppLanguage.TURKISH -> "Gizlilik bildirimi"
+        AppLanguage.ENGLISH -> "Privacy statement"
         AppLanguage.ARABIC -> "بيان الخصوصية"
         AppLanguage.PORTUGUESE -> "Declaração de privacidade"
         AppLanguage.SPANISH -> "Declaración de privacidad"
@@ -3679,7 +3914,8 @@ object StringsE {
 
     val privacyStatementDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无遥测、无广告，数据留在你的设备上"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No telemetry, no ads — your data stays on your device"
+        AppLanguage.TURKISH -> "Telemetri yok, reklam yok — verileriniz cihazınızda kalır"
+        AppLanguage.ENGLISH -> "No telemetry, no ads — your data stays on your device"
         AppLanguage.ARABIC -> "بدون قياس عن بُعد وبدون إعلانات — تبقى بياناتك على جهازك"
         AppLanguage.PORTUGUESE -> "Sem telemetria, sem anúncios — seus dados ficam no seu dispositivo"
         AppLanguage.SPANISH -> "Sin telemetría, sin anuncios: tus datos permanecen en tu dispositivo"
@@ -3692,7 +3928,8 @@ object StringsE {
 
     val privacyNoTrackingTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "零收集"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Zero collection"
+        AppLanguage.TURKISH -> "Sıfır veri toplama"
+        AppLanguage.ENGLISH -> "Zero collection"
         AppLanguage.ARABIC -> "عدم جمع البيانات"
         AppLanguage.PORTUGUESE -> "Coleta zero"
         AppLanguage.SPANISH -> "Cero recopilación"
@@ -3705,7 +3942,8 @@ object StringsE {
 
     val privacyNoTrackingBody: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有账号系统，没有分析或广告 SDK，也没有运营方服务器接收你的使用数据。应用内统计仅保存在本地。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No account system, no analytics or advertising SDK, and no operator server receiving your usage data. In-app statistics stay local."
+        AppLanguage.TURKISH -> "Hesap sistemi, analiz veya reklam SDK'sı ve kullanım verilerinizi alan bir işletmeci sunucusu yoktur. Uygulama içi istatistikler yerel kalır."
+        AppLanguage.ENGLISH -> "No account system, no analytics or advertising SDK, and no operator server receiving your usage data. In-app statistics stay local."
         AppLanguage.ARABIC -> "لا يوجد نظام حسابات ولا حزمة تحليلات أو إعلانات ولا خادم تابع للمشغل يستقبل بيانات استخدامك. تبقى الإحصاءات داخل التطبيق على جهازك."
         AppLanguage.PORTUGUESE -> "Sem sistema de contas, sem SDK de análise ou publicidade e sem servidor do operador recebendo seus dados de uso. As estatísticas do app ficam no dispositivo."
         AppLanguage.SPANISH -> "Sin sistema de cuentas, sin SDK de analítica o publicidad y sin servidor del operador que reciba tus datos de uso. Las estadísticas de la app permanecen en el dispositivo."
@@ -3718,7 +3956,8 @@ object StringsE {
 
     val privacyLocalDataTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "留在设备上的数据"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Data that stays on your device"
+        AppLanguage.TURKISH -> "Cihazınızda kalan veriler"
+        AppLanguage.ENGLISH -> "Data that stays on your device"
         AppLanguage.ARABIC -> "البيانات التي تبقى على جهازك"
         AppLanguage.PORTUGUESE -> "Dados que permanecem no seu dispositivo"
         AppLanguage.SPANISH -> "Datos que permanecen en tu dispositivo"
@@ -3731,7 +3970,8 @@ object StringsE {
 
     val privacyLocalDataBody: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目文件、签名密钥及其密码、AI 服务的 API 密钥、本地备份都保存在应用私有存储中，除非你主动导出、分享或备份。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project files, signing keys and their passwords, AI provider API keys, and local backups live in the app's private storage unless you export, share, or back them up yourself."
+        AppLanguage.TURKISH -> "Proje dosyaları, imzalama anahtarları ve parolaları, yapay zekâ sağlayıcısı API anahtarları ve yerel yedekler, siz dışa aktarmadıkça, paylaşmadıkça veya yedeklemedikçe uygulamanın özel depolama alanında durur."
+        AppLanguage.ENGLISH -> "Project files, signing keys and their passwords, AI provider API keys, and local backups live in the app's private storage unless you export, share, or back them up yourself."
         AppLanguage.ARABIC -> "تُحفظ ملفات المشروع ومفاتيح التوقيع وكلمات مرورها ومفاتيح API لمزودي الذكاء الاصطناعي والنسخ الاحتياطية المحلية في التخزين الخاص للتطبيق ما لم تقم بتصديرها أو مشاركتها أو نسخها احتياطياً بنفسك."
         AppLanguage.PORTUGUESE -> "Arquivos de projeto, chaves de assinatura e suas senhas, chaves de API de provedores de IA e backups locais ficam no armazenamento privado do app, a menos que você os exporte, compartilhe ou faça backup."
         AppLanguage.SPANISH -> "Los archivos de proyecto, las claves de firma y sus contraseñas, las claves API de proveedores de IA y las copias locales se guardan en el almacenamiento privado de la app, salvo que tú los exportes, compartas o respaldes."
@@ -3744,7 +3984,8 @@ object StringsE {
 
     val privacyNetworkTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "数据何时离开设备"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When data leaves your device"
+        AppLanguage.TURKISH -> "Verilerin cihazınızdan çıktığı durumlar"
+        AppLanguage.ENGLISH -> "When data leaves your device"
         AppLanguage.ARABIC -> "متى تغادر البيانات جهازك"
         AppLanguage.PORTUGUESE -> "Quando os dados saem do seu dispositivo"
         AppLanguage.SPANISH -> "Cuándo salen los datos de tu dispositivo"
@@ -3757,7 +3998,8 @@ object StringsE {
 
     val privacyNetworkBody: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "只有你使用相应功能时才会发起网络请求：更新检查访问 GitHub，预览访问你打开的网站，Agent 访问你配置的 AI 服务，运行时与模块按需下载。数据只发给对应服务，运营方不接收副本。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network requests happen only when you use the matching feature: update checks reach GitHub, preview reaches the site you open, the Agent reaches the AI endpoint you configured, and runtimes or modules download on demand. Data goes only to that service; the operator receives no copy."
+        AppLanguage.TURKISH -> "Ağ istekleri yalnızca ilgili özelliği kullandığınızda yapılır: güncelleme denetimleri GitHub'a, önizleme açtığınız siteye, Agent yapılandırdığınız yapay zekâ uç noktasına bağlanır; çalışma zamanları ve modüller istendiğinde indirilir. Veriler yalnızca o hizmete gider; işletmeci hiçbir kopya almaz."
+        AppLanguage.ENGLISH -> "Network requests happen only when you use the matching feature: update checks reach GitHub, preview reaches the site you open, the Agent reaches the AI endpoint you configured, and runtimes or modules download on demand. Data goes only to that service; the operator receives no copy."
         AppLanguage.ARABIC -> "تحدث طلبات الشبكة فقط عند استخدامك للميزة المعنية: فحص التحديثات يصل إلى GitHub، والمعاينة تصل إلى الموقع الذي تفتحه، والوكيل يصل إلى خدمة الذكاء الاصطناعي التي أعددتَها، وتُنزَّل بيئات التشغيل والوحدات عند الطلب. تُرسل البيانات إلى تلك الخدمة فقط ولا يتلقى المشغل نسخة منها."
         AppLanguage.PORTUGUESE -> "As requisições de rede só ocorrem quando você usa o recurso correspondente: a verificação de atualizações acessa o GitHub, a pré-visualização acessa o site aberto, o Agent acessa o endpoint de IA configurado e runtimes ou módulos são baixados sob demanda. Os dados vão apenas para esse serviço; o operador não recebe cópia."
         AppLanguage.SPANISH -> "Las solicitudes de red solo ocurren cuando usas la función correspondiente: la búsqueda de actualizaciones llega a GitHub, la vista previa llega al sitio que abres, el Agent llega al endpoint de IA que configuraste y los runtimes o módulos se descargan bajo demanda. Los datos van solo a ese servicio; el operador no recibe copia."
@@ -3770,7 +4012,8 @@ object StringsE {
 
     val openFullPrivacyPolicy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看完整隐私政策"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Read the full privacy policy"
+        AppLanguage.TURKISH -> "Gizlilik politikasının tamamını oku"
+        AppLanguage.ENGLISH -> "Read the full privacy policy"
         AppLanguage.ARABIC -> "قراءة سياسة الخصوصية الكاملة"
         AppLanguage.PORTUGUESE -> "Ler a política de privacidade completa"
         AppLanguage.SPANISH -> "Leer la política de privacidad completa"
@@ -3783,7 +4026,8 @@ object StringsE {
 
     val fdroidUpdatesManaged: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此版本由 F-Droid 分发，更新由 F-Droid 客户端管理。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This build is distributed by F-Droid; updates are managed by the F-Droid client."
+        AppLanguage.TURKISH -> "Bu derleme F-Droid tarafından dağıtılmaktadır; güncellemeler F-Droid istemcisi tarafından yönetilir."
+        AppLanguage.ENGLISH -> "This build is distributed by F-Droid; updates are managed by the F-Droid client."
         AppLanguage.ARABIC -> "يتم توزيع هذا الإصدار بواسطة F-Droid، وتُدار التحديثات عبر عميل F-Droid."
         AppLanguage.PORTUGUESE -> "Esta versão é distribuída pelo F-Droid; as atualizações são gerenciadas pelo cliente F-Droid."
         AppLanguage.SPANISH -> "Esta versión se distribuye a través de F-Droid; las actualizaciones las gestiona el cliente de F-Droid."
@@ -3796,7 +4040,8 @@ object StringsE {
 
     val feedbackTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "意见反馈"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Feedback"
+        AppLanguage.TURKISH -> "Geri bildirim"
+        AppLanguage.ENGLISH -> "Feedback"
         AppLanguage.ARABIC -> "الملاحظات"
         AppLanguage.PORTUGUESE -> "Feedback"
         AppLanguage.SPANISH -> "Comentarios"
@@ -3809,7 +4054,8 @@ object StringsE {
 
     val feedbackDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "报告问题或提出建议（GitHub Issue）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Report a bug or request a feature (GitHub issue)"
+        AppLanguage.TURKISH -> "Hata bildirin veya özellik isteyin (GitHub issue)"
+        AppLanguage.ENGLISH -> "Report a bug or request a feature (GitHub issue)"
         AppLanguage.ARABIC -> "الإبلاغ عن مشكلة أو طلب ميزة (GitHub Issue)"
         AppLanguage.PORTUGUESE -> "Relate um bug ou solicite um recurso (issue no GitHub)"
         AppLanguage.SPANISH -> "Informa de un error o solicita una función (issue en GitHub)"
@@ -3822,7 +4068,8 @@ object StringsE {
 
     val contributeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "参与贡献"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Contribute"
+        AppLanguage.TURKISH -> "Katkıda bulunun"
+        AppLanguage.ENGLISH -> "Contribute"
         AppLanguage.ARABIC -> "المساهمة"
         AppLanguage.PORTUGUESE -> "Contribuir"
         AppLanguage.SPANISH -> "Contribuir"
@@ -3835,7 +4082,8 @@ object StringsE {
 
     val contributeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代码、文档、翻译、设计或报 bug 都欢迎（贡献指南）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Code, docs, translation, design, or bug reports all welcome (contributing guide)"
+        AppLanguage.TURKISH -> "Kod, belge, çeviri, tasarım veya hata bildirimi; hepsine açığız (katkı rehberi)"
+        AppLanguage.ENGLISH -> "Code, docs, translation, design, or bug reports all welcome (contributing guide)"
         AppLanguage.ARABIC -> "نرحب بالكود والوثائق والترجمة والتصميم وبلاغات الأخطاء (دليل المساهمة)"
         AppLanguage.PORTUGUESE -> "Código, documentação, tradução, design ou relatos de bugs são bem-vindos (guia de contribuição)"
         AppLanguage.SPANISH -> "Código, documentación, traducción, diseño o informes de errores son bienvenidos (guía de contribución)"
@@ -3848,7 +4096,8 @@ object StringsE {
 
     val contributorsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "感谢贡献者"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Contributors"
+        AppLanguage.TURKISH -> "Katkıda Bulunanlar"
+        AppLanguage.ENGLISH -> "Contributors"
         AppLanguage.ARABIC -> "المساهمون"
         AppLanguage.PORTUGUESE -> "Contribuidores"
         AppLanguage.SPANISH -> "Colaboradores"
@@ -3861,7 +4110,8 @@ object StringsE {
 
     val contributorsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "让这个项目变得更好的每一个人"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Everyone who makes this project better"
+        AppLanguage.TURKISH -> "Bu projeyi daha iyi hale getiren herkes"
+        AppLanguage.ENGLISH -> "Everyone who makes this project better"
         AppLanguage.ARABIC -> "كل من يجعل هذا المشروع أفضل"
         AppLanguage.PORTUGUESE -> "Todos que tornam este projeto melhor"
         AppLanguage.SPANISH -> "Todos los que hacen mejor este proyecto"
@@ -3874,7 +4124,8 @@ object StringsE {
 
     val autoCheckUpdates: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动检查更新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-check for updates"
+        AppLanguage.TURKISH -> "Güncellemeleri otomatik denetle"
+        AppLanguage.ENGLISH -> "Auto-check for updates"
         AppLanguage.ARABIC -> "فحص التحديثات تلقائياً"
         AppLanguage.PORTUGUESE -> "Verificar atualizações automaticamente"
         AppLanguage.SPANISH -> "Buscar actualizaciones automáticamente"
@@ -3887,7 +4138,8 @@ object StringsE {
 
     val autoCheckUpdatesDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动时静默检查新版本，有更新才提醒"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Silently check for new versions at startup; only notify when an update exists"
+        AppLanguage.TURKISH -> "Açılışta yeni sürümleri sessizce denetle; yalnızca güncelleme varsa bildir"
+        AppLanguage.ENGLISH -> "Silently check for new versions at startup; only notify when an update exists"
         AppLanguage.ARABIC -> "فحص صامت للإصدارات الجديدة عند بدء التشغيل، مع التنبيه فقط عند وجود تحديث"
         AppLanguage.PORTUGUESE -> "Verifica novas versões silenciosamente ao iniciar; avisa apenas quando há atualização"
         AppLanguage.SPANISH -> "Busca nuevas versiones en silencio al iniciar; solo avisa cuando hay una actualización"
@@ -3900,7 +4152,8 @@ object StringsE {
 
     val updateSkipVersion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跳过此版本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Skip this version"
+        AppLanguage.TURKISH -> "Bu sürümü atla"
+        AppLanguage.ENGLISH -> "Skip this version"
         AppLanguage.ARABIC -> "تخطي هذا الإصدار"
         AppLanguage.PORTUGUESE -> "Pular esta versão"
         AppLanguage.SPANISH -> "Omitir esta versión"
@@ -3913,7 +4166,8 @@ object StringsE {
 
     val updateViewDetails: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看详情"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View details"
+        AppLanguage.TURKISH -> "Ayrıntıları görüntüle"
+        AppLanguage.ENGLISH -> "View details"
         AppLanguage.ARABIC -> "عرض التفاصيل"
         AppLanguage.PORTUGUESE -> "Ver detalhes"
         AppLanguage.SPANISH -> "Ver detalles"
@@ -3926,7 +4180,8 @@ object StringsE {
 
     fun whatsNewTitle(version: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "v$version 新功能"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "What's new in v$version"
+        AppLanguage.TURKISH -> "v$version sürümündeki yenilikler"
+        AppLanguage.ENGLISH -> "What's new in v$version"
         AppLanguage.ARABIC -> "الجديد في v$version"
         AppLanguage.PORTUGUESE -> "Novidades da v$version"
         AppLanguage.SPANISH -> "Novedades de v$version"
@@ -3939,7 +4194,8 @@ object StringsE {
 
     val whatsNewNoNotes: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此版本暂无更新说明。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No release notes are available for this version."
+        AppLanguage.TURKISH -> "Bu sürüm için sürüm notu yok."
+        AppLanguage.ENGLISH -> "No release notes are available for this version."
         AppLanguage.ARABIC -> "لا تتوفر ملاحظات إصدار لهذا الإصدار."
         AppLanguage.PORTUGUESE -> "Não há notas de lançamento para esta versão."
         AppLanguage.SPANISH -> "No hay notas de la versión para esta versión."
@@ -3952,7 +4208,8 @@ object StringsE {
 
     val installPermissionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要安装权限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install permission needed"
+        AppLanguage.TURKISH -> "Yükleme izni gerekiyor"
+        AppLanguage.ENGLISH -> "Install permission needed"
         AppLanguage.ARABIC -> "يلزم إذن التثبيت"
         AppLanguage.PORTUGUESE -> "Permissão de instalação necessária"
         AppLanguage.SPANISH -> "Se necesita permiso de instalación"
@@ -3965,7 +4222,8 @@ object StringsE {
 
     val installPermissionMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Android 要求先允许本应用安装未知应用。请在设置中开启后，回来重新点击安装。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Android requires you to allow this app to install unknown apps first. Enable it in settings, then come back and tap install again."
+        AppLanguage.TURKISH -> "Android, önce bu uygulamanın bilinmeyen uygulamaları yüklemesine izin vermenizi gerektiriyor. Ayarlardan etkinleştirin, ardından geri dönüp yeniden yükle'ye dokunun."
+        AppLanguage.ENGLISH -> "Android requires you to allow this app to install unknown apps first. Enable it in settings, then come back and tap install again."
         AppLanguage.ARABIC -> "يشترط Android السماح لهذا التطبيق بتثبيت التطبيقات غير المعروفة أولاً. فعّل ذلك في الإعدادات ثم عد واضغط تثبيت مرة أخرى."
         AppLanguage.PORTUGUESE -> "O Android exige que você permita que este app instale apps desconhecidos primeiro. Ative nas configurações e volte para tocar em instalar novamente."
         AppLanguage.SPANISH -> "Android requiere que primero permitas que esta app instale apps desconocidas. Actívalo en ajustes y vuelve a tocar instalar."
@@ -3978,7 +4236,8 @@ object StringsE {
 
     val startupPermissionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "权限说明"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "About these permissions"
+        AppLanguage.TURKISH -> "Bu izinler hakkında"
+        AppLanguage.ENGLISH -> "About these permissions"
         AppLanguage.ARABIC -> "حول هذه الأذونات"
         AppLanguage.PORTUGUESE -> "Sobre estas permissões"
         AppLanguage.SPANISH -> "Sobre estos permisos"
@@ -3991,7 +4250,8 @@ object StringsE {
 
     val startupPermissionNotificationsMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知用于显示构建进度和运行时下载状态。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications show build progress and runtime download status."
+        AppLanguage.TURKISH -> "Bildirimler, derleme ilerlemesini ve çalışma zamanı indirme durumunu gösterir."
+        AppLanguage.ENGLISH -> "Notifications show build progress and runtime download status."
         AppLanguage.ARABIC -> "تعرض الإشعارات تقدّم البناء وحالة تنزيل بيئات التشغيل."
         AppLanguage.PORTUGUESE -> "As notificações mostram o progresso da compilação e dos downloads de ambientes de execução."
         AppLanguage.SPANISH -> "Las notificaciones muestran el progreso de la compilación y de las descargas de entornos de ejecución."
@@ -4004,7 +4264,8 @@ object StringsE {
 
     val startupPermissionStorageMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "存储权限用于在旧版 Android 上访问共享文件和保存下载。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Storage access lets WebToApp access shared files and save downloads on older Android versions."
+        AppLanguage.TURKISH -> "Depolama erişimi, WebToApp uygulamasının eski Android sürümlerinde paylaşılan dosyalara erişmesini ve indirmeleri kaydetmesini sağlar."
+        AppLanguage.ENGLISH -> "Storage access lets WebToApp access shared files and save downloads on older Android versions."
         AppLanguage.ARABIC -> "يتيح إذن التخزين لـ WebToApp الوصول إلى الملفات المشتركة وحفظ التنزيلات على إصدارات Android القديمة."
         AppLanguage.PORTUGUESE -> "O acesso ao armazenamento permite ao WebToApp abrir arquivos compartilhados e salvar downloads em versões antigas do Android."
         AppLanguage.SPANISH -> "El acceso al almacenamiento permite a WebToApp abrir archivos compartidos y guardar descargas en versiones anteriores de Android."
@@ -4017,7 +4278,8 @@ object StringsE {
 
     val startupPermissionManageLater: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可以稍后在「${Strings.about} → $hostPermissionsTitle」中管理。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "You can manage this permission later in ${Strings.about} → $hostPermissionsTitle."
+        AppLanguage.TURKISH -> "Bu izni daha sonra ${Strings.about} → $hostPermissionsTitle bölümünden yönetebilirsiniz."
+        AppLanguage.ENGLISH -> "You can manage this permission later in ${Strings.about} → $hostPermissionsTitle."
         AppLanguage.ARABIC -> "يمكنك إدارة هذا الإذن لاحقًا من «${Strings.about} ← $hostPermissionsTitle»."
         AppLanguage.PORTUGUESE -> "Você pode gerenciar esta permissão mais tarde em ${Strings.about} → $hostPermissionsTitle."
         AppLanguage.SPANISH -> "Puedes gestionar este permiso más adelante en ${Strings.about} → $hostPermissionsTitle."
@@ -4030,7 +4292,8 @@ object StringsE {
 
     val startupPermissionContinue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "继续"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Continue"
+        AppLanguage.TURKISH -> "Devam"
+        AppLanguage.ENGLISH -> "Continue"
         AppLanguage.ARABIC -> "متابعة"
         AppLanguage.PORTUGUESE -> "Continuar"
         AppLanguage.SPANISH -> "Continuar"
@@ -4043,7 +4306,8 @@ object StringsE {
 
     val hostPermissionsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用权限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App permissions"
+        AppLanguage.TURKISH -> "Uygulama izinleri"
+        AppLanguage.ENGLISH -> "App permissions"
         AppLanguage.ARABIC -> "أذونات التطبيق"
         AppLanguage.PORTUGUESE -> "Permissões do app"
         AppLanguage.SPANISH -> "Permisos de la app"
@@ -4056,7 +4320,8 @@ object StringsE {
 
     val hostPermissionNotifications: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知权限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications"
+        AppLanguage.TURKISH -> "Bildirimler"
+        AppLanguage.ENGLISH -> "Notifications"
         AppLanguage.ARABIC -> "الإشعارات"
         AppLanguage.PORTUGUESE -> "Notificações"
         AppLanguage.SPANISH -> "Notificaciones"
@@ -4069,7 +4334,8 @@ object StringsE {
 
     val hostPermissionStorage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "存储权限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Storage"
+        AppLanguage.TURKISH -> "Depolama"
+        AppLanguage.ENGLISH -> "Storage"
         AppLanguage.ARABIC -> "التخزين"
         AppLanguage.PORTUGUESE -> "Armazenamento"
         AppLanguage.SPANISH -> "Almacenamiento"
@@ -4082,7 +4348,8 @@ object StringsE {
 
     val hostPermissionNotGranted: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未授权"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Not granted"
+        AppLanguage.TURKISH -> "İzin verilmedi"
+        AppLanguage.ENGLISH -> "Not granted"
         AppLanguage.ARABIC -> "غير ممنوح"
         AppLanguage.PORTUGUESE -> "Não concedido"
         AppLanguage.SPANISH -> "No concedido"
@@ -4095,7 +4362,8 @@ object StringsE {
 
     val hostPermissionSettingsUnavailable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法打开应用的系统设置。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not open Android settings for WebToApp."
+        AppLanguage.TURKISH -> "WebToApp için Android ayarları açılamadı."
+        AppLanguage.ENGLISH -> "Could not open Android settings for WebToApp."
         AppLanguage.ARABIC -> "تعذّر فتح إعدادات Android لتطبيق WebToApp."
         AppLanguage.PORTUGUESE -> "Não foi possível abrir as configurações do Android para o WebToApp."
         AppLanguage.SPANISH -> "No se pudieron abrir los ajustes de Android para WebToApp."
@@ -4122,7 +4390,8 @@ object StringsE {
 
     val onboardingSkip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跳过"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Skip"
+        AppLanguage.TURKISH -> "Atla"
+        AppLanguage.ENGLISH -> "Skip"
         AppLanguage.ARABIC -> "تخطي"
         AppLanguage.PORTUGUESE -> "Pular"
         AppLanguage.SPANISH -> "Omitir"
@@ -4135,7 +4404,8 @@ object StringsE {
 
     val onboardingNext: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下一步"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Next"
+        AppLanguage.TURKISH -> "Sonraki"
+        AppLanguage.ENGLISH -> "Next"
         AppLanguage.ARABIC -> "التالي"
         AppLanguage.PORTUGUESE -> "Próximo"
         AppLanguage.SPANISH -> "Siguiente"
@@ -4148,7 +4418,8 @@ object StringsE {
 
     val onboardingStart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开始使用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Get started"
+        AppLanguage.TURKISH -> "Başlayın"
+        AppLanguage.ENGLISH -> "Get started"
         AppLanguage.ARABIC -> "ابدأ الآن"
         AppLanguage.PORTUGUESE -> "Começar"
         AppLanguage.SPANISH -> "Empezar"
@@ -4161,7 +4432,8 @@ object StringsE {
 
     val onboardingPage1Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "手机上的 APK 工坊"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "An APK workshop on your phone"
+        AppLanguage.TURKISH -> "Telefonunuzda bir APK atölyesi"
+        AppLanguage.ENGLISH -> "An APK workshop on your phone"
         AppLanguage.ARABIC -> "ورشة APK على هاتفك"
         AppLanguage.PORTUGUESE -> "Uma oficina de APK no seu celular"
         AppLanguage.SPANISH -> "Un taller de APK en tu teléfono"
@@ -4174,7 +4446,8 @@ object StringsE {
 
     val onboardingPage1Body: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "把网页、HTML、前端项目打包成可安装的 Android 应用。无需电脑，构建、签名、导出全部在设备上完成。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package websites, HTML, and frontend projects into installable Android apps. No computer needed — building, signing, and exporting all happen on your device."
+        AppLanguage.TURKISH -> "Web sitelerini, HTML ve ön uç projelerini yüklenebilir Android uygulamalarına dönüştürün. Bilgisayar gerekmez — derleme, imzalama ve dışa aktarma tamamen cihazınızda yapılır."
+        AppLanguage.ENGLISH -> "Package websites, HTML, and frontend projects into installable Android apps. No computer needed — building, signing, and exporting all happen on your device."
         AppLanguage.ARABIC -> "حوّل المواقع وHTML ومشاريع الواجهة الأمامية إلى تطبيقات Android قابلة للتثبيت. لا حاجة لحاسوب — البناء والتوقيع والتصدير تتم على جهازك."
         AppLanguage.PORTUGUESE -> "Empacote sites, HTML e projetos frontend em apps Android instaláveis. Sem computador — compilação, assinatura e exportação acontecem no seu dispositivo."
         AppLanguage.SPANISH -> "Empaqueta sitios web, HTML y proyectos frontend en apps Android instalables. Sin ordenador: compilar, firmar y exportar ocurre en tu dispositivo."
@@ -4187,7 +4460,8 @@ object StringsE {
 
     val onboardingPage2Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "不只是套壳浏览器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "More than a WebView wrapper"
+        AppLanguage.TURKISH -> "Bir WebView sarmalayıcısından fazlası"
+        AppLanguage.ENGLISH -> "More than a WebView wrapper"
         AppLanguage.ARABIC -> "أكثر من مجرد غلاف WebView"
         AppLanguage.PORTUGUESE -> "Mais que um wrapper de WebView"
         AppLanguage.SPANISH -> "Más que un envoltorio de WebView"
@@ -4200,7 +4474,8 @@ object StringsE {
 
     val onboardingPage2Body: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js、PHP、Python、Go、WordPress 都能在手机上真实运行。内置油猴脚本、Chrome 扩展和模块市场，应用功能随你扩展。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js, PHP, Python, Go, and WordPress really run on your phone. Built-in userscripts, Chrome extensions, and a module market let you extend any app."
+        AppLanguage.TURKISH -> "Node.js, PHP, Python, Go ve WordPress gerçekten telefonunuzda çalışır. Yerleşik kullanıcı betikleri, Chrome uzantıları ve modül mağazası her uygulamayı genişletmenizi sağlar."
+        AppLanguage.ENGLISH -> "Node.js, PHP, Python, Go, and WordPress really run on your phone. Built-in userscripts, Chrome extensions, and a module market let you extend any app."
         AppLanguage.ARABIC -> "تعمل Node.js وPHP وPython وGo وWordPress فعلياً على هاتفك. سكربتات المستخدم وإضافات Chrome وسوق الوحدات تتيح لك توسيع أي تطبيق."
         AppLanguage.PORTUGUESE -> "Node.js, PHP, Python, Go e WordPress rodam de verdade no seu celular. Userscripts, extensões do Chrome e um mercado de módulos integrados para estender qualquer app."
         AppLanguage.SPANISH -> "Node.js, PHP, Python, Go y WordPress se ejecutan de verdad en tu teléfono. Userscripts, extensiones de Chrome y un mercado de módulos integrados para ampliar cualquier app."
@@ -4213,7 +4488,8 @@ object StringsE {
 
     val onboardingPage3Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "你的数据留在设备上"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Your data stays on your device"
+        AppLanguage.TURKISH -> "Verileriniz cihazınızda kalır"
+        AppLanguage.ENGLISH -> "Your data stays on your device"
         AppLanguage.ARABIC -> "تبقى بياناتك على جهازك"
         AppLanguage.PORTUGUESE -> "Seus dados ficam no seu dispositivo"
         AppLanguage.SPANISH -> "Tus datos permanecen en tu dispositivo"
@@ -4226,7 +4502,8 @@ object StringsE {
 
     val onboardingPage3Body: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无账号、无遥测、无广告。项目和密钥保存在应用私有存储，随时可以整体备份导出。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No accounts, no telemetry, no ads. Projects and keys live in private app storage, and everything can be backed up and exported anytime."
+        AppLanguage.TURKISH -> "Hesap yok, telemetri yok, reklam yok. Projeler ve anahtarlar uygulamanın özel depolama alanında durur; her şey istediğiniz zaman yedeklenip dışa aktarılabilir."
+        AppLanguage.ENGLISH -> "No accounts, no telemetry, no ads. Projects and keys live in private app storage, and everything can be backed up and exported anytime."
         AppLanguage.ARABIC -> "بدون حسابات ولا قياس عن بُعد ولا إعلانات. تُحفظ المشاريع والمفاتيح في تخزين خاص، ويمكن نسخ كل شيء احتياطياً وتصديره في أي وقت."
         AppLanguage.PORTUGUESE -> "Sem contas, sem telemetria, sem anúncios. Projetos e chaves ficam no armazenamento privado do app, e tudo pode ser copiado e exportado a qualquer momento."
         AppLanguage.SPANISH -> "Sin cuentas, sin telemetría, sin anuncios. Los proyectos y las claves se guardan en el almacenamiento privado de la app, y todo se puede respaldar y exportar en cualquier momento."
@@ -4239,7 +4516,8 @@ object StringsE {
 
     val featureTourTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "功能导览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Feature tour"
+        AppLanguage.TURKISH -> "Özellik turu"
+        AppLanguage.ENGLISH -> "Feature tour"
         AppLanguage.ARABIC -> "جولة الميزات"
         AppLanguage.PORTUGUESE -> "Tour de recursos"
         AppLanguage.SPANISH -> "Recorrido de funciones"
@@ -4252,7 +4530,8 @@ object StringsE {
 
     val featureTourDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重新查看首次启动时的功能介绍"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Revisit the introduction shown on first launch"
+        AppLanguage.TURKISH -> "İlk açılışta gösterilen tanıtıma yeniden göz atın"
+        AppLanguage.ENGLISH -> "Revisit the introduction shown on first launch"
         AppLanguage.ARABIC -> "أعد مشاهدة مقدمة الميزات التي ظهرت عند أول تشغيل"
         AppLanguage.PORTUGUESE -> "Reveja a apresentação mostrada no primeiro início"
         AppLanguage.SPANISH -> "Vuelve a ver la introducción del primer inicio"
@@ -4265,7 +4544,8 @@ object StringsE {
 
     val madeWithLove: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用心制作 by Shiaho"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Made with love by Shiaho"
+        AppLanguage.TURKISH -> "Shiaho tarafından sevgiyle yapıldı"
+        AppLanguage.ENGLISH -> "Made with love by Shiaho"
         AppLanguage.ARABIC -> "صنع بحب بواسطة Shiaho"
         AppLanguage.PORTUGUESE -> "Feito com amor por Shiaho"
         AppLanguage.SPANISH -> "Hecho con amor por Shiaho"
@@ -4278,7 +4558,8 @@ object StringsE {
 
     val shortcutPermissionGoToSettings: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "去设置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go to Settings"
+        AppLanguage.TURKISH -> "Ayarlara Git"
+        AppLanguage.ENGLISH -> "Go to Settings"
         AppLanguage.ARABIC -> "الذهاب إلى الإعدادات"
         AppLanguage.PORTUGUESE -> "Ir para Configurações"
         AppLanguage.SPANISH -> "Ir a Ajustes"
@@ -4291,7 +4572,8 @@ object StringsE {
 
     val startupPermissionLater: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "稍后再说"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Later"
+        AppLanguage.TURKISH -> "Daha Sonra"
+        AppLanguage.ENGLISH -> "Later"
         AppLanguage.ARABIC -> "لاحقاً"
         AppLanguage.PORTUGUESE -> "Depois"
         AppLanguage.SPANISH -> "Más tarde"
@@ -4304,7 +4586,8 @@ object StringsE {
 
     val errorUiSectionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "错误提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Error Notifications"
+        AppLanguage.TURKISH -> "Hata Bildirimleri"
+        AppLanguage.ENGLISH -> "Error Notifications"
         AppLanguage.ARABIC -> "تنبيهات الأخطاء"
         AppLanguage.PORTUGUESE -> "Notificações de Erro"
         AppLanguage.SPANISH -> "Notificaciones de Error"
@@ -4317,7 +4600,8 @@ object StringsE {
 
     val showHttp4xxErrorUiTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTTP 4xx 错误提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTTP 4xx error notifications"
+        AppLanguage.TURKISH -> "HTTP 4xx hata bildirimleri"
+        AppLanguage.ENGLISH -> "HTTP 4xx error notifications"
         AppLanguage.ARABIC -> "تنبيهات أخطاء HTTP 4xx"
         AppLanguage.PORTUGUESE -> "Notificações de erro HTTP 4xx"
         AppLanguage.SPANISH -> "Notificaciones de error HTTP 4xx"
@@ -4330,7 +4614,8 @@ object StringsE {
 
     val showHttp4xxErrorUiDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "如 403、404 等客户端错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Client errors such as 403, 404"
+        AppLanguage.TURKISH -> "403, 404 gibi istemci hataları"
+        AppLanguage.ENGLISH -> "Client errors such as 403, 404"
         AppLanguage.ARABIC -> "أخطاء العميل مثل 403 و404"
         AppLanguage.PORTUGUESE -> "Erros de cliente como 403, 404"
         AppLanguage.SPANISH -> "Errores de cliente como 403, 404"
@@ -4343,7 +4628,8 @@ object StringsE {
 
     val showHttp5xxErrorUiTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTTP 5xx 错误提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTTP 5xx error notifications"
+        AppLanguage.TURKISH -> "HTTP 5xx hata bildirimleri"
+        AppLanguage.ENGLISH -> "HTTP 5xx error notifications"
         AppLanguage.ARABIC -> "تنبيهات أخطاء HTTP 5xx"
         AppLanguage.PORTUGUESE -> "Notificações de erro HTTP 5xx"
         AppLanguage.SPANISH -> "Notificaciones de error HTTP 5xx"
@@ -4356,7 +4642,8 @@ object StringsE {
 
     val showHttp5xxErrorUiDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "如 500、502、503 等服务端错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Server errors such as 500, 502, 503"
+        AppLanguage.TURKISH -> "500, 502, 503 gibi sunucu hataları"
+        AppLanguage.ENGLISH -> "Server errors such as 500, 502, 503"
         AppLanguage.ARABIC -> "أخطاء الخادم مثل 500 و502 و503"
         AppLanguage.PORTUGUESE -> "Erros de servidor como 500, 502, 503"
         AppLanguage.SPANISH -> "Errores de servidor como 500, 502, 503"
@@ -4369,7 +4656,8 @@ object StringsE {
 
     val showNetworkErrorUiTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络错误提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network error notifications"
+        AppLanguage.TURKISH -> "Ağ hatası bildirimleri"
+        AppLanguage.ENGLISH -> "Network error notifications"
         AppLanguage.ARABIC -> "تنبيهات أخطاء الشبكة"
         AppLanguage.PORTUGUESE -> "Notificações de erro de rede"
         AppLanguage.SPANISH -> "Notificaciones de error de red"
@@ -4382,7 +4670,8 @@ object StringsE {
 
     val showNetworkErrorUiDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "DNS 解析失败、连接超时、断网等"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "DNS failure, connection timeout, offline, etc."
+        AppLanguage.TURKISH -> "DNS hatası, bağlantı zaman aşımı, çevrimdışı vb."
+        AppLanguage.ENGLISH -> "DNS failure, connection timeout, offline, etc."
         AppLanguage.ARABIC -> "فشل DNS وانتهاء مهلة الاتصال وانقطاع الشبكة وغيرها"
         AppLanguage.PORTUGUESE -> "Falha de DNS, tempo limite de conexão, offline, etc."
         AppLanguage.SPANISH -> "Fallo de DNS, tiempo de conexión agotado, sin conexión, etc."
@@ -4395,7 +4684,8 @@ object StringsE {
 
     val showSslErrorUiTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "SSL 证书错误提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "SSL certificate error notifications"
+        AppLanguage.TURKISH -> "SSL sertifika hatası bildirimleri"
+        AppLanguage.ENGLISH -> "SSL certificate error notifications"
         AppLanguage.ARABIC -> "تنبيهات أخطاء شهادة SSL"
         AppLanguage.PORTUGUESE -> "Notificações de erro de certificado SSL"
         AppLanguage.SPANISH -> "Notificaciones de error de certificado SSL"
@@ -4407,7 +4697,8 @@ object StringsE {
     }
     val ignoreSslErrorsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "忽略 SSL 证书错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ignore SSL certificate errors"
+        AppLanguage.TURKISH -> "SSL sertifika hatalarını yoksay"
+        AppLanguage.ENGLISH -> "Ignore SSL certificate errors"
         AppLanguage.ARABIC -> "تجاهل أخطاء شهادة SSL"
         AppLanguage.PORTUGUESE -> "Ignorar erros de certificado SSL"
         AppLanguage.SPANISH -> "Ignorar errores de certificado SSL"
@@ -4419,7 +4710,8 @@ object StringsE {
     }
     val ignoreSslErrorsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加载证书过期、不匹配或不受信任的 HTTPS 站点（含其图片与脚本）。将对该应用关闭 TLS 中间人防护，有被劫持风险；仅系统内核有效，且可能影响 Google Play 审核。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Load HTTPS sites whose certificate is expired, mismatched, or untrusted (including their images and scripts). Disables TLS man-in-the-middle protection for the whole app and risks interception; system engine only, and may fail Google Play review."
+        AppLanguage.TURKISH -> "Sertifikasının süresi dolmuş, uyuşmayan veya güvenilmeyen HTTPS sitelerini (görselleri ve betikleri dahil) yükle. Tüm uygulamada TLS ortadaki adam korumasını devre dışı bırakır ve araya girme riski doğurur; yalnızca sistem motorunda geçerlidir ve Google Play incelemesinden geçemeyebilir."
+        AppLanguage.ENGLISH -> "Load HTTPS sites whose certificate is expired, mismatched, or untrusted (including their images and scripts). Disables TLS man-in-the-middle protection for the whole app and risks interception; system engine only, and may fail Google Play review."
         AppLanguage.ARABIC -> "تحميل مواقع HTTPS التي انتهت شهادتها أو غير مطابقة أو غير موثوقة (بما في ذلك صورها ونصوصها البرمجية). يعطّل حماية TLS من الاعتراض للتطبيق بالكامل ويعرّضه للاختراق؛ محرك النظام فقط، وقد يفشل في مراجعة Google Play."
         AppLanguage.PORTUGUESE -> "Carrega sites HTTPS cujo certificado está expirado, incompatível ou não confiável (incluindo suas imagens e scripts). Desativa a proteção TLS contra interceptação para todo o app e arrisca sequestro do tráfego; apenas no motor do sistema, e pode falhar na revisão do Google Play."
         AppLanguage.SPANISH -> "Carga sitios HTTPS cuyo certificado esté caducado, no coincida o no sea de confianza (incluidas sus imágenes y scripts). Desactiva la protección TLS contra intercepción para toda la app y arriesga secuestros; solo en el motor del sistema, y puede fallar la revisión de Google Play."
@@ -4432,7 +4724,8 @@ object StringsE {
 
     val showRenderCrashErrorUiTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "渲染崩溃提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Render crash notifications"
+        AppLanguage.TURKISH -> "İşleme çökmesi bildirimleri"
+        AppLanguage.ENGLISH -> "Render crash notifications"
         AppLanguage.ARABIC -> "تنبيهات تعطل العرض"
         AppLanguage.PORTUGUESE -> "Notificações de falha de renderização"
         AppLanguage.SPANISH -> "Notificaciones de fallo de renderizado"
@@ -4445,7 +4738,8 @@ object StringsE {
 
     val showRenderCrashErrorUiDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebView 渲染进程崩溃或被回收"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebView render process crashed or killed"
+        AppLanguage.TURKISH -> "WebView işleme süreci çöktü veya sonlandırıldı"
+        AppLanguage.ENGLISH -> "WebView render process crashed or killed"
         AppLanguage.ARABIC -> "تعطل عملية عرض WebView أو إنهاؤها"
         AppLanguage.PORTUGUESE -> "Processo de renderização do WebView falhou ou foi encerrado"
         AppLanguage.SPANISH -> "El proceso de renderizado de WebView falló o fue terminado"
@@ -4458,7 +4752,8 @@ object StringsE {
 
     val errorPageTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义无网络页面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom Offline Page"
+        AppLanguage.TURKISH -> "Özel Çevrimdışı Sayfası"
+        AppLanguage.ENGLISH -> "Custom Offline Page"
         AppLanguage.ARABIC -> "صفحة مخصصة بدون إنترنت"
         AppLanguage.PORTUGUESE -> "Página Offline Personalizada"
         AppLanguage.SPANISH -> "Página Sin Conexión Personalizada"
@@ -4471,7 +4766,8 @@ object StringsE {
 
     val errorPageSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当网络不可用时展示的页面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Page shown when network is unavailable"
+        AppLanguage.TURKISH -> "Ağ kullanılamadığında gösterilen sayfa"
+        AppLanguage.ENGLISH -> "Page shown when network is unavailable"
         AppLanguage.ARABIC -> "الصفحة المعروضة عند عدم توفر الشبكة"
         AppLanguage.PORTUGUESE -> "Página exibida quando a rede está indisponível"
         AppLanguage.SPANISH -> "Página mostrada cuando la red no está disponible"
@@ -4484,7 +4780,8 @@ object StringsE {
 
     val errorPageModeBuiltIn: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内置样式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Built-in Styles"
+        AppLanguage.TURKISH -> "Yerleşik Stiller"
+        AppLanguage.ENGLISH -> "Built-in Styles"
         AppLanguage.ARABIC -> "أنماط مدمجة"
         AppLanguage.PORTUGUESE -> "Estilos Integrados"
         AppLanguage.SPANISH -> "Estilos Integrados"
@@ -4497,7 +4794,8 @@ object StringsE {
 
     val errorPageModeCustomHtml: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 HTML"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom HTML"
+        AppLanguage.TURKISH -> "Özel HTML"
+        AppLanguage.ENGLISH -> "Custom HTML"
         AppLanguage.ARABIC -> "HTML مخصص"
         AppLanguage.PORTUGUESE -> "HTML Personalizado"
         AppLanguage.SPANISH -> "HTML Personalizado"
@@ -4510,7 +4808,8 @@ object StringsE {
 
     val errorPageModeCustomMedia: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义媒体"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom Media"
+        AppLanguage.TURKISH -> "Özel Medya"
+        AppLanguage.ENGLISH -> "Custom Media"
         AppLanguage.ARABIC -> "وسائط مخصصة"
         AppLanguage.PORTUGUESE -> "Mídia personalizada"
         AppLanguage.SPANISH -> "Medios personalizados"
@@ -4523,7 +4822,8 @@ object StringsE {
 
     val errorPageStyleLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择风格"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose Style"
+        AppLanguage.TURKISH -> "Stil Seç"
+        AppLanguage.ENGLISH -> "Choose Style"
         AppLanguage.ARABIC -> "اختر النمط"
         AppLanguage.PORTUGUESE -> "Escolher estilo"
         AppLanguage.SPANISH -> "Elegir estilo"
@@ -4536,7 +4836,8 @@ object StringsE {
 
     val errorPageStyleMaterial: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Material Design"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Material Design"
+        AppLanguage.TURKISH -> "Material Design"
+        AppLanguage.ENGLISH -> "Material Design"
         AppLanguage.ARABIC -> "تصميم ماتيريال"
         AppLanguage.PORTUGUESE -> "Material Design"
         AppLanguage.SPANISH -> "Material Design"
@@ -4549,7 +4850,8 @@ object StringsE {
 
     val errorPageStyleSatellite: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深空卫星"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deep Space"
+        AppLanguage.TURKISH -> "Derin Uzay"
+        AppLanguage.ENGLISH -> "Deep Space"
         AppLanguage.ARABIC -> "فضاء عميق"
         AppLanguage.PORTUGUESE -> "Espaço profundo"
         AppLanguage.SPANISH -> "Espacio profundo"
@@ -4562,7 +4864,8 @@ object StringsE {
 
     val errorPageStyleOcean: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深海世界"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deep Ocean"
+        AppLanguage.TURKISH -> "Derin Okyanus"
+        AppLanguage.ENGLISH -> "Deep Ocean"
         AppLanguage.ARABIC -> "محيط عميق"
         AppLanguage.PORTUGUESE -> "Oceano profundo"
         AppLanguage.SPANISH -> "Océano profundo"
@@ -4575,7 +4878,8 @@ object StringsE {
 
     val errorPageStyleForest: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "萤火森林"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Firefly Forest"
+        AppLanguage.TURKISH -> "Ateş Böceği Ormanı"
+        AppLanguage.ENGLISH -> "Firefly Forest"
         AppLanguage.ARABIC -> "غابة اليراعات"
         AppLanguage.PORTUGUESE -> "Floresta de vaga-lumes"
         AppLanguage.SPANISH -> "Bosque de luciérnagas"
@@ -4588,7 +4892,8 @@ object StringsE {
 
     val errorPageStyleMinimal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "极简线条"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minimalist"
+        AppLanguage.TURKISH -> "Minimalist"
+        AppLanguage.ENGLISH -> "Minimalist"
         AppLanguage.ARABIC -> "بسيط"
         AppLanguage.PORTUGUESE -> "Minimalista"
         AppLanguage.SPANISH -> "Minimalista"
@@ -4601,7 +4906,8 @@ object StringsE {
 
     val errorPageStyleNeon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "赛博霓虹"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cyber Neon"
+        AppLanguage.TURKISH -> "Siber Neon"
+        AppLanguage.ENGLISH -> "Cyber Neon"
         AppLanguage.ARABIC -> "نيون سيبراني"
         AppLanguage.PORTUGUESE -> "Neon cibernético"
         AppLanguage.SPANISH -> "Neón ciber"
@@ -4614,7 +4920,8 @@ object StringsE {
 
     val errorPageMiniGameLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内嵌小游戏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mini Game"
+        AppLanguage.TURKISH -> "Mini Oyun"
+        AppLanguage.ENGLISH -> "Mini Game"
         AppLanguage.ARABIC -> "لعبة صغيرة"
         AppLanguage.PORTUGUESE -> "Minijogo"
         AppLanguage.SPANISH -> "Minijuego"
@@ -4627,7 +4934,8 @@ object StringsE {
 
     val errorPageMiniGameDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在等待网络恢复时可以玩小游戏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Play a game while waiting for network"
+        AppLanguage.TURKISH -> "Ağı beklerken oyun oynayın"
+        AppLanguage.ENGLISH -> "Play a game while waiting for network"
         AppLanguage.ARABIC -> "العب لعبة أثناء انتظار الشبكة"
         AppLanguage.PORTUGUESE -> "Jogue um jogo enquanto aguarda a rede"
         AppLanguage.SPANISH -> "Juega un juego mientras esperas la red"
@@ -4640,7 +4948,8 @@ object StringsE {
 
     val errorPageGameRandom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "随机"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Random"
+        AppLanguage.TURKISH -> "Rastgele"
+        AppLanguage.ENGLISH -> "Random"
         AppLanguage.ARABIC -> "عشوائي"
         AppLanguage.PORTUGUESE -> "Aleatório"
         AppLanguage.SPANISH -> "Aleatorio"
@@ -4653,7 +4962,8 @@ object StringsE {
 
     val errorPageGameBreakout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "弹球消消"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Breakout"
+        AppLanguage.TURKISH -> "Tuğla Kırma"
+        AppLanguage.ENGLISH -> "Breakout"
         AppLanguage.ARABIC -> "كسر الطوب"
         AppLanguage.PORTUGUESE -> "Quebra-blocos"
         AppLanguage.SPANISH -> "Rompebloques"
@@ -4666,7 +4976,8 @@ object StringsE {
 
     val errorPageGameMaze: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "迷宫行者"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Maze Runner"
+        AppLanguage.TURKISH -> "Labirent Koşusu"
+        AppLanguage.ENGLISH -> "Maze Runner"
         AppLanguage.ARABIC -> "عداء المتاهة"
         AppLanguage.PORTUGUESE -> "Corredor do labirinto"
         AppLanguage.SPANISH -> "Corredor del laberinto"
@@ -4679,7 +4990,8 @@ object StringsE {
 
     val errorPageGameInkZen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "水墨禅境"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ink Zen"
+        AppLanguage.TURKISH -> "Mürekkep Zen"
+        AppLanguage.ENGLISH -> "Ink Zen"
         AppLanguage.ARABIC -> "حبر زن"
         AppLanguage.PORTUGUESE -> "Zen de tinta"
         AppLanguage.SPANISH -> "Zen de tinta"
@@ -4692,7 +5004,8 @@ object StringsE {
 
     val errorPageGameStarCatch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "星空收集"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Star Catch"
+        AppLanguage.TURKISH -> "Yıldız Yakala"
+        AppLanguage.ENGLISH -> "Star Catch"
         AppLanguage.ARABIC -> "جمع النجوم"
         AppLanguage.PORTUGUESE -> "Captura de estrelas"
         AppLanguage.SPANISH -> "Caza de estrellas"
@@ -4705,7 +5018,8 @@ object StringsE {
 
     val errorPageAutoRetryLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto Retry"
+        AppLanguage.TURKISH -> "Otomatik Yeniden Dene"
+        AppLanguage.ENGLISH -> "Auto Retry"
         AppLanguage.ARABIC -> "إعادة المحاولة تلقائيًا"
         AppLanguage.PORTUGUESE -> "Repetição Automática"
         AppLanguage.SPANISH -> "Reintentar Automáticamente"
@@ -4718,7 +5032,8 @@ object StringsE {
 
     val errorPageAutoRetryDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动每隔 %d 秒重试连接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto retry every %d seconds"
+        AppLanguage.TURKISH -> "Her %d saniyede bir otomatik yeniden dene"
+        AppLanguage.ENGLISH -> "Auto retry every %d seconds"
         AppLanguage.ARABIC -> "إعادة المحاولة تلقائيًا كل %d ثانية"
         AppLanguage.PORTUGUESE -> "Repetir a cada %d segundos"
         AppLanguage.SPANISH -> "Reintentar cada %d segundos"
@@ -4731,7 +5046,8 @@ object StringsE {
 
     val errorPageAutoRetryOff: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭自动重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto retry off"
+        AppLanguage.TURKISH -> "Otomatik yeniden deneme kapalı"
+        AppLanguage.ENGLISH -> "Auto retry off"
         AppLanguage.ARABIC -> "إعادة المحاولة التلقائية معطلة"
         AppLanguage.PORTUGUESE -> "Repetição automática desativada"
         AppLanguage.SPANISH -> "Reintento automático desactivado"
@@ -4744,7 +5060,8 @@ object StringsE {
 
     val errorPageCustomHtmlHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入完整的 HTML 代码..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter complete HTML code..."
+        AppLanguage.TURKISH -> "HTML kodunun tamamını girin..."
+        AppLanguage.ENGLISH -> "Enter complete HTML code..."
         AppLanguage.ARABIC -> "أدخل كود HTML الكامل..."
         AppLanguage.PORTUGUESE -> "Insira o código HTML completo..."
         AppLanguage.SPANISH -> "Introduce el código HTML completo..."
@@ -4757,7 +5074,8 @@ object StringsE {
 
     val errorPageOpenCodeEditor: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打开代码编辑器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open Code Editor"
+        AppLanguage.TURKISH -> "Kod Düzenleyiciyi Aç"
+        AppLanguage.ENGLISH -> "Open Code Editor"
         AppLanguage.ARABIC -> "فتح محرر الأكواد"
         AppLanguage.PORTUGUESE -> "Abrir Editor de Código"
         AppLanguage.SPANISH -> "Abrir Editor de Código"
@@ -4769,7 +5087,8 @@ object StringsE {
     }
     val errorPageEditCodeAgain: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "继续编辑"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Continue editing"
+        AppLanguage.TURKISH -> "Düzenlemeye devam et"
+        AppLanguage.ENGLISH -> "Continue editing"
         AppLanguage.ARABIC -> "متابعة التحرير"
         AppLanguage.PORTUGUESE -> "Continuar editando"
         AppLanguage.SPANISH -> "Continuar editando"
@@ -4781,7 +5100,8 @@ object StringsE {
     }
     val errorPageHtmlSummary: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已编写自定义 HTML"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom HTML written"
+        AppLanguage.TURKISH -> "Özel HTML yazıldı"
+        AppLanguage.ENGLISH -> "Custom HTML written"
         AppLanguage.ARABIC -> "تم إعداد HTML مخصص"
         AppLanguage.PORTUGUESE -> "HTML personalizado escrito"
         AppLanguage.SPANISH -> "HTML personalizado escrito"
@@ -4793,7 +5113,8 @@ object StringsE {
     }
     val errorPageHtmlEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "还没有自定义 HTML，点击下方按钮在全屏代码编辑器里编写。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No custom HTML yet — tap the button below to compose it in the full-screen code editor."
+        AppLanguage.TURKISH -> "Henüz özel HTML yok — tam ekran kod düzenleyicide yazmak için aşağıdaki düğmeye dokunun."
+        AppLanguage.ENGLISH -> "No custom HTML yet — tap the button below to compose it in the full-screen code editor."
         AppLanguage.ARABIC -> "لا يوجد HTML مخصص بعد—انقر على الزر أدناه لكتابته في محرر الأكواد بملء الشاشة."
         AppLanguage.PORTUGUESE -> "Ainda não há HTML personalizado — toque no botão abaixo para compô-lo no editor de código em tela cheia."
         AppLanguage.SPANISH -> "Aún no hay HTML personalizado — toca el botón de abajo para redactarlo en el editor de código a pantalla completa."
@@ -4805,7 +5126,8 @@ object StringsE {
     }
     val errorPagePickMedia: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择图片或视频"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pick Image or Video"
+        AppLanguage.TURKISH -> "Görsel veya Video Seç"
+        AppLanguage.ENGLISH -> "Pick Image or Video"
         AppLanguage.ARABIC -> "اختر صورة أو فيديو"
         AppLanguage.PORTUGUESE -> "Escolher Imagem ou Vídeo"
         AppLanguage.SPANISH -> "Elegir Imagen o Video"
@@ -4817,7 +5139,8 @@ object StringsE {
     }
     val errorPageReplaceMedia: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "替换"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Replace"
+        AppLanguage.TURKISH -> "Değiştir"
+        AppLanguage.ENGLISH -> "Replace"
         AppLanguage.ARABIC -> "استبدال"
         AppLanguage.PORTUGUESE -> "Substituir"
         AppLanguage.SPANISH -> "Reemplazar"
@@ -4842,7 +5165,8 @@ object StringsE {
     }
     val errorPageMediaEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "还没有选择媒体，点击下方按钮从相册选一张图或一段视频。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No media selected yet — tap the button below to pick an image or video from your gallery."
+        AppLanguage.TURKISH -> "Henüz medya seçilmedi — galerinizden görsel veya video seçmek için aşağıdaki düğmeye dokunun."
+        AppLanguage.ENGLISH -> "No media selected yet — tap the button below to pick an image or video from your gallery."
         AppLanguage.ARABIC -> "لم يتم تحديد وسائط—انقر على الزر أدناه لاختيار صورة أو فيديو من المعرض."
         AppLanguage.PORTUGUESE -> "Nenhuma mídia selecionada — toque no botão abaixo para escolher uma imagem ou vídeo da galeria."
         AppLanguage.SPANISH -> "Aún no se ha seleccionado ningún medio — toca el botón de abajo para elegir una imagen o video de la galería."
@@ -4854,7 +5178,8 @@ object StringsE {
     }
     val errorPageMediaSelected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选择"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Selected"
+        AppLanguage.TURKISH -> "Seçildi"
+        AppLanguage.ENGLISH -> "Selected"
         AppLanguage.ARABIC -> "تم الاختيار"
         AppLanguage.PORTUGUESE -> "Selecionado"
         AppLanguage.SPANISH -> "Seleccionado"
@@ -4906,7 +5231,8 @@ object StringsE {
     }
     val keepEditing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "继续编辑"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep Editing"
+        AppLanguage.TURKISH -> "Düzenlemeyi Sürdür"
+        AppLanguage.ENGLISH -> "Keep Editing"
         AppLanguage.ARABIC -> "متابعة التحرير"
         AppLanguage.PORTUGUESE -> "Continuar Editando"
         AppLanguage.SPANISH -> "Seguir Editando"
@@ -4918,7 +5244,8 @@ object StringsE {
     }
     val writeCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编写代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Write Code"
+        AppLanguage.TURKISH -> "Kod Yaz"
+        AppLanguage.ENGLISH -> "Write Code"
         AppLanguage.ARABIC -> "كتابة الكود"
         AppLanguage.PORTUGUESE -> "Escrever Código"
         AppLanguage.SPANISH -> "Escribir Código"
@@ -4930,7 +5257,8 @@ object StringsE {
     }
     val writeCodeHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "直接在应用内编写代码，无需外部文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Write code directly in the app, no external files needed"
+        AppLanguage.TURKISH -> "Kodu doğrudan uygulamada yazın, harici dosya gerekmez"
+        AppLanguage.ENGLISH -> "Write code directly in the app, no external files needed"
         AppLanguage.ARABIC -> "اكتب الكود مباشرة في التطبيق، بدون ملفات خارجية"
         AppLanguage.PORTUGUESE -> "Escreva o código diretamente no app, sem arquivos externos"
         AppLanguage.SPANISH -> "Escribe el código directamente en la app, sin archivos externos"
@@ -4942,7 +5270,8 @@ object StringsE {
     }
     val htmlCodePlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在此输入 HTML 代码..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter HTML code here..."
+        AppLanguage.TURKISH -> "HTML kodunu buraya girin..."
+        AppLanguage.ENGLISH -> "Enter HTML code here..."
         AppLanguage.ARABIC -> "أدخل كود HTML هنا..."
         AppLanguage.PORTUGUESE -> "Insira o código HTML aqui..."
         AppLanguage.SPANISH -> "Introduce el código HTML aquí..."
@@ -4954,7 +5283,8 @@ object StringsE {
     }
     val codeEditorTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代码编辑器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Code Editor"
+        AppLanguage.TURKISH -> "Kod Düzenleyici"
+        AppLanguage.ENGLISH -> "Code Editor"
         AppLanguage.ARABIC -> "محرر الكود"
         AppLanguage.PORTUGUESE -> "Editor de Código"
         AppLanguage.SPANISH -> "Editor de Código"
@@ -4967,7 +5297,8 @@ object StringsE {
 
     val codeEditorFind: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查找"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Find"
+        AppLanguage.TURKISH -> "Bul"
+        AppLanguage.ENGLISH -> "Find"
         AppLanguage.ARABIC -> "بحث"
         AppLanguage.PORTUGUESE -> "Localizar"
         AppLanguage.SPANISH -> "Buscar"
@@ -4980,7 +5311,8 @@ object StringsE {
 
     val codeEditorFindHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入要查找的内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Find in code"
+        AppLanguage.TURKISH -> "Kodda bul"
+        AppLanguage.ENGLISH -> "Find in code"
         AppLanguage.ARABIC -> "ابحث في الكود"
         AppLanguage.PORTUGUESE -> "Localizar no código"
         AppLanguage.SPANISH -> "Buscar en el código"
@@ -4993,7 +5325,8 @@ object StringsE {
 
     val codeEditorFindNext: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下一个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Next"
+        AppLanguage.TURKISH -> "Sonraki"
+        AppLanguage.ENGLISH -> "Next"
         AppLanguage.ARABIC -> "التالي"
         AppLanguage.PORTUGUESE -> "Próximo"
         AppLanguage.SPANISH -> "Siguiente"
@@ -5006,7 +5339,8 @@ object StringsE {
 
     val codeEditorFindPrev: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上一个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Previous"
+        AppLanguage.TURKISH -> "Önceki"
+        AppLanguage.ENGLISH -> "Previous"
         AppLanguage.ARABIC -> "السابق"
         AppLanguage.PORTUGUESE -> "Anterior"
         AppLanguage.SPANISH -> "Anterior"
@@ -5019,7 +5353,8 @@ object StringsE {
 
     val codeEditorReplace: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "替换"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Replace"
+        AppLanguage.TURKISH -> "Değiştir"
+        AppLanguage.ENGLISH -> "Replace"
         AppLanguage.ARABIC -> "استبدال"
         AppLanguage.PORTUGUESE -> "Substituir"
         AppLanguage.SPANISH -> "Reemplazar"
@@ -5032,7 +5367,8 @@ object StringsE {
 
     val codeEditorReplaceAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全部替换"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Replace all"
+        AppLanguage.TURKISH -> "Tümünü değiştir"
+        AppLanguage.ENGLISH -> "Replace all"
         AppLanguage.ARABIC -> "استبدال الكل"
         AppLanguage.PORTUGUESE -> "Substituir tudo"
         AppLanguage.SPANISH -> "Reemplazar todo"
@@ -5045,7 +5381,8 @@ object StringsE {
 
     val codeEditorReplaceHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "替换为"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Replace with"
+        AppLanguage.TURKISH -> "Şununla değiştir"
+        AppLanguage.ENGLISH -> "Replace with"
         AppLanguage.ARABIC -> "استبدال بـ"
         AppLanguage.PORTUGUESE -> "Substituir por"
         AppLanguage.SPANISH -> "Reemplazar con"
@@ -5058,7 +5395,8 @@ object StringsE {
 
     val codeEditorMatchCase: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "区分大小写"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Match case"
+        AppLanguage.TURKISH -> "Büyük/küçük harf eşleştir"
+        AppLanguage.ENGLISH -> "Match case"
         AppLanguage.ARABIC -> "مطابقة حالة الأحرف"
         AppLanguage.PORTUGUESE -> "Diferenciar maiúsculas"
         AppLanguage.SPANISH -> "Coincidir mayúsculas"
@@ -5071,7 +5409,8 @@ object StringsE {
 
     val codeEditorNoMatches: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到匹配"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No matches"
+        AppLanguage.TURKISH -> "Eşleşme yok"
+        AppLanguage.ENGLISH -> "No matches"
         AppLanguage.ARABIC -> "لا توجد نتائج"
         AppLanguage.PORTUGUESE -> "Sem resultados"
         AppLanguage.SPANISH -> "Sin coincidencias"
@@ -5083,7 +5422,8 @@ object StringsE {
     }
     val codeEditorBinaryFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此文件是二进制文件（图片、字体等），不支持文本编辑"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This file is binary (image, font, etc.) and cannot be edited as text"
+        AppLanguage.TURKISH -> "Bu dosya ikili biçimde (görsel, yazı tipi vb.) ve metin olarak düzenlenemez"
+        AppLanguage.ENGLISH -> "This file is binary (image, font, etc.) and cannot be edited as text"
         AppLanguage.ARABIC -> "هذا ملف ثنائي (صورة أو خط وما إلى ذلك) ولا يمكن تحريره كنص"
         AppLanguage.PORTUGUESE -> "Este arquivo é binário (imagem, fonte etc.) e não pode ser editado como texto"
         AppLanguage.SPANISH -> "Este archivo es binario (imagen, fuente, etc.) y no se puede editar como texto"
@@ -5095,7 +5435,8 @@ object StringsE {
     }
     val codeEditorFileTooLarge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件过大（超过 1 MB），不支持在应用内编辑"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File is too large (over 1 MB) to edit in-app"
+        AppLanguage.TURKISH -> "Dosya uygulama içinde düzenlenemeyecek kadar büyük (1 MB üzeri)"
+        AppLanguage.ENGLISH -> "File is too large (over 1 MB) to edit in-app"
         AppLanguage.ARABIC -> "الملف كبير جدًا (أكثر من 1 ميغابايت) ولا يمكن تحريره داخل التطبيق"
         AppLanguage.PORTUGUESE -> "O arquivo é grande demais (mais de 1 MB) para editar no app"
         AppLanguage.SPANISH -> "El archivo es demasiado grande (más de 1 MB) para editarse en la app"
@@ -5108,7 +5449,8 @@ object StringsE {
 
     val codeEditorSoftWrap: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动换行"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Soft Wrap"
+        AppLanguage.TURKISH -> "Satır Kaydırma"
+        AppLanguage.ENGLISH -> "Soft Wrap"
         AppLanguage.ARABIC -> "التفاف النص"
         AppLanguage.PORTUGUESE -> "Quebra de linha"
         AppLanguage.SPANISH -> "Ajuste de línea"
@@ -5147,7 +5489,8 @@ object StringsE {
 
     fun codeEditorPosition(line: Int, col: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "行 $line，列 $col"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ln $line, Col $col"
+        AppLanguage.TURKISH -> "St $line, Süt $col"
+        AppLanguage.ENGLISH -> "Ln $line, Col $col"
         AppLanguage.ARABIC -> "سطر $line، عمود $col"
         AppLanguage.PORTUGUESE -> "Ln $line, Col $col"
         AppLanguage.SPANISH -> "Lín $line, Col $col"
@@ -5160,7 +5503,8 @@ object StringsE {
 
     fun codeEditorSelectionCount(count: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选 $count 字符"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$count selected"
+        AppLanguage.TURKISH -> "$count seçildi"
+        AppLanguage.ENGLISH -> "$count selected"
         AppLanguage.ARABIC -> "محدد $count"
         AppLanguage.PORTUGUESE -> "$count selecionados"
         AppLanguage.SPANISH -> "$count seleccionados"
@@ -5183,7 +5527,8 @@ object StringsE {
 
     val orWriteDirectly: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "或直接编写"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "or write directly"
+        AppLanguage.TURKISH -> "veya doğrudan yazın"
+        AppLanguage.ENGLISH -> "or write directly"
         AppLanguage.ARABIC -> "أو اكتب مباشرة"
         AppLanguage.PORTUGUESE -> "ou escreva diretamente"
         AppLanguage.SPANISH -> "o escribe directamente"
@@ -5196,7 +5541,8 @@ object StringsE {
 
     val deviceDisguiseTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设备伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Device Disguise"
+        AppLanguage.TURKISH -> "Cihaz Kılığı"
+        AppLanguage.ENGLISH -> "Device Disguise"
         AppLanguage.ARABIC -> "تمويه الجهاز"
         AppLanguage.PORTUGUESE -> "Disfarce de Dispositivo"
         AppLanguage.SPANISH -> "Disfraz de Dispositivo"
@@ -5209,7 +5555,8 @@ object StringsE {
 
     val deviceTypePhone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "手机"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Phone"
+        AppLanguage.TURKISH -> "Telefon"
+        AppLanguage.ENGLISH -> "Phone"
         AppLanguage.ARABIC -> "هاتف"
         AppLanguage.PORTUGUESE -> "Celular"
         AppLanguage.SPANISH -> "Teléfono"
@@ -5221,7 +5568,8 @@ object StringsE {
     }
     val deviceTypeTablet: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "平板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tablet"
+        AppLanguage.TURKISH -> "Tablet"
+        AppLanguage.ENGLISH -> "Tablet"
         AppLanguage.ARABIC -> "جهاز لوحي"
         AppLanguage.PORTUGUESE -> "Tablet"
         AppLanguage.SPANISH -> "Tablet"
@@ -5246,7 +5594,8 @@ object StringsE {
     }
     val deviceTypeLaptop: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "笔记本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Laptop"
+        AppLanguage.TURKISH -> "Dizüstü"
+        AppLanguage.ENGLISH -> "Laptop"
         AppLanguage.ARABIC -> "حاسوب محمول"
         AppLanguage.PORTUGUESE -> "Notebook"
         AppLanguage.SPANISH -> "Portátil"
@@ -5258,7 +5607,8 @@ object StringsE {
     }
     val deviceTypeWatch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "手表"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Watch"
+        AppLanguage.TURKISH -> "Saat"
+        AppLanguage.ENGLISH -> "Watch"
         AppLanguage.ARABIC -> "ساعة"
         AppLanguage.PORTUGUESE -> "Relógio"
         AppLanguage.SPANISH -> "Reloj"
@@ -5270,7 +5620,8 @@ object StringsE {
     }
     val deviceQuickSelect: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "快速选择"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Quick Select"
+        AppLanguage.TURKISH -> "Hızlı Seçim"
+        AppLanguage.ENGLISH -> "Quick Select"
         AppLanguage.ARABIC -> "اختيار سريع"
         AppLanguage.PORTUGUESE -> "Seleção Rápida"
         AppLanguage.SPANISH -> "Selección Rápida"
@@ -5282,7 +5633,8 @@ object StringsE {
     }
     val devicePopularPresets: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "热门设备"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Popular Devices"
+        AppLanguage.TURKISH -> "Popüler Cihazlar"
+        AppLanguage.ENGLISH -> "Popular Devices"
         AppLanguage.ARABIC -> "الأجهزة الشائعة"
         AppLanguage.PORTUGUESE -> "Dispositivos Populares"
         AppLanguage.SPANISH -> "Dispositivos Populares"
@@ -5295,7 +5647,8 @@ object StringsE {
 
     val deviceCustomUA: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 User-Agent"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom User-Agent"
+        AppLanguage.TURKISH -> "Özel User-Agent"
+        AppLanguage.ENGLISH -> "Custom User-Agent"
         AppLanguage.ARABIC -> "User-Agent مخصص"
         AppLanguage.PORTUGUESE -> "User-Agent Personalizado"
         AppLanguage.SPANISH -> "User-Agent Personalizado"
@@ -5307,7 +5660,8 @@ object StringsE {
     }
     val deviceCustomUAHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入完整的 User-Agent 字符串（覆盖自动生成）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter full User-Agent string (overrides auto-generated)"
+        AppLanguage.TURKISH -> "Tam User-Agent dizesini girin (otomatik oluşturulanın yerine geçer)"
+        AppLanguage.ENGLISH -> "Enter full User-Agent string (overrides auto-generated)"
         AppLanguage.ARABIC -> "أدخل سلسلة User-Agent الكاملة (يتجاوز التوليد التلقائي)"
         AppLanguage.PORTUGUESE -> "Insira a string completa do User-Agent (substitui a gerada automaticamente)"
         AppLanguage.SPANISH -> "Introduce la cadena completa de User-Agent (anula la generada automáticamente)"
@@ -5320,7 +5674,8 @@ object StringsE {
 
     val deviceDesktopViewport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "强制桌面视口"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Force Desktop Viewport"
+        AppLanguage.TURKISH -> "Masaüstü Görünümünü Zorla"
+        AppLanguage.ENGLISH -> "Force Desktop Viewport"
         AppLanguage.ARABIC -> "فرض عرض سطح المكتب"
         AppLanguage.PORTUGUESE -> "Forçar Viewport de Desktop"
         AppLanguage.SPANISH -> "Forzar Viewport de Escritorio"
@@ -5332,7 +5687,8 @@ object StringsE {
     }
     val deviceDesktopViewportHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用桌面宽度加载网页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Load pages with desktop width"
+        AppLanguage.TURKISH -> "Sayfaları masaüstü genişliğinde yükle"
+        AppLanguage.ENGLISH -> "Load pages with desktop width"
         AppLanguage.ARABIC -> "تحميل الصفحات بعرض سطح المكتب"
         AppLanguage.PORTUGUESE -> "Carregar páginas com largura de desktop"
         AppLanguage.SPANISH -> "Cargar páginas con ancho de escritorio"
@@ -5345,7 +5701,8 @@ object StringsE {
 
     val deviceCustomDevice: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义设备"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom Device"
+        AppLanguage.TURKISH -> "Özel Cihaz"
+        AppLanguage.ENGLISH -> "Custom Device"
         AppLanguage.ARABIC -> "جهاز مخصص"
         AppLanguage.PORTUGUESE -> "Dispositivo Personalizado"
         AppLanguage.SPANISH -> "Dispositivo Personalizado"
@@ -5357,7 +5714,8 @@ object StringsE {
     }
     val deviceCustomDeviceHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "手动配置设备名称、型号和分辨率"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Manually configure device name, model and resolution"
+        AppLanguage.TURKISH -> "Cihaz adını, modelini ve çözünürlüğünü elle yapılandırın"
+        AppLanguage.ENGLISH -> "Manually configure device name, model and resolution"
         AppLanguage.ARABIC -> "تكوين اسم الجهاز والطراز والدقة يدويًا"
         AppLanguage.PORTUGUESE -> "Configurar manualmente o nome, modelo e resolução do dispositivo"
         AppLanguage.SPANISH -> "Configurar manualmente el nombre, modelo y resolución del dispositivo"
@@ -5369,7 +5727,8 @@ object StringsE {
     }
     val deviceCustomName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设备名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Device Name"
+        AppLanguage.TURKISH -> "Cihaz Adı"
+        AppLanguage.ENGLISH -> "Device Name"
         AppLanguage.ARABIC -> "اسم الجهاز"
         AppLanguage.PORTUGUESE -> "Nome do Dispositivo"
         AppLanguage.SPANISH -> "Nombre del Dispositivo"
@@ -5381,7 +5740,8 @@ object StringsE {
     }
     val deviceCustomModelId: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设备型号标识"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Model Identifier"
+        AppLanguage.TURKISH -> "Model Tanımlayıcısı"
+        AppLanguage.ENGLISH -> "Model Identifier"
         AppLanguage.ARABIC -> "معرف الطراز"
         AppLanguage.PORTUGUESE -> "Identificador do Modelo"
         AppLanguage.SPANISH -> "Identificador del Modelo"
@@ -5393,7 +5753,8 @@ object StringsE {
     }
     val deviceCustomWidth: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "宽度 px"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Width px"
+        AppLanguage.TURKISH -> "Genişlik px"
+        AppLanguage.ENGLISH -> "Width px"
         AppLanguage.ARABIC -> "العرض px"
         AppLanguage.PORTUGUESE -> "Largura px"
         AppLanguage.SPANISH -> "Ancho px"
@@ -5405,7 +5766,8 @@ object StringsE {
     }
     val deviceCustomHeight: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "高度 px"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Height px"
+        AppLanguage.TURKISH -> "Yükseklik px"
+        AppLanguage.ENGLISH -> "Height px"
         AppLanguage.ARABIC -> "الارتفاع px"
         AppLanguage.PORTUGUESE -> "Altura px"
         AppLanguage.SPANISH -> "Alto px"
@@ -5417,7 +5779,8 @@ object StringsE {
     }
     val deviceCustomDensity: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "像素密度 (DPR)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pixel Density (DPR)"
+        AppLanguage.TURKISH -> "Piksel Yoğunluğu (DPR)"
+        AppLanguage.ENGLISH -> "Pixel Density (DPR)"
         AppLanguage.ARABIC -> "كثافة البكسل (DPR)"
         AppLanguage.PORTUGUESE -> "Densidade de Pixels (DPR)"
         AppLanguage.SPANISH -> "Densidad de Píxeles (DPR)"
@@ -5429,7 +5792,8 @@ object StringsE {
     }
     val deviceCustomApply: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用自定义配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Apply Custom Config"
+        AppLanguage.TURKISH -> "Özel Yapılandırmayı Uygula"
+        AppLanguage.ENGLISH -> "Apply Custom Config"
         AppLanguage.ARABIC -> "تطبيق التكوين المخصص"
         AppLanguage.PORTUGUESE -> "Aplicar Configuração Personalizada"
         AppLanguage.SPANISH -> "Aplicar Configuración Personalizada"
@@ -5456,7 +5820,8 @@ object StringsE {
 
     val antiCaptureTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "防抓包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Anti Packet Capture"
+        AppLanguage.TURKISH -> "Paket Yakalama Koruması"
+        AppLanguage.ENGLISH -> "Anti Packet Capture"
         AppLanguage.ARABIC -> "منع التقاط الحزم"
         AppLanguage.PORTUGUESE -> "Anti Captura de Pacotes"
         AppLanguage.SPANISH -> "Anti Captura de Paquetes"
@@ -5469,7 +5834,8 @@ object StringsE {
 
     val antiCaptureDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开启后，常规抓包软件（如 Charles、Fiddler）将无法截获网页内容；应用将忽略系统代理并拒绝抓包证书。不影响应用内自定义代理。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When enabled, common packet-capture tools (e.g. Charles, Fiddler) cannot intercept web content; the app ignores system proxy and rejects capture certificates. App-internal proxies are unaffected."
+        AppLanguage.TURKISH -> "Etkinleştirildiğinde yaygın paket yakalama araçları (ör. Charles, Fiddler) web içeriğini araya girip okuyamaz; uygulama sistem vekil sunucusunu yok sayar ve yakalama sertifikalarını reddeder. Uygulama içi vekil sunucular etkilenmez."
+        AppLanguage.ENGLISH -> "When enabled, common packet-capture tools (e.g. Charles, Fiddler) cannot intercept web content; the app ignores system proxy and rejects capture certificates. App-internal proxies are unaffected."
         AppLanguage.ARABIC -> "عند التفعيل، لا تستطيع أدوات التقاط الحزم الشائعة (مثل Charles وFiddler) اعتراض محتوى الويب؛ سيتجاهل التطبيق وكيل النظام ويرفض شهود الالتقاط. لا يؤثر على الوكلاء الداخليين للتطبيق."
         AppLanguage.PORTUGUESE -> "Quando ativado, ferramentas comuns de captura de pacotes (ex.: Charles, Fiddler) não conseguem interceptar o conteúdo da web; o app ignora o proxy do sistema e rejeita certificados de captura. Proxies internos do app não são afetados."
         AppLanguage.SPANISH -> "Cuando está activado, las herramientas comunes de captura de paquetes (p. ej. Charles, Fiddler) no pueden interceptar el contenido web; la app ignora el proxy del sistema y rechaza los certificados de captura. Los proxies internos de la app no se ven afectados."
@@ -5481,7 +5847,8 @@ object StringsE {
     }
     val hideStatusBarInVideoFullscreenTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频全屏时隐藏状态栏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Hide Status Bar in Video Fullscreen"
+        AppLanguage.TURKISH -> "Tam Ekran Videoda Durum Çubuğunu Gizle"
+        AppLanguage.ENGLISH -> "Hide Status Bar in Video Fullscreen"
         AppLanguage.ARABIC -> "إخفاء شريط الحالة في وضع ملء الشاشة للفيديو"
         AppLanguage.PORTUGUESE -> "Ocultar Barra de Status em Tela Cheia de Vídeo"
         AppLanguage.SPANISH -> "Ocultar Barra de Estado en Pantalla Completa de Vídeo"
@@ -5494,7 +5861,8 @@ object StringsE {
 
     val hideStatusBarInVideoFullscreenDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页视频进入全屏播放时自动隐藏状态栏，退出全屏后恢复（默认开启）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Automatically hide the status bar when a web video enters fullscreen playback and restore it on exit (on by default)"
+        AppLanguage.TURKISH -> "Web videosu tam ekran oynatmaya geçtiğinde durum çubuğunu otomatik gizle, çıkışta geri getir (varsayılan olarak açık)"
+        AppLanguage.ENGLISH -> "Automatically hide the status bar when a web video enters fullscreen playback and restore it on exit (on by default)"
         AppLanguage.ARABIC -> "إخفاء شريط الحالة تلقائيًا عند دخول فيديو الويب في وضع ملء الشاشة واستعادته عند الخروج (مفعّل افتراضيًا)"
         AppLanguage.PORTUGUESE -> "Oculta automaticamente a barra de status quando um vídeo da web entra em tela cheia e a restaura ao sair (ativado por padrão)"
         AppLanguage.SPANISH -> "Oculta automáticamente la barra de estado cuando un vídeo web entra en pantalla completa y la restaura al salir (activado de forma predeterminada)"
@@ -5924,7 +6292,8 @@ object StringsE {
 
     val advancedConfig: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "高级配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Advanced Config"
+        AppLanguage.TURKISH -> "Gelişmiş Yapılandırma"
+        AppLanguage.ENGLISH -> "Advanced Config"
         AppLanguage.ARABIC -> "إعدادات متقدمة"
         AppLanguage.PORTUGUESE -> "Configuração Avançada"
         AppLanguage.SPANISH -> "Configuración Avanzada"
@@ -5936,7 +6305,8 @@ object StringsE {
     }
     val animationPositionInfo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "动画位置信息"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Animation position info"
+        AppLanguage.TURKISH -> "Animasyon konum bilgisi"
+        AppLanguage.ENGLISH -> "Animation position info"
         AppLanguage.ARABIC -> "معلومات موضع الرسوم المتحركة"
         AppLanguage.PORTUGUESE -> "Informação de posição da animação"
         AppLanguage.SPANISH -> "Información de posición de animación"
@@ -5948,7 +6318,8 @@ object StringsE {
     }
     val apkBuildFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 构建失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Apk build failed"
+        AppLanguage.TURKISH -> "Apk derlenemedi"
+        AppLanguage.ENGLISH -> "Apk build failed"
         AppLanguage.ARABIC -> "فشل بناء APK"
         AppLanguage.PORTUGUESE -> "Falha ao compilar o APK"
         AppLanguage.SPANISH -> "Error al compilar el APK"
@@ -5973,7 +6344,8 @@ object StringsE {
     }
     val attachContext: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "附加上下文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Attach context"
+        AppLanguage.TURKISH -> "Bağlam ekle"
+        AppLanguage.ENGLISH -> "Attach context"
         AppLanguage.ARABIC -> "إرفاق السياق"
         AppLanguage.PORTUGUESE -> "Anexar contexto"
         AppLanguage.SPANISH -> "Adjuntar contexto"
@@ -5985,7 +6357,8 @@ object StringsE {
     }
     val btnCopy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制按钮"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Btn copy"
+        AppLanguage.TURKISH -> "Kopyala düğmesi"
+        AppLanguage.ENGLISH -> "Btn copy"
         AppLanguage.ARABIC -> "زر النسخ"
         AppLanguage.PORTUGUESE -> "Botão copiar"
         AppLanguage.SPANISH -> "Botón copiar"
@@ -6010,7 +6383,8 @@ object StringsE {
     }
     val crawlDepth: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "爬取深度"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Crawl depth"
+        AppLanguage.TURKISH -> "Tarama derinliği"
+        AppLanguage.ENGLISH -> "Crawl depth"
         AppLanguage.ARABIC -> "عمق الزحف"
         AppLanguage.PORTUGUESE -> "Profundidade de rastreamento"
         AppLanguage.SPANISH -> "Profundidad de rastreo"
@@ -6022,7 +6396,8 @@ object StringsE {
     }
     val depProjectCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "dep project count"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dep project count"
+        AppLanguage.TURKISH -> "Bağımlılık proje sayısı"
+        AppLanguage.ENGLISH -> "Dep project count"
         AppLanguage.ARABIC -> "dep project count"
         AppLanguage.PORTUGUESE -> "Contagem de projetos de dependências"
         AppLanguage.SPANISH -> "Recuento de proyectos de dependencias"
@@ -6034,7 +6409,8 @@ object StringsE {
     }
     val depthLayers: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 层"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d layers"
+        AppLanguage.TURKISH -> "%d katman"
+        AppLanguage.ENGLISH -> "%d layers"
         AppLanguage.ARABIC -> "%d طبقات"
         AppLanguage.PORTUGUESE -> "%d camadas"
         AppLanguage.SPANISH -> "%d capas"
@@ -6046,7 +6422,8 @@ object StringsE {
     }
     val downloadCdnDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载跨域 CDN 资源（JS/CSS/字体等）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download cross-origin CDN resources (JS/CSS/fonts)"
+        AppLanguage.TURKISH -> "Farklı kaynaktaki CDN kaynaklarını indir (JS/CSS/yazı tipleri)"
+        AppLanguage.ENGLISH -> "Download cross-origin CDN resources (JS/CSS/fonts)"
         AppLanguage.ARABIC -> "تنزيل موارد CDN عبر النطاقات (JS/CSS/خطوط)"
         AppLanguage.PORTUGUESE -> "Baixar recursos CDN de origem cruzada (JS/CSS/fontes)"
         AppLanguage.SPANISH -> "Descargar recursos CDN de origen cruzado (JS/CSS/fuentes)"
@@ -6058,7 +6435,8 @@ object StringsE {
     }
     val downloadCdnResources: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载 CDN 资源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download CDN resources"
+        AppLanguage.TURKISH -> "CDN kaynaklarını indir"
+        AppLanguage.ENGLISH -> "Download CDN resources"
         AppLanguage.ARABIC -> "تنزيل موارد CDN"
         AppLanguage.PORTUGUESE -> "Baixar recursos CDN"
         AppLanguage.SPANISH -> "Descargar recursos CDN"
@@ -6070,7 +6448,8 @@ object StringsE {
     }
     val editLrc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "edit lrc"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit lrc"
+        AppLanguage.TURKISH -> "lrc düzenle"
+        AppLanguage.ENGLISH -> "Edit lrc"
         AppLanguage.ARABIC -> "edit lrc"
         AppLanguage.PORTUGUESE -> "Editar LRC"
         AppLanguage.SPANISH -> "Editar LRC"
@@ -6082,7 +6461,8 @@ object StringsE {
     }
     val geckoPagePluginNote: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面插件（样式、开关、面板）会运行。Chrome 扩展和依赖 GM 接口的用户脚本仍需要系统 WebView"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Page plugins (styles, toggles, and panels) run. Chrome extensions and userscripts that need GM APIs still need System WebView"
+        AppLanguage.TURKISH -> "Sayfa eklentileri (stiller, anahtarlar ve paneller) çalışır. Chrome uzantıları ve GM API'leri gerektiren kullanıcı betikleri için yine System WebView gerekir"
+        AppLanguage.ENGLISH -> "Page plugins (styles, toggles, and panels) run. Chrome extensions and userscripts that need GM APIs still need System WebView"
         AppLanguage.ARABIC -> "إضافات الصفحة (الأنماط والمفاتيح واللوحات) تعمل. إضافات Chrome وسكربتات GM ما زالت تحتاج WebView النظام"
         AppLanguage.PORTUGUESE -> "Plugins de página (estilos, interruptores e painéis) funcionam. Extensões Chrome e userscripts que precisam das APIs GM ainda exigem o WebView do sistema"
         AppLanguage.SPANISH -> "Los plugins de página (estilos, interruptores y paneles) sí se ejecutan. Las extensiones de Chrome y los userscripts que necesitan las API GM siguen requiriendo el WebView del sistema"
@@ -6094,7 +6474,8 @@ object StringsE {
     }
     val engineGeckoviewDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "engine geckoview"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Engine geckoview"
+        AppLanguage.TURKISH -> "Motor geckoview"
+        AppLanguage.ENGLISH -> "Engine geckoview"
         AppLanguage.ARABIC -> "engine geckoview"
         AppLanguage.PORTUGUESE -> "Motor GeckoView"
         AppLanguage.SPANISH -> "Motor GeckoView"
@@ -6106,7 +6487,8 @@ object StringsE {
     }
     val engineSystemWebviewDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "engine system webview"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Engine system webview"
+        AppLanguage.TURKISH -> "Motor system webview"
+        AppLanguage.ENGLISH -> "Engine system webview"
         AppLanguage.ARABIC -> "engine system webview"
         AppLanguage.PORTUGUESE -> "Motor System WebView"
         AppLanguage.SPANISH -> "Motor System WebView"
@@ -6118,7 +6500,8 @@ object StringsE {
     }
     val envInstallFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "环境安装失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Environment install failed"
+        AppLanguage.TURKISH -> "Ortam kurulumu başarısız"
+        AppLanguage.ENGLISH -> "Environment install failed"
         AppLanguage.ARABIC -> "فشل تثبيت بيئة البناء"
         AppLanguage.PORTUGUESE -> "Falha na instalação do ambiente"
         AppLanguage.SPANISH -> "Error en la instalación del entorno"
@@ -6130,7 +6513,8 @@ object StringsE {
     }
     val extracting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "extracting"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extracting"
+        AppLanguage.TURKISH -> "Çıkarılıyor"
+        AppLanguage.ENGLISH -> "Extracting"
         AppLanguage.ARABIC -> "extracting"
         AppLanguage.PORTUGUESE -> "Extraindo"
         AppLanguage.SPANISH -> "Extrayendo"
@@ -6142,7 +6526,8 @@ object StringsE {
     }
     val fullErrorReport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完整错误报告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Full error report"
+        AppLanguage.TURKISH -> "Tam hata raporu"
+        AppLanguage.ENGLISH -> "Full error report"
         AppLanguage.ARABIC -> "تقرير الخطأ الكامل"
         AppLanguage.PORTUGUESE -> "Relatório completo de erros"
         AppLanguage.SPANISH -> "Informe completo de errores"
@@ -6154,7 +6539,8 @@ object StringsE {
     }
     val htmlCannotReadFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTML 无法读取文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Html cannot read file"
+        AppLanguage.TURKISH -> "Html dosyayı okuyamıyor"
+        AppLanguage.ENGLISH -> "Html cannot read file"
         AppLanguage.ARABIC -> "HTML لا يمكن قراءة الملف"
         AppLanguage.PORTUGUESE -> "HTML não consegue ler o ficheiro"
         AppLanguage.SPANISH -> "HTML no puede leer el archivo"
@@ -6166,7 +6552,8 @@ object StringsE {
     }
     val indexOf: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "索引位置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Index of"
+        AppLanguage.TURKISH -> "Dizini"
+        AppLanguage.ENGLISH -> "Index of"
         AppLanguage.ARABIC -> "موضع الفهرس"
         AppLanguage.PORTUGUESE -> "Índice de"
         AppLanguage.SPANISH -> "Índice de"
@@ -6178,7 +6565,8 @@ object StringsE {
     }
     val indexOfFirst: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "首个匹配索引"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Index of first"
+        AppLanguage.TURKISH -> "İlkinin dizini"
+        AppLanguage.ENGLISH -> "Index of first"
         AppLanguage.ARABIC -> "موضع أول فهرس"
         AppLanguage.PORTUGUESE -> "Índice do primeiro"
         AppLanguage.SPANISH -> "Índice del primero"
@@ -6190,7 +6578,8 @@ object StringsE {
     }
     val joinToString: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拼接为字符串"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Join to string"
+        AppLanguage.TURKISH -> "Dizeye birleştir"
+        AppLanguage.ENGLISH -> "Join to string"
         AppLanguage.ARABIC -> "ضمّ إلى سلسلة نصية"
         AppLanguage.PORTUGUESE -> "Juntar em string"
         AppLanguage.SPANISH -> "Unir en cadena"
@@ -6202,7 +6591,8 @@ object StringsE {
     }
     val langChineseSimplified: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "简体中文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Simplified Chinese"
+        AppLanguage.TURKISH -> "Basitleştirilmiş Çince"
+        AppLanguage.ENGLISH -> "Simplified Chinese"
         AppLanguage.ARABIC -> "الصينية المبسطة"
         AppLanguage.PORTUGUESE -> "Chinês Simplificado"
         AppLanguage.SPANISH -> "Chino Simplificado"
@@ -6214,7 +6604,8 @@ object StringsE {
     }
     val langChineseTraditional: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "繁體中文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Traditional Chinese"
+        AppLanguage.TURKISH -> "Geleneksel Çince"
+        AppLanguage.ENGLISH -> "Traditional Chinese"
         AppLanguage.ARABIC -> "الصينية التقليدية"
         AppLanguage.PORTUGUESE -> "Chinês Tradicional"
         AppLanguage.SPANISH -> "Chino Tradicional"
@@ -6226,7 +6617,8 @@ object StringsE {
     }
     val langKorean: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "韩文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Korean"
+        AppLanguage.TURKISH -> "Korece"
+        AppLanguage.ENGLISH -> "Korean"
         AppLanguage.ARABIC -> "الكورية"
         AppLanguage.PORTUGUESE -> "Coreano"
         AppLanguage.SPANISH -> "Coreano"
@@ -6238,7 +6630,8 @@ object StringsE {
     }
     val langSpanish: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "西班牙语"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Spanish"
+        AppLanguage.TURKISH -> "İspanyolca"
+        AppLanguage.ENGLISH -> "Spanish"
         AppLanguage.ARABIC -> "الإسبانية"
         AppLanguage.PORTUGUESE -> "Espanhol"
         AppLanguage.SPANISH -> "Español"
@@ -6250,7 +6643,8 @@ object StringsE {
     }
     val langFrench: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "法文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "French"
+        AppLanguage.TURKISH -> "Fransızca"
+        AppLanguage.ENGLISH -> "French"
         AppLanguage.ARABIC -> "الفرنسية"
         AppLanguage.PORTUGUESE -> "Francês"
         AppLanguage.SPANISH -> "Francés"
@@ -6262,7 +6656,8 @@ object StringsE {
     }
     val langGerman: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "德文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "German"
+        AppLanguage.TURKISH -> "Almanca"
+        AppLanguage.ENGLISH -> "German"
         AppLanguage.ARABIC -> "الألمانية"
         AppLanguage.PORTUGUESE -> "Alemão"
         AppLanguage.SPANISH -> "Alemán"
@@ -6274,7 +6669,8 @@ object StringsE {
     }
     val langPortugueseBrazil: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "葡萄牙语（巴西）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Portuguese (Brazil)"
+        AppLanguage.TURKISH -> "Portekizce (Brezilya)"
+        AppLanguage.ENGLISH -> "Portuguese (Brazil)"
         AppLanguage.ARABIC -> "البرتغالية (البرازيل)"
         AppLanguage.PORTUGUESE -> "Português (Brasil)"
         AppLanguage.SPANISH -> "Portugués (Brasil)"
@@ -6286,7 +6682,8 @@ object StringsE {
     }
     val largeFileWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "大文件警告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Large file warning"
+        AppLanguage.TURKISH -> "Büyük dosya uyarısı"
+        AppLanguage.ENGLISH -> "Large file warning"
         AppLanguage.ARABIC -> "تحذير ملف كبير"
         AppLanguage.PORTUGUESE -> "Aviso de arquivo grande"
         AppLanguage.SPANISH -> "Advertencia de archivo grande"
@@ -6298,7 +6695,8 @@ object StringsE {
     }
     val lrcAddLine: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词添加一行"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lrc add line"
+        AppLanguage.TURKISH -> "Lrc satır ekle"
+        AppLanguage.ENGLISH -> "Lrc add line"
         AppLanguage.ARABIC -> "إضافة سطر كلمات"
         AppLanguage.PORTUGUESE -> "Adicionar linha de letra"
         AppLanguage.SPANISH -> "Añadir línea de letra"
@@ -6310,7 +6708,8 @@ object StringsE {
     }
     val lrcBackward5s: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词后退5秒"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lrc backward5s"
+        AppLanguage.TURKISH -> "Lrc 5 sn geri"
+        AppLanguage.ENGLISH -> "Lrc backward5s"
         AppLanguage.ARABIC -> "كلمات للخلف ٥ ثوانٍ"
         AppLanguage.PORTUGUESE -> "Letra retroceder 5s"
         AppLanguage.SPANISH -> "Letra retroceder 5s"
@@ -6322,7 +6721,8 @@ object StringsE {
     }
     val lrcForward5s: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词前进5秒"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lrc forward5s"
+        AppLanguage.TURKISH -> "Lrc 5 sn ileri"
+        AppLanguage.ENGLISH -> "Lrc forward5s"
         AppLanguage.ARABIC -> "كلمات للأمام ٥ ثوانٍ"
         AppLanguage.PORTUGUESE -> "Letra avançar 5s"
         AppLanguage.SPANISH -> "Letra avanzar 5s"
@@ -6334,7 +6734,8 @@ object StringsE {
     }
     val lrcMoveDown: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词下移"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lrc move down"
+        AppLanguage.TURKISH -> "Lrc aşağı taşı"
+        AppLanguage.ENGLISH -> "Lrc move down"
         AppLanguage.ARABIC -> "تحريك الكلمات للأسفل"
         AppLanguage.PORTUGUESE -> "Letra mover para baixo"
         AppLanguage.SPANISH -> "Letra mover abajo"
@@ -6346,7 +6747,8 @@ object StringsE {
     }
     val lrcMoveUp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词上移"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lrc move up"
+        AppLanguage.TURKISH -> "Lrc yukarı taşı"
+        AppLanguage.ENGLISH -> "Lrc move up"
         AppLanguage.ARABIC -> "تحريك الكلمات للأعلى"
         AppLanguage.PORTUGUESE -> "Letra mover para cima"
         AppLanguage.SPANISH -> "Letra mover arriba"
@@ -6358,7 +6760,8 @@ object StringsE {
     }
     val lrcSave: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存歌词"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lrc save"
+        AppLanguage.TURKISH -> "Lrc kaydet"
+        AppLanguage.ENGLISH -> "Lrc save"
         AppLanguage.ARABIC -> "حفظ الكلمات"
         AppLanguage.PORTUGUESE -> "Salvar letra"
         AppLanguage.SPANISH -> "Guardar letra"
@@ -6370,7 +6773,8 @@ object StringsE {
     }
     val lrcTimeAdjust: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词时间调整"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lrc time adjust"
+        AppLanguage.TURKISH -> "Lrc zaman ayarı"
+        AppLanguage.ENGLISH -> "Lrc time adjust"
         AppLanguage.ARABIC -> "ضبط وقت الكلمات"
         AppLanguage.PORTUGUESE -> "Ajustar tempo da letra"
         AppLanguage.SPANISH -> "Ajustar tiempo de la letra"
@@ -6382,7 +6786,8 @@ object StringsE {
     }
     val myOfflineApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "我的离线应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "My Offline App"
+        AppLanguage.TURKISH -> "Çevrimdışı Uygulamam"
+        AppLanguage.ENGLISH -> "My Offline App"
         AppLanguage.ARABIC -> "my offline app"
         AppLanguage.PORTUGUESE -> "Meu App Offline"
         AppLanguage.SPANISH -> "Mi App Offline"
@@ -6395,7 +6800,8 @@ object StringsE {
 
     val publicBuildReport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "公开构建报告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Public build report"
+        AppLanguage.TURKISH -> "Herkese açık derleme raporu"
+        AppLanguage.ENGLISH -> "Public build report"
         AppLanguage.ARABIC -> "تقرير بناء عام"
         AppLanguage.PORTUGUESE -> "Relatório público de compilação"
         AppLanguage.SPANISH -> "Informe público de compilación"
@@ -6408,7 +6814,8 @@ object StringsE {
 
     val copyPublicBuildReport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制公开报告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copy public report"
+        AppLanguage.TURKISH -> "Herkese açık raporu kopyala"
+        AppLanguage.ENGLISH -> "Copy public report"
         AppLanguage.ARABIC -> "نسخ التقرير العام"
         AppLanguage.PORTUGUESE -> "Copiar relatório público"
         AppLanguage.SPANISH -> "Copiar informe público"
@@ -6421,7 +6828,8 @@ object StringsE {
 
     val permissionConfigTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "权限配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Permission Configuration"
+        AppLanguage.TURKISH -> "İzin Yapılandırması"
+        AppLanguage.ENGLISH -> "Permission Configuration"
         AppLanguage.ARABIC -> "تكوين الأذونات"
         AppLanguage.PORTUGUESE -> "Configuração de Permissões"
         AppLanguage.SPANISH -> "Configuración de Permisos"
@@ -6433,7 +6841,8 @@ object StringsE {
     }
     val permissionConfigDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "按官方权限表填写，从 API 23 到 Android 17。每一行是一条第三方能声明的权限，标了引入和废弃的 API。签名级和系统内部权限不在这里。有网络时默认带上局域网，可以单独关掉。读取应用列表要勾了才写入生成的 APK，Play 可能拒审。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Filled from the official table, API 23 through Android 17. Each row is one permission a third-party app can declare, with the API that added or deprecated it. Signature and internal permissions are absent. Local network is included with the network unless you turn that row off. Installed-app list is written into the generated APK only when checked, and Play may reject it."
+        AppLanguage.TURKISH -> "API 23'ten Android 17'ye kadar resmi tablodan dolduruldu. Her satır, üçüncü taraf bir uygulamanın bildirebileceği bir izni, onu ekleyen veya kullanımdan kaldıran API ile birlikte gösterir. İmza ve dahili izinler yer almaz. Yerel ağ, o satırı kapatmadığınız sürece ağ ile birlikte dahil edilir. Yüklü uygulama listesi yalnızca işaretlendiğinde oluşturulan APK'ye yazılır ve Play bunu reddedebilir."
+        AppLanguage.ENGLISH -> "Filled from the official table, API 23 through Android 17. Each row is one permission a third-party app can declare, with the API that added or deprecated it. Signature and internal permissions are absent. Local network is included with the network unless you turn that row off. Installed-app list is written into the generated APK only when checked, and Play may reject it."
         AppLanguage.ARABIC -> "مملوء من الجدول الرسمي، من API 23 إلى أندرويد 17. كل صف إذن واحد يمكن لتطبيق طرف ثالث إعلانه، مع واجهة الإضافة أو الإهمال. أذونات التوقيع والداخلية غير موجودة. الشبكة المحلية تأتي مع الشبكة ما لم توقف ذلك الصف. قائمة التطبيقات تُكتب في APK المولَّد فقط عند التحديد، وقد ترفضها Play."
         AppLanguage.PORTUGUESE -> "Preenchido pela tabela oficial, da API 23 ao Android 17. Cada linha é uma permissão que um app de terceiros pode declarar, com a API que a adicionou ou tornou obsoleta. Permissões de assinatura e internas não aparecem. A rede local entra com a rede, salvo se você desligar essa linha. A lista de apps só vai para o APK gerado se marcada, e a Play pode recusar."
         AppLanguage.SPANISH -> "Rellenado con la tabla oficial, de la API 23 a Android 17. Cada fila es un permiso que una app de terceros puede declarar, con la API que lo añadió o dejó obsoleto. No están los de firma ni los internos. La red local va con la red salvo que apagues esa fila. La lista de apps solo entra en el APK generado si la marcas, y Play puede rechazarla."
@@ -6445,7 +6854,8 @@ object StringsE {
     }
     val permissionEnabledCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已启用 %d 项权限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d permission(s) enabled"
+        AppLanguage.TURKISH -> "%d izin etkin"
+        AppLanguage.ENGLISH -> "%d permission(s) enabled"
         AppLanguage.ARABIC -> "%d إذن مُفعّل"
         AppLanguage.PORTUGUESE -> "%d permissão(ões) ativada(s)"
         AppLanguage.SPANISH -> "%d permiso(s) activado(s)"
@@ -6457,7 +6867,8 @@ object StringsE {
     }
     val permissionClearAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全部清除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear all"
+        AppLanguage.TURKISH -> "Tümünü temizle"
+        AppLanguage.ENGLISH -> "Clear all"
         AppLanguage.ARABIC -> "مسح الكل"
         AppLanguage.PORTUGUESE -> "Limpar tudo"
         AppLanguage.SPANISH -> "Limpiar todo"
@@ -6469,7 +6880,8 @@ object StringsE {
     }
     val permissionAutoEnabledBy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "因以下功能自动启用：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-enabled by: %s"
+        AppLanguage.TURKISH -> "Otomatik etkinleştiren: %s"
+        AppLanguage.ENGLISH -> "Auto-enabled by: %s"
         AppLanguage.ARABIC -> "مُفعَّل تلقائياً بواسطة: %s"
         AppLanguage.PORTUGUESE -> "Ativado automaticamente por: %s"
         AppLanguage.SPANISH -> "Activado automáticamente por: %s"
@@ -6481,7 +6893,8 @@ object StringsE {
     }
     val permissionAutoEnabledSummary: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "有 %d 项权限因已开启的功能自动勾选，可在下方查看来源。关闭对应功能后可手动取消。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d permission(s) were auto-checked by enabled features. See sources below. Turn off the related feature to clear them."
+        AppLanguage.TURKISH -> "%d izin, etkin özellikler tarafından otomatik işaretlendi. Kaynakları aşağıda görebilirsiniz. Kaldırmak için ilgili özelliği kapatın."
+        AppLanguage.ENGLISH -> "%d permission(s) were auto-checked by enabled features. See sources below. Turn off the related feature to clear them."
         AppLanguage.ARABIC -> "تم تحديد %d إذن تلقائياً بواسطة الميزات المفعّلة. انظر المصادر أدناه. أوقف الميزة ذات الصلة لإلغاء التحديد."
         AppLanguage.PORTUGUESE -> "%d permissão(ões) foram marcadas automaticamente por recursos ativos. Veja as origens abaixo. Desative o recurso relacionado para limpar."
         AppLanguage.SPANISH -> "%d permiso(s) se marcaron automáticamente por funciones activas. Vea los orígenes abajo. Desactive la función relacionada para quitarlos."
@@ -6493,7 +6906,8 @@ object StringsE {
     }
     val permissionConfigButton: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "配置权限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Configure Permissions"
+        AppLanguage.TURKISH -> "İzinleri Yapılandır"
+        AppLanguage.ENGLISH -> "Configure Permissions"
         AppLanguage.ARABIC -> "تكوين الأذونات"
         AppLanguage.PORTUGUESE -> "Configurar Permissões"
         AppLanguage.SPANISH -> "Configurar Permisos"
@@ -6506,7 +6920,8 @@ object StringsE {
 
     val permissionPresetNone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "None"
+        AppLanguage.TURKISH -> "Yok"
+        AppLanguage.ENGLISH -> "None"
         AppLanguage.ARABIC -> "بدون"
         AppLanguage.PORTUGUESE -> "Nenhum"
         AppLanguage.SPANISH -> "Ninguno"
@@ -6518,7 +6933,8 @@ object StringsE {
     }
     val permissionPresetMinimal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "极简"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minimal"
+        AppLanguage.TURKISH -> "Minimal"
+        AppLanguage.ENGLISH -> "Minimal"
         AppLanguage.ARABIC -> "أدنى"
         AppLanguage.PORTUGUESE -> "Mínimo"
         AppLanguage.SPANISH -> "Mínimo"
@@ -6530,7 +6946,8 @@ object StringsE {
     }
     val permissionPresetStandard: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "标准"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Standard"
+        AppLanguage.TURKISH -> "Standart"
+        AppLanguage.ENGLISH -> "Standard"
         AppLanguage.ARABIC -> "قياسي"
         AppLanguage.PORTUGUESE -> "Padrão"
         AppLanguage.SPANISH -> "Estándar"
@@ -6556,7 +6973,8 @@ object StringsE {
 
     val permissionConflictTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "权限冲突提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Permission Conflict Warning"
+        AppLanguage.TURKISH -> "İzin Çakışması Uyarısı"
+        AppLanguage.ENGLISH -> "Permission Conflict Warning"
         AppLanguage.ARABIC -> "تحذير تعارض الأذونات"
         AppLanguage.PORTUGUESE -> "Aviso de Conflito de Permissões"
         AppLanguage.SPANISH -> "Advertencia de Conflicto de Permisos"
@@ -6568,7 +6986,8 @@ object StringsE {
     }
     val permissionConflictMediaVsLegacy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "READ_MEDIA_* (Android 13+) 与 READ/WRITE_EXTERNAL_STORAGE 功能重叠，建议只保留其中一组"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "READ_MEDIA_* (Android 13+) overlaps with READ/WRITE_EXTERNAL_STORAGE, keep only one group"
+        AppLanguage.TURKISH -> "READ_MEDIA_* (Android 13+), READ/WRITE_EXTERNAL_STORAGE ile çakışır; yalnızca bir grubu tutun"
+        AppLanguage.ENGLISH -> "READ_MEDIA_* (Android 13+) overlaps with READ/WRITE_EXTERNAL_STORAGE, keep only one group"
         AppLanguage.ARABIC -> "READ_MEDIA_* (أندرويد 13+) يتداخل مع READ/WRITE_EXTERNAL_STORAGE، احتفظ بمجموعة واحدة فقط"
         AppLanguage.PORTUGUESE -> "READ_MEDIA_* (Android 13+) se sobrepõe a READ/WRITE_EXTERNAL_STORAGE, mantenha apenas um grupo"
         AppLanguage.SPANISH -> "READ_MEDIA_* (Android 13+) se superpone con READ/WRITE_EXTERNAL_STORAGE, mantén solo un grupo"
@@ -6580,7 +6999,8 @@ object StringsE {
     }
     val permissionConflictSmsRisk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "SMS 权限属于高敏感权限，Google Play 对此类权限审核极为严格，非必要不建议启用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "SMS permissions are highly sensitive. Google Play reviews them strictly. Avoid unless necessary"
+        AppLanguage.TURKISH -> "SMS izinleri son derece hassastır. Google Play bunları sıkı biçimde inceler. Gerekmedikçe kullanmayın"
+        AppLanguage.ENGLISH -> "SMS permissions are highly sensitive. Google Play reviews them strictly. Avoid unless necessary"
         AppLanguage.ARABIC -> "أذونات SMS حساسة للغاية. يراجعها Google Play بصرامة. تجنبها ما لم تكن ضرورية"
         AppLanguage.PORTUGUESE -> "Permissões de SMS são altamente sensíveis. O Google Play as revisa com rigor. Evite a menos que seja necessário"
         AppLanguage.SPANISH -> "Los permisos de SMS son altamente sensibles. Google Play los revisa con rigor. Evítalos a menos que sea necesario"
@@ -6592,7 +7012,8 @@ object StringsE {
     }
     val permissionConflictCallRisk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "CALL_PHONE / PROCESS_OUTGOING_CALLS 属于高敏感权限，Google Play 可能拒绝上架"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "CALL_PHONE / PROCESS_OUTGOING_CALLS are highly sensitive. Google Play may reject the listing"
+        AppLanguage.TURKISH -> "CALL_PHONE / PROCESS_OUTGOING_CALLS son derece hassastır. Google Play uygulama listelemesini reddedebilir"
+        AppLanguage.ENGLISH -> "CALL_PHONE / PROCESS_OUTGOING_CALLS are highly sensitive. Google Play may reject the listing"
         AppLanguage.ARABIC -> "CALL_PHONE / PROCESS_OUTGOING_CALLS حساسة للغاية. قد يرفض Google Play الإدراج"
         AppLanguage.PORTUGUESE -> "CALL_PHONE / PROCESS_OUTGOING_CALLS são altamente sensíveis. O Google Play pode rejeitar a listagem"
         AppLanguage.SPANISH -> "CALL_PHONE / PROCESS_OUTGOING_CALLS son altamente sensibles. Google Play puede rechazar la publicación"
@@ -6604,7 +7025,8 @@ object StringsE {
     }
     val permissionConflictQueryAllPackages: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "QUERY_ALL_PACKAGES（读取应用列表）是 Play 受限权限，上架需要单独申报；侧载安装一般会直接授予"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "QUERY_ALL_PACKAGES (installed-app list) is Play-restricted and needs a declaration for listing. Sideload installs usually grant it"
+        AppLanguage.TURKISH -> "QUERY_ALL_PACKAGES (yüklü uygulama listesi) Play tarafından kısıtlanmıştır ve listeleme için beyan gerektirir. Dışarıdan yüklemelerde genellikle verilir"
+        AppLanguage.ENGLISH -> "QUERY_ALL_PACKAGES (installed-app list) is Play-restricted and needs a declaration for listing. Sideload installs usually grant it"
         AppLanguage.ARABIC -> "QUERY_ALL_PACKAGES (قائمة التطبيقات) مقيّد في Play ويحتاج إعلاناً للنشر. التثبيت الجانبي يمنحه عادة"
         AppLanguage.PORTUGUESE -> "QUERY_ALL_PACKAGES (lista de apps) é restrito na Play e exige declaração. Instalações sideload costumam concedê-lo"
         AppLanguage.SPANISH -> "QUERY_ALL_PACKAGES (lista de apps) está restringido en Play y requiere declaración. Sideload suele concederlo"
@@ -6617,7 +7039,8 @@ object StringsE {
 
     val permissionPlayRestrictedWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "这条权限网页套壳很少真正用到。打开只会写进清单并可能弹系统框；页面 JS 没有对应 API。Play 审核很容易拒绝。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Wrapper pages rarely use this. Enabling it only declares it and may show a system prompt; page JS has no matching API. Play review often rejects it."
+        AppLanguage.TURKISH -> "Sarmalayıcı sayfalar bunu nadiren kullanır. Etkinleştirmek yalnızca izni bildirir ve bir sistem istemi gösterebilir; sayfa JS'sinde buna karşılık gelen bir API yoktur. Play incelemesi bunu sıklıkla reddeder."
+        AppLanguage.ENGLISH -> "Wrapper pages rarely use this. Enabling it only declares it and may show a system prompt; page JS has no matching API. Play review often rejects it."
         AppLanguage.ARABIC -> "صفحات الغلاف نادراً ما تستخدم هذا. تفعيله يعلنه فقط وقد يظهر مطالبة نظام؛ لا يوجد API في JS. مراجعة Play ترفضه غالباً."
         AppLanguage.PORTUGUESE -> "Páginas wrapper quase não usam isto. Ativar só declara e pode mostrar um aviso do sistema; JS não tem API. A Play costuma recusar."
         AppLanguage.SPANISH -> "Las páginas wrapper casi no lo usan. Activarlo solo lo declara y puede mostrar un aviso; JS no tiene API. Play suele rechazarlo."
@@ -6630,7 +7053,8 @@ object StringsE {
 
     val projectSyncFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "project sync失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project sync failed"
+        AppLanguage.TURKISH -> "Proje eşitlemesi başarısız"
+        AppLanguage.ENGLISH -> "Project sync failed"
         AppLanguage.ARABIC -> "فشل project sync"
         AppLanguage.PORTUGUESE -> "Falha na sincronização do projeto"
         AppLanguage.SPANISH -> "Error al sincronizar el proyecto"
@@ -6643,7 +7067,8 @@ object StringsE {
 
     val readBuildLogFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "read build log失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Read build log failed"
+        AppLanguage.TURKISH -> "Derleme günlüğü okunamadı"
+        AppLanguage.ENGLISH -> "Read build log failed"
         AppLanguage.ARABIC -> "فشل read build log"
         AppLanguage.PORTUGUESE -> "Falha ao ler o log de build"
         AppLanguage.SPANISH -> "Error al leer el log de compilación"
@@ -6656,7 +7081,8 @@ object StringsE {
 
     val scraperLongDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动抓取网站前端文件并保存到本地，支持 HTML/CSS/JS/图片/字体等资源，离线浏览无需网络。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Automatically scrape website frontend files and save locally. Supports HTML/CSS/JS/images/fonts for offline browsing."
+        AppLanguage.TURKISH -> "Web sitesinin ön yüz dosyalarını otomatik olarak çekip yerel olarak kaydedin. Çevrimdışı gezinme için HTML/CSS/JS/görseller/yazı tipleri desteklenir."
+        AppLanguage.ENGLISH -> "Automatically scrape website frontend files and save locally. Supports HTML/CSS/JS/images/fonts for offline browsing."
         AppLanguage.ARABIC -> "الزحف التلقائي لملفات الواجهة الأمامية وحفظها محليًا. يدعم HTML/CSS/JS/الصور/الخطوط للتصفح دون اتصال."
         AppLanguage.PORTUGUESE -> "Extrair automaticamente os arquivos frontend do site e salvá-los localmente. Suporta HTML/CSS/JS/imagens/fontes para navegação offline."
         AppLanguage.SPANISH -> "Extraer automáticamente los archivos frontend del sitio web y guardarlos localmente. Soporta HTML/CSS/JS/imágenes/fuentes para navegación sin conexión."
@@ -6668,7 +7094,8 @@ object StringsE {
     }
     val screenAwakeTimeoutValue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "screen awake timeout value"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Screen awake timeout value"
+        AppLanguage.TURKISH -> "Ekranı açık tutma süresi değeri"
+        AppLanguage.ENGLISH -> "Screen awake timeout value"
         AppLanguage.ARABIC -> "screen awake timeout value"
         AppLanguage.PORTUGUESE -> "Valor do tempo limite de tela ativa"
         AppLanguage.SPANISH -> "Valor del tiempo de pantalla activa"
@@ -6680,7 +7107,8 @@ object StringsE {
     }
     val setAsCurrent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "set as current"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Set as current"
+        AppLanguage.TURKISH -> "Geçerli olarak ayarla"
+        AppLanguage.ENGLISH -> "Set as current"
         AppLanguage.ARABIC -> "set as current"
         AppLanguage.PORTUGUESE -> "Definir como atual"
         AppLanguage.SPANISH -> "Establecer como actual"
@@ -6692,7 +7120,8 @@ object StringsE {
     }
     val setLanguage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "set language"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Set language"
+        AppLanguage.TURKISH -> "Dili ayarla"
+        AppLanguage.ENGLISH -> "Set language"
         AppLanguage.ARABIC -> "set language"
         AppLanguage.PORTUGUESE -> "Definir idioma"
         AppLanguage.SPANISH -> "Establecer idioma"
@@ -6704,7 +7133,8 @@ object StringsE {
     }
     val size: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "size"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Size"
+        AppLanguage.TURKISH -> "Boyut"
+        AppLanguage.ENGLISH -> "Size"
         AppLanguage.ARABIC -> "size"
         AppLanguage.PORTUGUESE -> "Tamanho"
         AppLanguage.SPANISH -> "Tamaño"
@@ -6716,7 +7146,8 @@ object StringsE {
     }
     val startScraping: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开始抓取"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Start Scraping"
+        AppLanguage.TURKISH -> "Çekmeyi Başlat"
+        AppLanguage.ENGLISH -> "Start Scraping"
         AppLanguage.ARABIC -> "بدء الزحف"
         AppLanguage.PORTUGUESE -> "Iniciar Extração"
         AppLanguage.SPANISH -> "Iniciar Extracción"
@@ -6728,7 +7159,8 @@ object StringsE {
     }
     val statFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Files"
+        AppLanguage.TURKISH -> "Dosyalar"
+        AppLanguage.ENGLISH -> "Files"
         AppLanguage.ARABIC -> "ملفات"
         AppLanguage.PORTUGUESE -> "Arquivos"
         AppLanguage.SPANISH -> "Archivos"
@@ -6740,7 +7172,8 @@ object StringsE {
     }
     val statSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "大小"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Size"
+        AppLanguage.TURKISH -> "Boyut"
+        AppLanguage.ENGLISH -> "Size"
         AppLanguage.ARABIC -> "الحجم"
         AppLanguage.PORTUGUESE -> "Tamanho"
         AppLanguage.SPANISH -> "Tamaño"
@@ -6752,7 +7185,8 @@ object StringsE {
     }
     val staticWebsite: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "static website"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Static website"
+        AppLanguage.TURKISH -> "Statik web sitesi"
+        AppLanguage.ENGLISH -> "Static website"
         AppLanguage.ARABIC -> "static website"
         AppLanguage.PORTUGUESE -> "Site estático"
         AppLanguage.SPANISH -> "Sitio estático"
@@ -6764,7 +7198,8 @@ object StringsE {
     }
     val tooManyAttemptsWithCountdown: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "too many attempts with countdown"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Too many attempts with countdown"
+        AppLanguage.TURKISH -> "Geri sayımlı çok fazla deneme"
+        AppLanguage.ENGLISH -> "Too many attempts with countdown"
         AppLanguage.ARABIC -> "too many attempts with countdown"
         AppLanguage.PORTUGUESE -> "Muitas tentativas com contagem regressiva"
         AppLanguage.SPANISH -> "Demasiados intentos con cuenta atrás"
@@ -6776,7 +7211,8 @@ object StringsE {
     }
     val unnamed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "unnamed"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unnamed"
+        AppLanguage.TURKISH -> "Adsız"
+        AppLanguage.ENGLISH -> "Unnamed"
         AppLanguage.ARABIC -> "unnamed"
         AppLanguage.PORTUGUESE -> "Sem nome"
         AppLanguage.SPANISH -> "Sin nombre"
@@ -6789,7 +7225,8 @@ object StringsE {
 
     val verifying: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "verifying"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Verifying"
+        AppLanguage.TURKISH -> "Doğrulanıyor"
+        AppLanguage.ENGLISH -> "Verifying"
         AppLanguage.ARABIC -> "verifying"
         AppLanguage.PORTUGUESE -> "Verificando"
         AppLanguage.SPANISH -> "Verificando"
@@ -6801,7 +7238,8 @@ object StringsE {
     }
     val viewFullError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "view full error"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View full error"
+        AppLanguage.TURKISH -> "Hatanın tamamını görüntüle"
+        AppLanguage.ENGLISH -> "View full error"
         AppLanguage.ARABIC -> "view full error"
         AppLanguage.PORTUGUESE -> "Ver erro completo"
         AppLanguage.SPANISH -> "Ver error completo"
@@ -6826,7 +7264,8 @@ object StringsE {
     }
     val websiteOfflinePackTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "离线打包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Offline Pack"
+        AppLanguage.TURKISH -> "Çevrimdışı Paket"
+        AppLanguage.ENGLISH -> "Offline Pack"
         AppLanguage.ARABIC -> "حزمة غير متصلة"
         AppLanguage.PORTUGUESE -> "Empacotamento Offline"
         AppLanguage.SPANISH -> "Empaquetado Offline"
@@ -6838,7 +7277,8 @@ object StringsE {
     }
     val websiteUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网站 URL"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Website URL"
+        AppLanguage.TURKISH -> "Web Sitesi URL'si"
+        AppLanguage.ENGLISH -> "Website URL"
         AppLanguage.ARABIC -> "رابط الموقع"
         AppLanguage.PORTUGUESE -> "URL do Site"
         AppLanguage.SPANISH -> "URL del Sitio"
@@ -6850,7 +7290,8 @@ object StringsE {
     }
     val scrapeStrategy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "爬取策略"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scrape Strategy"
+        AppLanguage.TURKISH -> "Çekme Stratejisi"
+        AppLanguage.ENGLISH -> "Scrape Strategy"
         AppLanguage.ARABIC -> "استراتيجية الزحف"
         AppLanguage.PORTUGUESE -> "Estratégia de Extração"
         AppLanguage.SPANISH -> "Estrategia de Extracción"
@@ -6862,7 +7303,8 @@ object StringsE {
     }
     val followLinks: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跟踪页面链接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Follow page links"
+        AppLanguage.TURKISH -> "Sayfa bağlantılarını takip et"
+        AppLanguage.ENGLISH -> "Follow page links"
         AppLanguage.ARABIC -> "تتبع روابط الصفحات"
         AppLanguage.PORTUGUESE -> "Seguir links da página"
         AppLanguage.SPANISH -> "Seguir enlaces de la página"
@@ -6874,7 +7316,8 @@ object StringsE {
     }
     val followLinksDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跟踪同域 <a> 链接，抓取多页站点"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Follow same-domain <a> links for multi-page sites"
+        AppLanguage.TURKISH -> "Çok sayfalı siteler için aynı alan adındaki <a> bağlantılarını takip et"
+        AppLanguage.ENGLISH -> "Follow same-domain <a> links for multi-page sites"
         AppLanguage.ARABIC -> "تتبع روابط <a> ضمن نفس النطاق للمواقع متعددة الصفحات"
         AppLanguage.PORTUGUESE -> "Seguir links <a> do mesmo domínio para sites de várias páginas"
         AppLanguage.SPANISH -> "Seguir enlaces <a> del mismo dominio para sitios de varias páginas"
@@ -6886,7 +7329,8 @@ object StringsE {
     }
     val maxFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最大文件数"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Max files"
+        AppLanguage.TURKISH -> "En fazla dosya"
+        AppLanguage.ENGLISH -> "Max files"
         AppLanguage.ARABIC -> "الحد الأقصى للملفات"
         AppLanguage.PORTUGUESE -> "Máx. de arquivos"
         AppLanguage.SPANISH -> "Máx. de archivos"
@@ -6898,7 +7342,8 @@ object StringsE {
     }
     val maxTotalSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "总大小上限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Max total size"
+        AppLanguage.TURKISH -> "En fazla toplam boyut"
+        AppLanguage.ENGLISH -> "Max total size"
         AppLanguage.ARABIC -> "الحد الأقصى للحجم الكلي"
         AppLanguage.PORTUGUESE -> "Tamanho total máximo"
         AppLanguage.SPANISH -> "Tamaño total máximo"
@@ -6910,7 +7355,8 @@ object StringsE {
     }
     val skipPatterns: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跳过 URL 模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Skip URL patterns"
+        AppLanguage.TURKISH -> "Atlanacak URL kalıpları"
+        AppLanguage.ENGLISH -> "Skip URL patterns"
         AppLanguage.ARABIC -> "تخطي أنماط الروابط"
         AppLanguage.PORTUGUESE -> "Pular padrões de URL"
         AppLanguage.SPANISH -> "Omitir patrones de URL"
@@ -6922,7 +7368,8 @@ object StringsE {
     }
     val skipPatternsHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用逗号分隔，如: /api/, /admin/"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Comma-separated, e.g.: /api/, /admin/"
+        AppLanguage.TURKISH -> "Virgülle ayrılmış, ör.: /api/, /admin/"
+        AppLanguage.ENGLISH -> "Comma-separated, e.g.: /api/, /admin/"
         AppLanguage.ARABIC -> "مفصولة بفواصل، مثال: /api/, /admin/"
         AppLanguage.PORTUGUESE -> "Separados por vírgula, ex.: /api/, /admin/"
         AppLanguage.SPANISH -> "Separados por comas, ej.: /api/, /admin/"
@@ -6934,7 +7381,8 @@ object StringsE {
     }
     val scrapeTimeout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "超时时间"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Timeout"
+        AppLanguage.TURKISH -> "Zaman aşımı"
+        AppLanguage.ENGLISH -> "Timeout"
         AppLanguage.ARABIC -> "مهلة الانتهاء"
         AppLanguage.PORTUGUESE -> "Tempo limite"
         AppLanguage.SPANISH -> "Tiempo de espera"
@@ -6946,7 +7394,8 @@ object StringsE {
     }
     val scrapeTimeoutDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "超过此时间后自动停止抓取"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-stop scraping after this duration"
+        AppLanguage.TURKISH -> "Bu süreden sonra çekmeyi otomatik durdur"
+        AppLanguage.ENGLISH -> "Auto-stop scraping after this duration"
         AppLanguage.ARABIC -> "إيقاف الزحف تلقائيًا بعد هذه المدة"
         AppLanguage.PORTUGUESE -> "Parar automaticamente a extração após esta duração"
         AppLanguage.SPANISH -> "Detener automáticamente la extracción tras esta duración"
@@ -6959,7 +7408,8 @@ object StringsE {
 
     val enterEncryptionPassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入加密密码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter encryption password"
+        AppLanguage.TURKISH -> "Şifreleme parolasını girin"
+        AppLanguage.ENGLISH -> "Enter encryption password"
         AppLanguage.ARABIC -> "أدخل كلمة مرور التشفير"
         AppLanguage.PORTUGUESE -> "Digite a senha de criptografia"
         AppLanguage.SPANISH -> "Introduce la contraseña de cifrado"
@@ -6971,7 +7421,8 @@ object StringsE {
     }
     val passwordVerification: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密码验证"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Password Verification"
+        AppLanguage.TURKISH -> "Parola Doğrulama"
+        AppLanguage.ENGLISH -> "Password Verification"
         AppLanguage.ARABIC -> "التحقق من كلمة المرور"
         AppLanguage.PORTUGUESE -> "Verificação de Senha"
         AppLanguage.SPANISH -> "Verificación de Contraseña"
@@ -6983,7 +7434,8 @@ object StringsE {
     }
     val appEncryptedMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此应用已加密，请输入密码以继续"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This app is encrypted. Please enter the password to continue"
+        AppLanguage.TURKISH -> "Bu uygulama şifrelenmiş. Devam etmek için lütfen parolayı girin"
+        AppLanguage.ENGLISH -> "This app is encrypted. Please enter the password to continue"
         AppLanguage.ARABIC -> "هذا التطبيق مشفر. يرجى إدخال كلمة المرور للمتابعة"
         AppLanguage.PORTUGUESE -> "Este app está criptografado. Digite a senha para continuar"
         AppLanguage.SPANISH -> "Esta app está cifrada. Introduce la contraseña para continuar"
@@ -6995,7 +7447,8 @@ object StringsE {
     }
     val wrongPasswordCannotDecrypt: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密码错误，无法解密配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Wrong password, cannot decrypt config"
+        AppLanguage.TURKISH -> "Yanlış parola, yapılandırmanın şifresi çözülemiyor"
+        AppLanguage.ENGLISH -> "Wrong password, cannot decrypt config"
         AppLanguage.ARABIC -> "كلمة مرور خاطئة، لا يمكن فك تشفير التكوين"
         AppLanguage.PORTUGUESE -> "Senha incorreta, não é possível descriptografar a configuração"
         AppLanguage.SPANISH -> "Contraseña incorrecta, no se puede descifrar la configuración"
@@ -7007,7 +7460,8 @@ object StringsE {
     }
     val passwordCannotBeEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密码不能为空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Password cannot be empty"
+        AppLanguage.TURKISH -> "Parola boş olamaz"
+        AppLanguage.ENGLISH -> "Password cannot be empty"
         AppLanguage.ARABIC -> "لا يمكن أن تكون كلمة المرور فارغة"
         AppLanguage.PORTUGUESE -> "A senha não pode estar vazia"
         AppLanguage.SPANISH -> "La contraseña no puede estar vacía"
@@ -7019,7 +7473,8 @@ object StringsE {
     }
     val btnExit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "退出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exit"
+        AppLanguage.TURKISH -> "Çıkış"
+        AppLanguage.ENGLISH -> "Exit"
         AppLanguage.ARABIC -> "خروج"
         AppLanguage.PORTUGUESE -> "Sair"
         AppLanguage.SPANISH -> "Salir"
@@ -7031,7 +7486,8 @@ object StringsE {
     }
     val buildLogTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 构建日志"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK Build Log"
+        AppLanguage.TURKISH -> "APK Derleme Günlüğü"
+        AppLanguage.ENGLISH -> "APK Build Log"
         AppLanguage.ARABIC -> "سجل بناء APK"
         AppLanguage.PORTUGUESE -> "Log de Build do APK"
         AppLanguage.SPANISH -> "Registro de Build del APK"
@@ -7043,7 +7499,8 @@ object StringsE {
     }
     val buildLogAppName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Name"
+        AppLanguage.TURKISH -> "Uygulama Adı"
+        AppLanguage.ENGLISH -> "App Name"
         AppLanguage.ARABIC -> "اسم التطبيق"
         AppLanguage.PORTUGUESE -> "Nome do App"
         AppLanguage.SPANISH -> "Nombre de la App"
@@ -7055,7 +7512,8 @@ object StringsE {
     }
     val buildLogStartTime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开始时间"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Start Time"
+        AppLanguage.TURKISH -> "Başlangıç Zamanı"
+        AppLanguage.ENGLISH -> "Start Time"
         AppLanguage.ARABIC -> "وقت البدء"
         AppLanguage.PORTUGUESE -> "Hora de Início"
         AppLanguage.SPANISH -> "Hora de Inicio"
@@ -7067,7 +7525,8 @@ object StringsE {
     }
     val buildLogEndTime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "结束时间"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "End Time"
+        AppLanguage.TURKISH -> "Bitiş Zamanı"
+        AppLanguage.ENGLISH -> "End Time"
         AppLanguage.ARABIC -> "وقت الانتهاء"
         AppLanguage.PORTUGUESE -> "Hora de Término"
         AppLanguage.SPANISH -> "Hora de Fin"
@@ -7079,7 +7538,8 @@ object StringsE {
     }
     val buildLogLogFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "日志文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Log File"
+        AppLanguage.TURKISH -> "Günlük Dosyası"
+        AppLanguage.ENGLISH -> "Log File"
         AppLanguage.ARABIC -> "ملف السجل"
         AppLanguage.PORTUGUESE -> "Arquivo de Log"
         AppLanguage.SPANISH -> "Archivo de Registro"
@@ -7091,7 +7551,8 @@ object StringsE {
     }
     val buildLogResult: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "结果"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Result"
+        AppLanguage.TURKISH -> "Sonuç"
+        AppLanguage.ENGLISH -> "Result"
         AppLanguage.ARABIC -> "النتيجة"
         AppLanguage.PORTUGUESE -> "Resultado"
         AppLanguage.SPANISH -> "Resultado"
@@ -7103,7 +7564,8 @@ object StringsE {
     }
     val buildLogSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建成功"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build succeeded"
+        AppLanguage.TURKISH -> "Derleme başarılı"
+        AppLanguage.ENGLISH -> "Build succeeded"
         AppLanguage.ARABIC -> "نجح البناء"
         AppLanguage.PORTUGUESE -> "Build concluído"
         AppLanguage.SPANISH -> "Build completado"
@@ -7115,7 +7577,8 @@ object StringsE {
     }
     val buildLogFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build failed"
+        AppLanguage.TURKISH -> "Derleme başarısız"
+        AppLanguage.ENGLISH -> "Build failed"
         AppLanguage.ARABIC -> "فشل البناء"
         AppLanguage.PORTUGUESE -> "Build falhou"
         AppLanguage.SPANISH -> "Build fallido"
@@ -7127,7 +7590,8 @@ object StringsE {
     }
     val buildLogItems: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "items"
+        AppLanguage.TURKISH -> "öğe"
+        AppLanguage.ENGLISH -> "items"
         AppLanguage.ARABIC -> "عناصر"
         AppLanguage.PORTUGUESE -> "itens"
         AppLanguage.SPANISH -> "elementos"
@@ -7140,7 +7604,8 @@ object StringsE {
 
     val pureBuildCopyFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copying files"
+        AppLanguage.TURKISH -> "Dosyalar kopyalanıyor"
+        AppLanguage.ENGLISH -> "Copying files"
         AppLanguage.ARABIC -> "نسخ الملفات"
         AppLanguage.PORTUGUESE -> "Copiando arquivos"
         AppLanguage.SPANISH -> "Copiando archivos"
@@ -7152,7 +7617,8 @@ object StringsE {
     }
     val pureBuildBuilding: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Building"
+        AppLanguage.TURKISH -> "Derleniyor"
+        AppLanguage.ENGLISH -> "Building"
         AppLanguage.ARABIC -> "جاري البناء"
         AppLanguage.PORTUGUESE -> "Construindo"
         AppLanguage.SPANISH -> "Construyendo"
@@ -7164,7 +7630,8 @@ object StringsE {
     }
     val pureBuildCollectFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "收集文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Collecting files"
+        AppLanguage.TURKISH -> "Dosyalar toplanıyor"
+        AppLanguage.ENGLISH -> "Collecting files"
         AppLanguage.ARABIC -> "جمع الملفات"
         AppLanguage.PORTUGUESE -> "Coletando arquivos"
         AppLanguage.SPANISH -> "Recopilando archivos"
@@ -7176,7 +7643,8 @@ object StringsE {
     }
     val pureBuildPackaging: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Packaging"
+        AppLanguage.TURKISH -> "Paketleniyor"
+        AppLanguage.ENGLISH -> "Packaging"
         AppLanguage.ARABIC -> "التعبئة"
         AppLanguage.PORTUGUESE -> "Empacotando"
         AppLanguage.SPANISH -> "Empaquetando"
@@ -7188,7 +7656,8 @@ object StringsE {
     }
     val pureBuildCopyResources: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制资源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copying resources"
+        AppLanguage.TURKISH -> "Kaynaklar kopyalanıyor"
+        AppLanguage.ENGLISH -> "Copying resources"
         AppLanguage.ARABIC -> "نسخ الموارد"
         AppLanguage.PORTUGUESE -> "Copiando recursos"
         AppLanguage.SPANISH -> "Copiando recursos"
@@ -7200,7 +7669,8 @@ object StringsE {
     }
     val pureBuildAnalyzeProject: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分析项目: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Analyzing project: %s"
+        AppLanguage.TURKISH -> "Proje analiz ediliyor: %s"
+        AppLanguage.ENGLISH -> "Analyzing project: %s"
         AppLanguage.ARABIC -> "تحليل المشروع: %s"
         AppLanguage.PORTUGUESE -> "Analisando projeto: %s"
         AppLanguage.SPANISH -> "Analizando proyecto: %s"
@@ -7212,7 +7682,8 @@ object StringsE {
     }
     val pureBuildFoundDist: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "发现已构建的输出: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Found existing build output: %s"
+        AppLanguage.TURKISH -> "Mevcut derleme çıktısı bulundu: %s"
+        AppLanguage.ENGLISH -> "Found existing build output: %s"
         AppLanguage.ARABIC -> "وجد إخراج بناء موجود: %s"
         AppLanguage.PORTUGUESE -> "Saída de build existente encontrada: %s"
         AppLanguage.SPANISH -> "Salida de build existente encontrada: %s"
@@ -7224,7 +7695,8 @@ object StringsE {
     }
     val pureBuildUseEsbuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用 esbuild 构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Building with esbuild"
+        AppLanguage.TURKISH -> "esbuild ile derleniyor"
+        AppLanguage.ENGLISH -> "Building with esbuild"
         AppLanguage.ARABIC -> "البناء باستخدام esbuild"
         AppLanguage.PORTUGUESE -> "Construindo com esbuild"
         AppLanguage.SPANISH -> "Construyendo con esbuild"
@@ -7236,7 +7708,8 @@ object StringsE {
     }
     val pureBuildError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "错误: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Error: %s"
+        AppLanguage.TURKISH -> "Hata: %s"
+        AppLanguage.ENGLISH -> "Error: %s"
         AppLanguage.ARABIC -> "خطأ: %s"
         AppLanguage.PORTUGUESE -> "Erro: %s"
         AppLanguage.SPANISH -> "Erro: %s"
@@ -7248,7 +7721,8 @@ object StringsE {
     }
     val pureBuildEntryFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "入口文件：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Entry file: %s"
+        AppLanguage.TURKISH -> "Giriş dosyası: %s"
+        AppLanguage.ENGLISH -> "Entry file: %s"
         AppLanguage.ARABIC -> "ملف الدخول: %s"
         AppLanguage.PORTUGUESE -> "Arquivo de entrada: %s"
         AppLanguage.SPANISH -> "Archivo de entrada: %s"
@@ -7260,7 +7734,8 @@ object StringsE {
     }
     val pureBuildRunEsbuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "执行 esbuild..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Running esbuild..."
+        AppLanguage.TURKISH -> "esbuild çalıştırılıyor..."
+        AppLanguage.ENGLISH -> "Running esbuild..."
         AppLanguage.ARABIC -> "تشغيل esbuild..."
         AppLanguage.PORTUGUESE -> "Executando esbuild..."
         AppLanguage.SPANISH -> "Ejecutando esbuild..."
@@ -7272,7 +7747,8 @@ object StringsE {
     }
     val pureBuildEsbuildFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "esbuild 构建失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "esbuild build failed: %s"
+        AppLanguage.TURKISH -> "esbuild derlemesi başarısız: %s"
+        AppLanguage.ENGLISH -> "esbuild build failed: %s"
         AppLanguage.ARABIC -> "فشل بناء esbuild: %s"
         AppLanguage.PORTUGUESE -> "Build do esbuild falhou: %s"
         AppLanguage.SPANISH -> "Build de esbuild fallido: %s"
@@ -7284,7 +7760,8 @@ object StringsE {
     }
     val pureBuildFoundSourceFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "找到 %d 个源文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Found %d source files"
+        AppLanguage.TURKISH -> "%d kaynak dosya bulundu"
+        AppLanguage.ENGLISH -> "Found %d source files"
         AppLanguage.ARABIC -> "وجد %d ملفات مصدر"
         AppLanguage.PORTUGUESE -> "Encontrados %d arquivos fonte"
         AppLanguage.SPANISH -> "Encontrados %d archivos fuente"
@@ -7296,7 +7773,8 @@ object StringsE {
     }
     val pureBuildProjectDirNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目目录不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project directory not found"
+        AppLanguage.TURKISH -> "Proje dizini bulunamadı"
+        AppLanguage.ENGLISH -> "Project directory not found"
         AppLanguage.ARABIC -> "دليل المشروع غير موجود"
         AppLanguage.PORTUGUESE -> "Diretório do projeto não encontrado"
         AppLanguage.SPANISH -> "Directorio del proyecto no encontrado"
@@ -7308,7 +7786,8 @@ object StringsE {
     }
     val pureBuildEsbuildUnavailable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "esbuild 不可用，且当前已禁止自动切换到内置打包器。请先修复 esbuild 安装，或在电脑完成构建后再导入。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "esbuild is unavailable and fallback to built-in bundler is disabled. Please fix esbuild installation, or build on computer before importing."
+        AppLanguage.TURKISH -> "esbuild kullanılamıyor ve yerleşik paketleyiciye geri dönüş devre dışı. Lütfen esbuild kurulumunu düzeltin veya içe aktarmadan önce bilgisayarda derleyin."
+        AppLanguage.ENGLISH -> "esbuild is unavailable and fallback to built-in bundler is disabled. Please fix esbuild installation, or build on computer before importing."
         AppLanguage.ARABIC -> "esbuild غير متاح والانتقال إلى أداة التعبئة المدمجة معطل. يرجى إصلاح تثبيت esbuild، أو البناء على الكمبيوتر قبل الاستيراد."
         AppLanguage.PORTUGUESE -> "esbuild não está disponível e o fallback para o bundler integrado está desativado. Corrija a instalação do esbuild, ou compile no computador antes de importar."
         AppLanguage.SPANISH -> "esbuild no está disponible y el fallback al bundler integrado está desactivado. Corrige la instalación de esbuild, o compila en el ordenador antes de importar."
@@ -7320,7 +7799,8 @@ object StringsE {
     }
     val pureBuildEntryNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "找不到入口文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Entry file not found"
+        AppLanguage.TURKISH -> "Giriş dosyası bulunamadı"
+        AppLanguage.ENGLISH -> "Entry file not found"
         AppLanguage.ARABIC -> "لم يتم العثور على ملف الدخول"
         AppLanguage.PORTUGUESE -> "Arquivo de entrada não encontrado"
         AppLanguage.SPANISH -> "Archivo de entrada no encontrado"
@@ -7333,7 +7813,8 @@ object StringsE {
 
     val nodeDownloadEsbuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载 esbuild..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading esbuild..."
+        AppLanguage.TURKISH -> "esbuild indiriliyor..."
+        AppLanguage.ENGLISH -> "Downloading esbuild..."
         AppLanguage.ARABIC -> "تنزيل esbuild..."
         AppLanguage.PORTUGUESE -> "Baixando esbuild..."
         AppLanguage.SPANISH -> "Descargando esbuild..."
@@ -7345,7 +7826,8 @@ object StringsE {
     }
     val nodeVerifyInstall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "验证安装..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Verifying installation..."
+        AppLanguage.TURKISH -> "Kurulum doğrulanıyor..."
+        AppLanguage.ENGLISH -> "Verifying installation..."
         AppLanguage.ARABIC -> "التحقق من التثبيت..."
         AppLanguage.PORTUGUESE -> "Verificando instalação..."
         AppLanguage.SPANISH -> "Verificando instalación..."
@@ -7357,7 +7839,8 @@ object StringsE {
     }
     val nodeEsbuildInstallFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "esbuild 安装失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "esbuild installation failed"
+        AppLanguage.TURKISH -> "esbuild kurulumu başarısız"
+        AppLanguage.ENGLISH -> "esbuild installation failed"
         AppLanguage.ARABIC -> "فشل تثبيت esbuild"
         AppLanguage.PORTUGUESE -> "Falha na instalação do esbuild"
         AppLanguage.SPANISH -> "Error en la instalación de esbuild"
@@ -7369,7 +7852,8 @@ object StringsE {
     }
     val nodeUnsupportedArch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "不支持的架构: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unsupported architecture: %s"
+        AppLanguage.TURKISH -> "Desteklenmeyen mimari: %s"
+        AppLanguage.ENGLISH -> "Unsupported architecture: %s"
         AppLanguage.ARABIC -> "بنية غير مدعومة: %s"
         AppLanguage.PORTUGUESE -> "Arquitetura não suportada: %s"
         AppLanguage.SPANISH -> "Arquitectura no compatible: %s"
@@ -7381,7 +7865,8 @@ object StringsE {
     }
     val nodeEsbuildBinaryNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在包中找不到 esbuild 二进制文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "esbuild binary not found in package"
+        AppLanguage.TURKISH -> "Pakette esbuild ikili dosyası bulunamadı"
+        AppLanguage.ENGLISH -> "esbuild binary not found in package"
         AppLanguage.ARABIC -> "لم يتم العثور على ملف esbuild الثنائي في الحزمة"
         AppLanguage.PORTUGUESE -> "Binário do esbuild não encontrado no pacote"
         AppLanguage.SPANISH -> "Binario de esbuild no encontrado en el paquete"
@@ -7394,7 +7879,8 @@ object StringsE {
 
     val htmlOptJs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "优化 JavaScript..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optimizing JavaScript..."
+        AppLanguage.TURKISH -> "JavaScript optimize ediliyor..."
+        AppLanguage.ENGLISH -> "Optimizing JavaScript..."
         AppLanguage.ARABIC -> "تحسين JavaScript..."
         AppLanguage.PORTUGUESE -> "Otimizando JavaScript..."
         AppLanguage.SPANISH -> "Optimizando JavaScript..."
@@ -7406,7 +7892,8 @@ object StringsE {
     }
     val htmlOptCss: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "优化 CSS..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optimizing CSS..."
+        AppLanguage.TURKISH -> "CSS optimize ediliyor..."
+        AppLanguage.ENGLISH -> "Optimizing CSS..."
         AppLanguage.ARABIC -> "تحسين CSS..."
         AppLanguage.PORTUGUESE -> "Otimizando CSS..."
         AppLanguage.SPANISH -> "Optimizando CSS..."
@@ -7418,7 +7905,8 @@ object StringsE {
     }
     val htmlOptComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Complete"
+        AppLanguage.TURKISH -> "Tamamlandı"
+        AppLanguage.ENGLISH -> "Complete"
         AppLanguage.ARABIC -> "مكتمل"
         AppLanguage.PORTUGUESE -> "Concluído"
         AppLanguage.SPANISH -> "Completado"
@@ -7430,7 +7918,8 @@ object StringsE {
     }
     val htmlOptCompileTs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编译 TypeScript (%d 个文件)..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compiling TypeScript (%d files)..."
+        AppLanguage.TURKISH -> "TypeScript derleniyor (%d dosya)..."
+        AppLanguage.ENGLISH -> "Compiling TypeScript (%d files)..."
         AppLanguage.ARABIC -> "تجميع TypeScript (%d ملفات)..."
         AppLanguage.PORTUGUESE -> "Compilando TypeScript (%d arquivos)..."
         AppLanguage.SPANISH -> "Compilando TypeScript (%d archivos)..."
@@ -7442,7 +7931,8 @@ object StringsE {
     }
     val htmlOptCompressJs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩 JavaScript (%d 个文件)..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compressing JavaScript (%d files)..."
+        AppLanguage.TURKISH -> "JavaScript sıkıştırılıyor (%d dosya)..."
+        AppLanguage.ENGLISH -> "Compressing JavaScript (%d files)..."
         AppLanguage.ARABIC -> "ضغط JavaScript (%d ملفات)..."
         AppLanguage.PORTUGUESE -> "Compactando JavaScript (%d arquivos)..."
         AppLanguage.SPANISH -> "Comprimiendo JavaScript (%d archivos)..."
@@ -7454,7 +7944,8 @@ object StringsE {
     }
     val htmlOptCompressCss: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩 CSS (%d 个文件)..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compressing CSS (%d files)..."
+        AppLanguage.TURKISH -> "CSS sıkıştırılıyor (%d dosya)..."
+        AppLanguage.ENGLISH -> "Compressing CSS (%d files)..."
         AppLanguage.ARABIC -> "ضغط CSS (%d ملفات)..."
         AppLanguage.PORTUGUESE -> "Compactando CSS (%d arquivos)..."
         AppLanguage.SPANISH -> "Comprimiendo CSS (%d archivos)..."
@@ -7466,7 +7957,8 @@ object StringsE {
     }
     val htmlOptOptimizeComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "优化完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optimization complete"
+        AppLanguage.TURKISH -> "Optimizasyon tamamlandı"
+        AppLanguage.ENGLISH -> "Optimization complete"
         AppLanguage.ARABIC -> "اكتمل التحسين"
         AppLanguage.PORTUGUESE -> "Otimização concluída"
         AppLanguage.SPANISH -> "Optimización completada"
@@ -7478,7 +7970,8 @@ object StringsE {
     }
     val htmlOptCompileTsFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编译 TypeScript: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compiling TypeScript: %s"
+        AppLanguage.TURKISH -> "TypeScript derleniyor: %s"
+        AppLanguage.ENGLISH -> "Compiling TypeScript: %s"
         AppLanguage.ARABIC -> "تجميع TypeScript: %s"
         AppLanguage.PORTUGUESE -> "Compilando TypeScript: %s"
         AppLanguage.SPANISH -> "Compilando TypeScript: %s"
@@ -7490,7 +7983,8 @@ object StringsE {
     }
     val htmlOptCompressJsFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩 JS: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compressing JS: %s"
+        AppLanguage.TURKISH -> "JS sıkıştırılıyor: %s"
+        AppLanguage.ENGLISH -> "Compressing JS: %s"
         AppLanguage.ARABIC -> "ضغط JS: %s"
         AppLanguage.PORTUGUESE -> "Comprimindo JS: %s"
         AppLanguage.SPANISH -> "Comprimiendo JS: %s"
@@ -7502,7 +7996,8 @@ object StringsE {
     }
     val htmlOptCompressCssFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩 CSS: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compressing CSS: %s"
+        AppLanguage.TURKISH -> "CSS sıkıştırılıyor: %s"
+        AppLanguage.ENGLISH -> "Compressing CSS: %s"
         AppLanguage.ARABIC -> "ضغط CSS: %s"
         AppLanguage.PORTUGUESE -> "Comprimindo CSS: %s"
         AppLanguage.SPANISH -> "Comprimiendo CSS: %s"
@@ -7515,7 +8010,8 @@ object StringsE {
 
     val backupCollectingResources: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在收集资源: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Collecting resources: %s"
+        AppLanguage.TURKISH -> "Kaynaklar toplanıyor: %s"
+        AppLanguage.ENGLISH -> "Collecting resources: %s"
         AppLanguage.ARABIC -> "جمع الموارد: %s"
         AppLanguage.PORTUGUESE -> "Coletando recursos: %s"
         AppLanguage.SPANISH -> "Recopilando recursos: %s"
@@ -7527,7 +8023,8 @@ object StringsE {
     }
     val backupExtracting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在解压: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extracting: %s"
+        AppLanguage.TURKISH -> "Ayıklanıyor: %s"
+        AppLanguage.ENGLISH -> "Extracting: %s"
         AppLanguage.ARABIC -> "استخراج: %s"
         AppLanguage.PORTUGUESE -> "Extraindo: %s"
         AppLanguage.SPANISH -> "Extrayendo: %s"
@@ -7539,7 +8036,8 @@ object StringsE {
     }
     val backupReadingData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在读取应用数据..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reading app data..."
+        AppLanguage.TURKISH -> "Uygulama verileri okunuyor..."
+        AppLanguage.ENGLISH -> "Reading app data..."
         AppLanguage.ARABIC -> "قراءة بيانات التطبيق..."
         AppLanguage.PORTUGUESE -> "Lendo dados do app..."
         AppLanguage.SPANISH -> "Leyendo datos de la app..."
@@ -7551,7 +8049,8 @@ object StringsE {
     }
     val backupCreatingFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在创建备份文件..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Creating backup file..."
+        AppLanguage.TURKISH -> "Yedek dosyası oluşturuluyor..."
+        AppLanguage.ENGLISH -> "Creating backup file..."
         AppLanguage.ARABIC -> "إنشاء ملف النسخ الاحتياطي..."
         AppLanguage.PORTUGUESE -> "Criando arquivo de backup..."
         AppLanguage.SPANISH -> "Creando archivo de respaldo..."
@@ -7563,7 +8062,8 @@ object StringsE {
     }
     val backupExportComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export complete"
+        AppLanguage.TURKISH -> "Dışa aktarma tamamlandı"
+        AppLanguage.ENGLISH -> "Export complete"
         AppLanguage.ARABIC -> "اكتمل التصدير"
         AppLanguage.PORTUGUESE -> "Exportação concluída"
         AppLanguage.SPANISH -> "Exportación completada"
@@ -7575,7 +8075,8 @@ object StringsE {
     }
     val backupInvalidFormat: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "备份文件格式无效"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Invalid backup file format"
+        AppLanguage.TURKISH -> "Geçersiz yedek dosyası biçimi"
+        AppLanguage.ENGLISH -> "Invalid backup file format"
         AppLanguage.ARABIC -> "تنسيق ملف النسخ الاحتياطي غير صالح"
         AppLanguage.PORTUGUESE -> "Formato de arquivo de backup inválido"
         AppLanguage.SPANISH -> "Formato de archivo de copia de seguridad no válido"
@@ -7587,7 +8088,8 @@ object StringsE {
     }
     val backupInvalidFormatSourceZip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "这是「导出源码」生成的压缩包，但其中的项目配置（app_config.json）缺失或无法读取，无法恢复。请改用 WebToApp_Backup_*.zip 备份文件，或重新导出源码。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This is a source export archive, but its project configuration (app_config.json) is missing or unreadable, so it cannot be restored. Use a WebToApp_Backup_*.zip file, or export the source again."
+        AppLanguage.TURKISH -> "Bu bir kaynak dışa aktarma arşivi, ancak proje yapılandırması (app_config.json) eksik veya okunamıyor, bu yüzden geri yüklenemiyor. Bir WebToApp_Backup_*.zip dosyası kullanın veya kaynağı yeniden dışa aktarın."
+        AppLanguage.ENGLISH -> "This is a source export archive, but its project configuration (app_config.json) is missing or unreadable, so it cannot be restored. Use a WebToApp_Backup_*.zip file, or export the source again."
         AppLanguage.ARABIC -> "هذا أرشيف تصدير مصادر، لكن إعدادات المشروع (app_config.json) مفقودة أو غير قابلة للقراءة، لذا لا يمكن استعادته. استخدم ملف WebToApp_Backup_*.zip أو أعد تصدير المصادر."
         AppLanguage.PORTUGUESE -> "Este é um arquivo de exportação de código, mas a configuração do projeto (app_config.json) está ausente ou ilegível, então não pode ser restaurado. Use um arquivo WebToApp_Backup_*.zip ou exporte o código novamente."
         AppLanguage.SPANISH -> "Este es un archivo de exportación de código, pero la configuración del proyecto (app_config.json) falta o no se puede leer, por lo que no se puede restaurar. Usa un archivo WebToApp_Backup_*.zip o vuelve a exportar el código."
@@ -7599,7 +8101,8 @@ object StringsE {
     }
     val backupImportLegacySuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已从旧版源码包恢复 %1\$d/%2\$d 个应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Restored %1\$d of %2\$d app(s) from an older source export"
+        AppLanguage.TURKISH -> "Eski bir kaynak dışa aktarımından %2\$d uygulamanın %1\$d tanesi geri yüklendi"
+        AppLanguage.ENGLISH -> "Restored %1\$d of %2\$d app(s) from an older source export"
         AppLanguage.ARABIC -> "تمت استعادة %1\$d من %2\$d تطبيق من تصدير مصادر قديم"
         AppLanguage.PORTUGUESE -> "%1\$d de %2\$d aplicativo(s) restaurado(s) de uma exportação de código antiga"
         AppLanguage.SPANISH -> "%1\$d de %2\$d aplicación(es) restaurada(s) desde una exportación de código antigua"
@@ -7611,7 +8114,8 @@ object StringsE {
     }
     val backupImportLegacyMissingFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "注意：旧版源码包从不包含服务器运行时（Node.js/PHP/Python/Go/WordPress）的项目文件或图片/视频应用的媒体文件。本次只恢复了配置，这些文件需要重新添加。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Note: old source exports never included server-runtime (Node.js/PHP/Python/Go/WordPress) project files or image/video app media. Only the configuration was restored; those files must be added again."
+        AppLanguage.TURKISH -> "Not: eski kaynak dışa aktarımları, sunucu çalışma zamanı (Node.js/PHP/Python/Go/WordPress) proje dosyalarını veya görsel/video uygulaması medyasını hiç içermiyordu. Yalnızca yapılandırma geri yüklendi; bu dosyaların yeniden eklenmesi gerekir."
+        AppLanguage.ENGLISH -> "Note: old source exports never included server-runtime (Node.js/PHP/Python/Go/WordPress) project files or image/video app media. Only the configuration was restored; those files must be added again."
         AppLanguage.ARABIC -> "ملاحظة: تصديرات المصادر القديمة لا تتضمن أبداً ملفات مشاريع خوادم التشغيل (Node.js/PHP/Python/Go/WordPress) أو وسائط تطبيقات الصور/الفيديو. تمت استعادة الإعدادات فقط؛ يجب إضافة تلك الملفات من جديد."
         AppLanguage.PORTUGUESE -> "Nota: exportações de código antigas nunca incluíram arquivos de projeto de servidores (Node.js/PHP/Python/Go/WordPress) nem mídia de aplicativos de imagem/vídeo. Apenas a configuração foi restaurada; esses arquivos precisam ser adicionados novamente."
         AppLanguage.SPANISH -> "Nota: las exportaciones de código antiguas nunca incluyeron archivos de proyecto de servidores (Node.js/PHP/Python/Go/WordPress) ni medios de aplicaciones de imagen/video. Solo se restauró la configuración; esos archivos deben añadirse de nuevo."
@@ -7623,7 +8127,8 @@ object StringsE {
     }
     val backupUnreadableFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法读取备份文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not read the backup file"
+        AppLanguage.TURKISH -> "Yedek dosyası okunamadı"
+        AppLanguage.ENGLISH -> "Could not read the backup file"
         AppLanguage.ARABIC -> "تعذر قراءة ملف النسخ الاحتياطي"
         AppLanguage.PORTUGUESE -> "Não foi possível ler o arquivo de backup"
         AppLanguage.SPANISH -> "No se pudo leer el archivo de copia de seguridad"
@@ -7635,7 +8140,8 @@ object StringsE {
     }
     val backupOutputFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法创建输出文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not create the output file"
+        AppLanguage.TURKISH -> "Çıktı dosyası oluşturulamadı"
+        AppLanguage.ENGLISH -> "Could not create the output file"
         AppLanguage.ARABIC -> "تعذر إنشاء ملف الإخراج"
         AppLanguage.PORTUGUESE -> "Não foi possível criar o arquivo de saída"
         AppLanguage.SPANISH -> "No se pudo crear el archivo de salida"
@@ -7647,7 +8153,8 @@ object StringsE {
     }
     val backupReadingBackup: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在读取备份文件..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reading backup file..."
+        AppLanguage.TURKISH -> "Yedek dosyası okunuyor..."
+        AppLanguage.ENGLISH -> "Reading backup file..."
         AppLanguage.ARABIC -> "قراءة ملف النسخ الاحتياطي..."
         AppLanguage.PORTUGUESE -> "Lendo arquivo de backup..."
         AppLanguage.SPANISH -> "Leyendo archivo de respaldo..."
@@ -7659,7 +8166,8 @@ object StringsE {
     }
     val backupImportingData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在导入应用数据..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Importing app data..."
+        AppLanguage.TURKISH -> "Uygulama verileri içe aktarılıyor..."
+        AppLanguage.ENGLISH -> "Importing app data..."
         AppLanguage.ARABIC -> "استيراد بيانات التطبيق..."
         AppLanguage.PORTUGUESE -> "Importando dados do app..."
         AppLanguage.SPANISH -> "Importando datos de la app..."
@@ -7671,7 +8179,8 @@ object StringsE {
     }
     val backupImportComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import complete"
+        AppLanguage.TURKISH -> "İçe aktarma tamamlandı"
+        AppLanguage.ENGLISH -> "Import complete"
         AppLanguage.ARABIC -> "اكتمل الاستيراد"
         AppLanguage.PORTUGUESE -> "Importação concluída"
         AppLanguage.SPANISH -> "Importación completada"
@@ -7684,7 +8193,8 @@ object StringsE {
 
     val backupPackaging: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在打包文件..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Packaging files..."
+        AppLanguage.TURKISH -> "Dosyalar paketleniyor..."
+        AppLanguage.ENGLISH -> "Packaging files..."
         AppLanguage.ARABIC -> "جارٍ تغليف الملفات..."
         AppLanguage.PORTUGUESE -> "Empacotando arquivos..."
         AppLanguage.SPANISH -> "Empaquetando archivos..."
@@ -7696,7 +8206,8 @@ object StringsE {
     }
     val backupImportingApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在导入：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Importing: %s"
+        AppLanguage.TURKISH -> "İçe aktarılıyor: %s"
+        AppLanguage.ENGLISH -> "Importing: %s"
         AppLanguage.ARABIC -> "جارٍ الاستيراد: %s"
         AppLanguage.PORTUGUESE -> "Importando: %s"
         AppLanguage.SPANISH -> "Importando: %s"
@@ -7708,7 +8219,8 @@ object StringsE {
     }
     val backupExportSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出成功：%1\$d 个应用，%2\$d 个资源文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exported: %1\$d apps, %2\$d resource files"
+        AppLanguage.TURKISH -> "Dışa aktarıldı: %1\$d uygulama, %2\$d kaynak dosyası"
+        AppLanguage.ENGLISH -> "Exported: %1\$d apps, %2\$d resource files"
         AppLanguage.ARABIC -> "تم التصدير: %1\$d تطبيقات، %2\$d ملفات موارد"
         AppLanguage.PORTUGUESE -> "Exportados: %1\$d apps, %2\$d arquivos de recursos"
         AppLanguage.SPANISH -> "Exportados: %1\$d apps, %2\$d archivos de recursos"
@@ -7720,7 +8232,8 @@ object StringsE {
     }
     val backupImportSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入成功：%1\$d/%2\$d 个应用。部分设置需重启应用后生效。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Imported: %1\$d/%2\$d apps. Some settings apply after restarting the app."
+        AppLanguage.TURKISH -> "İçe aktarıldı: %1\$d/%2\$d uygulama. Bazı ayarlar uygulama yeniden başlatıldıktan sonra geçerli olur."
+        AppLanguage.ENGLISH -> "Imported: %1\$d/%2\$d apps. Some settings apply after restarting the app."
         AppLanguage.ARABIC -> "تم الاستيراد: %1\$d/%2\$d تطبيقات. تُطبَّق بعض الإعدادات بعد إعادة تشغيل التطبيق."
         AppLanguage.PORTUGUESE -> "Importados: %1\$d/%2\$d apps. Algumas configurações só se aplicam após reiniciar o app."
         AppLanguage.SPANISH -> "Importados: %1\$d/%2\$d apps. Algunas configuraciones se aplican tras reiniciar la app."
@@ -7732,7 +8245,8 @@ object StringsE {
     }
     val backupImportSuccessDupes: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入成功：%1\$d/%2\$d 个应用，跳过 %3\$d 个重复项。部分设置需重启应用后生效。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Imported: %1\$d/%2\$d apps, skipped %3\$d duplicates. Some settings apply after restarting the app."
+        AppLanguage.TURKISH -> "İçe aktarıldı: %1\$d/%2\$d uygulama, %3\$d yinelenen atlandı. Bazı ayarlar uygulama yeniden başlatıldıktan sonra geçerli olur."
+        AppLanguage.ENGLISH -> "Imported: %1\$d/%2\$d apps, skipped %3\$d duplicates. Some settings apply after restarting the app."
         AppLanguage.ARABIC -> "تم الاستيراد: %1\$d/%2\$d تطبيقات، تم تخطي %3\$d مكررة. تُطبَّق بعض الإعدادات بعد إعادة تشغيل التطبيق."
         AppLanguage.PORTUGUESE -> "Importados: %1\$d/%2\$d apps, %3\$d duplicados ignorados. Algumas configurações só se aplicam após reiniciar o app."
         AppLanguage.SPANISH -> "Importados: %1\$d/%2\$d apps, %3\$d duplicados omitidos. Algunas configuraciones se aplican tras reiniciar la app."
@@ -7744,7 +8258,8 @@ object StringsE {
     }
     val backupRestartTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要重启应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Restart required"
+        AppLanguage.TURKISH -> "Yeniden başlatma gerekli"
+        AppLanguage.ENGLISH -> "Restart required"
         AppLanguage.ARABIC -> "إعادة التشغيل مطلوبة"
         AppLanguage.PORTUGUESE -> "Reinício necessário"
         AppLanguage.SPANISH -> "Reinicio necesario"
@@ -7756,7 +8271,8 @@ object StringsE {
     }
     val backupRestartMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "部分恢复的设置需要重启应用后才会生效。是否立即重启？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Some restored settings only take effect after a restart. Restart now?"
+        AppLanguage.TURKISH -> "Geri yüklenen bazı ayarlar yalnızca yeniden başlatmadan sonra etkili olur. Şimdi yeniden başlatılsın mı?"
+        AppLanguage.ENGLISH -> "Some restored settings only take effect after a restart. Restart now?"
         AppLanguage.ARABIC -> "بعض الإعدادات المستعادة لا تسري إلا بعد إعادة التشغيل. هل تريد إعادة التشغيل الآن؟"
         AppLanguage.PORTUGUESE -> "Algumas configurações restauradas só entram em vigor após reiniciar. Reiniciar agora?"
         AppLanguage.SPANISH -> "Algunos ajustes restaurados solo se aplican tras reiniciar. ¿Reiniciar ahora?"
@@ -7768,7 +8284,8 @@ object StringsE {
     }
     val backupRestartNow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "立即重启"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Restart now"
+        AppLanguage.TURKISH -> "Şimdi yeniden başlat"
+        AppLanguage.ENGLISH -> "Restart now"
         AppLanguage.ARABIC -> "إعادة التشغيل الآن"
         AppLanguage.PORTUGUESE -> "Reiniciar agora"
         AppLanguage.SPANISH -> "Reiniciar ahora"
@@ -7780,7 +8297,8 @@ object StringsE {
     }
     val backupRestartLater: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "稍后"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Later"
+        AppLanguage.TURKISH -> "Daha Sonra"
+        AppLanguage.ENGLISH -> "Later"
         AppLanguage.ARABIC -> "لاحقًا"
         AppLanguage.PORTUGUESE -> "Mais tarde"
         AppLanguage.SPANISH -> "Más tarde"
@@ -7792,7 +8310,8 @@ object StringsE {
     }
     val scrapeNoHtmlFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "抓取完成但未找到有效的 HTML 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scrape completed but no valid HTML files found"
+        AppLanguage.TURKISH -> "Çekme tamamlandı ancak geçerli HTML dosyası bulunamadı"
+        AppLanguage.ENGLISH -> "Scrape completed but no valid HTML files found"
         AppLanguage.ARABIC -> "اكتمل الكشف لكن لم يتم العثور على ملفات HTML صالحة"
         AppLanguage.PORTUGUESE -> "Extração concluída, mas nenhum arquivo HTML válido encontrado"
         AppLanguage.SPANISH -> "Extracción completada, pero no se encontraron archivos HTML válidos"
@@ -7804,7 +8323,8 @@ object StringsE {
     }
     val scrapePackFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网站离线打包失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Website offline packaging failed: %s"
+        AppLanguage.TURKISH -> "Web sitesi çevrimdışı paketleme başarısız: %s"
+        AppLanguage.ENGLISH -> "Website offline packaging failed: %s"
         AppLanguage.ARABIC -> "فشل تغليف الموقع دون اتصال: %s"
         AppLanguage.PORTUGUESE -> "Falha no empacotamento offline do site: %s"
         AppLanguage.SPANISH -> "Error al empaquetar el sitio sin conexión: %s"
@@ -7816,7 +8336,8 @@ object StringsE {
     }
     val scrapePackSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网站离线打包成功: %d 个文件, %s KB"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Website offline packaging succeeded: %d files, %s KB"
+        AppLanguage.TURKISH -> "Web sitesi çevrimdışı paketleme başarılı: %d dosya, %s KB"
+        AppLanguage.ENGLISH -> "Website offline packaging succeeded: %d files, %s KB"
         AppLanguage.ARABIC -> "نجح تغليف الموقع دون اتصال: %d ملفات، %s كيلوبايت"
         AppLanguage.PORTUGUESE -> "Empacotamento offline do site concluído: %d arquivos, %s KB"
         AppLanguage.SPANISH -> "Empaquetado sin conexión del sitio completado: %d archivos, %s KB"
@@ -7829,7 +8350,8 @@ object StringsE {
 
     val aiConnectionOk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[OK] %s 连接成功"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[OK] %s connected successfully"
+        AppLanguage.TURKISH -> "[OK] %s başarıyla bağlandı"
+        AppLanguage.ENGLISH -> "[OK] %s connected successfully"
         AppLanguage.ARABIC -> "[OK] %s اتصال ناجح"
         AppLanguage.PORTUGUESE -> "[OK] %s conectado com sucesso"
         AppLanguage.SPANISH -> "[OK] %s conectado correctamente"
@@ -7841,7 +8363,8 @@ object StringsE {
     }
     val aiConnectionFail: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[FAIL] 连接失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[FAIL] Connection failed: %s"
+        AppLanguage.TURKISH -> "[FAIL] Bağlantı başarısız: %s"
+        AppLanguage.ENGLISH -> "[FAIL] Connection failed: %s"
         AppLanguage.ARABIC -> "[FAIL] فشل الاتصال: %s"
         AppLanguage.PORTUGUESE -> "[FALHA] Conexão falhou: %s"
         AppLanguage.SPANISH -> "[FALLO] Conexión fallida: %s"
@@ -7854,7 +8377,8 @@ object StringsE {
 
     val moduleTestMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模块测试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Module Test"
+        AppLanguage.TURKISH -> "Modül Testi"
+        AppLanguage.ENGLISH -> "Module Test"
         AppLanguage.ARABIC -> "اختبار الوحدة"
         AppLanguage.PORTUGUESE -> "Teste de Módulo"
         AppLanguage.SPANISH -> "Prueba de Módulo"
@@ -7867,7 +8391,8 @@ object StringsE {
 
     val importNodeDirNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 项目目录不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js project directory not found"
+        AppLanguage.TURKISH -> "Node.js proje dizini bulunamadı"
+        AppLanguage.ENGLISH -> "Node.js project directory not found"
         AppLanguage.ARABIC -> "دليل مشروع Node.js غير موجود"
         AppLanguage.PORTUGUESE -> "Diretório do projeto Node.js não encontrado"
         AppLanguage.SPANISH -> "Directorio del proyecto Node.js no encontrado"
@@ -7879,7 +8404,8 @@ object StringsE {
     }
     val importPackageJsonNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到 package.json"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "package.json not found"
+        AppLanguage.TURKISH -> "package.json bulunamadı"
+        AppLanguage.ENGLISH -> "package.json not found"
         AppLanguage.ARABIC -> "لم يتم العثور على package.json"
         AppLanguage.PORTUGUESE -> "package.json não encontrado"
         AppLanguage.SPANISH -> "package.json no encontrado"
@@ -7891,7 +8417,8 @@ object StringsE {
     }
     val importGoDirNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go 项目目录不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go project directory not found"
+        AppLanguage.TURKISH -> "Go proje dizini bulunamadı"
+        AppLanguage.ENGLISH -> "Go project directory not found"
         AppLanguage.ARABIC -> "دليل مشروع Go غير موجود"
         AppLanguage.PORTUGUESE -> "Diretório do projeto Go não encontrado"
         AppLanguage.SPANISH -> "Directorio del proyecto Go no encontrado"
@@ -7903,7 +8430,8 @@ object StringsE {
     }
     val importPhpDirNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP 项目目录不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP project directory not found"
+        AppLanguage.TURKISH -> "PHP proje dizini bulunamadı"
+        AppLanguage.ENGLISH -> "PHP project directory not found"
         AppLanguage.ARABIC -> "دليل مشروع PHP غير موجود"
         AppLanguage.PORTUGUESE -> "Diretório do projeto PHP não encontrado"
         AppLanguage.SPANISH -> "Directorio del proyecto PHP no encontrado"
@@ -7916,7 +8444,8 @@ object StringsE {
 
     val importPythonDirNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python 项目目录不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python project directory not found"
+        AppLanguage.TURKISH -> "Python proje dizini bulunamadı"
+        AppLanguage.ENGLISH -> "Python project directory not found"
         AppLanguage.ARABIC -> "دليل مشروع Python غير موجود"
         AppLanguage.PORTUGUESE -> "Diretório do projeto Python não encontrado"
         AppLanguage.SPANISH -> "Directorio del proyecto Python no encontrado"
@@ -7929,7 +8458,8 @@ object StringsE {
 
     val frontendProjectDirNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目目录不存在: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project directory not found: %s"
+        AppLanguage.TURKISH -> "Proje dizini bulunamadı: %s"
+        AppLanguage.ENGLISH -> "Project directory not found: %s"
         AppLanguage.ARABIC -> "دليل المشروع غير موجود: %s"
         AppLanguage.PORTUGUESE -> "Diretório do projeto não encontrado: %s"
         AppLanguage.SPANISH -> "Directorio del proyecto no encontrado: %s"
@@ -7941,7 +8471,8 @@ object StringsE {
     }
     val frontendBuildOutputNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到构建输出目录，请先在电脑上运行 npm run build"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build output directory not found. Please run npm run build on your computer first"
+        AppLanguage.TURKISH -> "Derleme çıktı dizini bulunamadı. Lütfen önce bilgisayarınızda npm run build komutunu çalıştırın"
+        AppLanguage.ENGLISH -> "Build output directory not found. Please run npm run build on your computer first"
         AppLanguage.ARABIC -> "لم يتم العثور على دليل إخراج البناء. يرجى تشغيل npm run build على الكمبيوتر أولاً"
         AppLanguage.PORTUGUESE -> "Diretório de saída de build não encontrado. Execute npm run build no computador primeiro"
         AppLanguage.SPANISH -> "Directorio de salida de compilación no encontrado. Ejecuta npm run build en tu computadora primero"
@@ -7953,7 +8484,8 @@ object StringsE {
     }
     val frontendIndexHtmlNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输出目录中未找到 index.html"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "index.html not found in output directory"
+        AppLanguage.TURKISH -> "Çıktı dizininde index.html bulunamadı"
+        AppLanguage.ENGLISH -> "index.html not found in output directory"
         AppLanguage.ARABIC -> "لم يتم العثور على index.html في دليل الإخراج"
         AppLanguage.PORTUGUESE -> "index.html não encontrado no diretório de saída"
         AppLanguage.SPANISH -> "index.html no encontrado en el directorio de salida"
@@ -7965,7 +8497,8 @@ object StringsE {
     }
     val frontendStaticSite: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "静态网站"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Static Website"
+        AppLanguage.TURKISH -> "Statik Web Sitesi"
+        AppLanguage.ENGLISH -> "Static Website"
         AppLanguage.ARABIC -> "موقع ثابت"
         AppLanguage.PORTUGUESE -> "Site Estático"
         AppLanguage.SPANISH -> "Sitio Estático"
@@ -7978,7 +8511,8 @@ object StringsE {
 
     val cryptoCustomPasswordRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此 APK 使用自定义密码加密，需要先调用 setCustomPassword() 设置密码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This APK is encrypted with a custom password. Please call setCustomPassword() first"
+        AppLanguage.TURKISH -> "Bu APK özel bir parolayla şifrelenmiş. Lütfen önce setCustomPassword() çağrısını yapın"
+        AppLanguage.ENGLISH -> "This APK is encrypted with a custom password. Please call setCustomPassword() first"
         AppLanguage.ARABIC -> "هذا APK مشفر بكلمة مرور مخصصة. يرجى استدعاء setCustomPassword() أولاً"
         AppLanguage.PORTUGUESE -> "Este APK está criptografado com uma senha personalizada. Chame setCustomPassword() primeiro"
         AppLanguage.SPANISH -> "Este APK está cifrado con una contraseña personalizada. Llama a setCustomPassword() primero"
@@ -7990,7 +8524,8 @@ object StringsE {
     }
     val cryptoDecryptFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解密失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Decryption failed: %s"
+        AppLanguage.TURKISH -> "Şifre çözme başarısız: %s"
+        AppLanguage.ENGLISH -> "Decryption failed: %s"
         AppLanguage.ARABIC -> "فشل فك التشفير: %s"
         AppLanguage.PORTUGUESE -> "Falha na descriptografia: %s"
         AppLanguage.SPANISH -> "Error al descifrar: %s"
@@ -8002,7 +8537,8 @@ object StringsE {
     }
     val cryptoDecryptFailedNoBackup: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解密失败且无明文备份: %s (原因: %s)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Decryption failed and no plaintext backup: %s (reason: %s)"
+        AppLanguage.TURKISH -> "Şifre çözme başarısız ve düz metin yedeği yok: %s (neden: %s)"
+        AppLanguage.ENGLISH -> "Decryption failed and no plaintext backup: %s (reason: %s)"
         AppLanguage.ARABIC -> "فشل فك التشفير ولا يوجد نسخة احتياطية نصية: %s (السبب: %s)"
         AppLanguage.PORTUGUESE -> "Falha na descriptografia e sem backup em texto plano: %s (motivo: %s)"
         AppLanguage.SPANISH -> "Error al descifrar y sin respaldo en texto plano: %s (motivo: %s)"
@@ -8014,7 +8550,8 @@ object StringsE {
     }
     val cryptoInvalidPathLength: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无效的路径长度: %d"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Invalid path length: %d"
+        AppLanguage.TURKISH -> "Geçersiz yol uzunluğu: %d"
+        AppLanguage.ENGLISH -> "Invalid path length: %d"
         AppLanguage.ARABIC -> "طول مسار غير صالح: %d"
         AppLanguage.PORTUGUESE -> "Comprimento de caminho inválido: %d"
         AppLanguage.SPANISH -> "Longitud de ruta no válida: %d"
@@ -8026,7 +8563,8 @@ object StringsE {
     }
     val cryptoEncryptFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加密失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Encryption failed: %s"
+        AppLanguage.TURKISH -> "Şifreleme başarısız: %s"
+        AppLanguage.ENGLISH -> "Encryption failed: %s"
         AppLanguage.ARABIC -> "فشل التشفير: %s"
         AppLanguage.PORTUGUESE -> "Falha na criptografia: %s"
         AppLanguage.SPANISH -> "Error al cifrar: %s"
@@ -8038,7 +8576,8 @@ object StringsE {
     }
     val cryptoUnsupportedVersion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "不支持的加密版本: %d"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unsupported encryption version: %d"
+        AppLanguage.TURKISH -> "Desteklenmeyen şifreleme sürümü: %d"
+        AppLanguage.ENGLISH -> "Unsupported encryption version: %d"
         AppLanguage.ARABIC -> "إصدار تشفير غير مدعوم: %d"
         AppLanguage.PORTUGUESE -> "Versão de criptografia não suportada: %d"
         AppLanguage.SPANISH -> "Versión de cifrado no compatible: %d"
@@ -8050,7 +8589,8 @@ object StringsE {
     }
     val cryptoEncryptAssetFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加密资源失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to encrypt asset: %s"
+        AppLanguage.TURKISH -> "Varlık şifrelenemedi: %s"
+        AppLanguage.ENGLISH -> "Failed to encrypt asset: %s"
         AppLanguage.ARABIC -> "فشل تشفير الأصل: %s"
         AppLanguage.PORTUGUESE -> "Falha ao criptografar recurso: %s"
         AppLanguage.SPANISH -> "Error al cifrar el recurso: %s"
@@ -8063,7 +8603,8 @@ object StringsE {
 
     val nodeLibNotFoundInZip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "zip 中未找到 %s/libnode.so"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%s/libnode.so not found in zip"
+        AppLanguage.TURKISH -> "Zip içinde %s/libnode.so bulunamadı"
+        AppLanguage.ENGLISH -> "%s/libnode.so not found in zip"
         AppLanguage.ARABIC -> "لم يتم العثور على %s/libnode.so في zip"
         AppLanguage.PORTUGUESE -> "%s/libnode.so não encontrado no zip"
         AppLanguage.SPANISH -> "%s/libnode.so no encontrado en el zip"
@@ -8075,7 +8616,8 @@ object StringsE {
     }
     val nodeEsbuildNotInstalled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "esbuild 未安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "esbuild not installed"
+        AppLanguage.TURKISH -> "esbuild kurulu değil"
+        AppLanguage.ENGLISH -> "esbuild not installed"
         AppLanguage.ARABIC -> "esbuild غير مثبت"
         AppLanguage.PORTUGUESE -> "esbuild não instalado"
         AppLanguage.SPANISH -> "esbuild no instalado"
@@ -8088,7 +8630,8 @@ object StringsE {
 
     val lrcLineCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 行歌词"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d lyric lines"
+        AppLanguage.TURKISH -> "%d şarkı sözü satırı"
+        AppLanguage.ENGLISH -> "%d lyric lines"
         AppLanguage.ARABIC -> "%d سطور كلمات"
         AppLanguage.PORTUGUESE -> "%d linhas de letra"
         AppLanguage.SPANISH -> "%d líneas de letra"
@@ -8101,7 +8644,8 @@ object StringsE {
 
     val signInputValidationFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名输入验证失败: input=%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signature input validation failed: input=%s"
+        AppLanguage.TURKISH -> "İmza girdisi doğrulaması başarısız: input=%s"
+        AppLanguage.ENGLISH -> "Signature input validation failed: input=%s"
         AppLanguage.ARABIC -> "فشل التحقق من مدخلات التوقيع: input=%s"
         AppLanguage.PORTUGUESE -> "Falha na validação da entrada de assinatura: input=%s"
         AppLanguage.SPANISH -> "Error en la validación de entrada de firma: input=%s"
@@ -8113,7 +8657,8 @@ object StringsE {
     }
     val signKeyInitFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名密钥初始化失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signature key initialization failed: %s"
+        AppLanguage.TURKISH -> "İmza anahtarı başlatılamadı: %s"
+        AppLanguage.ENGLISH -> "Signature key initialization failed: %s"
         AppLanguage.ARABIC -> "فشل تهيئة مفتاح التوقيع: %s"
         AppLanguage.PORTUGUESE -> "Falha na inicialização da chave de assinatura: %s"
         AppLanguage.SPANISH -> "Error en la inicialización de la clave de firma: %s"
@@ -8125,7 +8670,8 @@ object StringsE {
     }
     val signApkFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 签名失败 (%d 种方案): %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK signing failed (%d schemes): %s"
+        AppLanguage.TURKISH -> "APK imzalama başarısız (%d şema): %s"
+        AppLanguage.ENGLISH -> "APK signing failed (%d schemes): %s"
         AppLanguage.ARABIC -> "فشل توقيع APK (%d مخططات): %s"
         AppLanguage.PORTUGUESE -> "Falha na assinatura do APK (%d esquemas): %s"
         AppLanguage.SPANISH -> "Error al firmar el APK (%d esquemas): %s"
@@ -8137,7 +8683,8 @@ object StringsE {
     }
     val signKeyRegeneratedRetry: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动签名密钥库无法加载（可能已损坏），已重新生成。签名身份已更换：此前导出的应用将无法覆盖更新，加密构建需重新导出。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The auto signing keystore could not be loaded (possibly corrupted) and has been regenerated. The signing identity changed: previously exported apps can no longer be updated in place, and encrypted builds must be re-exported."
+        AppLanguage.TURKISH -> "Otomatik imzalama anahtar deposu yüklenemedi (bozulmuş olabilir) ve yeniden oluşturuldu. İmzalama kimliği değişti: daha önce dışa aktarılan uygulamalar artık yerinde güncellenemez ve şifreli derlemeler yeniden dışa aktarılmalıdır."
+        AppLanguage.ENGLISH -> "The auto signing keystore could not be loaded (possibly corrupted) and has been regenerated. The signing identity changed: previously exported apps can no longer be updated in place, and encrypted builds must be re-exported."
         AppLanguage.ARABIC -> "تعذّر تحميل مخزن مفاتيح التوقيع التلقائي (ربما كان تالفًا) وتمت إعادة إنشائه. تغيّرت هوية التوقيع: لم يعد من الممكن تحديث التطبيقات المصدّرة سابقًا فوق نفسها، ويجب إعادة تصدير البناءات المشفّرة."
         AppLanguage.PORTUGUESE -> "O keystore de assinatura automática não pôde ser carregado (possivelmente corrompido) e foi regenerado. A identidade de assinatura mudou: apps exportados anteriormente não podem mais ser atualizados por cima, e compilações criptografadas precisam ser reexportadas."
         AppLanguage.SPANISH -> "El almacén de claves de firma automática no se pudo cargar (posiblemente dañado) y se ha regenerado. La identidad de firma cambió: las apps exportadas anteriormente ya no pueden actualizarse encima y las compilaciones cifradas deben reexportarse."
@@ -8149,7 +8696,8 @@ object StringsE {
     }
     val signKeyCredentialUnreadable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名凭据文件无法读取，已保留现有密钥库不做改动。请重试；若持续失败，请检查应用存储权限。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The signing credential file could not be read; the existing keystore was left untouched. Retry, and if it keeps failing check the app's storage permissions."
+        AppLanguage.TURKISH -> "İmzalama kimlik bilgisi dosyası okunamadı; mevcut anahtar deposuna dokunulmadı. Yeniden deneyin; hata sürerse uygulamanın depolama izinlerini kontrol edin."
+        AppLanguage.ENGLISH -> "The signing credential file could not be read; the existing keystore was left untouched. Retry, and if it keeps failing check the app's storage permissions."
         AppLanguage.ARABIC -> "تعذّرت قراءة ملف بيانات اعتماد التوقيع؛ تُرك مخزن المفاتيح الحالي دون تغيير. أعد المحاولة، وإذا استمر الفشل فتحقق من أذونات تخزين التطبيق."
         AppLanguage.PORTUGUESE -> "O arquivo de credencial de assinatura não pôde ser lido; o keystore existente foi preservado. Tente novamente e, se o erro persistir, verifique as permissões de armazenamento do app."
         AppLanguage.SPANISH -> "No se pudo leer el archivo de credenciales de firma; el almacén de claves existente se conservó sin cambios. Reintenta y, si sigue fallando, revisa los permisos de almacenamiento de la app."
@@ -8161,7 +8709,8 @@ object StringsE {
     }
     val signKeyKeystoreUnreadable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动签名密钥库无法用已保存的凭据加载，已保留原文件不做改动。请重试；若持续失败，可在签名设置中重新导入密钥库。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The auto signing keystore could not be loaded with the saved credential; the original file was left untouched. Retry, and if it keeps failing re-import a keystore in the signing settings."
+        AppLanguage.TURKISH -> "Otomatik imzalama anahtar deposu kayıtlı kimlik bilgisiyle yüklenemedi; özgün dosyaya dokunulmadı. Yeniden deneyin; hata sürerse imzalama ayarlarından bir anahtar deposunu yeniden içe aktarın."
+        AppLanguage.ENGLISH -> "The auto signing keystore could not be loaded with the saved credential; the original file was left untouched. Retry, and if it keeps failing re-import a keystore in the signing settings."
         AppLanguage.ARABIC -> "تعذّر تحميل مخزن مفاتيح التوقيع التلقائي ببيانات الاعتماد المحفوظة؛ تُرك الملف الأصلي دون تغيير. أعد المحاولة، وإذا استمر الفشل فأعد استيراد مخزن مفاتيح من إعدادات التوقيع."
         AppLanguage.PORTUGUESE -> "O keystore de assinatura automática não pôde ser carregado com a credencial salva; o arquivo original foi preservado. Tente novamente e, se o erro persistir, reimporte um keystore nas configurações de assinatura."
         AppLanguage.SPANISH -> "El almacén de claves de firma automática no se pudo cargar con la credencial guardada; el archivo original se conservó sin cambios. Reintenta y, si sigue fallando, vuelve a importar un almacén de claves en los ajustes de firma."
@@ -8174,7 +8723,8 @@ object StringsE {
 
     val zipTooManyEntries: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "ZIP 文件包含过多条目（超过 %d）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "ZIP file contains too many entries (over %d)"
+        AppLanguage.TURKISH -> "ZIP dosyası çok fazla öğe içeriyor (%d üzeri)"
+        AppLanguage.ENGLISH -> "ZIP file contains too many entries (over %d)"
         AppLanguage.ARABIC -> "ملف ZIP يحتوي على عدد كبير جدًا من الإدخالات (أكثر من %d)"
         AppLanguage.PORTUGUESE -> "O arquivo ZIP contém entradas demais (mais de %d)"
         AppLanguage.SPANISH -> "El archivo ZIP contiene demasiadas entradas (más de %d)"
@@ -8186,7 +8736,8 @@ object StringsE {
     }
     val zipSizeExceeded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压后文件大小超过限制（%dMB）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extracted file size exceeds limit (%dMB)"
+        AppLanguage.TURKISH -> "Ayıklanan dosya boyutu sınırı aşıyor (%dMB)"
+        AppLanguage.ENGLISH -> "Extracted file size exceeds limit (%dMB)"
         AppLanguage.ARABIC -> "حجم الملف المستخرج يتجاوز الحد (%dMB)"
         AppLanguage.PORTUGUESE -> "Tamanho do arquivo extraído excede o limite (%dMB)"
         AppLanguage.SPANISH -> "El tamaño del archivo extraído excede el límite (%dMB)"
@@ -8198,7 +8749,8 @@ object StringsE {
     }
     val zipFileSizeExceeded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "ZIP 文件大小超过限制（%dMB）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "ZIP file size exceeds limit (%dMB)"
+        AppLanguage.TURKISH -> "ZIP dosyası boyutu sınırı aşıyor (%dMB)"
+        AppLanguage.ENGLISH -> "ZIP file size exceeds limit (%dMB)"
         AppLanguage.ARABIC -> "حجم ملف ZIP يتجاوز الحد (%dMB)"
         AppLanguage.PORTUGUESE -> "Tamanho do arquivo ZIP excede o limite (%dMB)"
         AppLanguage.SPANISH -> "El tamaño del archivo ZIP excede el límite (%dMB)"
@@ -8210,7 +8762,8 @@ object StringsE {
     }
     val zipCannotOpen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法打开 ZIP 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot open ZIP file"
+        AppLanguage.TURKISH -> "ZIP dosyası açılamıyor"
+        AppLanguage.ENGLISH -> "Cannot open ZIP file"
         AppLanguage.ARABIC -> "لا يمكن فتح ملف ZIP"
         AppLanguage.PORTUGUESE -> "Não é possível abrir o arquivo ZIP"
         AppLanguage.SPANISH -> "No se puede abrir el archivo ZIP"
@@ -8222,7 +8775,8 @@ object StringsE {
     }
     val zipExtractFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extraction failed: %s"
+        AppLanguage.TURKISH -> "Ayıklama başarısız: %s"
+        AppLanguage.ENGLISH -> "Extraction failed: %s"
         AppLanguage.ARABIC -> "فشل الاستخراج: %s"
         AppLanguage.PORTUGUESE -> "Falha na extração: %s"
         AppLanguage.SPANISH -> "Error al extraer: %s"
@@ -8234,7 +8788,8 @@ object StringsE {
     }
     val zipEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "ZIP 文件为空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "ZIP file is empty"
+        AppLanguage.TURKISH -> "ZIP dosyası boş"
+        AppLanguage.ENGLISH -> "ZIP file is empty"
         AppLanguage.ARABIC -> "ملف ZIP فارغ"
         AppLanguage.PORTUGUESE -> "O arquivo ZIP está vazio"
         AppLanguage.SPANISH -> "El archivo ZIP está vacío"
@@ -8247,7 +8802,8 @@ object StringsE {
 
     val musicCannotGetPlayUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法获取播放链接（可能是付费/VIP歌曲）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot get playback URL (may be a paid/VIP song)"
+        AppLanguage.TURKISH -> "Oynatma URL'si alınamıyor (ücretli/VIP şarkı olabilir)"
+        AppLanguage.ENGLISH -> "Cannot get playback URL (may be a paid/VIP song)"
         AppLanguage.ARABIC -> "لا يمكن الحصول على رابط التشغيل (قد يكون أغنية مدفوعة/VIP)"
         AppLanguage.PORTUGUESE -> "Não foi possível obter a URL de reprodução (pode ser uma música paga/VIP)"
         AppLanguage.SPANISH -> "No se pudo obtener la URL de reproducción (puede ser una canción de pago/VIP)"
@@ -8259,7 +8815,8 @@ object StringsE {
     }
     val musicChannelNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "渠道不存在: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Channel not found: %s"
+        AppLanguage.TURKISH -> "Kanal bulunamadı: %s"
+        AppLanguage.ENGLISH -> "Channel not found: %s"
         AppLanguage.ARABIC -> "القناة غير موجودة: %s"
         AppLanguage.PORTUGUESE -> "Canal não encontrado: %s"
         AppLanguage.SPANISH -> "Canal no encontrado: %s"
@@ -8271,7 +8828,8 @@ object StringsE {
     }
     val musicGetDetailFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "获取详情失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to get track details"
+        AppLanguage.TURKISH -> "Parça ayrıntıları alınamadı"
+        AppLanguage.ENGLISH -> "Failed to get track details"
         AppLanguage.ARABIC -> "فشل الحصول على تفاصيل المسار"
         AppLanguage.PORTUGUESE -> "Falha ao obter detalhes da faixa"
         AppLanguage.SPANISH -> "Error al obtener los detalles de la pista"
@@ -8283,7 +8841,8 @@ object StringsE {
     }
     val musicDataEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "数据为空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Data is empty"
+        AppLanguage.TURKISH -> "Veri boş"
+        AppLanguage.ENGLISH -> "Data is empty"
         AppLanguage.ARABIC -> "البيانات فارغة"
         AppLanguage.PORTUGUESE -> "Os dados estão vazios"
         AppLanguage.SPANISH -> "Los datos están vacíos"
@@ -8295,7 +8854,8 @@ object StringsE {
     }
     val musicNetworkRequestFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络请求失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network request failed"
+        AppLanguage.TURKISH -> "Ağ isteği başarısız"
+        AppLanguage.ENGLISH -> "Network request failed"
         AppLanguage.ARABIC -> "فشل طلب الشبكة"
         AppLanguage.PORTUGUESE -> "Falha na solicitação de rede"
         AppLanguage.SPANISH -> "Error en la solicitud de red"
@@ -8307,7 +8867,8 @@ object StringsE {
     }
     val musicCannotGetPlayUrlPaid: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法获取播放链接（可能是付费歌曲）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot get playback URL (may be a paid song)"
+        AppLanguage.TURKISH -> "Oynatma URL'si alınamıyor (ücretli şarkı olabilir)"
+        AppLanguage.ENGLISH -> "Cannot get playback URL (may be a paid song)"
         AppLanguage.ARABIC -> "لا يمكن الحصول على رابط التشغيل (قد تكون أغنية مدفوعة)"
         AppLanguage.PORTUGUESE -> "Não foi possível obter a URL de reprodução (pode ser uma música paga)"
         AppLanguage.SPANISH -> "No se pudo obtener la URL de reproducción (puede ser una canción de pago)"
@@ -8319,7 +8880,8 @@ object StringsE {
     }
     val musicCannotGetPlayUrlShort: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法获取播放链接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot get playback URL"
+        AppLanguage.TURKISH -> "Oynatma URL'si alınamıyor"
+        AppLanguage.ENGLISH -> "Cannot get playback URL"
         AppLanguage.ARABIC -> "لا يمكن الحصول على رابط التشغيل"
         AppLanguage.PORTUGUESE -> "Não foi possível obter a URL de reprodução"
         AppLanguage.SPANISH -> "No se pudo obtener la URL de reproducción"
@@ -8331,7 +8893,8 @@ object StringsE {
     }
     val musicNoSearchKeyword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无搜索关键词"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No search keyword"
+        AppLanguage.TURKISH -> "Arama anahtar sözcüğü yok"
+        AppLanguage.ENGLISH -> "No search keyword"
         AppLanguage.ARABIC -> "لا توجد كلمة بحث"
         AppLanguage.PORTUGUESE -> "Sem palavra-chave de busca"
         AppLanguage.SPANISH -> "Sin palabra clave de búsqueda"
@@ -8344,7 +8907,8 @@ object StringsE {
 
     val aiRequestFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请求失败: %s - %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Request failed: %s - %s"
+        AppLanguage.TURKISH -> "İstek başarısız: %s - %s"
+        AppLanguage.ENGLISH -> "Request failed: %s - %s"
         AppLanguage.ARABIC -> "فشل الطلب: %s - %s"
         AppLanguage.PORTUGUESE -> "Falha na solicitação: %s - %s"
         AppLanguage.SPANISH -> "Error en la solicitud: %s - %s"
@@ -8356,7 +8920,8 @@ object StringsE {
     }
     val aiApiNotConfigured: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未配置API地址"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API address not configured"
+        AppLanguage.TURKISH -> "API adresi yapılandırılmamış"
+        AppLanguage.ENGLISH -> "API address not configured"
         AppLanguage.ARABIC -> "لم يتم تكوين عنوان API"
         AppLanguage.PORTUGUESE -> "Endereço da API não configurado"
         AppLanguage.SPANISH -> "Dirección de API no configurada"
@@ -8368,7 +8933,8 @@ object StringsE {
     }
     val aiApiNotConfiguredDetail: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未配置API地址，请在设置中填写Base URL"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API address not configured. Please enter Base URL in settings"
+        AppLanguage.TURKISH -> "API adresi yapılandırılmamış. Lütfen ayarlardan Base URL girin"
+        AppLanguage.ENGLISH -> "API address not configured. Please enter Base URL in settings"
         AppLanguage.ARABIC -> "لم يتم تكوين عنوان API. يرجى إدخال عنوان URL الأساسي في الإعدادات"
         AppLanguage.PORTUGUESE -> "Endereço da API não configurado. Insira a URL Base nas configurações"
         AppLanguage.SPANISH -> "Dirección de API no configurada. Ingresa la URL Base en la configuración"
@@ -8380,7 +8946,8 @@ object StringsE {
     }
     val aiDeleteKeyConfirm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确定要删除此 API Key 吗？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete this API key?"
+        AppLanguage.TURKISH -> "Bu API anahtarı silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete this API key?"
         AppLanguage.ARABIC -> "هل تريد حذف مفتاح API هذا؟"
         AppLanguage.PORTUGUESE -> "Excluir esta chave de API?"
         AppLanguage.SPANISH -> "¿Eliminar esta clave de API?"
@@ -8392,7 +8959,8 @@ object StringsE {
     }
     val aiDeleteKeyCascade: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此 Key 正被 %d 个已保存模型使用，将一并删除。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d saved model(s) use this key and will be deleted too."
+        AppLanguage.TURKISH -> "Bu anahtarı kullanan %d kayıtlı model de silinecek."
+        AppLanguage.ENGLISH -> "%d saved model(s) use this key and will be deleted too."
         AppLanguage.ARABIC -> "يستخدم %d نموذجًا محفوظًا هذا المفتاح وسيتم حذفها أيضًا."
         AppLanguage.PORTUGUESE -> "%d modelo(s) salvo(s) usam esta chave e também serão excluídos."
         AppLanguage.SPANISH -> "%d modelo(s) guardado(s) usan esta clave y también se eliminarán."
@@ -8404,7 +8972,8 @@ object StringsE {
     }
     val aiDeleteModelConfirm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确定要删除该模型吗？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete this model?"
+        AppLanguage.TURKISH -> "Bu model silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete this model?"
         AppLanguage.ARABIC -> "هل تريد حذف هذا النموذج؟"
         AppLanguage.PORTUGUESE -> "Excluir este modelo?"
         AppLanguage.SPANISH -> "¿Eliminar este modelo?"
@@ -8416,7 +8985,8 @@ object StringsE {
     }
     val aiModelListEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "API 返回的模型列表为空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API returned empty model list"
+        AppLanguage.TURKISH -> "API boş model listesi döndürdü"
+        AppLanguage.ENGLISH -> "API returned empty model list"
         AppLanguage.ARABIC -> "أرجع API قائمة نماذج فارغة"
         AppLanguage.PORTUGUESE -> "A API retornou uma lista de modelos vazia"
         AppLanguage.SPANISH -> "La API devolvió una lista de modelos vacía"
@@ -8428,7 +8998,8 @@ object StringsE {
     }
     val aiGetModelListError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "获取模型列表出错: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Error getting model list: %s"
+        AppLanguage.TURKISH -> "Model listesi alınırken hata: %s"
+        AppLanguage.ENGLISH -> "Error getting model list: %s"
         AppLanguage.ARABIC -> "خطأ في الحصول على قائمة النماذج: %s"
         AppLanguage.PORTUGUESE -> "Erro ao obter a lista de modelos: %s"
         AppLanguage.SPANISH -> "Error al obtener la lista de modelos: %s"
@@ -8440,7 +9011,8 @@ object StringsE {
     }
     val aiGetModelListFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "获取模型列表失败: %s - %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to get model list: %s - %s"
+        AppLanguage.TURKISH -> "Model listesi alınamadı: %s - %s"
+        AppLanguage.ENGLISH -> "Failed to get model list: %s - %s"
         AppLanguage.ARABIC -> "فشل الحصول على قائمة النماذج: %s - %s"
         AppLanguage.PORTUGUESE -> "Falha ao obter a lista de modelos: %s - %s"
         AppLanguage.SPANISH -> "Error al obtener la lista de modelos: %s - %s"
@@ -8452,7 +9024,8 @@ object StringsE {
     }
     val aiImageGenerationFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图像生成失败: %s - %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image generation failed: %s - %s"
+        AppLanguage.TURKISH -> "Görsel oluşturma başarısız: %s - %s"
+        AppLanguage.ENGLISH -> "Image generation failed: %s - %s"
         AppLanguage.ARABIC -> "فشل توليد الصورة: %s - %s"
         AppLanguage.PORTUGUESE -> "Falha na geração de imagem: %s - %s"
         AppLanguage.SPANISH -> "Error en la generación de imagen: %s - %s"
@@ -8464,7 +9037,8 @@ object StringsE {
     }
     val aiImageDownloadFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载图像失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image download failed: %s"
+        AppLanguage.TURKISH -> "Görsel indirilemedi: %s"
+        AppLanguage.ENGLISH -> "Image download failed: %s"
         AppLanguage.ARABIC -> "فشل تنزيل الصورة: %s"
         AppLanguage.PORTUGUESE -> "Falha no download da imagem: %s"
         AppLanguage.SPANISH -> "Error al descargar la imagen: %s"
@@ -8476,7 +9050,8 @@ object StringsE {
     }
     val aiCannotParseResponse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法解析响应"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot parse response"
+        AppLanguage.TURKISH -> "Yanıt ayrıştırılamıyor"
+        AppLanguage.ENGLISH -> "Cannot parse response"
         AppLanguage.ARABIC -> "لا يمكن تحليل الاستجابة"
         AppLanguage.PORTUGUESE -> "Não foi possível analisar a resposta"
         AppLanguage.SPANISH -> "No se pudo analizar la respuesta"
@@ -8488,7 +9063,8 @@ object StringsE {
     }
     val musicUnknownArtist: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未知歌手"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unknown Artist"
+        AppLanguage.TURKISH -> "Bilinmeyen Sanatçı"
+        AppLanguage.ENGLISH -> "Unknown Artist"
         AppLanguage.ARABIC -> "فنان غير معروف"
         AppLanguage.PORTUGUESE -> "Artista desconhecido"
         AppLanguage.SPANISH -> "Artista desconocido"
@@ -8500,7 +9076,8 @@ object StringsE {
     }
     val musicSearchFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search failed"
+        AppLanguage.TURKISH -> "Arama başarısız"
+        AppLanguage.ENGLISH -> "Search failed"
         AppLanguage.ARABIC -> "فشل البحث"
         AppLanguage.PORTUGUESE -> "Falha na busca"
         AppLanguage.SPANISH -> "Error en la búsqueda"
@@ -8512,7 +9089,8 @@ object StringsE {
     }
     val musicSearchNoResult: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索无结果"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No search results"
+        AppLanguage.TURKISH -> "Arama sonucu yok"
+        AppLanguage.ENGLISH -> "No search results"
         AppLanguage.ARABIC -> "لا توجد نتائج بحث"
         AppLanguage.PORTUGUESE -> "Nenhum resultado de busca"
         AppLanguage.SPANISH -> "Sin resultados de búsqueda"
@@ -8525,7 +9103,8 @@ object StringsE {
 
     val githubImportTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "从 GitHub 导入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import from GitHub"
+        AppLanguage.TURKISH -> "GitHub'dan İçe Aktar"
+        AppLanguage.ENGLISH -> "Import from GitHub"
         AppLanguage.ARABIC -> "استيراد من GitHub"
         AppLanguage.PORTUGUESE -> "Importar do GitHub"
         AppLanguage.SPANISH -> "Importar desde GitHub"
@@ -8537,7 +9116,8 @@ object StringsE {
     }
     val githubImportSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "粘贴 GitHub 仓库链接，自动下载并分析项目"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Paste a GitHub repository link to auto-download and analyze the project"
+        AppLanguage.TURKISH -> "Projeyi otomatik indirip analiz etmek için bir GitHub deposu bağlantısı yapıştırın"
+        AppLanguage.ENGLISH -> "Paste a GitHub repository link to auto-download and analyze the project"
         AppLanguage.ARABIC -> "الصق رابط مستودع GitHub لتنزيل المشروع وتحليله تلقائيًا"
         AppLanguage.PORTUGUESE -> "Cole um link de repositório do GitHub para baixar e analisar o projeto automaticamente"
         AppLanguage.SPANISH -> "Pega un enlace de repositorio de GitHub para descargar y analizar el proyecto automáticamente"
@@ -8549,7 +9129,8 @@ object StringsE {
     }
     val githubUrlLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "GitHub 仓库链接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "GitHub Repository URL"
+        AppLanguage.TURKISH -> "GitHub Deposu URL'si"
+        AppLanguage.ENGLISH -> "GitHub Repository URL"
         AppLanguage.ARABIC -> "رابط مستودع GitHub"
         AppLanguage.PORTUGUESE -> "URL do repositório do GitHub"
         AppLanguage.SPANISH -> "URL del repositorio de GitHub"
@@ -8562,7 +9143,8 @@ object StringsE {
     val githubUrlPlaceholder: String get() = "https://github.com/owner/repo"
     val githubBranchLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分支（可选）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Branch (optional)"
+        AppLanguage.TURKISH -> "Dal (isteğe bağlı)"
+        AppLanguage.ENGLISH -> "Branch (optional)"
         AppLanguage.ARABIC -> "الفرع (اختياري)"
         AppLanguage.PORTUGUESE -> "Branch (opcional)"
         AppLanguage.SPANISH -> "Rama (opcional)"
@@ -8574,7 +9156,8 @@ object StringsE {
     }
     val githubBranchPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认 main / master"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Defaults to main / master"
+        AppLanguage.TURKISH -> "Varsayılan: main / master"
+        AppLanguage.ENGLISH -> "Defaults to main / master"
         AppLanguage.ARABIC -> "الافتراضي main / master"
         AppLanguage.PORTUGUESE -> "Padrão: main / master"
         AppLanguage.SPANISH -> "Por defecto: main / master"
@@ -8586,7 +9169,8 @@ object StringsE {
     }
     val githubSubPathLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "子目录（可选）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sub-path (optional)"
+        AppLanguage.TURKISH -> "Alt yol (isteğe bağlı)"
+        AppLanguage.ENGLISH -> "Sub-path (optional)"
         AppLanguage.ARABIC -> "المسار الفرعي (اختياري)"
         AppLanguage.PORTUGUESE -> "Subcaminho (opcional)"
         AppLanguage.SPANISH -> "Subruta (opcional)"
@@ -8598,7 +9182,8 @@ object StringsE {
     }
     val githubSubPathPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "如 apps/web"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "e.g. apps/web"
+        AppLanguage.TURKISH -> "ör. apps/web"
+        AppLanguage.ENGLISH -> "e.g. apps/web"
         AppLanguage.ARABIC -> "مثال: apps/web"
         AppLanguage.PORTUGUESE -> "ex. apps/web"
         AppLanguage.SPANISH -> "p. ej. apps/web"
@@ -8610,7 +9195,8 @@ object StringsE {
     }
     val githubResolving: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解析仓库..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resolving repository..."
+        AppLanguage.TURKISH -> "Depo çözümleniyor..."
+        AppLanguage.ENGLISH -> "Resolving repository..."
         AppLanguage.ARABIC -> "جارٍ تحليل المستودع..."
         AppLanguage.PORTUGUESE -> "Resolvendo repositório..."
         AppLanguage.SPANISH -> "Resolviendo repositorio..."
@@ -8622,7 +9208,8 @@ object StringsE {
     }
     val githubDownloading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载中..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading..."
+        AppLanguage.TURKISH -> "İndiriliyor..."
+        AppLanguage.ENGLISH -> "Downloading..."
         AppLanguage.ARABIC -> "جارٍ التنزيل..."
         AppLanguage.PORTUGUESE -> "Baixando..."
         AppLanguage.SPANISH -> "Descargando..."
@@ -8634,7 +9221,8 @@ object StringsE {
     }
     val githubExtracting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压中..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extracting..."
+        AppLanguage.TURKISH -> "Ayıklanıyor..."
+        AppLanguage.ENGLISH -> "Extracting..."
         AppLanguage.ARABIC -> "جارٍ فك الضغط..."
         AppLanguage.PORTUGUESE -> "Extraindo..."
         AppLanguage.SPANISH -> "Extrayendo..."
@@ -8646,7 +9234,8 @@ object StringsE {
     }
     val githubFetchSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已下载到本地，可继续构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloaded to local storage, ready to build"
+        AppLanguage.TURKISH -> "Yerel depolamaya indirildi, derlemeye hazır"
+        AppLanguage.ENGLISH -> "Downloaded to local storage, ready to build"
         AppLanguage.ARABIC -> "تم التنزيل إلى التخزين المحلي، جاهز للبناء"
         AppLanguage.PORTUGUESE -> "Baixado para o armazenamento local, pronto para build"
         AppLanguage.SPANISH -> "Descargado al almacenamiento local, listo para compilar"
@@ -8658,7 +9247,8 @@ object StringsE {
     }
     val githubFetchFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入失败：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import failed: %s"
+        AppLanguage.TURKISH -> "İçe aktarma başarısız: %s"
+        AppLanguage.ENGLISH -> "Import failed: %s"
         AppLanguage.ARABIC -> "فشل الاستيراد: %s"
         AppLanguage.PORTUGUESE -> "Falha na importação: %s"
         AppLanguage.SPANISH -> "Error al importar: %s"
@@ -8670,7 +9260,8 @@ object StringsE {
     }
     val githubFetchAndAnalyze: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "获取并分析"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fetch & Analyze"
+        AppLanguage.TURKISH -> "Getir ve Analiz Et"
+        AppLanguage.ENGLISH -> "Fetch & Analyze"
         AppLanguage.ARABIC -> "جلب وتحليل"
         AppLanguage.PORTUGUESE -> "Obter e Analisar"
         AppLanguage.SPANISH -> "Obtener y Analizar"
@@ -8683,7 +9274,8 @@ object StringsE {
 
     val installPhpRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此 APK 未内置 PHP"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP not bundled in APK"
+        AppLanguage.TURKISH -> "PHP APK'ye dahil edilmemiş"
+        AppLanguage.ENGLISH -> "PHP not bundled in APK"
         AppLanguage.ARABIC -> "PHP غير مضمَّن في APK"
         AppLanguage.PORTUGUESE -> "PHP não incluído no APK"
         AppLanguage.SPANISH -> "PHP no incluido en el APK"
@@ -8695,7 +9287,8 @@ object StringsE {
     }
     val installComposerLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装 Composer"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install Composer"
+        AppLanguage.TURKISH -> "Composer'ı Kur"
+        AppLanguage.ENGLISH -> "Install Composer"
         AppLanguage.ARABIC -> "تثبيت Composer"
         AppLanguage.PORTUGUESE -> "Instalar Composer"
         AppLanguage.SPANISH -> "Instalar Composer"
@@ -8707,7 +9300,8 @@ object StringsE {
     }
     val installPythonRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装 Python 运行时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install Python runtime"
+        AppLanguage.TURKISH -> "Python çalışma zamanını kur"
+        AppLanguage.ENGLISH -> "Install Python runtime"
         AppLanguage.ARABIC -> "تثبيت بيئة تشغيل Python"
         AppLanguage.PORTUGUESE -> "Instalar runtime do Python"
         AppLanguage.SPANISH -> "Instalar runtime de Python"
@@ -8719,7 +9313,8 @@ object StringsE {
     }
     val composerNeedsPhp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Composer 依赖 PHP，请先安装 PHP 运行时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Composer requires PHP. Install the PHP runtime first."
+        AppLanguage.TURKISH -> "Composer için PHP gerekir. Önce PHP çalışma zamanını kurun."
+        AppLanguage.ENGLISH -> "Composer requires PHP. Install the PHP runtime first."
         AppLanguage.ARABIC -> "يتطلب Composer وجود PHP. ثبّت بيئة تشغيل PHP أولاً."
         AppLanguage.PORTUGUESE -> "O Composer requer PHP. Instale o runtime do PHP primeiro."
         AppLanguage.SPANISH -> "Composer requiere PHP. Instala el runtime de PHP primero."
@@ -8731,7 +9326,8 @@ object StringsE {
     }
     val installDepsInAppTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在 App 内安装依赖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install dependencies in app"
+        AppLanguage.TURKISH -> "Bağımlılıkları uygulamada kur"
+        AppLanguage.ENGLISH -> "Install dependencies in app"
         AppLanguage.ARABIC -> "تثبيت التبعيات داخل التطبيق"
         AppLanguage.PORTUGUESE -> "Instalar dependências no app"
         AppLanguage.SPANISH -> "Instalar dependencias en la app"
@@ -8743,7 +9339,8 @@ object StringsE {
     }
     val installDepsInAppDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "直接在手机上跑 composer install / pip install，无需电脑。需要先在「本地构建环境」里安装对应运行时。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run composer install / pip install directly on phone, no PC needed. Make sure the runtime is installed under \"Local Build Environment\" first."
+        AppLanguage.TURKISH -> "composer install / pip install komutlarını doğrudan telefonda çalıştırın, bilgisayar gerekmez. Önce çalışma zamanının \"Yerel Derleme Ortamı\" altında kurulu olduğundan emin olun."
+        AppLanguage.ENGLISH -> "Run composer install / pip install directly on phone, no PC needed. Make sure the runtime is installed under \"Local Build Environment\" first."
         AppLanguage.ARABIC -> "تشغيل composer install / pip install مباشرة على الهاتف دون كمبيوتر. تأكد من تثبيت بيئة التشغيل في \"بيئة البناء المحلية\" أولاً."
         AppLanguage.PORTUGUESE -> "Execute composer install / pip install diretamente no celular, sem PC. Instale o runtime em \"Ambiente de Build Local\" primeiro."
         AppLanguage.SPANISH -> "Ejecuta composer install / pip install directamente en el teléfono, sin PC. Instala el runtime en \"Entorno de Compilación Local\" primero."
@@ -8755,7 +9352,8 @@ object StringsE {
     }
     val runComposerInstall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行 composer install"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run composer install"
+        AppLanguage.TURKISH -> "composer install çalıştır"
+        AppLanguage.ENGLISH -> "Run composer install"
         AppLanguage.ARABIC -> "تشغيل composer install"
         AppLanguage.PORTUGUESE -> "Executar composer install"
         AppLanguage.SPANISH -> "Ejecutar composer install"
@@ -8767,7 +9365,8 @@ object StringsE {
     }
     val runPipInstall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行 pip install"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run pip install"
+        AppLanguage.TURKISH -> "pip install çalıştır"
+        AppLanguage.ENGLISH -> "Run pip install"
         AppLanguage.ARABIC -> "تشغيل pip install"
         AppLanguage.PORTUGUESE -> "Executar pip install"
         AppLanguage.SPANISH -> "Ejecutar pip install"
@@ -8779,7 +9378,8 @@ object StringsE {
     }
     val depsInstalling: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在安装依赖…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Installing dependencies…"
+        AppLanguage.TURKISH -> "Bağımlılıklar kuruluyor…"
+        AppLanguage.ENGLISH -> "Installing dependencies…"
         AppLanguage.ARABIC -> "جارٍ تثبيت التبعيات…"
         AppLanguage.PORTUGUESE -> "Instalando dependências…"
         AppLanguage.SPANISH -> "Instalando dependencias…"
@@ -8791,7 +9391,8 @@ object StringsE {
     }
     val depsInstallSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "依赖安装完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dependencies installed"
+        AppLanguage.TURKISH -> "Bağımlılıklar yüklendi"
+        AppLanguage.ENGLISH -> "Dependencies installed"
         AppLanguage.ARABIC -> "تم تثبيت التبعيات"
         AppLanguage.PORTUGUESE -> "Dependências instaladas"
         AppLanguage.SPANISH -> "Dependencias instaladas"
@@ -8803,7 +9404,8 @@ object StringsE {
     }
     val depsInstallFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "依赖安装失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dependency install failed"
+        AppLanguage.TURKISH -> "Bağımlılık yüklemesi başarısız"
+        AppLanguage.ENGLISH -> "Dependency install failed"
         AppLanguage.ARABIC -> "فشل تثبيت التبعيات"
         AppLanguage.PORTUGUESE -> "Falha na instalação de dependências"
         AppLanguage.SPANISH -> "Error al instalar dependencias"
@@ -8816,7 +9418,8 @@ object StringsE {
 
     val installDiagDnsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "DNS 解析失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "DNS resolution failed"
+        AppLanguage.TURKISH -> "DNS çözümlemesi başarısız"
+        AppLanguage.ENGLISH -> "DNS resolution failed"
         AppLanguage.ARABIC -> "فشل تحليل DNS"
         AppLanguage.PORTUGUESE -> "Falha na resolução de DNS"
         AppLanguage.SPANISH -> "Error en la resolución de DNS"
@@ -8829,7 +9432,8 @@ object StringsE {
 
     val installDiagDnsPhpMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP / Composer 在 Android 沙盒里无法读取系统 DNS 配置（这是静态 musl-libc PHP 的已知限制，不是项目本身的问题）。可尝试：① 切换 Wi-Fi / 移动网络；② 给 composer.json 配置已知 IP 的国内镜像（如 packagist.org.cn）；③ 临时使用 VPN。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP / Composer cannot read the system DNS config inside the Android sandbox (a known limitation of static musl-libc PHP, not a project issue). Try: 1) switch Wi-Fi or mobile data; 2) configure a mirror with a known IP in composer.json (e.g. a regional mirror); 3) use a VPN temporarily."
+        AppLanguage.TURKISH -> "PHP / Composer, Android korumalı alanında sistem DNS yapılandırmasını okuyamıyor (statik musl-libc PHP'nin bilinen bir sınırlaması, proje sorunu değil). Şunları deneyin: 1) Wi-Fi veya mobil veri arasında geçiş yapın; 2) composer.json içinde IP'si bilinen bir yansı yapılandırın (ör. bölgesel bir yansı); 3) geçici olarak VPN kullanın."
+        AppLanguage.ENGLISH -> "PHP / Composer cannot read the system DNS config inside the Android sandbox (a known limitation of static musl-libc PHP, not a project issue). Try: 1) switch Wi-Fi or mobile data; 2) configure a mirror with a known IP in composer.json (e.g. a regional mirror); 3) use a VPN temporarily."
         AppLanguage.ARABIC -> "لا يمكن لـ PHP / Composer قراءة إعدادات DNS داخل صندوق رمل Android (قيد معروف لـ PHP المبني على musl-libc الثابت). جرّب: ١) التبديل بين Wi-Fi والبيانات؛ ٢) ضبط مرآة بعنوان IP معروف في composer.json؛ ٣) استخدام VPN مؤقتًا."
         AppLanguage.PORTUGUESE -> "O PHP / Composer não consegue ler a configuração de DNS do sistema dentro do sandbox do Android (uma limitação conhecida do PHP estático com musl-libc, não um problema do projeto). Tente: 1) alternar Wi-Fi ou dados móveis; 2) configurar um mirror com IP conhecido no composer.json (ex. um mirror regional); 3) usar uma VPN temporariamente."
         AppLanguage.SPANISH -> "PHP / Composer no puede leer la configuración DNS del sistema dentro del sandbox de Android (una limitación conocida de PHP estático con musl-libc, no un problema del proyecto). Prueba: 1) cambiar Wi-Fi o datos móviles; 2) configurar un mirror con IP conocido en composer.json (p. ej. un mirror regional); 3) usar una VPN temporalmente."
@@ -8842,7 +9446,8 @@ object StringsE {
 
     val installDiagDnsPythonMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "pip 在 Android 沙盒里无法解析域名（musl Python 的 DNS 限制）。可尝试：① 切换 Wi-Fi / 移动网络；② 用 -i 指定已知国内镜像，如 https://pypi.tuna.tsinghua.edu.cn/simple；③ 临时挂 VPN。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "pip cannot resolve hostnames in the Android sandbox (musl Python DNS limitation). Try: 1) switch network; 2) use -i with a regional mirror like https://pypi.tuna.tsinghua.edu.cn/simple; 3) use a VPN temporarily."
+        AppLanguage.TURKISH -> "pip, Android korumalı alanında ana makine adlarını çözümleyemiyor (musl Python DNS sınırlaması). Şunları deneyin: 1) ağ değiştirin; 2) -i seçeneğiyle https://pypi.tuna.tsinghua.edu.cn/simple gibi bölgesel bir yansı kullanın; 3) geçici olarak VPN kullanın."
+        AppLanguage.ENGLISH -> "pip cannot resolve hostnames in the Android sandbox (musl Python DNS limitation). Try: 1) switch network; 2) use -i with a regional mirror like https://pypi.tuna.tsinghua.edu.cn/simple; 3) use a VPN temporarily."
         AppLanguage.ARABIC -> "لا يمكن لـ pip تحليل أسماء المضيفين داخل صندوق رمل Android. جرّب: ١) تبديل الشبكة؛ ٢) استخدام -i مع مرآة محلية؛ ٣) استخدام VPN مؤقتًا."
         AppLanguage.PORTUGUESE -> "O pip não consegue resolver nomes de host no sandbox do Android (limitação de DNS do musl Python). Tente: 1) trocar de rede; 2) usar -i com um mirror regional como https://pypi.tuna.tsinghua.edu.cn/simple; 3) usar uma VPN temporariamente."
         AppLanguage.SPANISH -> "pip no puede resolver nombres de host en el sandbox de Android (limitación de DNS de musl Python). Prueba: 1) cambiar de red; 2) usar -i con un mirror regional como https://pypi.tuna.tsinghua.edu.cn/simple; 3) usar una VPN temporalmente."
@@ -8855,7 +9460,8 @@ object StringsE {
 
     val installDiagDnsNodeMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "npm 无法解析仓库域名。可尝试：① 切换 Wi-Fi / 移动网络；② 配置 npm registry 为国内镜像：npm config set registry https://registry.npmmirror.com；③ 临时挂 VPN。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "npm cannot resolve registry hostnames. Try: 1) switch network; 2) point npm at a regional mirror: npm config set registry <mirror>; 3) use a VPN temporarily."
+        AppLanguage.TURKISH -> "npm, kayıt defteri ana makine adlarını çözümleyemiyor. Şunları deneyin: 1) ağ değiştirin; 2) npm'i bölgesel bir yansıya yönlendirin: npm config set registry <mirror>; 3) geçici olarak VPN kullanın."
+        AppLanguage.ENGLISH -> "npm cannot resolve registry hostnames. Try: 1) switch network; 2) point npm at a regional mirror: npm config set registry <mirror>; 3) use a VPN temporarily."
         AppLanguage.ARABIC -> "لا يمكن لـ npm تحليل أسماء مضيفي السجل. جرّب: ١) تبديل الشبكة؛ ٢) ضبط مرآة سجل npm؛ ٣) استخدام VPN مؤقتًا."
         AppLanguage.PORTUGUESE -> "O npm não consegue resolver nomes de host do registry. Tente: 1) trocar de rede; 2) apontar o npm para um mirror regional: npm config set registry <mirror>; 3) usar uma VPN temporariamente."
         AppLanguage.SPANISH -> "npm no puede resolver los nombres de host del registry. Prueba: 1) cambiar de red; 2) apuntar npm a un mirror regional: npm config set registry <mirror>; 3) usar una VPN temporalmente."
@@ -8868,7 +9474,8 @@ object StringsE {
 
     val installDiagNetworkTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络连接失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network connection failed"
+        AppLanguage.TURKISH -> "Ağ bağlantısı başarısız"
+        AppLanguage.ENGLISH -> "Network connection failed"
         AppLanguage.ARABIC -> "فشل الاتصال بالشبكة"
         AppLanguage.PORTUGUESE -> "Falha na conexão de rede"
         AppLanguage.SPANISH -> "Error en la conexión de red"
@@ -8881,7 +9488,8 @@ object StringsE {
 
     val installDiagNetworkMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "DNS 能解析但 TCP 连接超时或被拒。可能是：① 当前网络屏蔽了仓库源；② 仓库服务器临时不可达；③ 防火墙 / 代理拦截。可尝试切换网络、换镜像源或挂 VPN 后重试。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "DNS works but TCP connection timed out or was refused. Likely: 1) the current network blocks the repository; 2) the registry is temporarily down; 3) firewall / proxy interference. Try switching network, using a mirror, or a VPN."
+        AppLanguage.TURKISH -> "DNS çalışıyor ancak TCP bağlantısı zaman aşımına uğradı veya reddedildi. Olası nedenler: 1) mevcut ağ depoyu engelliyor; 2) kayıt defteri geçici olarak kapalı; 3) güvenlik duvarı / vekil sunucu müdahalesi. Ağ değiştirmeyi, yansı veya VPN kullanmayı deneyin."
+        AppLanguage.ENGLISH -> "DNS works but TCP connection timed out or was refused. Likely: 1) the current network blocks the repository; 2) the registry is temporarily down; 3) firewall / proxy interference. Try switching network, using a mirror, or a VPN."
         AppLanguage.ARABIC -> "DNS يعمل لكن انتهت مهلة TCP أو رُفض الاتصال. الأسباب المحتملة: ١) الشبكة تحجب المستودع؛ ٢) السجل غير متاح مؤقتًا؛ ٣) جدار ناري أو وكيل يعترض. جرّب الشبكة أو المرآة أو VPN."
         AppLanguage.PORTUGUESE -> "O DNS resolve, mas a conexão TCP expirou ou foi recusada. Provável: 1) a rede atual bloqueia o repositório; 2) o registry está temporariamente indisponível; 3) interferência de firewall / proxy. Tente trocar de rede, usar um mirror ou uma VPN."
         AppLanguage.SPANISH -> "El DNS funciona, pero la conexión TCP expiró o fue rechazada. Probablemente: 1) la red actual bloquea el repositorio; 2) el registry está temporalmente caído; 3) interferencia de firewall / proxy. Prueba cambiar de red, usar un mirror o una VPN."
@@ -8894,7 +9502,8 @@ object StringsE {
 
     val installDiagSslTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "SSL / 证书验证失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "SSL / certificate verification failed"
+        AppLanguage.TURKISH -> "SSL / sertifika doğrulaması başarısız"
+        AppLanguage.ENGLISH -> "SSL / certificate verification failed"
         AppLanguage.ARABIC -> "فشل التحقق من شهادة SSL"
         AppLanguage.PORTUGUESE -> "Falha na verificação de SSL / certificado"
         AppLanguage.SPANISH -> "Error en la verificación de SSL / certificado"
@@ -8907,7 +9516,8 @@ object StringsE {
 
     val installDiagSslMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "TLS 握手失败。常见原因：① 设备时间不对（请检查系统时间）；② 仓库证书过期；③ 中间人代理（公司 / 公共 Wi-Fi）。检查时间或换网络后重试。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "TLS handshake failed. Common causes: 1) device clock is wrong (check system time); 2) the registry's certificate has expired; 3) a man-in-the-middle proxy (corporate / public Wi-Fi). Fix the clock or switch network, then retry."
+        AppLanguage.TURKISH -> "TLS el sıkışması başarısız. Yaygın nedenler: 1) cihaz saati yanlış (sistem saatini kontrol edin); 2) kayıt defterinin sertifikasının süresi dolmuş; 3) ortadaki adam vekil sunucusu (kurumsal / herkese açık Wi-Fi). Saati düzeltin veya ağ değiştirin, sonra yeniden deneyin."
+        AppLanguage.ENGLISH -> "TLS handshake failed. Common causes: 1) device clock is wrong (check system time); 2) the registry's certificate has expired; 3) a man-in-the-middle proxy (corporate / public Wi-Fi). Fix the clock or switch network, then retry."
         AppLanguage.ARABIC -> "فشل توافق TLS. الأسباب الشائعة: ١) ساعة الجهاز غير صحيحة؛ ٢) انتهت صلاحية شهادة السجل؛ ٣) وكيل وسيط (شبكات عامة / شركات). صحّح الوقت أو بدّل الشبكة وأعد المحاولة."
         AppLanguage.PORTUGUESE -> "Falha no handshake TLS. Causas comuns: 1) relógio do dispositivo errado (verifique a hora do sistema); 2) o certificado do registry expirou; 3) um proxy man-in-the-middle (Wi-Fi corporativo / público). Corrija o relógio ou troque de rede e tente novamente."
         AppLanguage.SPANISH -> "Error en el handshake TLS. Causas comunes: 1) el reloj del dispositivo está mal (comprueba la hora del sistema); 2) el certificado del registry ha caducado; 3) un proxy man-in-the-middle (Wi-Fi corporativo / público). Corrige el reloj o cambia de red e inténtalo de nuevo."
@@ -8920,7 +9530,8 @@ object StringsE {
 
     val installDiagDiskFullTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "存储空间不足"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Out of disk space"
+        AppLanguage.TURKISH -> "Disk alanı yetersiz"
+        AppLanguage.ENGLISH -> "Out of disk space"
         AppLanguage.ARABIC -> "نفدت مساحة التخزين"
         AppLanguage.PORTUGUESE -> "Sem espaço em disco"
         AppLanguage.SPANISH -> "Sin espacio en disco"
@@ -8933,7 +9544,8 @@ object StringsE {
 
     val installDiagDiskFullMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "依赖解压时设备存储已满。请清理空间后重试，或在「运行时依赖」页面里清掉不再使用的运行时缓存。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Storage filled up while extracting dependencies. Free up some space and retry, or clear unused runtime caches in the Runtime Dependencies screen."
+        AppLanguage.TURKISH -> "Bağımlılıklar ayıklanırken depolama alanı doldu. Biraz yer açıp yeniden deneyin veya Çalışma Zamanı Bağımlılıkları ekranından kullanılmayan çalışma zamanı önbelleklerini temizleyin."
+        AppLanguage.ENGLISH -> "Storage filled up while extracting dependencies. Free up some space and retry, or clear unused runtime caches in the Runtime Dependencies screen."
         AppLanguage.ARABIC -> "امتلأت مساحة التخزين أثناء فك ضغط التبعيات. حرّر بعض المساحة أو امسح ذاكرة وقت التشغيل غير المستخدمة من شاشة 'تبعيات وقت التشغيل'."
         AppLanguage.PORTUGUESE -> "O armazenamento encheu ao extrair dependências. Libere espaço e tente novamente, ou limpe caches de runtime não utilizados na tela de Dependências de Runtime."
         AppLanguage.SPANISH -> "El almacenamiento se llenó al extraer dependencias. Libera espacio e inténtalo de nuevo, o borra las cachés de runtime no utilizadas en la pantalla de Dependencias de Runtime."
@@ -8945,7 +9557,8 @@ object StringsE {
     }
     val viewLogs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看日志"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View logs"
+        AppLanguage.TURKISH -> "Günlükleri görüntüle"
+        AppLanguage.ENGLISH -> "View logs"
         AppLanguage.ARABIC -> "عرض السجلات"
         AppLanguage.PORTUGUESE -> "Ver logs"
         AppLanguage.SPANISH -> "Ver logs"
@@ -8957,7 +9570,8 @@ object StringsE {
     }
     val phpRuntimeNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP 运行时未就绪"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP runtime not ready"
+        AppLanguage.TURKISH -> "PHP çalışma zamanı hazır değil"
+        AppLanguage.ENGLISH -> "PHP runtime not ready"
         AppLanguage.ARABIC -> "بيئة تشغيل PHP غير جاهزة"
         AppLanguage.PORTUGUESE -> "Runtime do PHP não está pronto"
         AppLanguage.SPANISH -> "El runtime de PHP no está listo"
@@ -8969,7 +9583,8 @@ object StringsE {
     }
     val composerNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Composer 未安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Composer not installed"
+        AppLanguage.TURKISH -> "Composer kurulu değil"
+        AppLanguage.ENGLISH -> "Composer not installed"
         AppLanguage.ARABIC -> "Composer غير مثبَّت"
         AppLanguage.PORTUGUESE -> "Composer não instalado"
         AppLanguage.SPANISH -> "Composer no instalado"
@@ -8981,7 +9596,8 @@ object StringsE {
     }
     val pythonRuntimeNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python 运行时未就绪"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python runtime not ready"
+        AppLanguage.TURKISH -> "Python çalışma zamanı hazır değil"
+        AppLanguage.ENGLISH -> "Python runtime not ready"
         AppLanguage.ARABIC -> "بيئة تشغيل Python غير جاهزة"
         AppLanguage.PORTUGUESE -> "Runtime do Python não está pronto"
         AppLanguage.SPANISH -> "El runtime de Python no está listo"
@@ -8993,7 +9609,8 @@ object StringsE {
     }
     val nodeRuntimeNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 工具链未就绪（Node + npm）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js toolchain not ready (Node + npm)"
+        AppLanguage.TURKISH -> "Node.js araç zinciri hazır değil (Node + npm)"
+        AppLanguage.ENGLISH -> "Node.js toolchain not ready (Node + npm)"
         AppLanguage.ARABIC -> "سلسلة أدوات Node.js غير جاهزة (Node + npm)"
         AppLanguage.PORTUGUESE -> "A toolchain do Node.js não está pronta (Node + npm)"
         AppLanguage.SPANISH -> "La toolchain de Node.js no está lista (Node + npm)"
@@ -9005,7 +9622,8 @@ object StringsE {
     }
     val runNpmInstall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行 npm install"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run npm install"
+        AppLanguage.TURKISH -> "npm install çalıştır"
+        AppLanguage.ENGLISH -> "Run npm install"
         AppLanguage.ARABIC -> "تشغيل npm install"
         AppLanguage.PORTUGUESE -> "Executar npm install"
         AppLanguage.SPANISH -> "Ejecutar npm install"
@@ -9017,7 +9635,8 @@ object StringsE {
     }
     val openBuildEnvScreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "前往「本地构建环境」"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open Local Build Environment"
+        AppLanguage.TURKISH -> "Yerel Derleme Ortamını Aç"
+        AppLanguage.ENGLISH -> "Open Local Build Environment"
         AppLanguage.ARABIC -> "افتح بيئة البناء المحلية"
         AppLanguage.PORTUGUESE -> "Abrir Ambiente de Build Local"
         AppLanguage.SPANISH -> "Abrir Entorno de Compilación Local"
@@ -9029,7 +9648,8 @@ object StringsE {
     }
     val noProjectSelected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请先选择项目"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select a project first"
+        AppLanguage.TURKISH -> "Önce bir proje seçin"
+        AppLanguage.ENGLISH -> "Select a project first"
         AppLanguage.ARABIC -> "يرجى اختيار مشروع أولاً"
         AppLanguage.PORTUGUESE -> "Selecione um projeto primeiro"
         AppLanguage.SPANISH -> "Selecciona un proyecto primero"
@@ -9042,7 +9662,8 @@ object StringsE {
 
     val specialSettingsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "特殊设置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Special Settings"
+        AppLanguage.TURKISH -> "Özel Ayarlar"
+        AppLanguage.ENGLISH -> "Special Settings"
         AppLanguage.ARABIC -> "إعدادات خاصة"
         AppLanguage.PORTUGUESE -> "Configurações Especiais"
         AppLanguage.SPANISH -> "Configuraciones Especiales"
@@ -9054,7 +9675,8 @@ object StringsE {
     }
     val appReturnTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用回跳"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App return"
+        AppLanguage.TURKISH -> "Uygulamaya dönüş"
+        AppLanguage.ENGLISH -> "App return"
         AppLanguage.ARABIC -> "العودة إلى التطبيق"
         AppLanguage.PORTUGUESE -> "Retorno de app"
         AppLanguage.SPANISH -> "Retorno de app"
@@ -9066,7 +9688,8 @@ object StringsE {
     }
     val appReturnDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "授权完成后，允许第三方应用（QQ、微博等）把控制权交回本应用。关闭后登录仍能打开对应 App，但回调无处可返，系统会提示没有可用于打开的应用。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Let third-party apps (QQ, Weibo, …) hand control back after an authorization. If off, the login still opens the provider app, but the callback has nowhere to return to and the system reports that no app can handle it."
+        AppLanguage.TURKISH -> "Üçüncü taraf uygulamaların (QQ, Weibo, …) yetkilendirmeden sonra denetimi geri vermesine izin verin. Kapalıysa giriş yine sağlayıcı uygulamasını açar, ancak geri çağrının döneceği bir yer olmaz ve sistem bunu işleyebilecek uygulama bulunmadığını bildirir."
+        AppLanguage.ENGLISH -> "Let third-party apps (QQ, Weibo, …) hand control back after an authorization. If off, the login still opens the provider app, but the callback has nowhere to return to and the system reports that no app can handle it."
         AppLanguage.ARABIC -> "السماح للتطبيقات الخارجية (QQ وWeibo وما شابه) بإعادة التحكم إلى هذا التطبيق بعد التفويض. عند الإيقاف، يفتح تسجيل الدخول تطبيق المزوّد لكن لا يجد الرد مسارًا للعودة."
         AppLanguage.PORTUGUESE -> "Permitir que apps de terceiros (QQ, Weibo, …) devolvam o controle após a autorização. Se desativado, o login abre o app do provedor, mas o retorno não tem para onde ir."
         AppLanguage.SPANISH -> "Permitir que apps de terceros (QQ, Weibo, …) devuelvan el control tras la autorización. Si se desactiva, el inicio de sesión abre el app del proveedor, pero la respuesta no tiene a dónde volver."
@@ -9078,7 +9701,8 @@ object StringsE {
     }
     val appReturnCustomSchemesLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义回跳 scheme"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom return schemes"
+        AppLanguage.TURKISH -> "Özel dönüş şemaları"
+        AppLanguage.ENGLISH -> "Custom return schemes"
         AppLanguage.ARABIC -> "مخططات العودة المخصصة"
         AppLanguage.PORTUGUESE -> "Esquemas de retorno personalizados"
         AppLanguage.SPANISH -> "Esquemas de retorno personalizados"
@@ -9090,7 +9714,8 @@ object StringsE {
     }
     val appReturnCustomSchemesHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "部分平台（如微信）会将回调 scheme 与注册的应用绑定。请填写在平台登记的 scheme，每行一个，也可用逗号分隔。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Some providers, such as WeChat, tie the callback scheme to the registered app. Enter the schemes registered with your provider, one per line or separated by commas."
+        AppLanguage.TURKISH -> "WeChat gibi bazı sağlayıcılar geri çağrı şemasını kayıtlı uygulamaya bağlar. Sağlayıcınıza kayıtlı şemaları her satıra bir tane veya virgülle ayırarak girin."
+        AppLanguage.ENGLISH -> "Some providers, such as WeChat, tie the callback scheme to the registered app. Enter the schemes registered with your provider, one per line or separated by commas."
         AppLanguage.ARABIC -> "يربط بعض المزوّدين، مثل WeChat، مخطط معاودة الاتصال بالتطبيق المسجّل. أدخل المخططات المسجّلة لدى المزوّد، بمخطط واحد في كل سطر أو بفصلها بفواصل."
         AppLanguage.PORTUGUESE -> "Alguns provedores, como o WeChat, vinculam o esquema de retorno ao aplicativo registrado. Informe os esquemas registrados no provedor, um por linha ou separados por vírgulas."
         AppLanguage.SPANISH -> "Algunos proveedores, como WeChat, vinculan el esquema de retorno a la aplicación registrada. Introduce los esquemas registrados con el proveedor, uno por línea o separados por comas."
@@ -9102,7 +9727,8 @@ object StringsE {
     }
     val decodeBase64DeepLinksTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解码 Base64 深度链接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Decode Base64 Deep Links"
+        AppLanguage.TURKISH -> "Base64 Derin Bağlantıları Çöz"
+        AppLanguage.ENGLISH -> "Decode Base64 Deep Links"
         AppLanguage.ARABIC -> "فك تشفير الروابط العميقة Base64"
         AppLanguage.PORTUGUESE -> "Decodificar Deep Links em Base64"
         AppLanguage.SPANISH -> "Decodificar Deep Links en Base64"
@@ -9114,7 +9740,8 @@ object StringsE {
     }
     val decodeBase64DeepLinksDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "某些 App（如哔哩哔哩）的网页版会把跳转链接做 Base64 编码。开启后可自动解码并跳转到对应 App。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Some apps (e.g. Bilibili) encode deep links in Base64 on their web pages. When enabled, these are automatically decoded and opened in the target app."
+        AppLanguage.TURKISH -> "Bazı uygulamalar (ör. Bilibili) web sayfalarındaki derin bağlantıları Base64 ile kodlar. Etkinleştirildiğinde bunlar otomatik olarak çözülür ve hedef uygulamada açılır."
+        AppLanguage.ENGLISH -> "Some apps (e.g. Bilibili) encode deep links in Base64 on their web pages. When enabled, these are automatically decoded and opened in the target app."
         AppLanguage.ARABIC -> "بعض التطبيقات (مثل Bilibili) تشفّر الروابط العميقة بـ Base64 في صفحاتها. عند التفعيل، يتم فك التشفير تلقائيًا وفتحها في التطبيق المستهدف."
         AppLanguage.PORTUGUESE -> "Alguns apps (ex. Bilibili) codificam deep links em Base64 em suas páginas web. Quando ativado, eles são decodificados automaticamente e abertos no app de destino."
         AppLanguage.SPANISH -> "Algunas apps (p. ej. Bilibili) codifican los deep links en Base64 en sus páginas web. Cuando se activa, se decodifican automáticamente y se abren en la app de destino."
@@ -9127,7 +9754,8 @@ object StringsE {
 
     val mediaAutoplayTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体自动播放"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media Autoplay"
+        AppLanguage.TURKISH -> "Medya Otomatik Oynatma"
+        AppLanguage.ENGLISH -> "Media Autoplay"
         AppLanguage.ARABIC -> "التشغيل التلقائي للوسائط"
         AppLanguage.PORTUGUESE -> "Reprodução Automática de Mídia"
         AppLanguage.SPANISH -> "Reproducción Automática de Medios"
@@ -9139,7 +9767,8 @@ object StringsE {
     }
     val mediaAutoplayDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许网页中的视频和音频在无需点击的情况下自动播放。语音对话类网页（如 AI 助手）需要开启此项才能听到回复语音。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow videos and audio on web pages to play without a tap. Voice-chat pages (e.g. AI assistants) need this on to hear spoken replies."
+        AppLanguage.TURKISH -> "Web sayfalarındaki video ve seslerin dokunmadan oynatılmasına izin ver. Sesli sohbet sayfalarının (ör. yapay zeka asistanları) sesli yanıtları duyurabilmesi için bunun açık olması gerekir."
+        AppLanguage.ENGLISH -> "Allow videos and audio on web pages to play without a tap. Voice-chat pages (e.g. AI assistants) need this on to hear spoken replies."
         AppLanguage.ARABIC -> "السماح للفيديو والصوت في صفحات الويب بالتشغيل دون نقر. تحتاج صفحات الدردشة الصوتية (مثل مساعدي الذكاء الاصطناعي) إلى تفعيل هذا الخيار لسماع الردود الصوتية."
         AppLanguage.PORTUGUESE -> "Permitir que vídeos e áudio nas páginas web sejam reproduzidos sem um toque. Páginas de chat por voz (ex. assistentes de IA) precisam disso ativado para ouvir as respostas faladas."
         AppLanguage.SPANISH -> "Permitir que los videos y el audio de las páginas web se reproduzcan sin un toque. Las páginas de chat por voz (p. ej., asistentes de IA) necesitan esto activado para escuchar las respuestas habladas."
@@ -9152,7 +9781,8 @@ object StringsE {
 
     val thirdPartyCookiesTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "第三方 Cookie"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Third-Party Cookies"
+        AppLanguage.TURKISH -> "Üçüncü Taraf Çerezleri"
+        AppLanguage.ENGLISH -> "Third-Party Cookies"
         AppLanguage.ARABIC -> "ملفات تعريف الارتباط للجهات الخارجية"
         AppLanguage.PORTUGUESE -> "Cookies de Terceiros"
         AppLanguage.SPANISH -> "Cookies de Terceros"
@@ -9164,7 +9794,8 @@ object StringsE {
     }
     val thirdPartyCookiesDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许第三方登录、支付或嵌入组件写入 Cookie。关闭可增强隐私，但可能导致跨域登录/支付状态无法保持。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow third-party login, payment, or embedded components to write cookies. Disabling improves privacy but may break cross-site login or payment sessions."
+        AppLanguage.TURKISH -> "Üçüncü taraf giriş, ödeme veya gömülü bileşenlerin çerez yazmasına izin ver. Kapatmak gizliliği artırır ancak siteler arası giriş veya ödeme oturumlarını bozabilir."
+        AppLanguage.ENGLISH -> "Allow third-party login, payment, or embedded components to write cookies. Disabling improves privacy but may break cross-site login or payment sessions."
         AppLanguage.ARABIC -> "السماح لمكونات تسجيل الدخول أو الدفع أو التضمين التابعة لجهات خارجية بكتابة ملفات تعريف الارتباط. الإيقاف يحسن الخصوصية لكنه قد يعطّل جلسات تسجيل الدخول أو الدفع عبر المواقع."
         AppLanguage.PORTUGUESE -> "Permitir que login, pagamento ou componentes incorporados de terceiros gravem cookies. Desativar melhora a privacidade, mas pode quebrar sessões de login ou pagamento entre sites."
         AppLanguage.SPANISH -> "Permitir que el inicio de sesión, el pago o los componentes integrados de terceros escriban cookies. Desactivarlo mejora la privacidad, pero puede romper las sesiones de inicio de sesión o pago entre sitios."
@@ -9177,7 +9808,8 @@ object StringsE {
 
     val kernelDisguiseTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览器内核伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browser Kernel Disguise"
+        AppLanguage.TURKISH -> "Tarayıcı Çekirdeği Kılığı"
+        AppLanguage.ENGLISH -> "Browser Kernel Disguise"
         AppLanguage.ARABIC -> "تمويه نواة المتصفح"
         AppLanguage.PORTUGUESE -> "Disfarce de Kernel do Navegador"
         AppLanguage.SPANISH -> "Disfraz de Kernel del Navegador"
@@ -9189,7 +9821,8 @@ object StringsE {
     }
     val kernelDisguiseDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "让 WebView 看起来像真正的 Chrome 浏览器（移除 WebView 标记、伪装 navigator 属性等）。某些网站检测到伪装后反而拒绝服务时可关闭。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Make WebView appear as a real Chrome browser (strip WebView markers, fake navigator properties, etc.). Disable if some sites refuse service when disguise is detected."
+        AppLanguage.TURKISH -> "WebView'in gerçek bir Chrome tarayıcısı gibi görünmesini sağlayın (WebView işaretlerini kaldırma, sahte navigator özellikleri vb.). Bazı siteler kılığı algılayıp hizmet vermeyi reddederse kapatın."
+        AppLanguage.ENGLISH -> "Make WebView appear as a real Chrome browser (strip WebView markers, fake navigator properties, etc.). Disable if some sites refuse service when disguise is detected."
         AppLanguage.ARABIC -> "جعل WebView يبدو كمتصفح Chrome حقيقي (إزالة علامات WebView، تزييف خصائص navigator). أوقفه إذا رفضت بعض المواقع الخدمة عند اكتشاف التمويه."
         AppLanguage.PORTUGUESE -> "Faz o WebView parecer um navegador Chrome real (remove marcadores do WebView, falsifica propriedades do navigator, etc.). Desative se alguns sites recusarem o serviço ao detectar o disfarce."
         AppLanguage.SPANISH -> "Hace que WebView parezca un navegador Chrome real (elimina los marcadores de WebView, falsifica las propiedades de navigator, etc.). Desactívalo si algunos sitios rechazan el servicio al detectar el disfraz."
@@ -9202,7 +9835,8 @@ object StringsE {
 
     val imageRepairTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图片修复 / 反防盗链"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image Repair / Anti-Hotlink"
+        AppLanguage.TURKISH -> "Görsel Onarımı / Hotlink Koruması Aşma"
+        AppLanguage.ENGLISH -> "Image Repair / Anti-Hotlink"
         AppLanguage.ARABIC -> "إصلاح الصور / مكافحة الربط الساخن"
         AppLanguage.PORTUGUESE -> "Reparo de Imagem / Anti-Hotlink"
         AppLanguage.SPANISH -> "Reparación de Imagen / Anti-Hotlink"
@@ -9214,7 +9848,8 @@ object StringsE {
     }
     val imageRepairDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动修复因防盗链导致加载失败的图片（移除 Referrer 后重试）。某些站点的图片被修复后反而显示异常时可关闭。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Automatically repair images that fail to load due to hotlink protection (retry without Referrer). Disable if some sites show broken images after repair."
+        AppLanguage.TURKISH -> "Hotlink koruması nedeniyle yüklenemeyen görselleri otomatik onarın (Referrer olmadan yeniden dener). Bazı siteler onarımdan sonra bozuk görsel gösterirse kapatın."
+        AppLanguage.ENGLISH -> "Automatically repair images that fail to load due to hotlink protection (retry without Referrer). Disable if some sites show broken images after repair."
         AppLanguage.ARABIC -> "إصلاح الصور التي تفشل في التحميل بسبب حماية الربط الساخن تلقائيًا (إعادة المحاولة بدون Referrer). أوقفه إذا ظهرت صور معطلة بعد الإصلاح."
         AppLanguage.PORTUGUESE -> "Reparar automaticamente imagens que falham ao carregar devido à proteção anti-hotlink (repetir sem Referrer). Desative se alguns sites exibirem imagens quebradas após o reparo."
         AppLanguage.SPANISH -> "Reparar automáticamente las imágenes que no se cargan debido a la protección anti-hotlink (reintentar sin Referrer). Desactívalo si algunos sitios muestran imágenes rotas tras la reparación."
@@ -9227,7 +9862,8 @@ object StringsE {
 
     val scrollMemoryTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "滚动位置记忆"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scroll Position Memory"
+        AppLanguage.TURKISH -> "Kaydırma Konumu Belleği"
+        AppLanguage.ENGLISH -> "Scroll Position Memory"
         AppLanguage.ARABIC -> "تذكر موضع التمرير"
         AppLanguage.PORTUGUESE -> "Memória de Posição de Rolagem"
         AppLanguage.SPANISH -> "Memoria de Posición de Desplazamiento"
@@ -9239,7 +9875,8 @@ object StringsE {
     }
     val scrollMemoryDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "记住页面滚动位置，返回时自动恢复。某些 SPA 应用自己管理滚动时可能冲突，可关闭。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remember scroll position and restore it when navigating back. May conflict with SPAs that manage their own scroll; disable if needed."
+        AppLanguage.TURKISH -> "Kaydırma konumunu hatırla ve geri dönüldüğünde geri yükle. Kendi kaydırmasını yöneten SPA'larla çakışabilir; gerekirse kapatın."
+        AppLanguage.ENGLISH -> "Remember scroll position and restore it when navigating back. May conflict with SPAs that manage their own scroll; disable if needed."
         AppLanguage.ARABIC -> "تذكر موضع التمرير واستعادته عند العودة. قد يتعارض مع تطبيقات SPA التي تدير التمرير بنفسها؛ أوقفه عند الحاجة."
         AppLanguage.PORTUGUESE -> "Lembrar a posição de rolagem e restaurá-la ao voltar. Pode conflitar com SPAs que gerenciam sua própria rolagem; desative se necessário."
         AppLanguage.SPANISH -> "Recordar la posición de desplazamiento y restaurarla al volver. Puede conflictar con SPAs que gestionan su propio desplazamiento; desactívalo si es necesario."
@@ -9252,7 +9889,8 @@ object StringsE {
 
     val resumeLastPageOnLaunchTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动时继续浏览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resume Last Page on Launch"
+        AppLanguage.TURKISH -> "Açılışta Son Sayfadan Devam Et"
+        AppLanguage.ENGLISH -> "Resume Last Page on Launch"
         AppLanguage.ARABIC -> "استئناف آخر صفحة عند التشغيل"
         AppLanguage.PORTUGUESE -> "Retomar a última página ao abrir"
         AppLanguage.SPANISH -> "Retomar la última página al iniciar"
@@ -9265,7 +9903,8 @@ object StringsE {
 
     val resumeLastPageOnLaunchDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重新打开应用时，回到上次访问的网页和滚动位置。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reopen the last visited page at its previous scroll position."
+        AppLanguage.TURKISH -> "Son ziyaret edilen sayfayı önceki kaydırma konumunda yeniden aç."
+        AppLanguage.ENGLISH -> "Reopen the last visited page at its previous scroll position."
         AppLanguage.ARABIC -> "إعادة فتح آخر صفحة تمت زيارتها عند موضع التمرير السابق."
         AppLanguage.PORTUGUESE -> "Reabra a última página visitada na posição de rolagem anterior."
         AppLanguage.SPANISH -> "Vuelve a abrir la última página visitada en la posición de desplazamiento anterior."
@@ -9278,7 +9917,8 @@ object StringsE {
 
     val backStatePreservationTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "返回状态保留"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Back Navigation State Preservation"
+        AppLanguage.TURKISH -> "Geri Gezinmede Durum Koruma"
+        AppLanguage.ENGLISH -> "Back Navigation State Preservation"
         AppLanguage.ARABIC -> "الحفاظ على حالة التنقل للخلف"
         AppLanguage.PORTUGUESE -> "Preservação de Estado na Navegação de Volta"
         AppLanguage.SPANISH -> "Preservación de Estado al Volver"
@@ -9290,7 +9930,8 @@ object StringsE {
     }
     val backStatePreservationDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "尝试保留 ajax 翻页/SPA 的返回状态：拦截页面在返回时的自动刷新，返回键优先走 history.back 以命中页面缓存。尽力而为，不保证所有网站生效；少数依赖返回刷新数据的网站可能受影响。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Best-effort preservation of ajax pagination / SPA state on back: blocks the page's auto-reload on back navigation and prefers history.back() to hit the page cache. Not guaranteed on all sites; a few sites that refresh data on back may be affected."
+        AppLanguage.TURKISH -> "Geri dönüşte ajax sayfalama / SPA durumunu mümkün olduğunca korur: geri gezinmede sayfanın otomatik yeniden yüklenmesini engeller ve sayfa önbelleğinden yararlanmak için history.back() yöntemini tercih eder. Tüm sitelerde garanti edilmez; geri dönüşte verileri yenileyen birkaç site etkilenebilir."
+        AppLanguage.ENGLISH -> "Best-effort preservation of ajax pagination / SPA state on back: blocks the page's auto-reload on back navigation and prefers history.back() to hit the page cache. Not guaranteed on all sites; a few sites that refresh data on back may be affected."
         AppLanguage.ARABIC -> "محاولة للحفاظ على حالة ترقيم الصفحات عبر ajax / SPA عند الرجوع: يمنع إعادة التحميل التلقائية للصفحة عند الرجوع ويفضل history.back() للوصول إلى ذاكرة التخزين المؤقت للصفحة. غير مضمون على جميع المواقع؛ قد تتأثر بعض المواقع التي تعتمد على تحديث البيانات عند الرجوع."
         AppLanguage.PORTUGUESE -> "Preservação best-effort do estado de paginação ajax / SPA ao voltar: bloqueia o recarregamento automático da página na navegação de volta e prefere history.back() para atingir o cache da página. Não garantido em todos os sites; alguns sites que atualizam dados ao voltar podem ser afetados."
         AppLanguage.SPANISH -> "Preservación best-effort del estado de paginación ajax / SPA al volver: bloquea la recarga automática de la página al navegar hacia atrás y prefiere history.back() para usar la caché de la página. No garantizado en todos los sitios; algunos sitios que actualizan datos al volver pueden verse afectados."
@@ -9303,7 +9944,8 @@ object StringsE {
 
     val followSystemDarkModeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页跟随系统深色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Web Page Follows System Dark Mode"
+        AppLanguage.TURKISH -> "Web Sayfası Sistem Koyu Modunu İzlesin"
+        AppLanguage.ENGLISH -> "Web Page Follows System Dark Mode"
         AppLanguage.ARABIC -> "تتبع صفحة الويب الوضع الداكن للنظام"
         AppLanguage.PORTUGUESE -> "A Página Web Segue o Modo Escuro do Sistema"
         AppLanguage.SPANISH -> "La Página Web Sigue el Modo Oscuro del Sistema"
@@ -9315,7 +9957,8 @@ object StringsE {
     }
     val followSystemDarkModeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开启后，网页随系统深色/浅色主题自动切换：适配了 prefers-color-scheme 的站点会跟随，未适配的站点由内核算法自动反色。仅部分内核支持，不支持时静默忽略。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When enabled, web pages follow the system light/dark theme: sites that support prefers-color-scheme switch automatically, and non-adapted sites are darkened by the engine's algorithm. Only some engines support this; silently ignored when unsupported."
+        AppLanguage.TURKISH -> "Etkinleştirildiğinde web sayfaları sistemin açık/koyu temasını izler: prefers-color-scheme destekleyen siteler otomatik geçiş yapar, uyarlanmamış siteler motorun algoritmasıyla koyulaştırılır. Bunu yalnızca bazı motorlar destekler; desteklenmediğinde sessizce yok sayılır."
+        AppLanguage.ENGLISH -> "When enabled, web pages follow the system light/dark theme: sites that support prefers-color-scheme switch automatically, and non-adapted sites are darkened by the engine's algorithm. Only some engines support this; silently ignored when unsupported."
         AppLanguage.ARABIC -> "عند التفعيل، تتبع صفحات الويب سمة النظام الفاتحة/الداكنة: المواقع التي تدعم prefers-color-scheme تتبدّل تلقائيًا، والمواقع غير المهيأة يعتّمها المحرك خوارزميًا. يدعمه بعض المحركات فقط، ويُتجاهَل بصمت عند عدم الدعم."
         AppLanguage.PORTUGUESE -> "Quando ativado, as páginas web seguem o tema claro/escuro do sistema: sites que suportam prefers-color-scheme alternam automaticamente, e sites não adaptados são escurecidos pelo algoritmo do engine. Apenas alguns engines suportam isso; ignorado silenciosamente quando não suportado."
         AppLanguage.SPANISH -> "Cuando se activa, las páginas web siguen el tema claro/oscuro del sistema: los sitios que admiten prefers-color-scheme cambian automáticamente, y los sitios no adaptados son oscurecidos por el algoritmo del motor. Solo algunos motores admiten esto; se ignora silenciosamente cuando no se admite."
@@ -9328,7 +9971,8 @@ object StringsE {
 
     val clipboardPolyfillTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "剪贴板 API 桥接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clipboard API Bridge"
+        AppLanguage.TURKISH -> "Pano API Köprüsü"
+        AppLanguage.ENGLISH -> "Clipboard API Bridge"
         AppLanguage.ARABIC -> "جسر واجهة الحافظة"
         AppLanguage.PORTUGUESE -> "Ponte da API de Clipboard"
         AppLanguage.SPANISH -> "Puente de la API de Clipboard"
@@ -9340,7 +9984,8 @@ object StringsE {
     }
     val clipboardPolyfillDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许网页通过 navigator.clipboard 读写系统剪贴板。关闭后网页无法访问剪贴板内容。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow web pages to read/write the system clipboard via navigator.clipboard. When off, pages cannot access clipboard content."
+        AppLanguage.TURKISH -> "Web sayfalarının navigator.clipboard aracılığıyla sistem panosunu okumasına/yazmasına izin ver. Kapalıyken sayfalar pano içeriğine erişemez."
+        AppLanguage.ENGLISH -> "Allow web pages to read/write the system clipboard via navigator.clipboard. When off, pages cannot access clipboard content."
         AppLanguage.ARABIC -> "السماح لصفحات الويب بقراءة/كتابة حافظة النظام عبر navigator.clipboard. عند الإيقاف، لا يمكن للصفحات الوصول إلى محتوى الحافظة."
         AppLanguage.PORTUGUESE -> "Permitir que páginas web leiam/gravem a área de transferência do sistema via navigator.clipboard. Quando desativado, as páginas não podem acessar o conteúdo da área de transferência."
         AppLanguage.SPANISH -> "Permitir que las páginas web lean/escriban el portapapeles del sistema vía navigator.clipboard. Cuando está desactivado, las páginas no pueden acceder al contenido del portapapeles."
@@ -9353,7 +9998,8 @@ object StringsE {
 
     val notificationPolyfillTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知 API 桥接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification API Bridge"
+        AppLanguage.TURKISH -> "Bildirim API Köprüsü"
+        AppLanguage.ENGLISH -> "Notification API Bridge"
         AppLanguage.ARABIC -> "جسر واجهة الإشعارات"
         AppLanguage.PORTUGUESE -> "Ponte da API de Notification"
         AppLanguage.SPANISH -> "Puente de la API de Notification"
@@ -9365,7 +10011,8 @@ object StringsE {
     }
     val notificationPolyfillDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许网页使用 Web Notification API 发送系统通知。关闭后网页无法弹出通知。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow web pages to send system notifications via the Web Notification API. When off, pages cannot show notifications."
+        AppLanguage.TURKISH -> "Web sayfalarının Web Notification API aracılığıyla sistem bildirimi göndermesine izin ver. Kapalıyken sayfalar bildirim gösteremez."
+        AppLanguage.ENGLISH -> "Allow web pages to send system notifications via the Web Notification API. When off, pages cannot show notifications."
         AppLanguage.ARABIC -> "السماح لصفحات الويب بإرسال إشعارات النظام عبر Web Notification API. عند الإيقاف، لا يمكن للصفحات عرض الإشعارات."
         AppLanguage.PORTUGUESE -> "Permitir que páginas web enviem notificações do sistema via Web Notification API. Quando desativado, as páginas não podem exibir notificações."
         AppLanguage.SPANISH -> "Permitir que las páginas web envíen notificaciones del sistema vía Web Notification API. Cuando está desactivado, las páginas no pueden mostrar notificaciones."
@@ -9378,7 +10025,8 @@ object StringsE {
 
     val geolocationTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "地理位置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Geolocation"
+        AppLanguage.TURKISH -> "Konum"
+        AppLanguage.ENGLISH -> "Geolocation"
         AppLanguage.ARABIC -> "تحديد الموقع الجغرافي"
         AppLanguage.PORTUGUESE -> "Geolocalização"
         AppLanguage.SPANISH -> "Geolocalización"
@@ -9390,7 +10038,8 @@ object StringsE {
     }
     val geolocationDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许网页请求设备地理位置。关闭后网页的定位请求将被直接拒绝。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow web pages to request device location. When off, location requests are automatically denied."
+        AppLanguage.TURKISH -> "Web sayfalarının cihaz konumunu istemesine izin ver. Kapalıyken konum istekleri otomatik olarak reddedilir."
+        AppLanguage.ENGLISH -> "Allow web pages to request device location. When off, location requests are automatically denied."
         AppLanguage.ARABIC -> "السماح لصفحات الويب بطلب موقع الجهاز. عند الإيقاف، يتم رفض طلبات الموقع تلقائيًا."
         AppLanguage.PORTUGUESE -> "Permitir que páginas web solicitem a localização do dispositivo. Quando desativado, solicitações de localização são negadas automaticamente."
         AppLanguage.SPANISH -> "Permitir que las páginas web soliciten la ubicación del dispositivo. Cuando está desactivado, las solicitudes de ubicación se rechazan automáticamente."
@@ -9402,7 +10051,8 @@ object StringsE {
     }
     val cameraAccessTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "摄像头访问"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Camera access"
+        AppLanguage.TURKISH -> "Kamera erişimi"
+        AppLanguage.ENGLISH -> "Camera access"
         AppLanguage.ARABIC -> "الوصول إلى الكاميرا"
         AppLanguage.PORTUGUESE -> "Acesso à câmera"
         AppLanguage.SPANISH -> "Acceso a la cámara"
@@ -9414,7 +10064,8 @@ object StringsE {
     }
     val cameraAccessDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许网页访问摄像头（如视频验证、扫码、拍照）。仍会弹出系统权限请求。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow web pages to access the camera (e.g. video verification, QR scanning, photo capture). The system permission prompt still applies."
+        AppLanguage.TURKISH -> "Web sayfalarının kameraya erişmesine izin ver (ör. görüntülü doğrulama, QR tarama, fotoğraf çekme). Sistem izin istemi yine geçerlidir."
+        AppLanguage.ENGLISH -> "Allow web pages to access the camera (e.g. video verification, QR scanning, photo capture). The system permission prompt still applies."
         AppLanguage.ARABIC -> "السماح لصفحات الويب بالوصول إلى الكاميرا (مثل التحقق بالفيديو، مسح رمز QR، التقاط الصور). يظل طلب إذن النظام ساريًا."
         AppLanguage.PORTUGUESE -> "Permitir que páginas web acessem a câmera (ex.: verificação por vídeo, leitura de QR, captura de fotos). O prompt de permissão do sistema ainda se aplica."
         AppLanguage.SPANISH -> "Permitir que las páginas web accedan a la cámara (p. ej., verificación por vídeo, escaneo QR, captura de fotos). El aviso de permiso del sistema sigue aplicándose."
@@ -9426,7 +10077,8 @@ object StringsE {
     }
     val microphoneAccessTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "麦克风访问"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Microphone access"
+        AppLanguage.TURKISH -> "Mikrofon erişimi"
+        AppLanguage.ENGLISH -> "Microphone access"
         AppLanguage.ARABIC -> "الوصول إلى الميكروفون"
         AppLanguage.PORTUGUESE -> "Acesso ao microfone"
         AppLanguage.SPANISH -> "Acceso al micrófono"
@@ -9438,7 +10090,8 @@ object StringsE {
     }
     val microphoneAccessDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许网页访问麦克风（如语音/视频通话、实时验证）。仍会弹出系统权限请求。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow web pages to access the microphone (e.g. voice/video calls, live verification). The system permission prompt still applies."
+        AppLanguage.TURKISH -> "Web sayfalarının mikrofona erişmesine izin ver (ör. sesli/görüntülü aramalar, canlı doğrulama). Sistem izin istemi yine geçerlidir."
+        AppLanguage.ENGLISH -> "Allow web pages to access the microphone (e.g. voice/video calls, live verification). The system permission prompt still applies."
         AppLanguage.ARABIC -> "السماح لصفحات الويب بالوصول إلى الميكروفون (مثل المكالمات الصوتية/المرئية، التحقق المباشر). يظل طلب إذن النظام ساريًا."
         AppLanguage.PORTUGUESE -> "Permitir que páginas web acessem o microfone (ex.: chamadas de voz/vídeo, verificação ao vivo). O prompt de permissão do sistema ainda se aplica."
         AppLanguage.SPANISH -> "Permitir que las páginas web accedan al micrófono (p. ej., llamadas de voz/vídeo, verificación en vivo). El aviso de permiso del sistema sigue aplicándose."
@@ -9450,7 +10103,8 @@ object StringsE {
     }
     val geolocationLocationOffTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "位置服务未开启"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Location service is off"
+        AppLanguage.TURKISH -> "Konum hizmeti kapalı"
+        AppLanguage.ENGLISH -> "Location service is off"
         AppLanguage.ARABIC -> "خدمة الموقع متوقفة"
         AppLanguage.PORTUGUESE -> "Serviço de localização desativado"
         AppLanguage.SPANISH -> "Servicio de ubicación desactivado"
@@ -9462,7 +10116,8 @@ object StringsE {
     }
     val geolocationLocationOffMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用已获得定位权限，但系统位置服务已关闭。请在系统设置中开启位置服务后返回。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The app has location permission, but the system location service is turned off. Please enable it in system settings and return."
+        AppLanguage.TURKISH -> "Uygulamanın konum izni var ancak sistem konum hizmeti kapalı. Lütfen sistem ayarlarından açıp geri dönün."
+        AppLanguage.ENGLISH -> "The app has location permission, but the system location service is turned off. Please enable it in system settings and return."
         AppLanguage.ARABIC -> "يملك التطبيق إذن الموقع، ولكن خدمة تحديد موقع النظام متوقفة. يرجى تفعيلها من إعدادات النظام والعودة."
         AppLanguage.PORTUGUESE -> "O app tem permissão de localização, mas o serviço de localização do sistema está desativado. Ative-o nas configurações do sistema e volte."
         AppLanguage.SPANISH -> "La app tiene permiso de ubicación, pero el servicio de ubicación del sistema está desactivado. Actívalo en la configuración del sistema y regresa."
@@ -9474,7 +10129,8 @@ object StringsE {
     }
     val geolocationLocationOffOpenSettings: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "去开启"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Turn on"
+        AppLanguage.TURKISH -> "Aç"
+        AppLanguage.ENGLISH -> "Turn on"
         AppLanguage.ARABIC -> "تفعيل"
         AppLanguage.PORTUGUESE -> "Ativar"
         AppLanguage.SPANISH -> "Activar"
@@ -9500,7 +10156,8 @@ object StringsE {
 
     val orientationPolyfillTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "屏幕方向 Polyfill"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Screen Orientation Polyfill"
+        AppLanguage.TURKISH -> "Ekran Yönü Polyfill'i"
+        AppLanguage.ENGLISH -> "Screen Orientation Polyfill"
         AppLanguage.ARABIC -> "محاكاة اتجاه الشاشة"
         AppLanguage.PORTUGUESE -> "Polyfill de Orientação de Tela"
         AppLanguage.SPANISH -> "Polyfill de Orientación de Pantalla"
@@ -9512,7 +10169,8 @@ object StringsE {
     }
     val orientationPolyfillDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "为网页提供 screen.orientation.lock() API 支持。某些游戏/应用自己管理方向时可能冲突。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Provide screen.orientation.lock() API support for web pages. May conflict with games/apps that manage orientation themselves."
+        AppLanguage.TURKISH -> "Web sayfaları için screen.orientation.lock() API desteği sağlar. Ekran yönünü kendisi yöneten oyunlarla/uygulamalarla çakışabilir."
+        AppLanguage.ENGLISH -> "Provide screen.orientation.lock() API support for web pages. May conflict with games/apps that manage orientation themselves."
         AppLanguage.ARABIC -> "توفير دعم واجهة screen.orientation.lock() لصفحات الويب. قد يتعارض مع الألعاب/التطبيقات التي تدير الاتجاه بنفسها."
         AppLanguage.PORTUGUESE -> "Fornecer suporte à API screen.orientation.lock() para páginas web. Pode conflitar com jogos/apps que gerenciam a orientação por conta própria."
         AppLanguage.SPANISH -> "Proporcionar soporte de la API screen.orientation.lock() para páginas web. Puede conflictar con juegos/apps que gestionan la orientación por sí mismos."
@@ -9525,7 +10183,8 @@ object StringsE {
 
     val compatPolyfillsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "兼容性 Polyfill"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compatibility Polyfills"
+        AppLanguage.TURKISH -> "Uyumluluk Polyfill'leri"
+        AppLanguage.ENGLISH -> "Compatibility Polyfills"
         AppLanguage.ARABIC -> "محاكاة التوافق"
         AppLanguage.PORTUGUESE -> "Polyfills de Compatibilidade"
         AppLanguage.SPANISH -> "Polyfills de Compatibilidad"
@@ -9537,7 +10196,8 @@ object StringsE {
     }
     val compatPolyfillsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "注入 requestIdleCallback / ResizeObserver 等 API 的兼容实现。开发者调试时想看原生行为可关闭。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Inject polyfills for requestIdleCallback / ResizeObserver APIs. Developers may disable to see native behavior during debugging."
+        AppLanguage.TURKISH -> "requestIdleCallback / ResizeObserver API'leri için polyfill ekler. Geliştiriciler hata ayıklarken yerel davranışı görmek için kapatabilir."
+        AppLanguage.ENGLISH -> "Inject polyfills for requestIdleCallback / ResizeObserver APIs. Developers may disable to see native behavior during debugging."
         AppLanguage.ARABIC -> "حقن محاكاة لواجهات requestIdleCallback / ResizeObserver. قد يوقفها المطورون لرؤية السلوك الأصلي أثناء التصحيح."
         AppLanguage.PORTUGUESE -> "Injetar polyfills para as APIs requestIdleCallback / ResizeObserver. Desenvolvedores podem desativar para ver o comportamento nativo durante a depuração."
         AppLanguage.SPANISH -> "Inyectar polyfills para las APIs requestIdleCallback / ResizeObserver. Los desarrolladores pueden desactivarlo para ver el comportamiento nativo durante la depuración."
@@ -9550,7 +10210,8 @@ object StringsE {
 
     val nativeBridgeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "NativeBridge 接口"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "NativeBridge Interface"
+        AppLanguage.TURKISH -> "NativeBridge Arayüzü"
+        AppLanguage.ENGLISH -> "NativeBridge Interface"
         AppLanguage.ARABIC -> "واجهة NativeBridge"
         AppLanguage.PORTUGUESE -> "Interface NativeBridge"
         AppLanguage.SPANISH -> "Interfaz NativeBridge"
@@ -9562,7 +10223,8 @@ object StringsE {
     }
     val nativeBridgeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "向网页暴露 window.NativeBridge（toast/震动/分享/设备信息等）。关闭可能导致部分内置功能异常。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Expose window.NativeBridge to web pages (toast/vibrate/share/device info). Disabling may break some built-in features."
+        AppLanguage.TURKISH -> "window.NativeBridge arayüzünü web sayfalarına açar (toast/titreşim/paylaşım/cihaz bilgisi). Kapatmak bazı yerleşik özellikleri bozabilir."
+        AppLanguage.ENGLISH -> "Expose window.NativeBridge to web pages (toast/vibrate/share/device info). Disabling may break some built-in features."
         AppLanguage.ARABIC -> "كشف window.NativeBridge لصفحات الويب (إشعار/اهتزاز/مشاركة/معلومات الجهاز). الإيقاف قد يعطّل بعض الميزات المدمجة."
         AppLanguage.PORTUGUESE -> "Expor window.NativeBridge para páginas web (toast/vibrar/compartilhar/info do dispositivo). Desativar pode quebrar alguns recursos integrados."
         AppLanguage.SPANISH -> "Exponer window.NativeBridge a las páginas web (toast/vibrar/compartir/info del dispositivo). Desactivarlo puede romper algunas funciones integradas."
@@ -9575,7 +10237,8 @@ object StringsE {
 
     val jsCanOpenWindowsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "JS 自动打开窗口"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "JS Can Open Windows"
+        AppLanguage.TURKISH -> "JS Pencere Açabilsin"
+        AppLanguage.ENGLISH -> "JS Can Open Windows"
         AppLanguage.ARABIC -> "JS يمكنه فتح النوافذ"
         AppLanguage.PORTUGUESE -> "JS Pode Abrir Janelas"
         AppLanguage.SPANISH -> "JS Puede Abrir Ventanas"
@@ -9587,7 +10250,8 @@ object StringsE {
     }
     val jsCanOpenWindowsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许 JavaScript 通过 window.open() 自动打开新窗口。关闭后可阻止弹窗广告。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow JavaScript to open new windows via window.open(). Disabling blocks popup ads."
+        AppLanguage.TURKISH -> "JavaScript'in window.open() ile yeni pencere açmasına izin ver. Kapatmak açılır reklamları engeller."
+        AppLanguage.ENGLISH -> "Allow JavaScript to open new windows via window.open(). Disabling blocks popup ads."
         AppLanguage.ARABIC -> "السماح لـ JavaScript بفتح نوافذ جديدة عبر window.open(). الإيقاف يحظر الإعلانات المنبثقة."
         AppLanguage.PORTUGUESE -> "Permitir que o JavaScript abra novas janelas via window.open(). Desativar bloqueia anúncios pop-up."
         AppLanguage.SPANISH -> "Permitir que JavaScript abra nuevas ventanas vía window.open(). Desactivarlo bloquea los anuncios emergentes."
@@ -9600,7 +10264,8 @@ object StringsE {
 
     val databaseStorageTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "数据库存储"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Database Storage"
+        AppLanguage.TURKISH -> "Veritabanı Depolama"
+        AppLanguage.ENGLISH -> "Database Storage"
         AppLanguage.ARABIC -> "تخزين قاعدة البيانات"
         AppLanguage.PORTUGUESE -> "Armazenamento de Banco de Dados"
         AppLanguage.SPANISH -> "Almacenamiento de Base de Datos"
@@ -9612,7 +10277,8 @@ object StringsE {
     }
     val databaseStorageDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许网页使用 IndexedDB / Web SQL 保存账号状态、草稿、缓存和本地数据。大多数现代 Web 应用建议保持开启。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow pages to use IndexedDB / Web SQL for account state, drafts, cache, and local data. Keep this on for most modern web apps."
+        AppLanguage.TURKISH -> "Sayfaların hesap durumu, taslaklar, önbellek ve yerel veriler için IndexedDB / Web SQL kullanmasına izin ver. Çoğu modern web uygulaması için açık tutun."
+        AppLanguage.ENGLISH -> "Allow pages to use IndexedDB / Web SQL for account state, drafts, cache, and local data. Keep this on for most modern web apps."
         AppLanguage.ARABIC -> "السماح للصفحات باستخدام IndexedDB / Web SQL لحالة الحساب والمسودات والذاكرة المؤقتة والبيانات المحلية. أبقه مفعلاً لمعظم تطبيقات الويب الحديثة."
         AppLanguage.PORTUGUESE -> "Permitir que páginas usem IndexedDB / Web SQL para estado de conta, rascunhos, cache e dados locais. Mantenha ativado para a maioria dos apps web modernos."
         AppLanguage.SPANISH -> "Permitir que las páginas usen IndexedDB / Web SQL para el estado de la cuenta, borradores, caché y datos locales. Mantenlo activado para la mayoría de las apps web modernas."
@@ -9625,7 +10291,8 @@ object StringsE {
 
     val cookiePersistenceTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Cookie 持久化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cookie Persistence"
+        AppLanguage.TURKISH -> "Çerez Kalıcılığı"
+        AppLanguage.ENGLISH -> "Cookie Persistence"
         AppLanguage.ARABIC -> "استمرار ملفات تعريف الارتباط"
         AppLanguage.PORTUGUESE -> "Persistência de Cookie"
         AppLanguage.SPANISH -> "Persistencia de Cookies"
@@ -9637,7 +10304,8 @@ object StringsE {
     }
     val cookiePersistenceDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面加载后自动把 Cookie 保存到磁盘，用于保留登录态和会话。若开启“每次打开都是新会话”，这些数据仍会在启动时清除。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Persist cookies to disk after page load to keep login and session state. If Fresh Session is enabled, these values are still cleared on launch."
+        AppLanguage.TURKISH -> "Giriş ve oturum durumunu korumak için sayfa yüklendikten sonra çerezleri diske kaydet. Yeni Oturum etkinse bu değerler yine de açılışta temizlenir."
+        AppLanguage.ENGLISH -> "Persist cookies to disk after page load to keep login and session state. If Fresh Session is enabled, these values are still cleared on launch."
         AppLanguage.ARABIC -> "حفظ ملفات تعريف الارتباط على القرص بعد تحميل الصفحة للحفاظ على تسجيل الدخول والجلسة. إذا تم تفعيل الجلسة الجديدة، فستُمسح هذه القيم عند التشغيل."
         AppLanguage.PORTUGUESE -> "Persistir cookies no disco após o carregamento da página para manter o estado de login e sessão. Se a Sessão Nova estiver ativada, esses valores ainda serão limpos na inicialização."
         AppLanguage.SPANISH -> "Persistir cookies en el disco después de cargar la página para mantener el estado de inicio de sesión y de sesión. Si la Sesión Nueva está activada, estos valores se siguen limpiando al iniciar."
@@ -9650,7 +10318,8 @@ object StringsE {
 
     val privateNetworkBridgeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "私有网络 API 桥接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Private Network API Bridge"
+        AppLanguage.TURKISH -> "Özel Ağ API Köprüsü"
+        AppLanguage.ENGLISH -> "Private Network API Bridge"
         AppLanguage.ARABIC -> "جسر واجهة الشبكة الخاصة"
         AppLanguage.PORTUGUESE -> "Ponte da API de Rede Privada"
         AppLanguage.SPANISH -> "Puente de la API de Red Privada"
@@ -9662,7 +10331,8 @@ object StringsE {
     }
     val privateNetworkBridgeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许页面通过 NativeBridge 访问内网/本地网络资源。安全敏感场景可关闭。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow pages to access intranet/local network resources via NativeBridge. Disable for security-sensitive scenarios."
+        AppLanguage.TURKISH -> "Sayfaların NativeBridge aracılığıyla intranet/yerel ağ kaynaklarına erişmesine izin ver. Güvenliğe duyarlı senaryolarda kapatın."
+        AppLanguage.ENGLISH -> "Allow pages to access intranet/local network resources via NativeBridge. Disable for security-sensitive scenarios."
         AppLanguage.ARABIC -> "السماح للصفحات بالوصول إلى موارد الشبكة الداخلية/المحلية عبر NativeBridge. أوقفه للسيناريوهات الحساسة أمنيًا."
         AppLanguage.PORTUGUESE -> "Permitir que páginas acessem recursos da intranet/rede local via NativeBridge. Desative em cenários sensíveis à segurança."
         AppLanguage.SPANISH -> "Permitir que las páginas accedan a recursos de la intranet/red local vía NativeBridge. Desactívalo en escenarios sensibles a la seguridad."
@@ -9674,7 +10344,8 @@ object StringsE {
     }
     val corsBypassTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跨域请求绕过 (CORS Bypass)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "CORS Bypass"
+        AppLanguage.TURKISH -> "CORS Atlatma"
+        AppLanguage.ENGLISH -> "CORS Bypass"
         AppLanguage.ARABIC -> "تجاوز CORS"
         AppLanguage.PORTUGUESE -> "Bypass de CORS (Requisição Cross-Origin)"
         AppLanguage.SPANISH -> "Bypass de CORS (Solicitud Cross-Origin)"
@@ -9686,7 +10357,8 @@ object StringsE {
     }
     val corsBypassDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "让纯静态单页应用能直接请求外部 API，绕过浏览器的跨域 (CORS) 限制。请求经原生网络栈重发。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Let static single-page apps call external APIs directly, bypassing browser CORS limits. Requests are re-sent via the native network stack."
+        AppLanguage.TURKISH -> "Statik tek sayfa uygulamalarının tarayıcı CORS sınırlarını aşarak harici API'leri doğrudan çağırmasını sağlar. İstekler yerel ağ yığını üzerinden yeniden gönderilir."
+        AppLanguage.ENGLISH -> "Let static single-page apps call external APIs directly, bypassing browser CORS limits. Requests are re-sent via the native network stack."
         AppLanguage.ARABIC -> "السماح لتطبيقات الصفحة الواحدة الثابتة باستدعاء واجهات برمجة خارجية مباشرة، متجاوزة قيود CORS الخاصة بالمتصفح. تُعاد الطلبات عبر مكدس الشبكة الأصلي."
         AppLanguage.PORTUGUESE -> "Permitir que apps de página única estática chamem APIs externas diretamente, contornando os limites de CORS do navegador. As requisições são reenviadas via a pilha de rede nativa."
         AppLanguage.SPANISH -> "Permitir que las apps estáticas de página única llamen a APIs externas directamente, sorteando los límites CORS del navegador. Las solicitudes se reenvían a través de la pila de red nativa."
@@ -9698,7 +10370,8 @@ object StringsE {
     }
     val corsBypassWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安全提示：开启后，该应用内加载的所有网页（含第三方内容）都能经原生网络栈向任意地址发送任意HTTP 请求，不再受同源策略保护。仅对你自己开发的应用开启；打包不可信网站时请保持关闭。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Security note: once enabled, every page loaded in this app (including third-party content) can send arbitrary HTTP requests to any URL via the native network stack, no longer protected by the same-origin policy. Only enable for apps you develop yourself; keep it off when packaging untrusted sites."
+        AppLanguage.TURKISH -> "Güvenlik notu: etkinleştirildiğinde bu uygulamada yüklenen her sayfa (üçüncü taraf içerik dahil), artık aynı köken politikasıyla korunmaksızın yerel ağ yığını üzerinden herhangi bir URL'ye istediği HTTP isteğini gönderebilir. Yalnızca kendi geliştirdiğiniz uygulamalar için açın; güvenilmeyen siteleri paketlerken kapalı tutun."
+        AppLanguage.ENGLISH -> "Security note: once enabled, every page loaded in this app (including third-party content) can send arbitrary HTTP requests to any URL via the native network stack, no longer protected by the same-origin policy. Only enable for apps you develop yourself; keep it off when packaging untrusted sites."
         AppLanguage.ARABIC -> "تنبيه أمني: بمجرد التفعيل، يمكن لكل صفحة تُحمّل في هذا التطبيق (بما في ذلك محتوى الطرف الثالث) إرسال طلبات HTTP عشوائية إلى أي عنوان عبر مكدس الشبكة الأصلي، دون حماية سياسة نفس الأصل. فعّله فقط للتطبيقات التي تطورها بنفسك؛ أبقه مطفأً عند تغليف مواقع غير موثوقة."
         AppLanguage.PORTUGUESE -> "Nota de segurança: uma vez ativado, todas as páginas carregadas neste app (incluindo conteúdo de terceiros) podem enviar requisições HTTP arbitrárias para qualquer URL via a pilha de rede nativa, sem mais a proteção da política de mesma origem. Ative apenas para apps que você mesmo desenvolve; mantenha desativado ao empacotar sites não confiáveis."
         AppLanguage.SPANISH -> "Nota de seguridad: una vez activado, todas las páginas cargadas en esta app (incluido contenido de terceros) pueden enviar solicitudes HTTP arbitrarias a cualquier URL a través de la pila de red nativa, sin la protección de la política del mismo origen. Actívalo solo para apps que tú mismo desarrollas; manténlo desactivado al empaquetar sitios no confiables."
@@ -9711,7 +10384,8 @@ object StringsE {
 
     val mixedContentTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "混合内容加载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mixed Content Loading"
+        AppLanguage.TURKISH -> "Karışık İçerik Yükleme"
+        AppLanguage.ENGLISH -> "Mixed Content Loading"
         AppLanguage.ARABIC -> "تحميل المحتوى المختلط"
         AppLanguage.PORTUGUESE -> "Carregamento de Conteúdo Misto"
         AppLanguage.SPANISH -> "Carga de Contenido Mixto"
@@ -9723,7 +10397,8 @@ object StringsE {
     }
     val mixedContentDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许 HTTPS 页面加载 HTTP 资源（图片/脚本等）。关闭后更安全但某些旧站点可能显示不全。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow HTTPS pages to load HTTP resources (images/scripts). Disabling is more secure but some legacy sites may not display fully."
+        AppLanguage.TURKISH -> "HTTPS sayfalarının HTTP kaynaklarını (görseller/betikler) yüklemesine izin ver. Kapatmak daha güvenlidir ancak bazı eski siteler tam görüntülenmeyebilir."
+        AppLanguage.ENGLISH -> "Allow HTTPS pages to load HTTP resources (images/scripts). Disabling is more secure but some legacy sites may not display fully."
         AppLanguage.ARABIC -> "السماح لصفحات HTTPS بتحميل موارد HTTP (صور/نصوص). الإيقاف أكثر أمانًا لكن بعض المواقع القديمة قد لا تُعرض بالكامل."
         AppLanguage.PORTUGUESE -> "Permitir que páginas HTTPS carreguem recursos HTTP (imagens/scripts). Desativar é mais seguro, mas alguns sites legados podem não ser exibidos completamente."
         AppLanguage.SPANISH -> "Permitir que las páginas HTTPS carguen recursos HTTP (imágenes/scripts). Desactivarlo es más seguro, pero algunos sitios antiguos pueden no mostrarse completamente."
@@ -9736,7 +10411,8 @@ object StringsE {
 
     val blobDownloadTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Blob 下载拦截"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Blob Download Interception"
+        AppLanguage.TURKISH -> "Blob İndirme Yakalama"
+        AppLanguage.ENGLISH -> "Blob Download Interception"
         AppLanguage.ARABIC -> "اعتراض تنزيل Blob"
         AppLanguage.PORTUGUESE -> "Interceptação de Download de Blob"
         AppLanguage.SPANISH -> "Intercepción de Descarga de Blob"
@@ -9748,7 +10424,8 @@ object StringsE {
     }
     val blobDownloadDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拦截网页的 blob:/data: URL 下载请求并通过原生桥接保存文件。某些站点的 blob 处理与此冲突时可关闭。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Intercept blob:/data: URL download requests from web pages and save files via native bridge. Disable if some sites' blob handling conflicts."
+        AppLanguage.TURKISH -> "Web sayfalarından gelen blob:/data: URL indirme isteklerini yakalar ve dosyaları yerel köprü üzerinden kaydeder. Bazı sitelerin blob işleyişiyle çakışırsa kapatın."
+        AppLanguage.ENGLISH -> "Intercept blob:/data: URL download requests from web pages and save files via native bridge. Disable if some sites' blob handling conflicts."
         AppLanguage.ARABIC -> "اعتراض طلبات تنزيل blob:/data: من صفحات الويب وحفظ الملفات عبر الجسر الأصلي. أوقفه إذا تعارضت معالجة blob لبعض المواقع."
         AppLanguage.PORTUGUESE -> "Interceptar requisições de download de URL blob:/data: das páginas web e salvar arquivos via ponte nativa. Desative se o tratamento de blob de alguns sites conflitar."
         AppLanguage.SPANISH -> "Interceptar las solicitudes de descarga de URL blob:/data: de las páginas web y guardar los archivos vía puente nativo. Desactívalo si el manejo de blob de algunos sitios causa conflictos."
@@ -9761,7 +10438,8 @@ object StringsE {
 
     val cloudflareCompatTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Cloudflare 验证兼容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cloudflare Challenge Compat"
+        AppLanguage.TURKISH -> "Cloudflare Doğrulama Uyumluluğu"
+        AppLanguage.ENGLISH -> "Cloudflare Challenge Compat"
         AppLanguage.ARABIC -> "توافق تحدي Cloudflare"
         AppLanguage.PORTUGUESE -> "Compat. de Desafio Cloudflare"
         AppLanguage.SPANISH -> "Compat. de Desafío Cloudflare"
@@ -9773,7 +10451,8 @@ object StringsE {
     }
     val cloudflareCompatDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "提升 Cloudflare 验证页在 WebView 中的兼容性（环境伪装、第三方 Cookie 等）。不能保证自动通过所有人机验证；交互式 Turnstile 仍可能需要手动完成。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Improves Cloudflare challenge compatibility in WebView (environment spoofing, third-party cookies, etc.). Does not guarantee automatically passing every challenge; interactive Turnstile may still need manual completion."
+        AppLanguage.TURKISH -> "WebView'de Cloudflare doğrulama uyumluluğunu artırır (ortam taklidi, üçüncü taraf çerezleri vb.). Her doğrulamanın otomatik geçileceğini garanti etmez; etkileşimli Turnstile yine elle tamamlanmayı gerektirebilir."
+        AppLanguage.ENGLISH -> "Improves Cloudflare challenge compatibility in WebView (environment spoofing, third-party cookies, etc.). Does not guarantee automatically passing every challenge; interactive Turnstile may still need manual completion."
         AppLanguage.ARABIC -> "يحسّن توافق صفحات تحدي Cloudflare في WebView (تمويه البيئة وملفات تعريف الارتباط للطرف الثالث وغيرها). لا يضمن تجاوز كل التحديات تلقائيًا؛ قد يتطلب Turnstile التفاعلي إكمالًا يدويًا."
         AppLanguage.PORTUGUESE -> "Melhora a compatibilidade de desafios Cloudflare no WebView (simulação de ambiente, cookies de terceiros etc.). Não garante passar automaticamente em todos os desafios; o Turnstile interativo ainda pode exigir conclusão manual."
         AppLanguage.SPANISH -> "Mejora la compatibilidad de desafíos de Cloudflare en WebView (simulación de entorno, cookies de terceros, etc.). No garantiza superar automáticamente todos los desafíos; Turnstile interactivo aún puede requerir completar manualmente."
@@ -9786,7 +10465,8 @@ object StringsE {
 
     val primeUserActivationTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "首次加载自动建立用户激活"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Prime User Activation On Load"
+        AppLanguage.TURKISH -> "Yüklemede Kullanıcı Etkinleştirmesi Sağla"
+        AppLanguage.ENGLISH -> "Prime User Activation On Load"
         AppLanguage.ARABIC -> "تفعيل المستخدم تلقائيًا عند التحميل"
         AppLanguage.PORTUGUESE -> "Estabelecer Ativação de Usuário ao Carregar"
         AppLanguage.SPANISH -> "Establecer Activación de Usuario al Cargar"
@@ -9798,7 +10478,8 @@ object StringsE {
     }
     val primeUserActivationDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面加载完成后自动注入一次原生触摸，解锁浏览器内核要求「用户先交互」才允许的能力（带声自动播放、全屏、遥控器/键盘方向键控制等）。默认关闭：极少数页面在屏幕左上角放透明覆盖层时可能受影响。仅在确实需要时打开。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "After each page load, dispatch one native tap to unlock APIs the browser engine gates behind a real user interaction (audio autoplay, fullscreen, keyboard / D-pad control, etc.). Off by default: a handful of pages with transparent overlays at the top-left corner may be affected. Only enable when you need it."
+        AppLanguage.TURKISH -> "Her sayfa yüklemesinden sonra, tarayıcı motorunun gerçek kullanıcı etkileşimi şartına bağladığı API'lerin (sesin otomatik oynatılması, tam ekran, klavye / D-pad denetimi vb.) kilidini açmak için bir yerel dokunuş gönderir. Varsayılan olarak kapalı: sol üst köşesinde saydam katman bulunan birkaç sayfa etkilenebilir. Yalnızca ihtiyaç duyduğunuzda açın."
+        AppLanguage.ENGLISH -> "After each page load, dispatch one native tap to unlock APIs the browser engine gates behind a real user interaction (audio autoplay, fullscreen, keyboard / D-pad control, etc.). Off by default: a handful of pages with transparent overlays at the top-left corner may be affected. Only enable when you need it."
         AppLanguage.ARABIC -> "بعد تحميل كل صفحة، يتم إرسال نقرة أصلية واحدة لفتح الواجهات التي يحجبها متصفح الويب وراء تفاعل المستخدم الفعلي (التشغيل التلقائي بالصوت، ملء الشاشة، التحكم بلوحة المفاتيح/D-pad، إلخ). معطل افتراضيًا: قد تتأثر صفحات قليلة فيها طبقات شفافة في الزاوية العلوية اليسرى. فعّل فقط عند الحاجة."
         AppLanguage.PORTUGUESE -> "Após cada carregamento de página, enviar um toque nativo para desbloquear APIs que o engine do navegador bloqueia até uma interação real do usuário (autoplay de áudio, tela cheia, controle por teclado / D-pad, etc.). Desativado por padrão: algumas páginas com sobreposições transparentes no canto superior esquerdo podem ser afetadas. Ative apenas quando precisar."
         AppLanguage.SPANISH -> "Tras cada carga de página, enviar un toque nativo para desbloquear APIs que el motor del navegador bloquea hasta una interación real del usuario (autoplay de audio, pantalla completa, control por teclado / D-pad, etc.). Desactivado por defecto: algunas páginas con superposiciones transparentes en la esquina superior izquierda pueden verse afectadas. Actívalo solo cuando lo necesites."
@@ -9811,7 +10492,8 @@ object StringsE {
 
     val failoverTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "故障转移（备用网址）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failover (Backup URLs)"
+        AppLanguage.TURKISH -> "Yük Devretme (Yedek URL'ler)"
+        AppLanguage.ENGLISH -> "Failover (Backup URLs)"
         AppLanguage.ARABIC -> "تجاوز الفشل (عناوين احتياطية)"
         AppLanguage.PORTUGUESE -> "Failover (URLs de Backup)"
         AppLanguage.SPANISH -> "Conmutación (URLs de Respaldo)"
@@ -9823,7 +10505,8 @@ object StringsE {
     }
     val failoverDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "主网址加载失败时按列表顺序自动切换到下一个备用网址。本次会话不回切；下次启动从列表头开始。所有现有重试机制（HTTPS 升级、本地服务器重连、file:// 重试）会先跑完，全部失败后故障转移才接手；列表用尽再走错误页。注意：跨域时 Cookie / 登录态不互通，请确保备用网址提供等价内容。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When the primary URL fails to load, automatically switch to the next backup URL in order. No fallback within a session; next cold start begins at the top of the list. All existing recovery (HTTPS upgrade, loopback retry, file:// retry) runs first; failover takes over only after they all fail. Once the list is exhausted, the error page kicks in. Note: cookies and login state do not carry across origins — make sure the backup URLs serve equivalent content."
+        AppLanguage.TURKISH -> "Birincil URL yüklenemediğinde sırayla bir sonraki yedek URL'ye otomatik geçilir. Oturum içinde geri dönüş yoktur; bir sonraki soğuk başlatma listenin başından başlar. Mevcut tüm kurtarma yöntemleri (HTTPS yükseltme, loopback yeniden deneme, file:// yeniden deneme) önce çalışır; yük devretme yalnızca hepsi başarısız olduktan sonra devreye girer. Liste tükendiğinde hata sayfası gösterilir. Not: çerezler ve giriş durumu kökenler arasında taşınmaz — yedek URL'lerin eşdeğer içerik sunduğundan emin olun."
+        AppLanguage.ENGLISH -> "When the primary URL fails to load, automatically switch to the next backup URL in order. No fallback within a session; next cold start begins at the top of the list. All existing recovery (HTTPS upgrade, loopback retry, file:// retry) runs first; failover takes over only after they all fail. Once the list is exhausted, the error page kicks in. Note: cookies and login state do not carry across origins — make sure the backup URLs serve equivalent content."
         AppLanguage.ARABIC -> "عند فشل تحميل الرابط الرئيسي، التبديل تلقائيًا إلى الرابط الاحتياطي التالي حسب الترتيب. لا رجوع ضمن الجلسة الواحدة؛ تبدأ كل جلسة جديدة من رأس القائمة. تعمل جميع آليات الاسترداد الحالية (ترقية HTTPS، إعادة محاولة loopback، إعادة محاولة file://) أولاً؛ لن يتولى تجاوز الفشل إلا بعد فشل جميعها. عند استنفاد القائمة تُعرض صفحة الخطأ. ملاحظة: لا تُشارك ملفات تعريف الارتباط ولا حالة تسجيل الدخول بين الأصول المختلفة، تأكد أن العناوين الاحتياطية تقدم محتوى مكافئًا."
         AppLanguage.PORTUGUESE -> "Quando a URL primária falha ao carregar, alterna automaticamente para a próxima URL de backup em ordem. Sem retorno dentro de uma sessão; a próxima inicialização a frio começa no topo da lista. Toda a recuperação existente (upgrade HTTPS, retransmissão loopback, retransmissão file://) roda primeiro; o failover assume apenas após todas falharem. Quando a lista se esgota, a página de erro entra em ação. Nota: cookies e estado de login não são compartilhados entre origens — certifique-se de que as URLs de backup sirvam conteúdo equivalente."
         AppLanguage.SPANISH -> "Cuando la URL primaria falla al cargar, conmuta automáticamente a la siguiente URL de respaldo en orden. Sin retroceso dentro de una sesión; el próximo inicio en frío comienza al principio de la lista. Toda la recuperación existente (mejora HTTPS, reintento loopback, reintento file://) se ejecuta primero; la conmutación toma el control solo después de que todas fallen. Cuando se agota la lista, aparece la página de error. Nota: las cookies y el estado de inicio de sesión no se comparten entre orígenes — asegúrate de que las URLs de respaldo sirvan contenido equivalente."
@@ -9835,7 +10518,8 @@ object StringsE {
     }
     val failoverUrlsLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "备用网址列表（按优先级顺序）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Backup URL list (in priority order)"
+        AppLanguage.TURKISH -> "Yedek URL listesi (öncelik sırasına göre)"
+        AppLanguage.ENGLISH -> "Backup URL list (in priority order)"
         AppLanguage.ARABIC -> "قائمة العناوين الاحتياطية (حسب الأولوية)"
         AppLanguage.PORTUGUESE -> "Lista de URLs de backup (em ordem de prioridade)"
         AppLanguage.SPANISH -> "Lista de URLs de respaldo (en orden de prioridad)"
@@ -9847,7 +10531,8 @@ object StringsE {
     }
     val failoverEmptyHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "尚未添加备用网址。点击下方按钮添加，列表为空时此功能等同未启用。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No backup URLs yet. Tap the button below to add one — leaving the list empty is equivalent to disabling failover."
+        AppLanguage.TURKISH -> "Henüz yedek URL yok. Eklemek için aşağıdaki düğmeye dokunun — listeyi boş bırakmak yük devretmeyi kapatmakla aynıdır."
+        AppLanguage.ENGLISH -> "No backup URLs yet. Tap the button below to add one — leaving the list empty is equivalent to disabling failover."
         AppLanguage.ARABIC -> "لم تتم إضافة عناوين احتياطية. اضغط الزر أدناه لإضافة عنوان — ترك القائمة فارغة يعادل تعطيل الميزة."
         AppLanguage.PORTUGUESE -> "Nenhuma URL de backup ainda. Toque no botão abaixo para adicionar uma — deixar a lista vazia equivale a desativar o failover."
         AppLanguage.SPANISH -> "Aún no hay URLs de respaldo. Toca el botón siguiente para añadir una — dejar la lista vacía equivale a desactivar la conmutación."
@@ -9859,7 +10544,8 @@ object StringsE {
     }
     val failoverAddUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加备用网址"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add Backup URL"
+        AppLanguage.TURKISH -> "Yedek URL Ekle"
+        AppLanguage.ENGLISH -> "Add Backup URL"
         AppLanguage.ARABIC -> "إضافة عنوان احتياطي"
         AppLanguage.PORTUGUESE -> "Adicionar URL de Backup"
         AppLanguage.SPANISH -> "Añadir URL de Respaldo"
@@ -9871,7 +10557,8 @@ object StringsE {
     }
     val failoverUrlInputHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "https://example.com"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "https://example.com"
+        AppLanguage.TURKISH -> "https://example.com"
+        AppLanguage.ENGLISH -> "https://example.com"
         AppLanguage.ARABIC -> "https://example.com"
         AppLanguage.PORTUGUESE -> "https://example.com"
         AppLanguage.SPANISH -> "https://example.com"
@@ -9883,7 +10570,8 @@ object StringsE {
     }
     val failoverUrlInvalid: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "只支持以 http:// 或 https:// 开头的网址"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Only http:// or https:// URLs are supported"
+        AppLanguage.TURKISH -> "Yalnızca http:// veya https:// URL'leri desteklenir"
+        AppLanguage.ENGLISH -> "Only http:// or https:// URLs are supported"
         AppLanguage.ARABIC -> "يُدعم فقط عناوين http:// أو https://"
         AppLanguage.PORTUGUESE -> "Apenas URLs http:// ou https:// são suportadas"
         AppLanguage.SPANISH -> "Solo se admiten URLs http:// o https://"
@@ -9895,7 +10583,8 @@ object StringsE {
     }
     val failoverUrlDuplicate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "该网址已在列表中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "URL is already in the list"
+        AppLanguage.TURKISH -> "URL zaten listede"
+        AppLanguage.ENGLISH -> "URL is already in the list"
         AppLanguage.ARABIC -> "العنوان موجود بالفعل في القائمة"
         AppLanguage.PORTUGUESE -> "A URL já está na lista"
         AppLanguage.SPANISH -> "La URL ya está en la lista"
@@ -9907,7 +10596,8 @@ object StringsE {
     }
     val failoverDragHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "长按拖动手柄可重排顺序，或使用上下箭头"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Long-press the drag handle to reorder, or use the arrows"
+        AppLanguage.TURKISH -> "Sıralamayı değiştirmek için sürükleme tutamacına uzun basın veya okları kullanın"
+        AppLanguage.ENGLISH -> "Long-press the drag handle to reorder, or use the arrows"
         AppLanguage.ARABIC -> "اضغط مطوّلاً على مقبض السحب لإعادة الترتيب، أو استخدم الأسهم"
         AppLanguage.PORTUGUESE -> "Pressione e segure a alça de arrasto para reordenar, ou use as setas"
         AppLanguage.SPANISH -> "Mantén presionado el controlador de arrastre para reordenar, o usa las flechas"
@@ -9919,7 +10609,8 @@ object StringsE {
     }
     val failoverTriggersLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "触发条件（任一勾选项命中即切换）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Triggers (any checked condition initiates failover)"
+        AppLanguage.TURKISH -> "Tetikleyiciler (işaretli herhangi bir koşul yük devretmeyi başlatır)"
+        AppLanguage.ENGLISH -> "Triggers (any checked condition initiates failover)"
         AppLanguage.ARABIC -> "شروط التفعيل (أي شرط محدد يبدأ تجاوز الفشل)"
         AppLanguage.PORTUGUESE -> "Gatilhos (qualquer condição marcada inicia o failover)"
         AppLanguage.SPANISH -> "Disparadores (cualquier condición marcada inicia la conmutación)"
@@ -9931,7 +10622,8 @@ object StringsE {
     }
     val failoverTriggerNetworkError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network Error"
+        AppLanguage.TURKISH -> "Ağ Hatası"
+        AppLanguage.ENGLISH -> "Network Error"
         AppLanguage.ARABIC -> "خطأ في الشبكة"
         AppLanguage.PORTUGUESE -> "Erro de Rede"
         AppLanguage.SPANISH -> "Error de Red"
@@ -9943,7 +10635,8 @@ object StringsE {
     }
     val failoverTriggerHttp5xx: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTTP 5xx"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTTP 5xx"
+        AppLanguage.TURKISH -> "HTTP 5xx"
+        AppLanguage.ENGLISH -> "HTTP 5xx"
         AppLanguage.ARABIC -> "HTTP 5xx"
         AppLanguage.PORTUGUESE -> "HTTP 5xx"
         AppLanguage.SPANISH -> "HTTP 5xx"
@@ -9955,7 +10648,8 @@ object StringsE {
     }
     val failoverTriggerHttp4xx: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTTP 4xx"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTTP 4xx"
+        AppLanguage.TURKISH -> "HTTP 4xx"
+        AppLanguage.ENGLISH -> "HTTP 4xx"
         AppLanguage.ARABIC -> "HTTP 4xx"
         AppLanguage.PORTUGUESE -> "HTTP 4xx"
         AppLanguage.SPANISH -> "HTTP 4xx"
@@ -9967,7 +10661,8 @@ object StringsE {
     }
     val failoverTriggerTimeout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加载超时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Load Timeout"
+        AppLanguage.TURKISH -> "Yükleme Zaman Aşımı"
+        AppLanguage.ENGLISH -> "Load Timeout"
         AppLanguage.ARABIC -> "انتهاء مهلة التحميل"
         AppLanguage.PORTUGUESE -> "Tempo Limite de Carregamento"
         AppLanguage.SPANISH -> "Tiempo de Espera de Carga"
@@ -9979,7 +10674,8 @@ object StringsE {
     }
     val failoverTimeoutSecondsLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "超时阈值（秒）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Timeout threshold (seconds)"
+        AppLanguage.TURKISH -> "Zaman aşımı eşiği (saniye)"
+        AppLanguage.ENGLISH -> "Timeout threshold (seconds)"
         AppLanguage.ARABIC -> "حد المهلة (بالثواني)"
         AppLanguage.PORTUGUESE -> "Limite de tempo (segundos)"
         AppLanguage.SPANISH -> "Umbral de tiempo (segundos)"
@@ -9991,7 +10687,8 @@ object StringsE {
     }
     val failoverDragHandleDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拖动以重新排序"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Drag to reorder"
+        AppLanguage.TURKISH -> "Sıralamak için sürükleyin"
+        AppLanguage.ENGLISH -> "Drag to reorder"
         AppLanguage.ARABIC -> "اسحب لإعادة الترتيب"
         AppLanguage.PORTUGUESE -> "Arraste para reordenar"
         AppLanguage.SPANISH -> "Arrastra para reordenar"
@@ -10004,7 +10701,8 @@ object StringsE {
 
     val fullscreenVideoOrientationTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全屏视频自动横屏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-Landscape on Fullscreen Video"
+        AppLanguage.TURKISH -> "Tam Ekran Videoda Otomatik Yatay"
+        AppLanguage.ENGLISH -> "Auto-Landscape on Fullscreen Video"
         AppLanguage.ARABIC -> "تدوير تلقائي إلى الوضع الأفقي عند تشغيل الفيديو بملء الشاشة"
         AppLanguage.PORTUGUESE -> "Paisagem Automática em Vídeo em Tela Cheia"
         AppLanguage.SPANISH -> "Paisaje Automático en Video a Pantalla Completa"
@@ -10016,7 +10714,8 @@ object StringsE {
     }
     val fullscreenVideoOrientationDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页里的视频点击「全屏」时自动转横屏，避免横屏视频被压成中间一条窄带、上下大量黑边。退出全屏后自动还原原来的方向。即使 app 整体锁竖屏也照常生效。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When a video on the page enters fullscreen, automatically rotate to landscape so wide videos fill the screen instead of being squeezed into a thin band with large black bars. Restores the original orientation when fullscreen exits. Works even when the app itself is locked to portrait."
+        AppLanguage.TURKISH -> "Sayfadaki bir video tam ekrana geçtiğinde ekran otomatik olarak yataya döner; böylece geniş videolar büyük siyah çubuklar arasında ince bir şeride sıkışmak yerine ekranı doldurur. Tam ekrandan çıkıldığında özgün yön geri yüklenir. Uygulamanın kendisi dikeye kilitli olsa bile çalışır."
+        AppLanguage.ENGLISH -> "When a video on the page enters fullscreen, automatically rotate to landscape so wide videos fill the screen instead of being squeezed into a thin band with large black bars. Restores the original orientation when fullscreen exits. Works even when the app itself is locked to portrait."
         AppLanguage.ARABIC -> "عند دخول فيديو في الصفحة وضع ملء الشاشة، يتم التدوير تلقائيًا إلى الوضع الأفقي حتى تملأ مقاطع الفيديو الواسعة الشاشة بدلاً من أن تنضغط في شريط رفيع مع شرائط سوداء كبيرة. يُستعاد الاتجاه الأصلي عند الخروج من ملء الشاشة. يعمل حتى لو كان التطبيق نفسه مقفلاً على الوضع الرأسي."
         AppLanguage.PORTUGUESE -> "Quando um vídeo na página entra em tela cheia, girar automaticamente para paisagem para que vídeos largos preencham a tela em vez de serem comprimidos em uma faixa fina com grandes barras pretas. Restaura a orientação original ao sair da tela cheia. Funciona mesmo quando o app está travado em retrato."
         AppLanguage.SPANISH -> "Cuando un video de la página entra en pantalla completa, girar automáticamente al modo paisaje para que los videos anchos llenen la pantalla en lugar de comprimirse en una banda estrecha con grandes barras negras. Restaura la orientación original al salir de pantalla completa. Funciona incluso cuando la app está bloqueada en vertical."
@@ -10028,7 +10727,8 @@ object StringsE {
     }
     val fullscreenVideoOrientationModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "策略"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Strategy"
+        AppLanguage.TURKISH -> "Strateji"
+        AppLanguage.ENGLISH -> "Strategy"
         AppLanguage.ARABIC -> "الاستراتيجية"
         AppLanguage.PORTUGUESE -> "Estratégia"
         AppLanguage.SPANISH -> "Estrategia"
@@ -10040,7 +10740,8 @@ object StringsE {
     }
     val fullscreenVideoOrientationModeAuto: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动横屏（跟手势）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto landscape (follow device)"
+        AppLanguage.TURKISH -> "Otomatik yatay (cihazı izle)"
+        AppLanguage.ENGLISH -> "Auto landscape (follow device)"
         AppLanguage.ARABIC -> "أفقي تلقائي (يتبع الجهاز)"
         AppLanguage.PORTUGUESE -> "Paisagem automática (seguir dispositivo)"
         AppLanguage.SPANISH -> "Paisaje automático (seguir dispositivo)"
@@ -10052,7 +10753,8 @@ object StringsE {
     }
     val fullscreenVideoOrientationModeForce: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "固定横屏方向"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Forced landscape"
+        AppLanguage.TURKISH -> "Zorunlu yatay"
+        AppLanguage.ENGLISH -> "Forced landscape"
         AppLanguage.ARABIC -> "أفقي ثابت"
         AppLanguage.PORTUGUESE -> "Paisagem forçada"
         AppLanguage.SPANISH -> "Paisaje forzado"
@@ -10065,7 +10767,8 @@ object StringsE {
 
     val specialBrowsingSectionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览体验"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browsing"
+        AppLanguage.TURKISH -> "Gezinme"
+        AppLanguage.ENGLISH -> "Browsing"
         AppLanguage.ARABIC -> "تجربة التصفح"
         AppLanguage.PORTUGUESE -> "Experiência de Navegação"
         AppLanguage.SPANISH -> "Experiencia de navegación"
@@ -10077,7 +10780,8 @@ object StringsE {
     }
     val specialMediaSectionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体播放"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media Playback"
+        AppLanguage.TURKISH -> "Medya Oynatma"
+        AppLanguage.ENGLISH -> "Media Playback"
         AppLanguage.ARABIC -> "تشغيل الوسائط"
         AppLanguage.PORTUGUESE -> "Reprodução de Mídia"
         AppLanguage.SPANISH -> "Reproducción multimedia"
@@ -10089,7 +10793,8 @@ object StringsE {
     }
     val specialSystemBridgeSectionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "系统桥接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "System Bridge"
+        AppLanguage.TURKISH -> "Sistem Köprüsü"
+        AppLanguage.ENGLISH -> "System Bridge"
         AppLanguage.ARABIC -> "جسر النظام"
         AppLanguage.PORTUGUESE -> "Ponte do Sistema"
         AppLanguage.SPANISH -> "Puente del sistema"
@@ -10101,7 +10806,8 @@ object StringsE {
     }
     val specialLinksSectionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "链接与下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Links & Downloads"
+        AppLanguage.TURKISH -> "Bağlantılar ve İndirmeler"
+        AppLanguage.ENGLISH -> "Links & Downloads"
         AppLanguage.ARABIC -> "الروابط والتنزيلات"
         AppLanguage.PORTUGUESE -> "Links e Downloads"
         AppLanguage.SPANISH -> "Enlaces y descargas"
@@ -10113,7 +10819,8 @@ object StringsE {
     }
     val specialSiteCompatSectionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "站点兼容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Site Compatibility"
+        AppLanguage.TURKISH -> "Site Uyumluluğu"
+        AppLanguage.ENGLISH -> "Site Compatibility"
         AppLanguage.ARABIC -> "توافق الموقع"
         AppLanguage.PORTUGUESE -> "Compatibilidade do Site"
         AppLanguage.SPANISH -> "Compatibilidad del sitio"
@@ -10124,95 +10831,95 @@ object StringsE {
         AppLanguage.KOREAN -> "사이트 호환"
     }
 
-    val base64ModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "触发模式"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Trigger Mode"; AppLanguage.ARABIC -> "وضع التشغيل"; AppLanguage.PORTUGUESE -> "Modo de Gatilho"; AppLanguage.SPANISH -> "Modo de Disparo"; AppLanguage.FRENCH -> "Mode de déclenchement"; AppLanguage.GERMAN -> "Auslösemodus"; AppLanguage.RUSSIAN -> "Режим запуска"; AppLanguage.JAPANESE -> "トリガーモード"; AppLanguage.KOREAN -> "트리거 모드"; }
-    val base64ModeGesture: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅手势触发"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Gesture Only"; AppLanguage.ARABIC -> "بإيماءة فقط"; AppLanguage.PORTUGUESE -> "Apenas por Gesto"; AppLanguage.SPANISH -> "Solo por Gesto"; AppLanguage.FRENCH -> "Geste uniquement"; AppLanguage.GERMAN -> "Nur Geste"; AppLanguage.RUSSIAN -> "Только жест"; AppLanguage.JAPANESE -> "ジェスチャーのみ"; AppLanguage.KOREAN -> "제스처 전용"; }
-    val base64ModeAlways: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "总是尝试"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Always"; AppLanguage.ARABIC -> "دائمًا"; AppLanguage.PORTUGUESE -> "Sempre"; AppLanguage.SPANISH -> "Siempre"; AppLanguage.FRENCH -> "Toujours"; AppLanguage.GERMAN -> "Immer"; AppLanguage.RUSSIAN -> "Всегда"; AppLanguage.JAPANESE -> "常に"; AppLanguage.KOREAN -> "항상"; }
+    val base64ModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "触发模式"; AppLanguage.ENGLISH -> "Trigger Mode"; AppLanguage.TURKISH -> "Tetikleme Modu"; AppLanguage.ARABIC -> "وضع التشغيل"; AppLanguage.PORTUGUESE -> "Modo de Gatilho"; AppLanguage.SPANISH -> "Modo de Disparo"; AppLanguage.FRENCH -> "Mode de déclenchement"; AppLanguage.GERMAN -> "Auslösemodus"; AppLanguage.RUSSIAN -> "Режим запуска"; AppLanguage.JAPANESE -> "トリガーモード"; AppLanguage.KOREAN -> "트리거 모드"; }
+    val base64ModeGesture: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅手势触发"; AppLanguage.ENGLISH -> "Gesture Only"; AppLanguage.TURKISH -> "Yalnızca Hareketle"; AppLanguage.ARABIC -> "بإيماءة فقط"; AppLanguage.PORTUGUESE -> "Apenas por Gesto"; AppLanguage.SPANISH -> "Solo por Gesto"; AppLanguage.FRENCH -> "Geste uniquement"; AppLanguage.GERMAN -> "Nur Geste"; AppLanguage.RUSSIAN -> "Только жест"; AppLanguage.JAPANESE -> "ジェスチャーのみ"; AppLanguage.KOREAN -> "제스처 전용"; }
+    val base64ModeAlways: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "总是尝试"; AppLanguage.ENGLISH -> "Always"; AppLanguage.TURKISH -> "Her Zaman"; AppLanguage.ARABIC -> "دائمًا"; AppLanguage.PORTUGUESE -> "Sempre"; AppLanguage.SPANISH -> "Siempre"; AppLanguage.FRENCH -> "Toujours"; AppLanguage.GERMAN -> "Immer"; AppLanguage.RUSSIAN -> "Всегда"; AppLanguage.JAPANESE -> "常に"; AppLanguage.KOREAN -> "항상"; }
 
-    val jsOpenPolicyLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "策略"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Policy"; AppLanguage.ARABIC -> "السياسة"; AppLanguage.PORTUGUESE -> "Política"; AppLanguage.SPANISH -> "Política"; AppLanguage.FRENCH -> "Politique"; AppLanguage.GERMAN -> "Richtlinie"; AppLanguage.RUSSIAN -> "Политика"; AppLanguage.JAPANESE -> "ポリシー"; AppLanguage.KOREAN -> "정책"; }
-    val jsOpenPolicyAllow: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "允许"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow"; AppLanguage.ARABIC -> "السماح"; AppLanguage.PORTUGUESE -> "Permitir"; AppLanguage.SPANISH -> "Permitir"; AppLanguage.FRENCH -> "Autoriser"; AppLanguage.GERMAN -> "Erlauben"; AppLanguage.RUSSIAN -> "Разрешить"; AppLanguage.JAPANESE -> "許可"; AppLanguage.KOREAN -> "허용"; }
-    val jsOpenPolicyBlock: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "拦截"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Block"; AppLanguage.ARABIC -> "حظر"; AppLanguage.PORTUGUESE -> "Bloquear"; AppLanguage.SPANISH -> "Bloquear"; AppLanguage.FRENCH -> "Bloquer"; AppLanguage.GERMAN -> "Blockieren"; AppLanguage.RUSSIAN -> "Блокировать"; AppLanguage.JAPANESE -> "ブロック"; AppLanguage.KOREAN -> "차단"; }
-    val jsOpenPolicyPrompt: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "弹窗询问"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Prompt"; AppLanguage.ARABIC -> "اسألني"; AppLanguage.PORTUGUESE -> "Perguntar"; AppLanguage.SPANISH -> "Preguntar"; AppLanguage.FRENCH -> "Demander"; AppLanguage.GERMAN -> "Fragen"; AppLanguage.RUSSIAN -> "Спрашивать"; AppLanguage.JAPANESE -> "確認"; AppLanguage.KOREAN -> "묻기"; }
+    val jsOpenPolicyLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "策略"; AppLanguage.ENGLISH -> "Policy"; AppLanguage.TURKISH -> "İlke"; AppLanguage.ARABIC -> "السياسة"; AppLanguage.PORTUGUESE -> "Política"; AppLanguage.SPANISH -> "Política"; AppLanguage.FRENCH -> "Politique"; AppLanguage.GERMAN -> "Richtlinie"; AppLanguage.RUSSIAN -> "Политика"; AppLanguage.JAPANESE -> "ポリシー"; AppLanguage.KOREAN -> "정책"; }
+    val jsOpenPolicyAllow: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "允许"; AppLanguage.ENGLISH -> "Allow"; AppLanguage.TURKISH -> "İzin Ver"; AppLanguage.ARABIC -> "السماح"; AppLanguage.PORTUGUESE -> "Permitir"; AppLanguage.SPANISH -> "Permitir"; AppLanguage.FRENCH -> "Autoriser"; AppLanguage.GERMAN -> "Erlauben"; AppLanguage.RUSSIAN -> "Разрешить"; AppLanguage.JAPANESE -> "許可"; AppLanguage.KOREAN -> "허용"; }
+    val jsOpenPolicyBlock: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "拦截"; AppLanguage.ENGLISH -> "Block"; AppLanguage.TURKISH -> "Engelle"; AppLanguage.ARABIC -> "حظر"; AppLanguage.PORTUGUESE -> "Bloquear"; AppLanguage.SPANISH -> "Bloquear"; AppLanguage.FRENCH -> "Bloquer"; AppLanguage.GERMAN -> "Blockieren"; AppLanguage.RUSSIAN -> "Блокировать"; AppLanguage.JAPANESE -> "ブロック"; AppLanguage.KOREAN -> "차단"; }
+    val jsOpenPolicyPrompt: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "弹窗询问"; AppLanguage.ENGLISH -> "Prompt"; AppLanguage.TURKISH -> "Sor"; AppLanguage.ARABIC -> "اسألني"; AppLanguage.PORTUGUESE -> "Perguntar"; AppLanguage.SPANISH -> "Preguntar"; AppLanguage.FRENCH -> "Demander"; AppLanguage.GERMAN -> "Fragen"; AppLanguage.RUSSIAN -> "Спрашивать"; AppLanguage.JAPANESE -> "確認"; AppLanguage.KOREAN -> "묻기"; }
 
-    val kernelDisguiseLevelLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "伪装强度"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disguise Level"; AppLanguage.ARABIC -> "مستوى التمويه"; AppLanguage.PORTUGUESE -> "Nível de Disfarce"; AppLanguage.SPANISH -> "Nivel de Disfraz"; AppLanguage.FRENCH -> "Niveau de déguisement"; AppLanguage.GERMAN -> "Tarnstufe"; AppLanguage.RUSSIAN -> "Уровень маскировки"; AppLanguage.JAPANESE -> "偽装レベル"; AppLanguage.KOREAN -> "위장 수준"; }
-    val kernelDisguiseLevelBasic: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "基础"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Basic"; AppLanguage.ARABIC -> "أساسي"; AppLanguage.PORTUGUESE -> "Básico"; AppLanguage.SPANISH -> "Básico"; AppLanguage.FRENCH -> "Basique"; AppLanguage.GERMAN -> "Basis"; AppLanguage.RUSSIAN -> "Базовый"; AppLanguage.JAPANESE -> "基本"; AppLanguage.KOREAN -> "기본"; }
-    val kernelDisguiseLevelStandard: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "标准"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Standard"; AppLanguage.ARABIC -> "قياسي"; AppLanguage.PORTUGUESE -> "Padrão"; AppLanguage.SPANISH -> "Estándar"; AppLanguage.FRENCH -> "Standard"; AppLanguage.GERMAN -> "Standard"; AppLanguage.RUSSIAN -> "Стандартный"; AppLanguage.JAPANESE -> "標準"; AppLanguage.KOREAN -> "표준"; }
-    val kernelDisguiseLevelDeep: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "深度"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deep"; AppLanguage.ARABIC -> "عميق"; AppLanguage.PORTUGUESE -> "Profundo"; AppLanguage.SPANISH -> "Profundo"; AppLanguage.FRENCH -> "Profond"; AppLanguage.GERMAN -> "Tief"; AppLanguage.RUSSIAN -> "Глубокий"; AppLanguage.JAPANESE -> "高度"; AppLanguage.KOREAN -> "심화"; }
+    val kernelDisguiseLevelLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "伪装强度"; AppLanguage.ENGLISH -> "Disguise Level"; AppLanguage.TURKISH -> "Kılık Düzeyi"; AppLanguage.ARABIC -> "مستوى التمويه"; AppLanguage.PORTUGUESE -> "Nível de Disfarce"; AppLanguage.SPANISH -> "Nivel de Disfraz"; AppLanguage.FRENCH -> "Niveau de déguisement"; AppLanguage.GERMAN -> "Tarnstufe"; AppLanguage.RUSSIAN -> "Уровень маскировки"; AppLanguage.JAPANESE -> "偽装レベル"; AppLanguage.KOREAN -> "위장 수준"; }
+    val kernelDisguiseLevelBasic: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "基础"; AppLanguage.ENGLISH -> "Basic"; AppLanguage.TURKISH -> "Temel"; AppLanguage.ARABIC -> "أساسي"; AppLanguage.PORTUGUESE -> "Básico"; AppLanguage.SPANISH -> "Básico"; AppLanguage.FRENCH -> "Basique"; AppLanguage.GERMAN -> "Basis"; AppLanguage.RUSSIAN -> "Базовый"; AppLanguage.JAPANESE -> "基本"; AppLanguage.KOREAN -> "기본"; }
+    val kernelDisguiseLevelStandard: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "标准"; AppLanguage.ENGLISH -> "Standard"; AppLanguage.TURKISH -> "Standart"; AppLanguage.ARABIC -> "قياسي"; AppLanguage.PORTUGUESE -> "Padrão"; AppLanguage.SPANISH -> "Estándar"; AppLanguage.FRENCH -> "Standard"; AppLanguage.GERMAN -> "Standard"; AppLanguage.RUSSIAN -> "Стандартный"; AppLanguage.JAPANESE -> "標準"; AppLanguage.KOREAN -> "표준"; }
+    val kernelDisguiseLevelDeep: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "深度"; AppLanguage.ENGLISH -> "Deep"; AppLanguage.TURKISH -> "Derin"; AppLanguage.ARABIC -> "عميق"; AppLanguage.PORTUGUESE -> "Profundo"; AppLanguage.SPANISH -> "Profundo"; AppLanguage.FRENCH -> "Profond"; AppLanguage.GERMAN -> "Tief"; AppLanguage.RUSSIAN -> "Глубокий"; AppLanguage.JAPANESE -> "高度"; AppLanguage.KOREAN -> "심화"; }
 
-    val cloudflareCompatModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "兼容模式"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compat Mode"; AppLanguage.ARABIC -> "وضع التوافق"; AppLanguage.PORTUGUESE -> "Modo de Compat."; AppLanguage.SPANISH -> "Modo Compat."; AppLanguage.FRENCH -> "Mode compat."; AppLanguage.GERMAN -> "Kompat.-Modus"; AppLanguage.RUSSIAN -> "Режим совместимости"; AppLanguage.JAPANESE -> "互換モード"; AppLanguage.KOREAN -> "호환 모드"; }
-    val cloudflareCompatModeAuto: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "自动检测"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto Detect"; AppLanguage.ARABIC -> "كشف تلقائي"; AppLanguage.PORTUGUESE -> "Detecção Automática"; AppLanguage.SPANISH -> "Detección Automática"; AppLanguage.FRENCH -> "Détection auto"; AppLanguage.GERMAN -> "Auto-Erkennung"; AppLanguage.RUSSIAN -> "Авто-обнаружение"; AppLanguage.JAPANESE -> "自動検出"; AppLanguage.KOREAN -> "자동 감지"; }
-    val cloudflareCompatModeAlways: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "始终启用"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Always On"; AppLanguage.ARABIC -> "دائمًا"; AppLanguage.PORTUGUESE -> "Sempre Ativo"; AppLanguage.SPANISH -> "Siempre Activado"; AppLanguage.FRENCH -> "Toujours activé"; AppLanguage.GERMAN -> "Immer an"; AppLanguage.RUSSIAN -> "Всегда вкл."; AppLanguage.JAPANESE -> "常にオン"; AppLanguage.KOREAN -> "항상 켜기"; }
+    val cloudflareCompatModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "兼容模式"; AppLanguage.ENGLISH -> "Compat Mode"; AppLanguage.TURKISH -> "Uyumluluk Modu"; AppLanguage.ARABIC -> "وضع التوافق"; AppLanguage.PORTUGUESE -> "Modo de Compat."; AppLanguage.SPANISH -> "Modo Compat."; AppLanguage.FRENCH -> "Mode compat."; AppLanguage.GERMAN -> "Kompat.-Modus"; AppLanguage.RUSSIAN -> "Режим совместимости"; AppLanguage.JAPANESE -> "互換モード"; AppLanguage.KOREAN -> "호환 모드"; }
+    val cloudflareCompatModeAuto: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "自动检测"; AppLanguage.ENGLISH -> "Auto Detect"; AppLanguage.TURKISH -> "Otomatik Algıla"; AppLanguage.ARABIC -> "كشف تلقائي"; AppLanguage.PORTUGUESE -> "Detecção Automática"; AppLanguage.SPANISH -> "Detección Automática"; AppLanguage.FRENCH -> "Détection auto"; AppLanguage.GERMAN -> "Auto-Erkennung"; AppLanguage.RUSSIAN -> "Авто-обнаружение"; AppLanguage.JAPANESE -> "自動検出"; AppLanguage.KOREAN -> "자동 감지"; }
+    val cloudflareCompatModeAlways: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "始终启用"; AppLanguage.ENGLISH -> "Always On"; AppLanguage.TURKISH -> "Hep Açık"; AppLanguage.ARABIC -> "دائمًا"; AppLanguage.PORTUGUESE -> "Sempre Ativo"; AppLanguage.SPANISH -> "Siempre Activado"; AppLanguage.FRENCH -> "Toujours activé"; AppLanguage.GERMAN -> "Immer an"; AppLanguage.RUSSIAN -> "Всегда вкл."; AppLanguage.JAPANESE -> "常にオン"; AppLanguage.KOREAN -> "항상 켜기"; }
 
-    val mixedContentModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "策略"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mode"; AppLanguage.ARABIC -> "الوضع"; AppLanguage.PORTUGUESE -> "Modo"; AppLanguage.SPANISH -> "Modo"; AppLanguage.FRENCH -> "Mode"; AppLanguage.GERMAN -> "Modus"; AppLanguage.RUSSIAN -> "Режим"; AppLanguage.JAPANESE -> "モード"; AppLanguage.KOREAN -> "모드"; }
-    val mixedContentModeNever: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "永不允许"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Never"; AppLanguage.ARABIC -> "أبدًا"; AppLanguage.PORTUGUESE -> "Nunca"; AppLanguage.SPANISH -> "Nunca"; AppLanguage.FRENCH -> "Jamais"; AppLanguage.GERMAN -> "Nie"; AppLanguage.RUSSIAN -> "Никогда"; AppLanguage.JAPANESE -> "許可しない"; AppLanguage.KOREAN -> "안 함"; }
-    val mixedContentModeCompat: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "兼容模式"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compatibility"; AppLanguage.ARABIC -> "وضع التوافق"; AppLanguage.PORTUGUESE -> "Compatibilidade"; AppLanguage.SPANISH -> "Compatibilidad"; AppLanguage.FRENCH -> "Compatibilité"; AppLanguage.GERMAN -> "Kompatibilität"; AppLanguage.RUSSIAN -> "Совместимость"; AppLanguage.JAPANESE -> "互換"; AppLanguage.KOREAN -> "호환성"; }
-    val mixedContentModeAlways: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "始终允许"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Always"; AppLanguage.ARABIC -> "دائمًا"; AppLanguage.PORTUGUESE -> "Sempre"; AppLanguage.SPANISH -> "Siempre"; AppLanguage.FRENCH -> "Toujours"; AppLanguage.GERMAN -> "Immer"; AppLanguage.RUSSIAN -> "Всегда"; AppLanguage.JAPANESE -> "常に"; AppLanguage.KOREAN -> "항상"; }
+    val mixedContentModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "策略"; AppLanguage.ENGLISH -> "Mode"; AppLanguage.TURKISH -> "Mod"; AppLanguage.ARABIC -> "الوضع"; AppLanguage.PORTUGUESE -> "Modo"; AppLanguage.SPANISH -> "Modo"; AppLanguage.FRENCH -> "Mode"; AppLanguage.GERMAN -> "Modus"; AppLanguage.RUSSIAN -> "Режим"; AppLanguage.JAPANESE -> "モード"; AppLanguage.KOREAN -> "모드"; }
+    val mixedContentModeNever: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "永不允许"; AppLanguage.ENGLISH -> "Never"; AppLanguage.TURKISH -> "Asla"; AppLanguage.ARABIC -> "أبدًا"; AppLanguage.PORTUGUESE -> "Nunca"; AppLanguage.SPANISH -> "Nunca"; AppLanguage.FRENCH -> "Jamais"; AppLanguage.GERMAN -> "Nie"; AppLanguage.RUSSIAN -> "Никогда"; AppLanguage.JAPANESE -> "許可しない"; AppLanguage.KOREAN -> "안 함"; }
+    val mixedContentModeCompat: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "兼容模式"; AppLanguage.ENGLISH -> "Compatibility"; AppLanguage.TURKISH -> "Uyumluluk"; AppLanguage.ARABIC -> "وضع التوافق"; AppLanguage.PORTUGUESE -> "Compatibilidade"; AppLanguage.SPANISH -> "Compatibilidad"; AppLanguage.FRENCH -> "Compatibilité"; AppLanguage.GERMAN -> "Kompatibilität"; AppLanguage.RUSSIAN -> "Совместимость"; AppLanguage.JAPANESE -> "互換"; AppLanguage.KOREAN -> "호환성"; }
+    val mixedContentModeAlways: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "始终允许"; AppLanguage.ENGLISH -> "Always"; AppLanguage.TURKISH -> "Her Zaman"; AppLanguage.ARABIC -> "دائمًا"; AppLanguage.PORTUGUESE -> "Sempre"; AppLanguage.SPANISH -> "Siempre"; AppLanguage.FRENCH -> "Toujours"; AppLanguage.GERMAN -> "Immer"; AppLanguage.RUSSIAN -> "Всегда"; AppLanguage.JAPANESE -> "常に"; AppLanguage.KOREAN -> "항상"; }
 
-    val privateNetworkScopeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "作用域"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scope"; AppLanguage.ARABIC -> "النطاق"; AppLanguage.PORTUGUESE -> "Escopo"; AppLanguage.SPANISH -> "Alcance"; AppLanguage.FRENCH -> "Portée"; AppLanguage.GERMAN -> "Bereich"; AppLanguage.RUSSIAN -> "Область"; AppLanguage.JAPANESE -> "スコープ"; AppLanguage.KOREAN -> "범위"; }
-    val privateNetworkScopeLocal: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅本地网络"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Local Only"; AppLanguage.ARABIC -> "محلي فقط"; AppLanguage.PORTUGUESE -> "Apenas Local"; AppLanguage.SPANISH -> "Solo Local"; AppLanguage.FRENCH -> "Local uniquement"; AppLanguage.GERMAN -> "Nur lokal"; AppLanguage.RUSSIAN -> "Только локальная"; AppLanguage.JAPANESE -> "ローカルのみ"; AppLanguage.KOREAN -> "로컬만"; }
-    val privateNetworkScopeAll: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "All"; AppLanguage.ARABIC -> "الكل"; AppLanguage.PORTUGUESE -> "Tudo"; AppLanguage.SPANISH -> "Todo"; AppLanguage.FRENCH -> "Tout"; AppLanguage.GERMAN -> "Alle"; AppLanguage.RUSSIAN -> "Все"; AppLanguage.JAPANESE -> "すべて"; AppLanguage.KOREAN -> "전체"; }
+    val privateNetworkScopeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "作用域"; AppLanguage.ENGLISH -> "Scope"; AppLanguage.TURKISH -> "Kapsam"; AppLanguage.ARABIC -> "النطاق"; AppLanguage.PORTUGUESE -> "Escopo"; AppLanguage.SPANISH -> "Alcance"; AppLanguage.FRENCH -> "Portée"; AppLanguage.GERMAN -> "Bereich"; AppLanguage.RUSSIAN -> "Область"; AppLanguage.JAPANESE -> "スコープ"; AppLanguage.KOREAN -> "범위"; }
+    val privateNetworkScopeLocal: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅本地网络"; AppLanguage.ENGLISH -> "Local Only"; AppLanguage.TURKISH -> "Yalnızca Yerel"; AppLanguage.ARABIC -> "محلي فقط"; AppLanguage.PORTUGUESE -> "Apenas Local"; AppLanguage.SPANISH -> "Solo Local"; AppLanguage.FRENCH -> "Local uniquement"; AppLanguage.GERMAN -> "Nur lokal"; AppLanguage.RUSSIAN -> "Только локальная"; AppLanguage.JAPANESE -> "ローカルのみ"; AppLanguage.KOREAN -> "로컬만"; }
+    val privateNetworkScopeAll: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部"; AppLanguage.ENGLISH -> "All"; AppLanguage.TURKISH -> "Tümü"; AppLanguage.ARABIC -> "الكل"; AppLanguage.PORTUGUESE -> "Tudo"; AppLanguage.SPANISH -> "Todo"; AppLanguage.FRENCH -> "Tout"; AppLanguage.GERMAN -> "Alle"; AppLanguage.RUSSIAN -> "Все"; AppLanguage.JAPANESE -> "すべて"; AppLanguage.KOREAN -> "전체"; }
 
-    val thirdPartyCookieModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "策略"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mode"; AppLanguage.ARABIC -> "الوضع"; AppLanguage.PORTUGUESE -> "Modo"; AppLanguage.SPANISH -> "Modo"; AppLanguage.FRENCH -> "Mode"; AppLanguage.GERMAN -> "Modus"; AppLanguage.RUSSIAN -> "Режим"; AppLanguage.JAPANESE -> "モード"; AppLanguage.KOREAN -> "모드"; }
-    val thirdPartyCookieModeNone: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部拒绝"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "None"; AppLanguage.ARABIC -> "لا شيء"; AppLanguage.PORTUGUESE -> "Nenhum"; AppLanguage.SPANISH -> "Ninguno"; AppLanguage.FRENCH -> "Aucun"; AppLanguage.GERMAN -> "Keine"; AppLanguage.RUSSIAN -> "Никаких"; AppLanguage.JAPANESE -> "なし"; AppLanguage.KOREAN -> "없음"; }
-    val thirdPartyCookieModeSameSite: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅同站（推荐）"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Same-site Only (recommended)"; AppLanguage.ARABIC -> "نفس الموقع فقط"; AppLanguage.PORTUGUESE -> "Apenas Mesmo-site (recomendado)"; AppLanguage.SPANISH -> "Solo Mismo-sitio (recomendado)"; AppLanguage.FRENCH -> "Même-site uniquement (recommandé)"; AppLanguage.GERMAN -> "Nur Same-site (empfohlen)"; AppLanguage.RUSSIAN -> "Только тот же сайт (рекомендуется)"; AppLanguage.JAPANESE -> "同一サイトのみ（推奨）"; AppLanguage.KOREAN -> "동일 사이트만 (권장)"; }
-    val thirdPartyCookieModeAll: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部接受"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Accept All"; AppLanguage.ARABIC -> "قبول الكل"; AppLanguage.PORTUGUESE -> "Aceitar Todos"; AppLanguage.SPANISH -> "Aceptar Todos"; AppLanguage.FRENCH -> "Tout accepter"; AppLanguage.GERMAN -> "Alle akzeptieren"; AppLanguage.RUSSIAN -> "Принимать все"; AppLanguage.JAPANESE -> "すべて許可"; AppLanguage.KOREAN -> "모두 허용"; }
+    val thirdPartyCookieModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "策略"; AppLanguage.ENGLISH -> "Mode"; AppLanguage.TURKISH -> "Mod"; AppLanguage.ARABIC -> "الوضع"; AppLanguage.PORTUGUESE -> "Modo"; AppLanguage.SPANISH -> "Modo"; AppLanguage.FRENCH -> "Mode"; AppLanguage.GERMAN -> "Modus"; AppLanguage.RUSSIAN -> "Режим"; AppLanguage.JAPANESE -> "モード"; AppLanguage.KOREAN -> "모드"; }
+    val thirdPartyCookieModeNone: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部拒绝"; AppLanguage.ENGLISH -> "None"; AppLanguage.TURKISH -> "Hiçbiri"; AppLanguage.ARABIC -> "لا شيء"; AppLanguage.PORTUGUESE -> "Nenhum"; AppLanguage.SPANISH -> "Ninguno"; AppLanguage.FRENCH -> "Aucun"; AppLanguage.GERMAN -> "Keine"; AppLanguage.RUSSIAN -> "Никаких"; AppLanguage.JAPANESE -> "なし"; AppLanguage.KOREAN -> "없음"; }
+    val thirdPartyCookieModeSameSite: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅同站（推荐）"; AppLanguage.ENGLISH -> "Same-site Only (recommended)"; AppLanguage.TURKISH -> "Yalnızca Aynı Site (önerilir)"; AppLanguage.ARABIC -> "نفس الموقع فقط"; AppLanguage.PORTUGUESE -> "Apenas Mesmo-site (recomendado)"; AppLanguage.SPANISH -> "Solo Mismo-sitio (recomendado)"; AppLanguage.FRENCH -> "Même-site uniquement (recommandé)"; AppLanguage.GERMAN -> "Nur Same-site (empfohlen)"; AppLanguage.RUSSIAN -> "Только тот же сайт (рекомендуется)"; AppLanguage.JAPANESE -> "同一サイトのみ（推奨）"; AppLanguage.KOREAN -> "동일 사이트만 (권장)"; }
+    val thirdPartyCookieModeAll: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部接受"; AppLanguage.ENGLISH -> "Accept All"; AppLanguage.TURKISH -> "Tümünü Kabul Et"; AppLanguage.ARABIC -> "قبول الكل"; AppLanguage.PORTUGUESE -> "Aceitar Todos"; AppLanguage.SPANISH -> "Aceptar Todos"; AppLanguage.FRENCH -> "Tout accepter"; AppLanguage.GERMAN -> "Alle akzeptieren"; AppLanguage.RUSSIAN -> "Принимать все"; AppLanguage.JAPANESE -> "すべて許可"; AppLanguage.KOREAN -> "모두 허용"; }
 
-    val nativeBridgeCapabilitiesTitle: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "能力清单"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Capabilities"; AppLanguage.ARABIC -> "الإمكانيات"; AppLanguage.PORTUGUESE -> "Capacidades"; AppLanguage.SPANISH -> "Capacidades"; AppLanguage.FRENCH -> "Capacités"; AppLanguage.GERMAN -> "Fähigkeiten"; AppLanguage.RUSSIAN -> "Возможности"; AppLanguage.JAPANESE -> "機能一覧"; AppLanguage.KOREAN -> "기능 목록"; }
-    val nativeBridgeCapsClipboard: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "剪贴板"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clipboard"; AppLanguage.ARABIC -> "الحافظة"; AppLanguage.PORTUGUESE -> "Área de Transferência"; AppLanguage.SPANISH -> "Portapapeles"; AppLanguage.FRENCH -> "Presse-papiers"; AppLanguage.GERMAN -> "Zwischenablage"; AppLanguage.RUSSIAN -> "Буфер обмена"; AppLanguage.JAPANESE -> "クリップボード"; AppLanguage.KOREAN -> "클립보드"; }
-    val nativeBridgeCapsVibration: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "震动"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Vibration"; AppLanguage.ARABIC -> "الاهتزاز"; AppLanguage.PORTUGUESE -> "Vibração"; AppLanguage.SPANISH -> "Vibración"; AppLanguage.FRENCH -> "Vibration"; AppLanguage.GERMAN -> "Vibration"; AppLanguage.RUSSIAN -> "Вибрация"; AppLanguage.JAPANESE -> "振動"; AppLanguage.KOREAN -> "진동"; }
-    val nativeBridgeCapsGeolocation: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "定位"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Geolocation"; AppLanguage.ARABIC -> "الموقع الجغرافي"; AppLanguage.PORTUGUESE -> "Geolocalização"; AppLanguage.SPANISH -> "Geolocalización"; AppLanguage.FRENCH -> "Géolocalisation"; AppLanguage.GERMAN -> "Geolokalisierung"; AppLanguage.RUSSIAN -> "Геолокация"; AppLanguage.JAPANESE -> "位置情報"; AppLanguage.KOREAN -> "지오로케이션"; }
-    val nativeBridgeCapsBrightness: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "亮度"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Brightness"; AppLanguage.ARABIC -> "السطوع"; AppLanguage.PORTUGUESE -> "Brilho"; AppLanguage.SPANISH -> "Brillo"; AppLanguage.FRENCH -> "Luminosité"; AppLanguage.GERMAN -> "Helligkeit"; AppLanguage.RUSSIAN -> "Яркость"; AppLanguage.JAPANESE -> "明るさ"; AppLanguage.KOREAN -> "밝기"; }
-    val nativeBridgeCapsNotification: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "通知"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification"; AppLanguage.ARABIC -> "الإشعارات"; AppLanguage.PORTUGUESE -> "Notificação"; AppLanguage.SPANISH -> "Notificación"; AppLanguage.FRENCH -> "Notification"; AppLanguage.GERMAN -> "Benachrichtigung"; AppLanguage.RUSSIAN -> "Уведомление"; AppLanguage.JAPANESE -> "通知"; AppLanguage.KOREAN -> "알림"; }
-    val nativeBridgeCapsNotificationScheduled: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "定时通知"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scheduled Notification"; AppLanguage.ARABIC -> "إشعار مجدول"; AppLanguage.PORTUGUESE -> "Notificação Agendada"; AppLanguage.SPANISH -> "Notificación Programada"; AppLanguage.FRENCH -> "Notification programmée"; AppLanguage.GERMAN -> "Geplante Benachrichtigung"; AppLanguage.RUSSIAN -> "Запланированное уведомление"; AppLanguage.JAPANESE -> "予約通知"; AppLanguage.KOREAN -> "예약 알림"; }
-    val nativeBridgeCapsNotificationPersistent: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "持久通知/后台"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Persistent/Bg Notification"; AppLanguage.ARABIC -> "إشعار دائم/خلفية"; AppLanguage.PORTUGUESE -> "Notificação Persistente/Segundo Plano"; AppLanguage.SPANISH -> "Notificación Persistente/Segundo Plano"; AppLanguage.FRENCH -> "Notification persistante/arrière-plan"; AppLanguage.GERMAN -> "Persistente/Hintergrund-Benachrichtigung"; AppLanguage.RUSSIAN -> "Постоянное/фоновое уведомление"; AppLanguage.JAPANESE -> "常駐/バックグラウンド通知"; AppLanguage.KOREAN -> "지속/백그라운드 알림"; }
-    val nativeBridgeCapsDownload: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "下载"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download"; AppLanguage.ARABIC -> "التنزيل"; AppLanguage.PORTUGUESE -> "Download"; AppLanguage.SPANISH -> "Descarga"; AppLanguage.FRENCH -> "Téléchargement"; AppLanguage.GERMAN -> "Download"; AppLanguage.RUSSIAN -> "Загрузка"; AppLanguage.JAPANESE -> "ダウンロード"; AppLanguage.KOREAN -> "다운로드"; }
-    val nativeBridgeCapsPrivateNetwork: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "私网请求"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Private Network"; AppLanguage.ARABIC -> "الشبكة الخاصة"; AppLanguage.PORTUGUESE -> "Rede Privada"; AppLanguage.SPANISH -> "Red Privada"; AppLanguage.FRENCH -> "Réseau privé"; AppLanguage.GERMAN -> "Privates Netzwerk"; AppLanguage.RUSSIAN -> "Частная сеть"; AppLanguage.JAPANESE -> "プライベートネットワーク"; AppLanguage.KOREAN -> "프라이빗 네트워크"; }
-    val nativeBridgeCapsScreenWake: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "屏幕常亮"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Screen Wake"; AppLanguage.ARABIC -> "إيقاظ الشاشة"; AppLanguage.PORTUGUESE -> "Manter Tela Acesa"; AppLanguage.SPANISH -> "Mantener Pantalla Encendida"; AppLanguage.FRENCH -> "Maintien écran allumé"; AppLanguage.GERMAN -> "Bildschirm wachhalten"; AppLanguage.RUSSIAN -> "Пробуждение экрана"; AppLanguage.JAPANESE -> "画面常時点灯"; AppLanguage.KOREAN -> "화면 켜짐 유지"; }
-    val nativeBridgeCapsOpenExternal: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "外部交互"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open External"; AppLanguage.ARABIC -> "فتح خارجي"; AppLanguage.PORTUGUESE -> "Abrir Externo"; AppLanguage.SPANISH -> "Abrir Externo"; AppLanguage.FRENCH -> "Ouvrir externe"; AppLanguage.GERMAN -> "Extern öffnen"; AppLanguage.RUSSIAN -> "Открыть внешне"; AppLanguage.JAPANESE -> "外部で開く"; AppLanguage.KOREAN -> "외부 열기"; }
-    val nativeBridgeCapsDeviceInfo: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "设备信息"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Device Info"; AppLanguage.ARABIC -> "معلومات الجهاز"; AppLanguage.PORTUGUESE -> "Info do Dispositivo"; AppLanguage.SPANISH -> "Info del Dispositivo"; AppLanguage.FRENCH -> "Infos appareil"; AppLanguage.GERMAN -> "Geräteinfo"; AppLanguage.RUSSIAN -> "Инфо об устройстве"; AppLanguage.JAPANESE -> "デバイス情報"; AppLanguage.KOREAN -> "기기 정보"; }
-    val nativeBridgeCapsSecurityInfo: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "安全状态"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Security Info"; AppLanguage.ARABIC -> "معلومات الأمان"; AppLanguage.PORTUGUESE -> "Info de Segurança"; AppLanguage.SPANISH -> "Info de Seguridad"; AppLanguage.FRENCH -> "Infos sécurité"; AppLanguage.GERMAN -> "Sicherheitsinfo"; AppLanguage.RUSSIAN -> "Инфо безопасности"; AppLanguage.JAPANESE -> "セキュリティ情報"; AppLanguage.KOREAN -> "보안 정보"; }
-    val nativeBridgeCapsNetworkInfo: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "网络/状态"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network/State"; AppLanguage.ARABIC -> "الشبكة/الحالة"; AppLanguage.PORTUGUESE -> "Rede/Estado"; AppLanguage.SPANISH -> "Red/Estado"; AppLanguage.FRENCH -> "Réseau/État"; AppLanguage.GERMAN -> "Netzwerk/Status"; AppLanguage.RUSSIAN -> "Сеть/Состояние"; AppLanguage.JAPANESE -> "ネットワーク/状態"; AppLanguage.KOREAN -> "네트워크/상태"; }
-    val nativeBridgeCapsToast: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "Toast 提示"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Toast"; AppLanguage.ARABIC -> "توست"; AppLanguage.PORTUGUESE -> "Toast"; AppLanguage.SPANISH -> "Toast"; AppLanguage.FRENCH -> "Toast"; AppLanguage.GERMAN -> "Toast"; AppLanguage.RUSSIAN -> "Toast"; AppLanguage.JAPANESE -> "Toast"; AppLanguage.KOREAN -> "Toast"; }
-    val nativeBridgeCapsLogging: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "日志"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Logging"; AppLanguage.ARABIC -> "التسجيل"; AppLanguage.PORTUGUESE -> "Registro"; AppLanguage.SPANISH -> "Registro"; AppLanguage.FRENCH -> "Journalisation"; AppLanguage.GERMAN -> "Protokollierung"; AppLanguage.RUSSIAN -> "Журналирование"; AppLanguage.JAPANESE -> "ロギング"; AppLanguage.KOREAN -> "로깅"; }
-    val nativeBridgeCapsFindInPage: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "页内查找"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Find in Page"; AppLanguage.ARABIC -> "البحث في الصفحة"; AppLanguage.PORTUGUESE -> "Localizar na Página"; AppLanguage.SPANISH -> "Buscar en Página"; AppLanguage.FRENCH -> "Rechercher dans la page"; AppLanguage.GERMAN -> "In Seite suchen"; AppLanguage.RUSSIAN -> "Поиск на странице"; AppLanguage.JAPANESE -> "ページ内検索"; AppLanguage.KOREAN -> "페이지 내 찾기"; }
-    val nativeBridgeCapsOrientation: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "屏幕方向"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Orientation"; AppLanguage.ARABIC -> "اتجاه الشاشة"; AppLanguage.PORTUGUESE -> "Orientação"; AppLanguage.SPANISH -> "Orientación"; AppLanguage.FRENCH -> "Orientation"; AppLanguage.GERMAN -> "Ausrichtung"; AppLanguage.RUSSIAN -> "Ориентация"; AppLanguage.JAPANESE -> "画面の向き"; AppLanguage.KOREAN -> "방향"; }
-    val nativeBridgeCapsFullscreen: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全屏"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fullscreen"; AppLanguage.ARABIC -> "ملء الشاشة"; AppLanguage.PORTUGUESE -> "Tela Cheia"; AppLanguage.SPANISH -> "Pantalla Completa"; AppLanguage.FRENCH -> "Plein écran"; AppLanguage.GERMAN -> "Vollbild"; AppLanguage.RUSSIAN -> "Полный экран"; AppLanguage.JAPANESE -> "全画面"; AppLanguage.KOREAN -> "전체화면"; }
-    val nativeBridgeCapsPrint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "打印"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Print"; AppLanguage.ARABIC -> "طباعة"; AppLanguage.PORTUGUESE -> "Imprimir"; AppLanguage.SPANISH -> "Imprimir"; AppLanguage.FRENCH -> "Imprimer"; AppLanguage.GERMAN -> "Drucken"; AppLanguage.RUSSIAN -> "Печать"; AppLanguage.JAPANESE -> "印刷"; AppLanguage.KOREAN -> "인쇄"; }
-    val nativeBridgeCapsGoogleSignIn: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "Google 原生登录"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Native Google Sign-In"; AppLanguage.ARABIC -> "تسجيل الدخول الأصلي عبر Google"; AppLanguage.PORTUGUESE -> "Login Nativo com Google"; AppLanguage.SPANISH -> "Inicio de Sesión Nativo con Google"; AppLanguage.FRENCH -> "Connexion Google Native"; AppLanguage.GERMAN -> "Native Google-Anmeldung"; AppLanguage.RUSSIAN -> "Нативный вход через Google"; AppLanguage.JAPANESE -> "ネイティブ Google ログイン"; AppLanguage.KOREAN -> "네이티브 Google 로그인"; }
-    val nativeBridgeCapsDirectory: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "文件夹"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Folder"; AppLanguage.ARABIC -> "مجلد"; AppLanguage.PORTUGUESE -> "Pasta"; AppLanguage.SPANISH -> "Carpeta"; AppLanguage.FRENCH -> "Dossier"; AppLanguage.GERMAN -> "Ordner"; AppLanguage.RUSSIAN -> "Папка"; AppLanguage.JAPANESE -> "フォルダ"; AppLanguage.KOREAN -> "폴더"; }
-    val nativeBridgeDirectoryHint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "页面可选择一个文件夹并记住授权，之后用 WtaDirectory 列出、读取和写入其中的文件。授权只留在这台设备上，导出的应用需要再选一次。仅系统 WebView。"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The page can pick one folder and keep that grant, then list, read, and write its files through WtaDirectory. The grant stays on this device, so an exported app asks again. System WebView only."; AppLanguage.ARABIC -> "يمكن للصفحة اختيار مجلد واحد والاحتفاظ بالإذن، ثم عرض ملفاته وقراءتها والكتابة فيها عبر WtaDirectory. يبقى الإذن على هذا الجهاز، لذا يطلب التطبيق المُصدَّر الاختيار مرة أخرى. متاح في WebView النظام فقط."; AppLanguage.PORTUGUESE -> "A página pode escolher uma pasta e guardar essa permissão, depois listar, ler e gravar os ficheiros com WtaDirectory. A permissão fica neste dispositivo, por isso a app exportada pede outra vez. Apenas na WebView do sistema."; AppLanguage.SPANISH -> "La página puede elegir una carpeta y conservar ese permiso, y luego listar, leer y escribir sus archivos con WtaDirectory. El permiso queda en este dispositivo, así que la app exportada vuelve a pedirlo. Solo en el WebView del sistema."; AppLanguage.FRENCH -> "La page peut choisir un dossier et conserver cette autorisation, puis lister, lire et écrire ses fichiers via WtaDirectory. L'autorisation reste sur cet appareil, donc l'app exportée redemande. WebView système uniquement."; AppLanguage.GERMAN -> "Die Seite kann einen Ordner wählen und diese Freigabe behalten, danach Dateien darin über WtaDirectory auflisten, lesen und schreiben. Die Freigabe bleibt auf diesem Gerät, eine exportierte App fragt erneut. Nur System-WebView."; AppLanguage.RUSSIAN -> "Страница может один раз выбрать папку и сохранить доступ, а затем читать, перечислять и записывать файлы через WtaDirectory. Доступ остаётся на этом устройстве, экспортированное приложение спросит снова. Только системный WebView."; AppLanguage.JAPANESE -> "ページはフォルダを 1 つ選び、その許可を保持したまま WtaDirectory で中のファイルを一覧、読み取り、書き込みできます。許可はこの端末に残るため、書き出したアプリでは選び直します。システムの WebView のみ。"; AppLanguage.KOREAN -> "페이지가 폴더를 하나 고르고 그 권한을 유지한 뒤 WtaDirectory로 파일을 나열하고 읽고 쓸 수 있습니다. 권한은 이 기기에 남으므로 내보낸 앱에서는 다시 고릅니다. 시스템 WebView만 해당합니다."; }
-    val googleSignInClientIdLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "Google Web Client ID"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Google Web Client ID"; AppLanguage.ARABIC -> "معرّف عميل Google للويب"; AppLanguage.PORTUGUESE -> "Client ID Web do Google"; AppLanguage.SPANISH -> "ID de Cliente Web de Google"; AppLanguage.FRENCH -> "ID client Web Google"; AppLanguage.GERMAN -> "Google Web-Client-ID"; AppLanguage.RUSSIAN -> "Веб-ID клиента Google"; AppLanguage.JAPANESE -> "Google ウェブクライアント ID"; AppLanguage.KOREAN -> "Google 웹 클라이언트 ID"; }
-    val googleSignInClientIdPlaceholder: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.ARABIC -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.PORTUGUESE -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.SPANISH -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.FRENCH -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.GERMAN -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.RUSSIAN -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.JAPANESE -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.KOREAN -> "xxxxxxxx.apps.googleusercontent.com"; }
-    val googleSignInHint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "使用设备上的 Google 账户一键登录。需在 Google Cloud Console 中注册本应用的包名与签名 SHA-1，并填入同一项目的 Web Client ID；网页通过 NativeBridge.googleSignIn() 获取 ID Token。"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "One-tap sign-in with the device's Google accounts. Register this app's package name and signing SHA-1 in Google Cloud Console and enter that project's Web Client ID; the page obtains an ID token via NativeBridge.googleSignIn()."; AppLanguage.ARABIC -> "تسجيل دخول بنقرة واحدة بحسابات Google على الجهاز. سجّل اسم حزمة هذا التطبيق وبصمة SHA-1 للتوقيع في Google Cloud Console وأدخل Web Client ID الخاص بنفس المشروع؛ تحصل الصفحة على ID Token عبر NativeBridge.googleSignIn()."; AppLanguage.PORTUGUESE -> "Login com um toque usando as contas Google do dispositivo. Registre o nome do pacote e o SHA-1 de assinatura deste app no Google Cloud Console e insira o Web Client ID do mesmo projeto; a página obtém um ID Token via NativeBridge.googleSignIn()."; AppLanguage.SPANISH -> "Inicio de sesión con un toque usando las cuentas Google del dispositivo. Registra el nombre de paquete y la huella SHA-1 de firma de esta app en Google Cloud Console e introduce el Web Client ID del mismo proyecto; la página obtiene un ID Token mediante NativeBridge.googleSignIn()."; AppLanguage.FRENCH -> "Connexion en un geste avec les comptes Google de l'appareil. Enregistrez le nom de package et l'empreinte SHA-1 de signature de cette app dans Google Cloud Console et saisissez le Web Client ID du même projet ; la page obtient un ID Token via NativeBridge.googleSignIn()."; AppLanguage.GERMAN -> "Anmeldung mit einem Tipp über die Google-Konten des Geräts. Registrieren Sie den Paketnamen und Signatur-SHA-1 dieser App in der Google Cloud Console und geben Sie die Web-Client-ID desselben Projekts ein; die Seite erhält ein ID-Token über NativeBridge.googleSignIn()."; AppLanguage.RUSSIAN -> "Вход одним касанием через аккаунты Google на устройстве. Зарегистрируйте имя пакета и отпечаток подписи SHA-1 этого приложения в Google Cloud Console и укажите Web Client ID того же проекта; страница получает ID Token через NativeBridge.googleSignIn()."; AppLanguage.JAPANESE -> "端末上の Google アカウントでワンタップ ログイン。Google Cloud Console でこのアプリのパッケージ名と署名 SHA-1 を登録し、同じプロジェクトの Web Client ID を入力してください。ページは NativeBridge.googleSignIn() で ID トークンを取得します。"; AppLanguage.KOREAN -> "기기의 Google 계정으로 원탭 로그인. Google Cloud Console에 이 앱의 패키지 이름과 서명 SHA-1을 등록하고 같은 프로젝트의 웹 클라이언트 ID를 입력하세요. 페이지는 NativeBridge.googleSignIn()으로 ID 토큰을 받습니다."; }
+    val nativeBridgeCapabilitiesTitle: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "能力清单"; AppLanguage.ENGLISH -> "Capabilities"; AppLanguage.TURKISH -> "Yetenekler"; AppLanguage.ARABIC -> "الإمكانيات"; AppLanguage.PORTUGUESE -> "Capacidades"; AppLanguage.SPANISH -> "Capacidades"; AppLanguage.FRENCH -> "Capacités"; AppLanguage.GERMAN -> "Fähigkeiten"; AppLanguage.RUSSIAN -> "Возможности"; AppLanguage.JAPANESE -> "機能一覧"; AppLanguage.KOREAN -> "기능 목록"; }
+    val nativeBridgeCapsClipboard: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "剪贴板"; AppLanguage.ENGLISH -> "Clipboard"; AppLanguage.TURKISH -> "Pano"; AppLanguage.ARABIC -> "الحافظة"; AppLanguage.PORTUGUESE -> "Área de Transferência"; AppLanguage.SPANISH -> "Portapapeles"; AppLanguage.FRENCH -> "Presse-papiers"; AppLanguage.GERMAN -> "Zwischenablage"; AppLanguage.RUSSIAN -> "Буфер обмена"; AppLanguage.JAPANESE -> "クリップボード"; AppLanguage.KOREAN -> "클립보드"; }
+    val nativeBridgeCapsVibration: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "震动"; AppLanguage.ENGLISH -> "Vibration"; AppLanguage.TURKISH -> "Titreşim"; AppLanguage.ARABIC -> "الاهتزاز"; AppLanguage.PORTUGUESE -> "Vibração"; AppLanguage.SPANISH -> "Vibración"; AppLanguage.FRENCH -> "Vibration"; AppLanguage.GERMAN -> "Vibration"; AppLanguage.RUSSIAN -> "Вибрация"; AppLanguage.JAPANESE -> "振動"; AppLanguage.KOREAN -> "진동"; }
+    val nativeBridgeCapsGeolocation: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "定位"; AppLanguage.ENGLISH -> "Geolocation"; AppLanguage.TURKISH -> "Konum"; AppLanguage.ARABIC -> "الموقع الجغرافي"; AppLanguage.PORTUGUESE -> "Geolocalização"; AppLanguage.SPANISH -> "Geolocalización"; AppLanguage.FRENCH -> "Géolocalisation"; AppLanguage.GERMAN -> "Geolokalisierung"; AppLanguage.RUSSIAN -> "Геолокация"; AppLanguage.JAPANESE -> "位置情報"; AppLanguage.KOREAN -> "지오로케이션"; }
+    val nativeBridgeCapsBrightness: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "亮度"; AppLanguage.ENGLISH -> "Brightness"; AppLanguage.TURKISH -> "Parlaklık"; AppLanguage.ARABIC -> "السطوع"; AppLanguage.PORTUGUESE -> "Brilho"; AppLanguage.SPANISH -> "Brillo"; AppLanguage.FRENCH -> "Luminosité"; AppLanguage.GERMAN -> "Helligkeit"; AppLanguage.RUSSIAN -> "Яркость"; AppLanguage.JAPANESE -> "明るさ"; AppLanguage.KOREAN -> "밝기"; }
+    val nativeBridgeCapsNotification: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "通知"; AppLanguage.ENGLISH -> "Notification"; AppLanguage.TURKISH -> "Bildirim"; AppLanguage.ARABIC -> "الإشعارات"; AppLanguage.PORTUGUESE -> "Notificação"; AppLanguage.SPANISH -> "Notificación"; AppLanguage.FRENCH -> "Notification"; AppLanguage.GERMAN -> "Benachrichtigung"; AppLanguage.RUSSIAN -> "Уведомление"; AppLanguage.JAPANESE -> "通知"; AppLanguage.KOREAN -> "알림"; }
+    val nativeBridgeCapsNotificationScheduled: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "定时通知"; AppLanguage.ENGLISH -> "Scheduled Notification"; AppLanguage.TURKISH -> "Zamanlanmış Bildirim"; AppLanguage.ARABIC -> "إشعار مجدول"; AppLanguage.PORTUGUESE -> "Notificação Agendada"; AppLanguage.SPANISH -> "Notificación Programada"; AppLanguage.FRENCH -> "Notification programmée"; AppLanguage.GERMAN -> "Geplante Benachrichtigung"; AppLanguage.RUSSIAN -> "Запланированное уведомление"; AppLanguage.JAPANESE -> "予約通知"; AppLanguage.KOREAN -> "예약 알림"; }
+    val nativeBridgeCapsNotificationPersistent: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "持久通知/后台"; AppLanguage.ENGLISH -> "Persistent/Bg Notification"; AppLanguage.TURKISH -> "Kalıcı/Arka Plan Bildirimi"; AppLanguage.ARABIC -> "إشعار دائم/خلفية"; AppLanguage.PORTUGUESE -> "Notificação Persistente/Segundo Plano"; AppLanguage.SPANISH -> "Notificación Persistente/Segundo Plano"; AppLanguage.FRENCH -> "Notification persistante/arrière-plan"; AppLanguage.GERMAN -> "Persistente/Hintergrund-Benachrichtigung"; AppLanguage.RUSSIAN -> "Постоянное/фоновое уведомление"; AppLanguage.JAPANESE -> "常駐/バックグラウンド通知"; AppLanguage.KOREAN -> "지속/백그라운드 알림"; }
+    val nativeBridgeCapsDownload: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "下载"; AppLanguage.ENGLISH -> "Download"; AppLanguage.TURKISH -> "İndirme"; AppLanguage.ARABIC -> "التنزيل"; AppLanguage.PORTUGUESE -> "Download"; AppLanguage.SPANISH -> "Descarga"; AppLanguage.FRENCH -> "Téléchargement"; AppLanguage.GERMAN -> "Download"; AppLanguage.RUSSIAN -> "Загрузка"; AppLanguage.JAPANESE -> "ダウンロード"; AppLanguage.KOREAN -> "다운로드"; }
+    val nativeBridgeCapsPrivateNetwork: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "私网请求"; AppLanguage.ENGLISH -> "Private Network"; AppLanguage.TURKISH -> "Özel Ağ"; AppLanguage.ARABIC -> "الشبكة الخاصة"; AppLanguage.PORTUGUESE -> "Rede Privada"; AppLanguage.SPANISH -> "Red Privada"; AppLanguage.FRENCH -> "Réseau privé"; AppLanguage.GERMAN -> "Privates Netzwerk"; AppLanguage.RUSSIAN -> "Частная сеть"; AppLanguage.JAPANESE -> "プライベートネットワーク"; AppLanguage.KOREAN -> "프라이빗 네트워크"; }
+    val nativeBridgeCapsScreenWake: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "屏幕常亮"; AppLanguage.ENGLISH -> "Screen Wake"; AppLanguage.TURKISH -> "Ekranı Açık Tutma"; AppLanguage.ARABIC -> "إيقاظ الشاشة"; AppLanguage.PORTUGUESE -> "Manter Tela Acesa"; AppLanguage.SPANISH -> "Mantener Pantalla Encendida"; AppLanguage.FRENCH -> "Maintien écran allumé"; AppLanguage.GERMAN -> "Bildschirm wachhalten"; AppLanguage.RUSSIAN -> "Пробуждение экрана"; AppLanguage.JAPANESE -> "画面常時点灯"; AppLanguage.KOREAN -> "화면 켜짐 유지"; }
+    val nativeBridgeCapsOpenExternal: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "外部交互"; AppLanguage.ENGLISH -> "Open External"; AppLanguage.TURKISH -> "Dışarıda Açma"; AppLanguage.ARABIC -> "فتح خارجي"; AppLanguage.PORTUGUESE -> "Abrir Externo"; AppLanguage.SPANISH -> "Abrir Externo"; AppLanguage.FRENCH -> "Ouvrir externe"; AppLanguage.GERMAN -> "Extern öffnen"; AppLanguage.RUSSIAN -> "Открыть внешне"; AppLanguage.JAPANESE -> "外部で開く"; AppLanguage.KOREAN -> "외부 열기"; }
+    val nativeBridgeCapsDeviceInfo: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "设备信息"; AppLanguage.ENGLISH -> "Device Info"; AppLanguage.TURKISH -> "Cihaz Bilgisi"; AppLanguage.ARABIC -> "معلومات الجهاز"; AppLanguage.PORTUGUESE -> "Info do Dispositivo"; AppLanguage.SPANISH -> "Info del Dispositivo"; AppLanguage.FRENCH -> "Infos appareil"; AppLanguage.GERMAN -> "Geräteinfo"; AppLanguage.RUSSIAN -> "Инфо об устройстве"; AppLanguage.JAPANESE -> "デバイス情報"; AppLanguage.KOREAN -> "기기 정보"; }
+    val nativeBridgeCapsSecurityInfo: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "安全状态"; AppLanguage.ENGLISH -> "Security Info"; AppLanguage.TURKISH -> "Güvenlik Bilgisi"; AppLanguage.ARABIC -> "معلومات الأمان"; AppLanguage.PORTUGUESE -> "Info de Segurança"; AppLanguage.SPANISH -> "Info de Seguridad"; AppLanguage.FRENCH -> "Infos sécurité"; AppLanguage.GERMAN -> "Sicherheitsinfo"; AppLanguage.RUSSIAN -> "Инфо безопасности"; AppLanguage.JAPANESE -> "セキュリティ情報"; AppLanguage.KOREAN -> "보안 정보"; }
+    val nativeBridgeCapsNetworkInfo: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "网络/状态"; AppLanguage.ENGLISH -> "Network/State"; AppLanguage.TURKISH -> "Ağ/Durum"; AppLanguage.ARABIC -> "الشبكة/الحالة"; AppLanguage.PORTUGUESE -> "Rede/Estado"; AppLanguage.SPANISH -> "Red/Estado"; AppLanguage.FRENCH -> "Réseau/État"; AppLanguage.GERMAN -> "Netzwerk/Status"; AppLanguage.RUSSIAN -> "Сеть/Состояние"; AppLanguage.JAPANESE -> "ネットワーク/状態"; AppLanguage.KOREAN -> "네트워크/상태"; }
+    val nativeBridgeCapsToast: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "Toast 提示"; AppLanguage.ENGLISH -> "Toast"; AppLanguage.TURKISH -> "Kısa Bildirim"; AppLanguage.ARABIC -> "توست"; AppLanguage.PORTUGUESE -> "Toast"; AppLanguage.SPANISH -> "Toast"; AppLanguage.FRENCH -> "Toast"; AppLanguage.GERMAN -> "Toast"; AppLanguage.RUSSIAN -> "Toast"; AppLanguage.JAPANESE -> "Toast"; AppLanguage.KOREAN -> "Toast"; }
+    val nativeBridgeCapsLogging: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "日志"; AppLanguage.ENGLISH -> "Logging"; AppLanguage.TURKISH -> "Günlük Kaydı"; AppLanguage.ARABIC -> "التسجيل"; AppLanguage.PORTUGUESE -> "Registro"; AppLanguage.SPANISH -> "Registro"; AppLanguage.FRENCH -> "Journalisation"; AppLanguage.GERMAN -> "Protokollierung"; AppLanguage.RUSSIAN -> "Журналирование"; AppLanguage.JAPANESE -> "ロギング"; AppLanguage.KOREAN -> "로깅"; }
+    val nativeBridgeCapsFindInPage: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "页内查找"; AppLanguage.ENGLISH -> "Find in Page"; AppLanguage.TURKISH -> "Sayfada Bul"; AppLanguage.ARABIC -> "البحث في الصفحة"; AppLanguage.PORTUGUESE -> "Localizar na Página"; AppLanguage.SPANISH -> "Buscar en Página"; AppLanguage.FRENCH -> "Rechercher dans la page"; AppLanguage.GERMAN -> "In Seite suchen"; AppLanguage.RUSSIAN -> "Поиск на странице"; AppLanguage.JAPANESE -> "ページ内検索"; AppLanguage.KOREAN -> "페이지 내 찾기"; }
+    val nativeBridgeCapsOrientation: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "屏幕方向"; AppLanguage.ENGLISH -> "Orientation"; AppLanguage.TURKISH -> "Ekran Yönü"; AppLanguage.ARABIC -> "اتجاه الشاشة"; AppLanguage.PORTUGUESE -> "Orientação"; AppLanguage.SPANISH -> "Orientación"; AppLanguage.FRENCH -> "Orientation"; AppLanguage.GERMAN -> "Ausrichtung"; AppLanguage.RUSSIAN -> "Ориентация"; AppLanguage.JAPANESE -> "画面の向き"; AppLanguage.KOREAN -> "방향"; }
+    val nativeBridgeCapsFullscreen: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全屏"; AppLanguage.ENGLISH -> "Fullscreen"; AppLanguage.TURKISH -> "Tam Ekran"; AppLanguage.ARABIC -> "ملء الشاشة"; AppLanguage.PORTUGUESE -> "Tela Cheia"; AppLanguage.SPANISH -> "Pantalla Completa"; AppLanguage.FRENCH -> "Plein écran"; AppLanguage.GERMAN -> "Vollbild"; AppLanguage.RUSSIAN -> "Полный экран"; AppLanguage.JAPANESE -> "全画面"; AppLanguage.KOREAN -> "전체화면"; }
+    val nativeBridgeCapsPrint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "打印"; AppLanguage.ENGLISH -> "Print"; AppLanguage.TURKISH -> "Yazdırma"; AppLanguage.ARABIC -> "طباعة"; AppLanguage.PORTUGUESE -> "Imprimir"; AppLanguage.SPANISH -> "Imprimir"; AppLanguage.FRENCH -> "Imprimer"; AppLanguage.GERMAN -> "Drucken"; AppLanguage.RUSSIAN -> "Печать"; AppLanguage.JAPANESE -> "印刷"; AppLanguage.KOREAN -> "인쇄"; }
+    val nativeBridgeCapsGoogleSignIn: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "Google 原生登录"; AppLanguage.ENGLISH -> "Native Google Sign-In"; AppLanguage.TURKISH -> "Yerel Google ile Giriş"; AppLanguage.ARABIC -> "تسجيل الدخول الأصلي عبر Google"; AppLanguage.PORTUGUESE -> "Login Nativo com Google"; AppLanguage.SPANISH -> "Inicio de Sesión Nativo con Google"; AppLanguage.FRENCH -> "Connexion Google Native"; AppLanguage.GERMAN -> "Native Google-Anmeldung"; AppLanguage.RUSSIAN -> "Нативный вход через Google"; AppLanguage.JAPANESE -> "ネイティブ Google ログイン"; AppLanguage.KOREAN -> "네이티브 Google 로그인"; }
+    val nativeBridgeCapsDirectory: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "文件夹"; AppLanguage.ENGLISH -> "Folder"; AppLanguage.TURKISH -> "Klasör"; AppLanguage.ARABIC -> "مجلد"; AppLanguage.PORTUGUESE -> "Pasta"; AppLanguage.SPANISH -> "Carpeta"; AppLanguage.FRENCH -> "Dossier"; AppLanguage.GERMAN -> "Ordner"; AppLanguage.RUSSIAN -> "Папка"; AppLanguage.JAPANESE -> "フォルダ"; AppLanguage.KOREAN -> "폴더"; }
+    val nativeBridgeDirectoryHint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "页面可选择一个文件夹并记住授权，之后用 WtaDirectory 列出、读取和写入其中的文件。授权只留在这台设备上，导出的应用需要再选一次。仅系统 WebView。"; AppLanguage.ENGLISH -> "The page can pick one folder and keep that grant, then list, read, and write its files through WtaDirectory. The grant stays on this device, so an exported app asks again. System WebView only."; AppLanguage.TURKISH -> "Sayfa bir klasör seçip bu izni koruyabilir, ardından WtaDirectory ile dosyalarını listeleyip okuyabilir ve yazabilir. İzin bu cihazda kalır, dışa aktarılan uygulama yeniden sorar. Yalnızca sistem WebView."; AppLanguage.ARABIC -> "يمكن للصفحة اختيار مجلد واحد والاحتفاظ بالإذن، ثم عرض ملفاته وقراءتها والكتابة فيها عبر WtaDirectory. يبقى الإذن على هذا الجهاز، لذا يطلب التطبيق المُصدَّر الاختيار مرة أخرى. متاح في WebView النظام فقط."; AppLanguage.PORTUGUESE -> "A página pode escolher uma pasta e guardar essa permissão, depois listar, ler e gravar os ficheiros com WtaDirectory. A permissão fica neste dispositivo, por isso a app exportada pede outra vez. Apenas na WebView do sistema."; AppLanguage.SPANISH -> "La página puede elegir una carpeta y conservar ese permiso, y luego listar, leer y escribir sus archivos con WtaDirectory. El permiso queda en este dispositivo, así que la app exportada vuelve a pedirlo. Solo en el WebView del sistema."; AppLanguage.FRENCH -> "La page peut choisir un dossier et conserver cette autorisation, puis lister, lire et écrire ses fichiers via WtaDirectory. L'autorisation reste sur cet appareil, donc l'app exportée redemande. WebView système uniquement."; AppLanguage.GERMAN -> "Die Seite kann einen Ordner wählen und diese Freigabe behalten, danach Dateien darin über WtaDirectory auflisten, lesen und schreiben. Die Freigabe bleibt auf diesem Gerät, eine exportierte App fragt erneut. Nur System-WebView."; AppLanguage.RUSSIAN -> "Страница может один раз выбрать папку и сохранить доступ, а затем читать, перечислять и записывать файлы через WtaDirectory. Доступ остаётся на этом устройстве, экспортированное приложение спросит снова. Только системный WebView."; AppLanguage.JAPANESE -> "ページはフォルダを 1 つ選び、その許可を保持したまま WtaDirectory で中のファイルを一覧、読み取り、書き込みできます。許可はこの端末に残るため、書き出したアプリでは選び直します。システムの WebView のみ。"; AppLanguage.KOREAN -> "페이지가 폴더를 하나 고르고 그 권한을 유지한 뒤 WtaDirectory로 파일을 나열하고 읽고 쓸 수 있습니다. 권한은 이 기기에 남으므로 내보낸 앱에서는 다시 고릅니다. 시스템 WebView만 해당합니다."; }
+    val googleSignInClientIdLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "Google Web Client ID"; AppLanguage.ENGLISH -> "Google Web Client ID"; AppLanguage.TURKISH -> "Google Web Client ID"; AppLanguage.ARABIC -> "معرّف عميل Google للويب"; AppLanguage.PORTUGUESE -> "Client ID Web do Google"; AppLanguage.SPANISH -> "ID de Cliente Web de Google"; AppLanguage.FRENCH -> "ID client Web Google"; AppLanguage.GERMAN -> "Google Web-Client-ID"; AppLanguage.RUSSIAN -> "Веб-ID клиента Google"; AppLanguage.JAPANESE -> "Google ウェブクライアント ID"; AppLanguage.KOREAN -> "Google 웹 클라이언트 ID"; }
+    val googleSignInClientIdPlaceholder: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.ENGLISH -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.TURKISH -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.ARABIC -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.PORTUGUESE -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.SPANISH -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.FRENCH -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.GERMAN -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.RUSSIAN -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.JAPANESE -> "xxxxxxxx.apps.googleusercontent.com"; AppLanguage.KOREAN -> "xxxxxxxx.apps.googleusercontent.com"; }
+    val googleSignInHint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "使用设备上的 Google 账户一键登录。需在 Google Cloud Console 中注册本应用的包名与签名 SHA-1，并填入同一项目的 Web Client ID；网页通过 NativeBridge.googleSignIn() 获取 ID Token。"; AppLanguage.ENGLISH -> "One-tap sign-in with the device's Google accounts. Register this app's package name and signing SHA-1 in Google Cloud Console and enter that project's Web Client ID; the page obtains an ID token via NativeBridge.googleSignIn()."; AppLanguage.TURKISH -> "Cihazdaki Google hesaplarıyla tek dokunuşla giriş. Bu uygulamanın paket adını ve imza SHA-1 değerini Google Cloud Console'a kaydedip o projenin Web Client ID değerini girin; sayfa, NativeBridge.googleSignIn() ile bir kimlik jetonu alır."; AppLanguage.ARABIC -> "تسجيل دخول بنقرة واحدة بحسابات Google على الجهاز. سجّل اسم حزمة هذا التطبيق وبصمة SHA-1 للتوقيع في Google Cloud Console وأدخل Web Client ID الخاص بنفس المشروع؛ تحصل الصفحة على ID Token عبر NativeBridge.googleSignIn()."; AppLanguage.PORTUGUESE -> "Login com um toque usando as contas Google do dispositivo. Registre o nome do pacote e o SHA-1 de assinatura deste app no Google Cloud Console e insira o Web Client ID do mesmo projeto; a página obtém um ID Token via NativeBridge.googleSignIn()."; AppLanguage.SPANISH -> "Inicio de sesión con un toque usando las cuentas Google del dispositivo. Registra el nombre de paquete y la huella SHA-1 de firma de esta app en Google Cloud Console e introduce el Web Client ID del mismo proyecto; la página obtiene un ID Token mediante NativeBridge.googleSignIn()."; AppLanguage.FRENCH -> "Connexion en un geste avec les comptes Google de l'appareil. Enregistrez le nom de package et l'empreinte SHA-1 de signature de cette app dans Google Cloud Console et saisissez le Web Client ID du même projet ; la page obtient un ID Token via NativeBridge.googleSignIn()."; AppLanguage.GERMAN -> "Anmeldung mit einem Tipp über die Google-Konten des Geräts. Registrieren Sie den Paketnamen und Signatur-SHA-1 dieser App in der Google Cloud Console und geben Sie die Web-Client-ID desselben Projekts ein; die Seite erhält ein ID-Token über NativeBridge.googleSignIn()."; AppLanguage.RUSSIAN -> "Вход одним касанием через аккаунты Google на устройстве. Зарегистрируйте имя пакета и отпечаток подписи SHA-1 этого приложения в Google Cloud Console и укажите Web Client ID того же проекта; страница получает ID Token через NativeBridge.googleSignIn()."; AppLanguage.JAPANESE -> "端末上の Google アカウントでワンタップ ログイン。Google Cloud Console でこのアプリのパッケージ名と署名 SHA-1 を登録し、同じプロジェクトの Web Client ID を入力してください。ページは NativeBridge.googleSignIn() で ID トークンを取得します。"; AppLanguage.KOREAN -> "기기의 Google 계정으로 원탭 로그인. Google Cloud Console에 이 앱의 패키지 이름과 서명 SHA-1을 등록하고 같은 프로젝트의 웹 클라이언트 ID를 입력하세요. 페이지는 NativeBridge.googleSignIn()으로 ID 토큰을 받습니다."; }
 
-    val geolocationAccuracyLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "精度"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Accuracy"; AppLanguage.ARABIC -> "الدقة"; AppLanguage.PORTUGUESE -> "Precisão"; AppLanguage.SPANISH -> "Precisión"; AppLanguage.FRENCH -> "Précision"; AppLanguage.GERMAN -> "Genauigkeit"; AppLanguage.RUSSIAN -> "Точность"; AppLanguage.JAPANESE -> "精度"; AppLanguage.KOREAN -> "정확도"; }
-    val geolocationAccuracyCoarse: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "粗略"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Coarse"; AppLanguage.ARABIC -> "تقريبية"; AppLanguage.PORTUGUESE -> "Aproximada"; AppLanguage.SPANISH -> "Aproximada"; AppLanguage.FRENCH -> "Grossière"; AppLanguage.GERMAN -> "Grob"; AppLanguage.RUSSIAN -> "Грубая"; AppLanguage.JAPANESE -> "大まか"; AppLanguage.KOREAN -> "대략"; }
-    val geolocationAccuracyFine: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "精确"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fine"; AppLanguage.ARABIC -> "دقيقة"; AppLanguage.PORTUGUESE -> "Precisa"; AppLanguage.SPANISH -> "Precisa"; AppLanguage.FRENCH -> "Fine"; AppLanguage.GERMAN -> "Fein"; AppLanguage.RUSSIAN -> "Точная"; AppLanguage.JAPANESE -> "高精度"; AppLanguage.KOREAN -> "정밀"; }
-    val geolocationPolicyLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "询问策略"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Prompt Policy"; AppLanguage.ARABIC -> "سياسة الطلب"; AppLanguage.PORTUGUESE -> "Política de Solicitação"; AppLanguage.SPANISH -> "Política de Solicitud"; AppLanguage.FRENCH -> "Politique de demande"; AppLanguage.GERMAN -> "Abfragerichtlinie"; AppLanguage.RUSSIAN -> "Политика запроса"; AppLanguage.JAPANESE -> "確認ポリシー"; AppLanguage.KOREAN -> "요청 정책"; }
-    val geolocationPolicyAlwaysAsk: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "每次询问"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Always Ask"; AppLanguage.ARABIC -> "اسأل دائمًا"; AppLanguage.PORTUGUESE -> "Sempre Perguntar"; AppLanguage.SPANISH -> "Preguntar Siempre"; AppLanguage.FRENCH -> "Toujours demander"; AppLanguage.GERMAN -> "Immer fragen"; AppLanguage.RUSSIAN -> "Всегда спрашивать"; AppLanguage.JAPANESE -> "毎回確認"; AppLanguage.KOREAN -> "항상 묻기"; }
-    val geolocationPolicyRemember: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "按主机记住"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remember Per Host"; AppLanguage.ARABIC -> "تذكر لكل مضيف"; AppLanguage.PORTUGUESE -> "Lembrar por Host"; AppLanguage.SPANISH -> "Recordar por Host"; AppLanguage.FRENCH -> "Mémoriser par hôte"; AppLanguage.GERMAN -> "Pro Host merken"; AppLanguage.RUSSIAN -> "Запоминать по хосту"; AppLanguage.JAPANESE -> "ホストごとに記憶"; AppLanguage.KOREAN -> "호스트별 기억"; }
-    val geolocationPolicyDeny: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部拒绝"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deny All"; AppLanguage.ARABIC -> "رفض الكل"; AppLanguage.PORTUGUESE -> "Negar Todos"; AppLanguage.SPANISH -> "Denegar Todos"; AppLanguage.FRENCH -> "Tout refuser"; AppLanguage.GERMAN -> "Alle ablehnen"; AppLanguage.RUSSIAN -> "Отклонять все"; AppLanguage.JAPANESE -> "すべて拒否"; AppLanguage.KOREAN -> "모두 거부"; }
+    val geolocationAccuracyLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "精度"; AppLanguage.ENGLISH -> "Accuracy"; AppLanguage.TURKISH -> "Doğruluk"; AppLanguage.ARABIC -> "الدقة"; AppLanguage.PORTUGUESE -> "Precisão"; AppLanguage.SPANISH -> "Precisión"; AppLanguage.FRENCH -> "Précision"; AppLanguage.GERMAN -> "Genauigkeit"; AppLanguage.RUSSIAN -> "Точность"; AppLanguage.JAPANESE -> "精度"; AppLanguage.KOREAN -> "정확도"; }
+    val geolocationAccuracyCoarse: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "粗略"; AppLanguage.ENGLISH -> "Coarse"; AppLanguage.TURKISH -> "Yaklaşık"; AppLanguage.ARABIC -> "تقريبية"; AppLanguage.PORTUGUESE -> "Aproximada"; AppLanguage.SPANISH -> "Aproximada"; AppLanguage.FRENCH -> "Grossière"; AppLanguage.GERMAN -> "Grob"; AppLanguage.RUSSIAN -> "Грубая"; AppLanguage.JAPANESE -> "大まか"; AppLanguage.KOREAN -> "대략"; }
+    val geolocationAccuracyFine: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "精确"; AppLanguage.ENGLISH -> "Fine"; AppLanguage.TURKISH -> "Hassas"; AppLanguage.ARABIC -> "دقيقة"; AppLanguage.PORTUGUESE -> "Precisa"; AppLanguage.SPANISH -> "Precisa"; AppLanguage.FRENCH -> "Fine"; AppLanguage.GERMAN -> "Fein"; AppLanguage.RUSSIAN -> "Точная"; AppLanguage.JAPANESE -> "高精度"; AppLanguage.KOREAN -> "정밀"; }
+    val geolocationPolicyLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "询问策略"; AppLanguage.ENGLISH -> "Prompt Policy"; AppLanguage.TURKISH -> "Sorma İlkesi"; AppLanguage.ARABIC -> "سياسة الطلب"; AppLanguage.PORTUGUESE -> "Política de Solicitação"; AppLanguage.SPANISH -> "Política de Solicitud"; AppLanguage.FRENCH -> "Politique de demande"; AppLanguage.GERMAN -> "Abfragerichtlinie"; AppLanguage.RUSSIAN -> "Политика запроса"; AppLanguage.JAPANESE -> "確認ポリシー"; AppLanguage.KOREAN -> "요청 정책"; }
+    val geolocationPolicyAlwaysAsk: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "每次询问"; AppLanguage.ENGLISH -> "Always Ask"; AppLanguage.TURKISH -> "Her Zaman Sor"; AppLanguage.ARABIC -> "اسأل دائمًا"; AppLanguage.PORTUGUESE -> "Sempre Perguntar"; AppLanguage.SPANISH -> "Preguntar Siempre"; AppLanguage.FRENCH -> "Toujours demander"; AppLanguage.GERMAN -> "Immer fragen"; AppLanguage.RUSSIAN -> "Всегда спрашивать"; AppLanguage.JAPANESE -> "毎回確認"; AppLanguage.KOREAN -> "항상 묻기"; }
+    val geolocationPolicyRemember: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "按主机记住"; AppLanguage.ENGLISH -> "Remember Per Host"; AppLanguage.TURKISH -> "Siteye Göre Hatırla"; AppLanguage.ARABIC -> "تذكر لكل مضيف"; AppLanguage.PORTUGUESE -> "Lembrar por Host"; AppLanguage.SPANISH -> "Recordar por Host"; AppLanguage.FRENCH -> "Mémoriser par hôte"; AppLanguage.GERMAN -> "Pro Host merken"; AppLanguage.RUSSIAN -> "Запоминать по хосту"; AppLanguage.JAPANESE -> "ホストごとに記憶"; AppLanguage.KOREAN -> "호스트별 기억"; }
+    val geolocationPolicyDeny: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部拒绝"; AppLanguage.ENGLISH -> "Deny All"; AppLanguage.TURKISH -> "Tümünü Reddet"; AppLanguage.ARABIC -> "رفض الكل"; AppLanguage.PORTUGUESE -> "Negar Todos"; AppLanguage.SPANISH -> "Denegar Todos"; AppLanguage.FRENCH -> "Tout refuser"; AppLanguage.GERMAN -> "Alle ablehnen"; AppLanguage.RUSSIAN -> "Отклонять все"; AppLanguage.JAPANESE -> "すべて拒否"; AppLanguage.KOREAN -> "모두 거부"; }
 
-    val blobInterceptScopeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "拦截范围"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Intercept Scope"; AppLanguage.ARABIC -> "نطاق الاعتراض"; AppLanguage.PORTUGUESE -> "Escopo de Interceptação"; AppLanguage.SPANISH -> "Alcance de Intercepción"; AppLanguage.FRENCH -> "Portée d'interception"; AppLanguage.GERMAN -> "Abfangbereich"; AppLanguage.RUSSIAN -> "Область перехвата"; AppLanguage.JAPANESE -> "傍受スコープ"; AppLanguage.KOREAN -> "가로채기 범위"; }
-    val blobInterceptScopeAll: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部 blob 下载"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "All blobs"; AppLanguage.ARABIC -> "كل blob"; AppLanguage.PORTUGUESE -> "Todos os blobs"; AppLanguage.SPANISH -> "Todos los blobs"; AppLanguage.FRENCH -> "Tous les blobs"; AppLanguage.GERMAN -> "Alle Blobs"; AppLanguage.RUSSIAN -> "Все blob"; AppLanguage.JAPANESE -> "すべての blob"; AppLanguage.KOREAN -> "모든 blob"; }
-    val blobInterceptScopeOver: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅大于阈值"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Over Threshold Only"; AppLanguage.ARABIC -> "أكبر من الحد فقط"; AppLanguage.PORTUGUESE -> "Acima do Limite Apenas"; AppLanguage.SPANISH -> "Solo Sobre el Umbral"; AppLanguage.FRENCH -> "Au-dessus du seuil uniquement"; AppLanguage.GERMAN -> "Nur über Schwelle"; AppLanguage.RUSSIAN -> "Только выше порога"; AppLanguage.JAPANESE -> "しきい値超えのみ"; AppLanguage.KOREAN -> "임계값 초과만"; }
-    val blobInterceptThresholdLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "阈值（MB）"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Threshold (MB)"; AppLanguage.ARABIC -> "الحد (ميغابايت)"; AppLanguage.PORTUGUESE -> "Limite (MB)"; AppLanguage.SPANISH -> "Umbral (MB)"; AppLanguage.FRENCH -> "Seuil (Mo)"; AppLanguage.GERMAN -> "Schwelle (MB)"; AppLanguage.RUSSIAN -> "Порог (МБ)"; AppLanguage.JAPANESE -> "しきい値 (MB)"; AppLanguage.KOREAN -> "임계값 (MB)"; }
+    val blobInterceptScopeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "拦截范围"; AppLanguage.ENGLISH -> "Intercept Scope"; AppLanguage.TURKISH -> "Yakalama Kapsamı"; AppLanguage.ARABIC -> "نطاق الاعتراض"; AppLanguage.PORTUGUESE -> "Escopo de Interceptação"; AppLanguage.SPANISH -> "Alcance de Intercepción"; AppLanguage.FRENCH -> "Portée d'interception"; AppLanguage.GERMAN -> "Abfangbereich"; AppLanguage.RUSSIAN -> "Область перехвата"; AppLanguage.JAPANESE -> "傍受スコープ"; AppLanguage.KOREAN -> "가로채기 범위"; }
+    val blobInterceptScopeAll: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "全部 blob 下载"; AppLanguage.ENGLISH -> "All blobs"; AppLanguage.TURKISH -> "Tüm blob'lar"; AppLanguage.ARABIC -> "كل blob"; AppLanguage.PORTUGUESE -> "Todos os blobs"; AppLanguage.SPANISH -> "Todos los blobs"; AppLanguage.FRENCH -> "Tous les blobs"; AppLanguage.GERMAN -> "Alle Blobs"; AppLanguage.RUSSIAN -> "Все blob"; AppLanguage.JAPANESE -> "すべての blob"; AppLanguage.KOREAN -> "모든 blob"; }
+    val blobInterceptScopeOver: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "仅大于阈值"; AppLanguage.ENGLISH -> "Over Threshold Only"; AppLanguage.TURKISH -> "Yalnızca Eşik Üstü"; AppLanguage.ARABIC -> "أكبر من الحد فقط"; AppLanguage.PORTUGUESE -> "Acima do Limite Apenas"; AppLanguage.SPANISH -> "Solo Sobre el Umbral"; AppLanguage.FRENCH -> "Au-dessus du seuil uniquement"; AppLanguage.GERMAN -> "Nur über Schwelle"; AppLanguage.RUSSIAN -> "Только выше порога"; AppLanguage.JAPANESE -> "しきい値超えのみ"; AppLanguage.KOREAN -> "임계값 초과만"; }
+    val blobInterceptThresholdLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "阈值（MB）"; AppLanguage.ENGLISH -> "Threshold (MB)"; AppLanguage.TURKISH -> "Eşik (MB)"; AppLanguage.ARABIC -> "الحد (ميغابايت)"; AppLanguage.PORTUGUESE -> "Limite (MB)"; AppLanguage.SPANISH -> "Umbral (MB)"; AppLanguage.FRENCH -> "Seuil (Mo)"; AppLanguage.GERMAN -> "Schwelle (MB)"; AppLanguage.RUSSIAN -> "Порог (МБ)"; AppLanguage.JAPANESE -> "しきい値 (MB)"; AppLanguage.KOREAN -> "임계값 (MB)"; }
 
-    val downloadLocationLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "下载位置"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download Location"; AppLanguage.ARABIC -> "موقع التنزيل"; AppLanguage.PORTUGUESE -> "Local de Download"; AppLanguage.SPANISH -> "Ubicación de Descarga"; AppLanguage.FRENCH -> "Emplacement de téléchargement"; AppLanguage.GERMAN -> "Download-Ort"; AppLanguage.RUSSIAN -> "Папка загрузки"; AppLanguage.JAPANESE -> "ダウンロード先"; AppLanguage.KOREAN -> "다운로드 위치"; }
-    val downloadLocationSystem: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "系统下载文件夹"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "System Downloads"; AppLanguage.ARABIC -> "تنزيلات النظام"; AppLanguage.PORTUGUESE -> "Downloads do Sistema"; AppLanguage.SPANISH -> "Descargas del Sistema"; AppLanguage.FRENCH -> "Téléchargements système"; AppLanguage.GERMAN -> "System-Downloads"; AppLanguage.RUSSIAN -> "Системные загрузки"; AppLanguage.JAPANESE -> "システムのダウンロード"; AppLanguage.KOREAN -> "시스템 다운로드"; }
-    val downloadLocationAppPrivate: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "应用私有目录"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Private Folder"; AppLanguage.ARABIC -> "مجلد التطبيق الخاص"; AppLanguage.PORTUGUESE -> "Pasta Privada do App"; AppLanguage.SPANISH -> "Carpeta Privada de la App"; AppLanguage.FRENCH -> "Dossier privé de l'app"; AppLanguage.GERMAN -> "Privater App-Ordner"; AppLanguage.RUSSIAN -> "Частная папка приложения"; AppLanguage.JAPANESE -> "アプリ非公開フォルダ"; AppLanguage.KOREAN -> "앱 전용 폴더"; }
-    val downloadLocationCustom: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "自定义文件夹"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom Folder"; AppLanguage.ARABIC -> "مجلد مخصص"; AppLanguage.PORTUGUESE -> "Pasta Personalizada"; AppLanguage.SPANISH -> "Carpeta Personalizada"; AppLanguage.FRENCH -> "Dossier personnalisé"; AppLanguage.GERMAN -> "Benutzerdefinierter Ordner"; AppLanguage.RUSSIAN -> "Своя папка"; AppLanguage.JAPANESE -> "カスタムフォルダ"; AppLanguage.KOREAN -> "사용자 지정 폴더"; }
-    val downloadLocationAsk: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "每次选择位置"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose each time"; AppLanguage.ARABIC -> "الاختيار في كل مرة"; AppLanguage.PORTUGUESE -> "Escolher sempre"; AppLanguage.SPANISH -> "Elegir cada vez"; AppLanguage.FRENCH -> "Choisir à chaque fois"; AppLanguage.GERMAN -> "Jedes Mal wählen"; AppLanguage.RUSSIAN -> "Выбирать каждый раз"; AppLanguage.JAPANESE -> "毎回場所を選ぶ"; AppLanguage.KOREAN -> "매번 위치 선택"; }
-    val downloadLocationAskHint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "每次下载都弹出系统保存对话框，由你选择文件夹。"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Every download opens the system save dialog so you can pick the folder."; AppLanguage.ARABIC -> "يفتح كل تنزيل مربع حفظ النظام لتختار المجلد."; AppLanguage.PORTUGUESE -> "Cada download abre a caixa de salvamento do sistema para você escolher a pasta."; AppLanguage.SPANISH -> "Cada descarga abre el diálogo de guardado del sistema para que elijas la carpeta."; AppLanguage.FRENCH -> "Chaque téléchargement ouvre la boîte d'enregistrement du système pour choisir le dossier."; AppLanguage.GERMAN -> "Jeder Download öffnet den Systemdialog, damit du den Ordner wählen kannst."; AppLanguage.RUSSIAN -> "Каждая загрузка открывает системный диалог сохранения, чтобы вы выбрали папку."; AppLanguage.JAPANESE -> "ダウンロードのたびにシステムの保存ダイアログが開き、フォルダを選べます。"; AppLanguage.KOREAN -> "다운로드할 때마다 시스템 저장 대화상자가 열려 폴더를 고릅니다."; }
-    val downloadLocationCustomPick: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "选择文件夹"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pick Folder"; AppLanguage.ARABIC -> "اختر مجلدًا"; AppLanguage.PORTUGUESE -> "Escolher Pasta"; AppLanguage.SPANISH -> "Elegir Carpeta"; AppLanguage.FRENCH -> "Choisir un dossier"; AppLanguage.GERMAN -> "Ordner wählen"; AppLanguage.RUSSIAN -> "Выбрать папку"; AppLanguage.JAPANESE -> "フォルダを選択"; AppLanguage.KOREAN -> "폴더 선택"; }
-    val downloadLocationCustomEmpty: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "未选择自定义文件夹"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No custom folder selected"; AppLanguage.ARABIC -> "لم يتم اختيار مجلد مخصص"; AppLanguage.PORTUGUESE -> "Nenhuma pasta personalizada selecionada"; AppLanguage.SPANISH -> "Ninguna carpeta personalizada seleccionada"; AppLanguage.FRENCH -> "Aucun dossier personnalisé sélectionné"; AppLanguage.GERMAN -> "Kein benutzerdefinierter Ordner gewählt"; AppLanguage.RUSSIAN -> "Своя папка не выбрана"; AppLanguage.JAPANESE -> "カスタムフォルダが未選択"; AppLanguage.KOREAN -> "선택된 사용자 지정 폴더 없음"; }
+    val downloadLocationLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "下载位置"; AppLanguage.ENGLISH -> "Download Location"; AppLanguage.TURKISH -> "İndirme Konumu"; AppLanguage.ARABIC -> "موقع التنزيل"; AppLanguage.PORTUGUESE -> "Local de Download"; AppLanguage.SPANISH -> "Ubicación de Descarga"; AppLanguage.FRENCH -> "Emplacement de téléchargement"; AppLanguage.GERMAN -> "Download-Ort"; AppLanguage.RUSSIAN -> "Папка загрузки"; AppLanguage.JAPANESE -> "ダウンロード先"; AppLanguage.KOREAN -> "다운로드 위치"; }
+    val downloadLocationSystem: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "系统下载文件夹"; AppLanguage.ENGLISH -> "System Downloads"; AppLanguage.TURKISH -> "Sistem İndirilenler"; AppLanguage.ARABIC -> "تنزيلات النظام"; AppLanguage.PORTUGUESE -> "Downloads do Sistema"; AppLanguage.SPANISH -> "Descargas del Sistema"; AppLanguage.FRENCH -> "Téléchargements système"; AppLanguage.GERMAN -> "System-Downloads"; AppLanguage.RUSSIAN -> "Системные загрузки"; AppLanguage.JAPANESE -> "システムのダウンロード"; AppLanguage.KOREAN -> "시스템 다운로드"; }
+    val downloadLocationAppPrivate: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "应用私有目录"; AppLanguage.ENGLISH -> "App Private Folder"; AppLanguage.TURKISH -> "Uygulamaya Özel Klasör"; AppLanguage.ARABIC -> "مجلد التطبيق الخاص"; AppLanguage.PORTUGUESE -> "Pasta Privada do App"; AppLanguage.SPANISH -> "Carpeta Privada de la App"; AppLanguage.FRENCH -> "Dossier privé de l'app"; AppLanguage.GERMAN -> "Privater App-Ordner"; AppLanguage.RUSSIAN -> "Частная папка приложения"; AppLanguage.JAPANESE -> "アプリ非公開フォルダ"; AppLanguage.KOREAN -> "앱 전용 폴더"; }
+    val downloadLocationCustom: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "自定义文件夹"; AppLanguage.ENGLISH -> "Custom Folder"; AppLanguage.TURKISH -> "Özel Klasör"; AppLanguage.ARABIC -> "مجلد مخصص"; AppLanguage.PORTUGUESE -> "Pasta Personalizada"; AppLanguage.SPANISH -> "Carpeta Personalizada"; AppLanguage.FRENCH -> "Dossier personnalisé"; AppLanguage.GERMAN -> "Benutzerdefinierter Ordner"; AppLanguage.RUSSIAN -> "Своя папка"; AppLanguage.JAPANESE -> "カスタムフォルダ"; AppLanguage.KOREAN -> "사용자 지정 폴더"; }
+    val downloadLocationAsk: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "每次选择位置"; AppLanguage.ENGLISH -> "Choose each time"; AppLanguage.TURKISH -> "Her seferinde seç"; AppLanguage.ARABIC -> "الاختيار في كل مرة"; AppLanguage.PORTUGUESE -> "Escolher sempre"; AppLanguage.SPANISH -> "Elegir cada vez"; AppLanguage.FRENCH -> "Choisir à chaque fois"; AppLanguage.GERMAN -> "Jedes Mal wählen"; AppLanguage.RUSSIAN -> "Выбирать каждый раз"; AppLanguage.JAPANESE -> "毎回場所を選ぶ"; AppLanguage.KOREAN -> "매번 위치 선택"; }
+    val downloadLocationAskHint: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "每次下载都弹出系统保存对话框，由你选择文件夹。"; AppLanguage.ENGLISH -> "Every download opens the system save dialog so you can pick the folder."; AppLanguage.TURKISH -> "Her indirmede sistem kaydetme penceresi açılır ve klasörü siz seçersiniz."; AppLanguage.ARABIC -> "يفتح كل تنزيل مربع حفظ النظام لتختار المجلد."; AppLanguage.PORTUGUESE -> "Cada download abre a caixa de salvamento do sistema para você escolher a pasta."; AppLanguage.SPANISH -> "Cada descarga abre el diálogo de guardado del sistema para que elijas la carpeta."; AppLanguage.FRENCH -> "Chaque téléchargement ouvre la boîte d'enregistrement du système pour choisir le dossier."; AppLanguage.GERMAN -> "Jeder Download öffnet den Systemdialog, damit du den Ordner wählen kannst."; AppLanguage.RUSSIAN -> "Каждая загрузка открывает системный диалог сохранения, чтобы вы выбрали папку."; AppLanguage.JAPANESE -> "ダウンロードのたびにシステムの保存ダイアログが開き、フォルダを選べます。"; AppLanguage.KOREAN -> "다운로드할 때마다 시스템 저장 대화상자가 열려 폴더를 고릅니다."; }
+    val downloadLocationCustomPick: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "选择文件夹"; AppLanguage.ENGLISH -> "Pick Folder"; AppLanguage.TURKISH -> "Klasör Seç"; AppLanguage.ARABIC -> "اختر مجلدًا"; AppLanguage.PORTUGUESE -> "Escolher Pasta"; AppLanguage.SPANISH -> "Elegir Carpeta"; AppLanguage.FRENCH -> "Choisir un dossier"; AppLanguage.GERMAN -> "Ordner wählen"; AppLanguage.RUSSIAN -> "Выбрать папку"; AppLanguage.JAPANESE -> "フォルダを選択"; AppLanguage.KOREAN -> "폴더 선택"; }
+    val downloadLocationCustomEmpty: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "未选择自定义文件夹"; AppLanguage.ENGLISH -> "No custom folder selected"; AppLanguage.TURKISH -> "Özel klasör seçilmedi"; AppLanguage.ARABIC -> "لم يتم اختيار مجلد مخصص"; AppLanguage.PORTUGUESE -> "Nenhuma pasta personalizada selecionada"; AppLanguage.SPANISH -> "Ninguna carpeta personalizada seleccionada"; AppLanguage.FRENCH -> "Aucun dossier personnalisé sélectionné"; AppLanguage.GERMAN -> "Kein benutzerdefinierter Ordner gewählt"; AppLanguage.RUSSIAN -> "Своя папка не выбрана"; AppLanguage.JAPANESE -> "カスタムフォルダが未選択"; AppLanguage.KOREAN -> "선택된 사용자 지정 폴더 없음"; }
 
-    val primeActivationModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "注入方式"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Injection Mode"; AppLanguage.ARABIC -> "وضع الحقن"; AppLanguage.PORTUGUESE -> "Modo de Injeção"; AppLanguage.SPANISH -> "Modo de Inyección"; AppLanguage.FRENCH -> "Mode d'injection"; AppLanguage.GERMAN -> "Injektionsmodus"; AppLanguage.RUSSIAN -> "Режим внедрения"; AppLanguage.JAPANESE -> "注入モード"; AppLanguage.KOREAN -> "주입 모드"; }
-    val primeActivationModeTap: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "合成触摸"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Synthetic Tap"; AppLanguage.ARABIC -> "نقرة اصطناعية"; AppLanguage.PORTUGUESE -> "Toque Sintético"; AppLanguage.SPANISH -> "Toque Sintético"; AppLanguage.FRENCH -> "Appui synthétique"; AppLanguage.GERMAN -> "Synthetischer Tap"; AppLanguage.RUSSIAN -> "Синтетическое касание"; AppLanguage.JAPANESE -> "合成タップ"; AppLanguage.KOREAN -> "합성 탭"; }
-    val primeActivationModeDpad: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "方向键"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "D-Pad OK"; AppLanguage.ARABIC -> "مفتاح اتجاهي"; AppLanguage.PORTUGUESE -> "OK do D-Pad"; AppLanguage.SPANISH -> "OK del D-Pad"; AppLanguage.FRENCH -> "OK D-Pad"; AppLanguage.GERMAN -> "D-Pad OK"; AppLanguage.RUSSIAN -> "D-Pad OK"; AppLanguage.JAPANESE -> "D-Pad の OK"; AppLanguage.KOREAN -> "D-Pad OK"; }
-    val primeActivationModeBoth: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "两者"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Both"; AppLanguage.ARABIC -> "كلاهما"; AppLanguage.PORTUGUESE -> "Ambos"; AppLanguage.SPANISH -> "Ambos"; AppLanguage.FRENCH -> "Les deux"; AppLanguage.GERMAN -> "Beide"; AppLanguage.RUSSIAN -> "Оба"; AppLanguage.JAPANESE -> "両方"; AppLanguage.KOREAN -> "둘 다"; }
-    val primeActivationTimingLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "注入时机"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Timing"; AppLanguage.ARABIC -> "التوقيت"; AppLanguage.PORTUGUESE -> "Momento"; AppLanguage.SPANISH -> "Momento"; AppLanguage.FRENCH -> "Timing"; AppLanguage.GERMAN -> "Zeitpunkt"; AppLanguage.RUSSIAN -> "Тайминг"; AppLanguage.JAPANESE -> "タイミング"; AppLanguage.KOREAN -> "타이밍"; }
-    val primeActivationTimingFinished: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "页面加载完成"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "On Page Finished"; AppLanguage.ARABIC -> "عند انتهاء الصفحة"; AppLanguage.PORTUGUESE -> "Ao Concluir a Página"; AppLanguage.SPANISH -> "Al Finalizar la Página"; AppLanguage.FRENCH -> "À la fin du chargement"; AppLanguage.GERMAN -> "Bei Seite fertig"; AppLanguage.RUSSIAN -> "При завершении страницы"; AppLanguage.JAPANESE -> "ページ読み込み完了時"; AppLanguage.KOREAN -> "페이지 로드 완료 시"; }
-    val primeActivationTimingVisible: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "首次可见"; AppLanguage.ENGLISH, AppLanguage.TURKISH -> "On First Visible"; AppLanguage.ARABIC -> "عند أول ظهور"; AppLanguage.PORTUGUESE -> "Na Primeira Visibilidade"; AppLanguage.SPANISH -> "En la Primera Visibilidad"; AppLanguage.FRENCH -> "À la première visibilité"; AppLanguage.GERMAN -> "Bei erstem Sichtbar"; AppLanguage.RUSSIAN -> "При первом показе"; AppLanguage.JAPANESE -> "初回表示時"; AppLanguage.KOREAN -> "첫 표시 시"; }
+    val primeActivationModeLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "注入方式"; AppLanguage.ENGLISH -> "Injection Mode"; AppLanguage.TURKISH -> "Ekleme Yöntemi"; AppLanguage.ARABIC -> "وضع الحقن"; AppLanguage.PORTUGUESE -> "Modo de Injeção"; AppLanguage.SPANISH -> "Modo de Inyección"; AppLanguage.FRENCH -> "Mode d'injection"; AppLanguage.GERMAN -> "Injektionsmodus"; AppLanguage.RUSSIAN -> "Режим внедрения"; AppLanguage.JAPANESE -> "注入モード"; AppLanguage.KOREAN -> "주입 모드"; }
+    val primeActivationModeTap: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "合成触摸"; AppLanguage.ENGLISH -> "Synthetic Tap"; AppLanguage.TURKISH -> "Yapay Dokunma"; AppLanguage.ARABIC -> "نقرة اصطناعية"; AppLanguage.PORTUGUESE -> "Toque Sintético"; AppLanguage.SPANISH -> "Toque Sintético"; AppLanguage.FRENCH -> "Appui synthétique"; AppLanguage.GERMAN -> "Synthetischer Tap"; AppLanguage.RUSSIAN -> "Синтетическое касание"; AppLanguage.JAPANESE -> "合成タップ"; AppLanguage.KOREAN -> "합성 탭"; }
+    val primeActivationModeDpad: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "方向键"; AppLanguage.ENGLISH -> "D-Pad OK"; AppLanguage.TURKISH -> "Yön Tuşu Tamam"; AppLanguage.ARABIC -> "مفتاح اتجاهي"; AppLanguage.PORTUGUESE -> "OK do D-Pad"; AppLanguage.SPANISH -> "OK del D-Pad"; AppLanguage.FRENCH -> "OK D-Pad"; AppLanguage.GERMAN -> "D-Pad OK"; AppLanguage.RUSSIAN -> "D-Pad OK"; AppLanguage.JAPANESE -> "D-Pad の OK"; AppLanguage.KOREAN -> "D-Pad OK"; }
+    val primeActivationModeBoth: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "两者"; AppLanguage.ENGLISH -> "Both"; AppLanguage.TURKISH -> "İkisi de"; AppLanguage.ARABIC -> "كلاهما"; AppLanguage.PORTUGUESE -> "Ambos"; AppLanguage.SPANISH -> "Ambos"; AppLanguage.FRENCH -> "Les deux"; AppLanguage.GERMAN -> "Beide"; AppLanguage.RUSSIAN -> "Оба"; AppLanguage.JAPANESE -> "両方"; AppLanguage.KOREAN -> "둘 다"; }
+    val primeActivationTimingLabel: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "注入时机"; AppLanguage.ENGLISH -> "Timing"; AppLanguage.TURKISH -> "Zamanlama"; AppLanguage.ARABIC -> "التوقيت"; AppLanguage.PORTUGUESE -> "Momento"; AppLanguage.SPANISH -> "Momento"; AppLanguage.FRENCH -> "Timing"; AppLanguage.GERMAN -> "Zeitpunkt"; AppLanguage.RUSSIAN -> "Тайминг"; AppLanguage.JAPANESE -> "タイミング"; AppLanguage.KOREAN -> "타이밍"; }
+    val primeActivationTimingFinished: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "页面加载完成"; AppLanguage.ENGLISH -> "On Page Finished"; AppLanguage.TURKISH -> "Sayfa Yüklenince"; AppLanguage.ARABIC -> "عند انتهاء الصفحة"; AppLanguage.PORTUGUESE -> "Ao Concluir a Página"; AppLanguage.SPANISH -> "Al Finalizar la Página"; AppLanguage.FRENCH -> "À la fin du chargement"; AppLanguage.GERMAN -> "Bei Seite fertig"; AppLanguage.RUSSIAN -> "При завершении страницы"; AppLanguage.JAPANESE -> "ページ読み込み完了時"; AppLanguage.KOREAN -> "페이지 로드 완료 시"; }
+    val primeActivationTimingVisible: String get() = when (Strings.lang) { AppLanguage.CHINESE -> "首次可见"; AppLanguage.ENGLISH -> "On First Visible"; AppLanguage.TURKISH -> "İlk Göründüğünde"; AppLanguage.ARABIC -> "عند أول ظهور"; AppLanguage.PORTUGUESE -> "Na Primeira Visibilidade"; AppLanguage.SPANISH -> "En la Primera Visibilidad"; AppLanguage.FRENCH -> "À la première visibilité"; AppLanguage.GERMAN -> "Bei erstem Sichtbar"; AppLanguage.RUSSIAN -> "При первом показе"; AppLanguage.JAPANESE -> "初回表示時"; AppLanguage.KOREAN -> "첫 표시 시"; }
 
     val menuGooglePlay: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Google Play"
@@ -10242,7 +10949,8 @@ object StringsE {
     }
     val fileManagerTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件管理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File Manager"
+        AppLanguage.TURKISH -> "Dosya Yöneticisi"
+        AppLanguage.ENGLISH -> "File Manager"
         AppLanguage.ARABIC -> "مدير الملفات"
         AppLanguage.PORTUGUESE -> "Gerenciador de Arquivos"
         AppLanguage.SPANISH -> "Administrador de archivos"
@@ -10254,7 +10962,8 @@ object StringsE {
     }
     val fileManagerSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看与管理本应用生成的构建产物"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View and manage build outputs generated by this app"
+        AppLanguage.TURKISH -> "Bu uygulamanın ürettiği derleme çıktılarını görüntüleyin ve yönetin"
+        AppLanguage.ENGLISH -> "View and manage build outputs generated by this app"
         AppLanguage.ARABIC -> "عرض وإدارة مخرجات البناء التي أنشأها هذا التطبيق"
         AppLanguage.PORTUGUESE -> "Ver e gerenciar os produtos de build gerados por este app"
         AppLanguage.SPANISH -> "Ver y gestionar los productos de compilación generados por esta app"
@@ -10266,7 +10975,8 @@ object StringsE {
     }
     val fileManagerSectionApk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK Builds"
+        AppLanguage.TURKISH -> "APK Derlemeleri"
+        AppLanguage.ENGLISH -> "APK Builds"
         AppLanguage.ARABIC -> "حزم APK"
         AppLanguage.PORTUGUESE -> "Builds de APK"
         AppLanguage.SPANISH -> "Compilaciones APK"
@@ -10278,7 +10988,8 @@ object StringsE {
     }
     val fileManagerSectionAab: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AAB 导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AAB Exports"
+        AppLanguage.TURKISH -> "AAB Dışa Aktarımları"
+        AppLanguage.ENGLISH -> "AAB Exports"
         AppLanguage.ARABIC -> "صادرات AAB"
         AppLanguage.PORTUGUESE -> "Exportações de AAB"
         AppLanguage.SPANISH -> "Exportaciones de AAB"
@@ -10290,7 +11001,8 @@ object StringsE {
     }
     val fileManagerSectionCloned: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用克隆"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Clones"
+        AppLanguage.TURKISH -> "Uygulama Klonları"
+        AppLanguage.ENGLISH -> "App Clones"
         AppLanguage.ARABIC -> "نسخ التطبيقات"
         AppLanguage.PORTUGUESE -> "Clones de App"
         AppLanguage.SPANISH -> "Clones de App"
@@ -10302,7 +11014,8 @@ object StringsE {
     }
     val fileManagerSectionUpdateApks: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "更新安装包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Update Packages"
+        AppLanguage.TURKISH -> "Güncelleme Paketleri"
+        AppLanguage.ENGLISH -> "Update Packages"
         AppLanguage.ARABIC -> "حزم التحديث"
         AppLanguage.PORTUGUESE -> "Pacotes de Atualização"
         AppLanguage.SPANISH -> "Paquetes de Actualización"
@@ -10314,7 +11027,8 @@ object StringsE {
     }
     val fileManagerSectionLogs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建日志"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build Logs"
+        AppLanguage.TURKISH -> "Derleme Günlükleri"
+        AppLanguage.ENGLISH -> "Build Logs"
         AppLanguage.ARABIC -> "سجلات البناء"
         AppLanguage.PORTUGUESE -> "Logs de Build"
         AppLanguage.SPANISH -> "Logs de Compilación"
@@ -10326,7 +11040,8 @@ object StringsE {
     }
     val fileManagerSectionUserFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "我的文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "My Files"
+        AppLanguage.TURKISH -> "Dosyalarım"
+        AppLanguage.ENGLISH -> "My Files"
         AppLanguage.ARABIC -> "ملفاتي"
         AppLanguage.PORTUGUESE -> "Meus Arquivos"
         AppLanguage.SPANISH -> "Mis Archivos"
@@ -10338,7 +11053,8 @@ object StringsE {
     }
     val fileManagerOpen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open"
+        AppLanguage.TURKISH -> "Aç"
+        AppLanguage.ENGLISH -> "Open"
         AppLanguage.ARABIC -> "فتح"
         AppLanguage.PORTUGUESE -> "Abrir"
         AppLanguage.SPANISH -> "Abrir"
@@ -10363,7 +11079,8 @@ object StringsE {
     }
     val fileManagerView: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View"
+        AppLanguage.TURKISH -> "Görüntüle"
+        AppLanguage.ENGLISH -> "View"
         AppLanguage.ARABIC -> "عرض"
         AppLanguage.PORTUGUESE -> "Ver"
         AppLanguage.SPANISH -> "Ver"
@@ -10375,7 +11092,8 @@ object StringsE {
     }
     val fileManagerEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No files"
+        AppLanguage.TURKISH -> "Dosya yok"
+        AppLanguage.ENGLISH -> "No files"
         AppLanguage.ARABIC -> "لا توجد ملفات"
         AppLanguage.PORTUGUESE -> "Nenhum arquivo"
         AppLanguage.SPANISH -> "Sin archivos"
@@ -10387,7 +11105,8 @@ object StringsE {
     }
     val fileManagerClearConfirmDir: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确定清空「%s」目录下的所有文件?此操作不可撤销。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear all files in \"%s\"? This cannot be undone."
+        AppLanguage.TURKISH -> "\"%s\" içindeki tüm dosyalar temizlensin mi? Bu işlem geri alınamaz."
+        AppLanguage.ENGLISH -> "Clear all files in \"%s\"? This cannot be undone."
         AppLanguage.ARABIC -> "مسح جميع الملفات في «%s»؟ لا يمكن التراجع عن ذلك."
         AppLanguage.PORTUGUESE -> "Limpar todos os arquivos em \"%s\"? Isso não pode ser desfeito."
         AppLanguage.SPANISH -> "¿Vaciar todos los archivos en \"%s\"? Esto no se puede deshacer."
@@ -10399,7 +11118,8 @@ object StringsE {
     }
     val fileManagerDeleteConfirmFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确定删除「%s」?"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete \"%s\"?"
+        AppLanguage.TURKISH -> "\"%s\" silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete \"%s\"?"
         AppLanguage.ARABIC -> "حذف «%s»؟"
         AppLanguage.PORTUGUESE -> "Excluir \"%s\"?"
         AppLanguage.SPANISH -> "¿Eliminar \"%s\"?"
@@ -10411,7 +11131,8 @@ object StringsE {
     }
     val fileManagerLogViewerTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "日志详情"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Log Details"
+        AppLanguage.TURKISH -> "Günlük Ayrıntıları"
+        AppLanguage.ENGLISH -> "Log Details"
         AppLanguage.ARABIC -> "تفاصيل السجل"
         AppLanguage.PORTUGUESE -> "Detalhes do log"
         AppLanguage.SPANISH -> "Detalles del registro"
@@ -10423,7 +11144,8 @@ object StringsE {
     }
     val fileManagerTotalUsage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "总占用:%s · 共 %d 个文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Total: %s · %d files"
+        AppLanguage.TURKISH -> "Toplam: %s · %d dosya"
+        AppLanguage.ENGLISH -> "Total: %s · %d files"
         AppLanguage.ARABIC -> "الإجمالي: %s · %d ملف"
         AppLanguage.PORTUGUESE -> "Total: %s · %d arquivos"
         AppLanguage.SPANISH -> "Total: %s · %d archivos"
@@ -10435,7 +11157,8 @@ object StringsE {
     }
     val fileManagerSearchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索文件名…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search files…"
+        AppLanguage.TURKISH -> "Dosya ara…"
+        AppLanguage.ENGLISH -> "Search files…"
         AppLanguage.ARABIC -> "ابحث عن الملفات…"
         AppLanguage.PORTUGUESE -> "Pesquisar arquivos…"
         AppLanguage.SPANISH -> "Buscar archivos…"
@@ -10447,7 +11170,8 @@ object StringsE {
     }
     val fileManagerNoMatch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有匹配的文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No matching files"
+        AppLanguage.TURKISH -> "Eşleşen dosya yok"
+        AppLanguage.ENGLISH -> "No matching files"
         AppLanguage.ARABIC -> "لا توجد ملفات مطابقة"
         AppLanguage.PORTUGUESE -> "Nenhum arquivo correspondente"
         AppLanguage.SPANISH -> "No hay archivos coincidentes"
@@ -10459,7 +11183,8 @@ object StringsE {
     }
     val fileManagerNoMatchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "试试换个关键词，或切换分类筛选。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Try another keyword or switch category filters."
+        AppLanguage.TURKISH -> "Başka bir anahtar sözcük deneyin veya kategori filtrelerini değiştirin."
+        AppLanguage.ENGLISH -> "Try another keyword or switch category filters."
         AppLanguage.ARABIC -> "جرّب كلمة أخرى أو غيّر تصفية الفئة."
         AppLanguage.PORTUGUESE -> "Tente outra palavra-chave ou mude o filtro de categoria."
         AppLanguage.SPANISH -> "Prueba otra palabra clave o cambia el filtro de categoría."
@@ -10471,7 +11196,8 @@ object StringsE {
     }
     val fileManagerEmptyHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建 APK、导出 AAB 或导入项目后，文件会显示在这里。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Files appear here after you build APKs, export AABs, or import projects."
+        AppLanguage.TURKISH -> "APK derledikten, AAB dışa aktardıktan veya proje içe aktardıktan sonra dosyalar burada görünür."
+        AppLanguage.ENGLISH -> "Files appear here after you build APKs, export AABs, or import projects."
         AppLanguage.ARABIC -> "تظهر الملفات هنا بعد بناء APK أو تصدير AAB أو استيراد المشاريع."
         AppLanguage.PORTUGUESE -> "Os arquivos aparecem aqui após criar APKs, exportar AABs ou importar projetos."
         AppLanguage.SPANISH -> "Los archivos aparecen aquí después de crear APKs, exportar AABs o importar proyectos."
@@ -10483,7 +11209,8 @@ object StringsE {
     }
     val fileManagerFilteredHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前为筛选结果"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Showing filtered results"
+        AppLanguage.TURKISH -> "Filtrelenmiş sonuçlar gösteriliyor"
+        AppLanguage.ENGLISH -> "Showing filtered results"
         AppLanguage.ARABIC -> "عرض النتائج المصفّاة"
         AppLanguage.PORTUGUESE -> "Mostrando resultados filtrados"
         AppLanguage.SPANISH -> "Mostrando resultados filtrados"
@@ -10495,7 +11222,8 @@ object StringsE {
     }
     val fileManagerSelect: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select"
+        AppLanguage.TURKISH -> "Seç"
+        AppLanguage.ENGLISH -> "Select"
         AppLanguage.ARABIC -> "تحديد"
         AppLanguage.PORTUGUESE -> "Selecionar"
         AppLanguage.SPANISH -> "Seleccionar"
@@ -10507,7 +11235,8 @@ object StringsE {
     }
     val fileManagerSort: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "排序"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sort"
+        AppLanguage.TURKISH -> "Sırala"
+        AppLanguage.ENGLISH -> "Sort"
         AppLanguage.ARABIC -> "ترتيب"
         AppLanguage.PORTUGUESE -> "Ordenar"
         AppLanguage.SPANISH -> "Ordenar"
@@ -10519,7 +11248,8 @@ object StringsE {
     }
     val fileManagerSortNewest: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最新优先"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Newest first"
+        AppLanguage.TURKISH -> "Önce en yeni"
+        AppLanguage.ENGLISH -> "Newest first"
         AppLanguage.ARABIC -> "الأحدث أولاً"
         AppLanguage.PORTUGUESE -> "Mais recentes primeiro"
         AppLanguage.SPANISH -> "Más recientes primero"
@@ -10531,7 +11261,8 @@ object StringsE {
     }
     val fileManagerSortLargest: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最大优先"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Largest first"
+        AppLanguage.TURKISH -> "Önce en büyük"
+        AppLanguage.ENGLISH -> "Largest first"
         AppLanguage.ARABIC -> "الأكبر أولاً"
         AppLanguage.PORTUGUESE -> "Maiores primeiro"
         AppLanguage.SPANISH -> "Más grandes primero"
@@ -10543,7 +11274,8 @@ object StringsE {
     }
     val fileManagerSortName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "按名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Name"
+        AppLanguage.TURKISH -> "Ad"
+        AppLanguage.ENGLISH -> "Name"
         AppLanguage.ARABIC -> "الاسم"
         AppLanguage.PORTUGUESE -> "Nome"
         AppLanguage.SPANISH -> "Nombre"
@@ -10555,7 +11287,8 @@ object StringsE {
     }
     val fileManagerDeleteConfirmMany: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确定删除已选的 %d 项？此操作不可撤销。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete %d selected items? This cannot be undone."
+        AppLanguage.TURKISH -> "Seçilen %d öğe silinsin mi? Bu işlem geri alınamaz."
+        AppLanguage.ENGLISH -> "Delete %d selected items? This cannot be undone."
         AppLanguage.ARABIC -> "حذف %d عنصرًا محددًا؟ لا يمكن التراجع."
         AppLanguage.PORTUGUESE -> "Excluir %d itens selecionados? Isso não pode ser desfeito."
         AppLanguage.SPANISH -> "¿Eliminar %d elementos seleccionados? Esto no se puede deshacer."
@@ -10567,7 +11300,8 @@ object StringsE {
     }
     val fileManagerCleared: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已清空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cleared"
+        AppLanguage.TURKISH -> "Temizlendi"
+        AppLanguage.ENGLISH -> "Cleared"
         AppLanguage.ARABIC -> "تم المسح"
         AppLanguage.PORTUGUESE -> "Limpo"
         AppLanguage.SPANISH -> "Vaciado"
@@ -10579,7 +11313,8 @@ object StringsE {
     }
     val fileManagerInstallStarted: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已打开系统安装界面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Opened the system installer"
+        AppLanguage.TURKISH -> "Sistem yükleyicisi açıldı"
+        AppLanguage.ENGLISH -> "Opened the system installer"
         AppLanguage.ARABIC -> "تم فتح مثبت النظام"
         AppLanguage.PORTUGUESE -> "Instalador do sistema aberto"
         AppLanguage.SPANISH -> "Se abrió el instalador del sistema"
@@ -10591,7 +11326,8 @@ object StringsE {
     }
     val fileManagerInstallFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法启动安装，请检查文件是否有效"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not start install. Check that the file is valid."
+        AppLanguage.TURKISH -> "Kurulum başlatılamadı. Dosyanın geçerli olduğunu kontrol edin."
+        AppLanguage.ENGLISH -> "Could not start install. Check that the file is valid."
         AppLanguage.ARABIC -> "تعذر بدء التثبيت. تحقق من صلاحية الملف."
         AppLanguage.PORTUGUESE -> "Não foi possível iniciar a instalação. Verifique se o arquivo é válido."
         AppLanguage.SPANISH -> "No se pudo iniciar la instalación. Comprueba que el archivo sea válido."
@@ -10603,7 +11339,8 @@ object StringsE {
     }
     val fileManagerLogTruncated: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "日志较长，仅显示前部内容。可分享完整文件。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Log is large; showing the beginning. Share the full file if needed."
+        AppLanguage.TURKISH -> "Günlük büyük; baş kısmı gösteriliyor. Gerekirse dosyanın tamamını paylaşın."
+        AppLanguage.ENGLISH -> "Log is large; showing the beginning. Share the full file if needed."
         AppLanguage.ARABIC -> "السجل كبير؛ يُعرض الجزء الأول. شارك الملف الكامل عند الحاجة."
         AppLanguage.PORTUGUESE -> "O log é grande; mostrando o início. Compartilhe o arquivo completo se precisar."
         AppLanguage.SPANISH -> "El registro es grande; se muestra el inicio. Comparte el archivo completo si lo necesitas."
@@ -10615,7 +11352,8 @@ object StringsE {
     }
     val playStoreTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出 AAB"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export AAB"
+        AppLanguage.TURKISH -> "AAB Dışa Aktar"
+        AppLanguage.ENGLISH -> "Export AAB"
         AppLanguage.ARABIC -> "تصدير AAB"
         AppLanguage.PORTUGUESE -> "Exportar AAB"
         AppLanguage.SPANISH -> "Exportar AAB"
@@ -10627,7 +11365,8 @@ object StringsE {
     }
     val playStoreSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打包为可上传 Google Play 的签名 AAB"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package a signed AAB ready for Google Play"
+        AppLanguage.TURKISH -> "Google Play'e hazır imzalı bir AAB paketle"
+        AppLanguage.ENGLISH -> "Package a signed AAB ready for Google Play"
         AppLanguage.ARABIC -> "حزّم AAB موقّع جاهز لـ Google Play"
         AppLanguage.PORTUGUESE -> "Empacote um AAB assinado pronto para o Google Play"
         AppLanguage.SPANISH -> "Empaqueta un AAB firmado listo para Google Play"
@@ -10639,7 +11378,8 @@ object StringsE {
     }
     val playStoreNoAppsHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "你还没有创建任何应用。请先在主页创建一个应用。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "You haven't created any apps yet. Create one on the home screen first."
+        AppLanguage.TURKISH -> "Henüz hiç uygulama oluşturmadınız. Önce ana ekrandan bir tane oluşturun."
+        AppLanguage.ENGLISH -> "You haven't created any apps yet. Create one on the home screen first."
         AppLanguage.ARABIC -> "لم تنشئ أي تطبيقات بعد. أنشئ تطبيقًا من الشاشة الرئيسية أولاً."
         AppLanguage.PORTUGUESE -> "Você ainda não criou nenhum app. Crie um na tela inicial primeiro."
         AppLanguage.SPANISH -> "Aún no has creado ninguna app. Crea una en la pantalla de inicio primero."
@@ -10651,7 +11391,8 @@ object StringsE {
     }
     val playStoreExportAabButton: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出 AAB"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export AAB"
+        AppLanguage.TURKISH -> "AAB Dışa Aktar"
+        AppLanguage.ENGLISH -> "Export AAB"
         AppLanguage.ARABIC -> "تصدير AAB"
         AppLanguage.PORTUGUESE -> "Exportar AAB"
         AppLanguage.SPANISH -> "Exportar AAB"
@@ -10664,7 +11405,8 @@ object StringsE {
 
     val playStoreExportStageStarting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "准备中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Starting"
+        AppLanguage.TURKISH -> "Başlatılıyor"
+        AppLanguage.ENGLISH -> "Starting"
         AppLanguage.ARABIC -> "جاري البدء"
         AppLanguage.PORTUGUESE -> "Iniciando"
         AppLanguage.SPANISH -> "Iniciando"
@@ -10676,7 +11418,8 @@ object StringsE {
     }
     val playStoreExportStageBuildingApk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在构建 APK…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Building APK…"
+        AppLanguage.TURKISH -> "APK derleniyor…"
+        AppLanguage.ENGLISH -> "Building APK…"
         AppLanguage.ARABIC -> "جاري بناء APK…"
         AppLanguage.PORTUGUESE -> "Criando APK…"
         AppLanguage.SPANISH -> "Compilando APK…"
@@ -10688,7 +11431,8 @@ object StringsE {
     }
     val playStoreExportStageAssembling: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "组装 AAB 中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Assembling AAB"
+        AppLanguage.TURKISH -> "AAB birleştiriliyor"
+        AppLanguage.ENGLISH -> "Assembling AAB"
         AppLanguage.ARABIC -> "جاري تجميع AAB"
         AppLanguage.PORTUGUESE -> "Montando AAB"
         AppLanguage.SPANISH -> "Ensamblando AAB"
@@ -10700,7 +11444,8 @@ object StringsE {
     }
     val playStoreExportStageAssembled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AAB 结构构建完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AAB structure built"
+        AppLanguage.TURKISH -> "AAB yapısı derlendi"
+        AppLanguage.ENGLISH -> "AAB structure built"
         AppLanguage.ARABIC -> "تم بناء بنية AAB"
         AppLanguage.PORTUGUESE -> "Estrutura do AAB criada"
         AppLanguage.SPANISH -> "Estructura del AAB creada"
@@ -10712,7 +11457,8 @@ object StringsE {
     }
     val playStoreExportStageSigning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名 AAB 中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signing AAB"
+        AppLanguage.TURKISH -> "AAB imzalanıyor"
+        AppLanguage.ENGLISH -> "Signing AAB"
         AppLanguage.ARABIC -> "جاري توقيع AAB"
         AppLanguage.PORTUGUESE -> "Assinando AAB"
         AppLanguage.SPANISH -> "Firmando AAB"
@@ -10724,7 +11470,8 @@ object StringsE {
     }
     val playStoreExportStageSigned: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AAB 已签名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AAB signed"
+        AppLanguage.TURKISH -> "AAB imzalandı"
+        AppLanguage.ENGLISH -> "AAB signed"
         AppLanguage.ARABIC -> "تم توقيع AAB"
         AppLanguage.PORTUGUESE -> "AAB assinado"
         AppLanguage.SPANISH -> "AAB firmado"
@@ -10737,7 +11484,8 @@ object StringsE {
 
     val playStoreExportFailureBuildApk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建 APK 失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to build APK"
+        AppLanguage.TURKISH -> "APK derlenemedi"
+        AppLanguage.ENGLISH -> "Failed to build APK"
         AppLanguage.ARABIC -> "فشل بناء APK"
         AppLanguage.PORTUGUESE -> "Falha ao criar o APK"
         AppLanguage.SPANISH -> "Error al crear el APK"
@@ -10749,7 +11497,8 @@ object StringsE {
     }
     val playStoreExportFailureAssemble: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "组装 AAB 失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to assemble AAB"
+        AppLanguage.TURKISH -> "AAB birleştirilemedi"
+        AppLanguage.ENGLISH -> "Failed to assemble AAB"
         AppLanguage.ARABIC -> "فشل تجميع AAB"
         AppLanguage.PORTUGUESE -> "Falha ao montar o AAB"
         AppLanguage.SPANISH -> "Error al ensamblar el AAB"
@@ -10761,7 +11510,8 @@ object StringsE {
     }
     val playStoreExportFailureSign: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名 AAB 失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to sign AAB"
+        AppLanguage.TURKISH -> "AAB imzalanamadı"
+        AppLanguage.ENGLISH -> "Failed to sign AAB"
         AppLanguage.ARABIC -> "فشل توقيع AAB"
         AppLanguage.PORTUGUESE -> "Falha ao assinar o AAB"
         AppLanguage.SPANISH -> "Error al firmar el AAB"
@@ -10773,7 +11523,8 @@ object StringsE {
     }
     val playStoreExportFailureUnknown: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AAB 导出失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AAB export failed"
+        AppLanguage.TURKISH -> "AAB dışa aktarılamadı"
+        AppLanguage.ENGLISH -> "AAB export failed"
         AppLanguage.ARABIC -> "فشل تصدير AAB"
         AppLanguage.PORTUGUESE -> "Falha na exportação do AAB"
         AppLanguage.SPANISH -> "Error al exportar el AAB"
@@ -10785,7 +11536,8 @@ object StringsE {
     }
     val playStoreExportTechnicalDetails: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "技术细节"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Technical details"
+        AppLanguage.TURKISH -> "Teknik ayrıntılar"
+        AppLanguage.ENGLISH -> "Technical details"
         AppLanguage.ARABIC -> "التفاصيل التقنية"
         AppLanguage.PORTUGUESE -> "Detalhes técnicos"
         AppLanguage.SPANISH -> "Detalles técnicos"
@@ -10797,7 +11549,8 @@ object StringsE {
     }
     val playStoreExportRunning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在导出 AAB..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exporting AAB..."
+        AppLanguage.TURKISH -> "AAB dışa aktarılıyor..."
+        AppLanguage.ENGLISH -> "Exporting AAB..."
         AppLanguage.ARABIC -> "جاري تصدير AAB..."
         AppLanguage.PORTUGUESE -> "Exportando AAB..."
         AppLanguage.SPANISH -> "Exportando AAB..."
@@ -10809,7 +11562,8 @@ object StringsE {
     }
     val playStoreExportCancelled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已取消导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export cancelled"
+        AppLanguage.TURKISH -> "Dışa aktarma iptal edildi"
+        AppLanguage.ENGLISH -> "Export cancelled"
         AppLanguage.ARABIC -> "تم إلغاء التصدير"
         AppLanguage.PORTUGUESE -> "Exportação cancelada"
         AppLanguage.SPANISH -> "Exportación cancelada"
@@ -10821,7 +11575,8 @@ object StringsE {
     }
     val playStoreExportAabConfirmTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出 AAB"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export AAB"
+        AppLanguage.TURKISH -> "AAB Dışa Aktar"
+        AppLanguage.ENGLISH -> "Export AAB"
         AppLanguage.ARABIC -> "تصدير AAB"
         AppLanguage.PORTUGUESE -> "Exportar AAB"
         AppLanguage.SPANISH -> "Exportar AAB"
@@ -10833,7 +11588,8 @@ object StringsE {
     }
     val playStoreExportAabConfirmBody: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将跳转到导出页面，并自动为该应用构建 APK 并导出可上传 Google Play 的签名 AAB。是否继续?"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This opens the export page and automatically builds the APK and exports a signed AAB ready for Google Play. Continue?"
+        AppLanguage.TURKISH -> "Bu işlem dışa aktarma sayfasını açar, APK'yı otomatik olarak derler ve Google Play için hazır, imzalı bir AAB dışa aktarır. Devam edilsin mi?"
+        AppLanguage.ENGLISH -> "This opens the export page and automatically builds the APK and exports a signed AAB ready for Google Play. Continue?"
         AppLanguage.ARABIC -> "سيفتح صفحة التصدير ويبني APK تلقائياً ويصدّر AAB موقّعاً جاهزاً لـ Google Play. هل تريد المتابعة؟"
         AppLanguage.PORTUGUESE -> "Isso abre a página de exportação e cria automaticamente o APK e exporta um AAB assinado pronto para o Google Play. Continuar?"
         AppLanguage.SPANISH -> "Esto abre la página de exportación y crea automáticamente el APK y exporta un AAB firmado listo para Google Play. ¿Continuar?"
@@ -10845,7 +11601,8 @@ object StringsE {
     }
     val playStoreExportSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AAB 导出成功"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AAB Export Successful"
+        AppLanguage.TURKISH -> "AAB Dışa Aktarma Başarılı"
+        AppLanguage.ENGLISH -> "AAB Export Successful"
         AppLanguage.ARABIC -> "نجح تصدير AAB"
         AppLanguage.PORTUGUESE -> "AAB exportado com sucesso"
         AppLanguage.SPANISH -> "AAB exportado correctamente"
@@ -10857,7 +11614,8 @@ object StringsE {
     }
     val playStoreExportSuccessDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件已保存到："
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File saved to:"
+        AppLanguage.TURKISH -> "Dosyanın kaydedildiği yer:"
+        AppLanguage.ENGLISH -> "File saved to:"
         AppLanguage.ARABIC -> "تم حفظ الملف في:"
         AppLanguage.PORTUGUESE -> "Arquivo salvo em:"
         AppLanguage.SPANISH -> "Archivo guardado en:"
@@ -10869,7 +11627,8 @@ object StringsE {
     }
     val playStoreExportPreUploadHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件已通过本地完整性校验，可直接上传到 Play Console 内部测试轨道。如需额外保险，可在电脑上运行 bundletool validate 复查。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The file has passed local integrity checks and is ready to upload to the Play Console internal testing track. For extra safety you can also run 'bundletool validate' on a PC."
+        AppLanguage.TURKISH -> "Dosya yerel bütünlük denetimlerinden geçti ve Play Console dahili test kanalına yüklenmeye hazır. Ek güvenlik için bilgisayarda 'bundletool validate' komutunu da çalıştırabilirsiniz."
+        AppLanguage.ENGLISH -> "The file has passed local integrity checks and is ready to upload to the Play Console internal testing track. For extra safety you can also run 'bundletool validate' on a PC."
         AppLanguage.ARABIC -> "اجتاز الملف فحوصات السلامة المحلية وجاهز للرفع إلى مسار الاختبار الداخلي في Play Console. للمزيد من الأمان يمكنك تشغيل 'bundletool validate' على جهاز كمبيوتر."
         AppLanguage.PORTUGUESE -> "O arquivo passou nas verificações locais de integridade e está pronto para upload na faixa de testes internos do Play Console. Para mais segurança, você também pode executar 'bundletool validate' em um PC."
         AppLanguage.SPANISH -> "El archivo superó las comprobaciones locales de integridad y está listo para subirse a la pista de pruebas internas de Play Console. Como precaución extra, también puedes ejecutar 'bundletool validate' en un PC."
@@ -10881,7 +11640,8 @@ object StringsE {
     }
     val playStoreExportShare: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享 / 导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Share / Export"
+        AppLanguage.TURKISH -> "Paylaş / Dışa aktar"
+        AppLanguage.ENGLISH -> "Share / Export"
         AppLanguage.ARABIC -> "مشاركة / تصدير"
         AppLanguage.PORTUGUESE -> "Compartilhar / Exportar"
         AppLanguage.SPANISH -> "Compartir / Exportar"
@@ -10894,7 +11654,8 @@ object StringsE {
 
     val playStoreReportClean: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未检测到违规配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No violations detected"
+        AppLanguage.TURKISH -> "İhlal tespit edilmedi"
+        AppLanguage.ENGLISH -> "No violations detected"
         AppLanguage.ARABIC -> "لم يتم اكتشاف أي مخالفات"
         AppLanguage.PORTUGUESE -> "Nenhuma violação detectada"
         AppLanguage.SPANISH -> "No se detectaron infracciones"
@@ -10906,7 +11667,8 @@ object StringsE {
     }
     val playStoreReportCleanDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "本地配置审核通过。注意：Google Play 还会对应用内容（图标、URL、注入脚本）进行人工审核，本工具无法替代。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Local config audit passed. Note: Google Play also conducts content review (icons, URLs, injected scripts) which this tool cannot replace."
+        AppLanguage.TURKISH -> "Yerel yapılandırma denetimi başarılı. Not: Google Play ayrıca bu aracın yerini tutamayacağı bir içerik incelemesi (simgeler, URL'ler, enjekte edilen betikler) yapar."
+        AppLanguage.ENGLISH -> "Local config audit passed. Note: Google Play also conducts content review (icons, URLs, injected scripts) which this tool cannot replace."
         AppLanguage.ARABIC -> "تم اجتياز تدقيق التكوين المحلي. ملاحظة: تجري Google Play أيضًا مراجعة المحتوى (الأيقونات، عناوين URL، النصوص المحقونة) ولا يمكن لهذه الأداة استبدالها."
         AppLanguage.PORTUGUESE -> "A auditoria local de configuração passou. Observação: o Google Play também revisa o conteúdo (ícones, URLs, scripts injetados), o que esta ferramenta não substitui."
         AppLanguage.SPANISH -> "La auditoría local de configuración se superó. Nota: Google Play también revisa el contenido (iconos, URLs, scripts inyectados), y esta herramienta no lo sustituye."
@@ -10919,7 +11681,8 @@ object StringsE {
 
     val playStoreSeverityBlocker: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "严重"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "BLOCKER"
+        AppLanguage.TURKISH -> "ENGELLEYİCİ"
+        AppLanguage.ENGLISH -> "BLOCKER"
         AppLanguage.ARABIC -> "حرج"
         AppLanguage.PORTUGUESE -> "BLOQUEADOR"
         AppLanguage.SPANISH -> "BLOQUEANTE"
@@ -10931,7 +11694,8 @@ object StringsE {
     }
     val playStoreSeverityWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "警告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WARNING"
+        AppLanguage.TURKISH -> "UYARI"
+        AppLanguage.ENGLISH -> "WARNING"
         AppLanguage.ARABIC -> "تحذير"
         AppLanguage.PORTUGUESE -> "AVISO"
         AppLanguage.SPANISH -> "ADVERTENCIA"
@@ -10943,7 +11707,8 @@ object StringsE {
     }
     val playStoreSeverityInfo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "INFO"
+        AppLanguage.TURKISH -> "BİLGİ"
+        AppLanguage.ENGLISH -> "INFO"
         AppLanguage.ARABIC -> "معلومات"
         AppLanguage.PORTUGUESE -> "INFO"
         AppLanguage.SPANISH -> "INFO"
@@ -10956,7 +11721,8 @@ object StringsE {
 
     val playStoreAdviceTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Play 合规建议"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Play Policy Advice"
+        AppLanguage.TURKISH -> "Play Politikası Önerileri"
+        AppLanguage.ENGLISH -> "Play Policy Advice"
         AppLanguage.ARABIC -> "نصائح سياسة Play"
         AppLanguage.PORTUGUESE -> "Conselhos de Política do Play"
         AppLanguage.SPANISH -> "Consejos de Política de Play"
@@ -10968,7 +11734,8 @@ object StringsE {
     }
     val playStoreAdviceSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动检测可能影响上架的配置；阻塞项会阻止导出，警告项可确认后继续"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-checks configs that may affect review; blockers stop export, warnings need confirmation"
+        AppLanguage.TURKISH -> "İncelemeyi etkileyebilecek yapılandırmaları otomatik denetler; engelleyiciler dışa aktarmayı durdurur, uyarılar onay gerektirir"
+        AppLanguage.ENGLISH -> "Auto-checks configs that may affect review; blockers stop export, warnings need confirmation"
         AppLanguage.ARABIC -> "فحص تلقائي للإعدادات التي قد تؤثر على المراجعة؛ العناصر المانعة توقف التصدير والتحذيرات تحتاج تأكيدًا"
         AppLanguage.PORTUGUESE -> "Verifica automaticamente configurações que podem afetar a revisão; bloqueios impedem a exportação e avisos pedem confirmação"
         AppLanguage.SPANISH -> "Comprueba automáticamente configuraciones que pueden afectar la revisión; los bloqueos detienen la exportación y los avisos piden confirmación"
@@ -10980,7 +11747,8 @@ object StringsE {
     }
     fun playStoreAppCount(total: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "共 %d 个应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d apps"
+        AppLanguage.TURKISH -> "%d uygulama"
+        AppLanguage.ENGLISH -> "%d apps"
         AppLanguage.ARABIC -> "%d تطبيقات"
         AppLanguage.PORTUGUESE -> "%d apps"
         AppLanguage.SPANISH -> "%d apps"
@@ -10992,7 +11760,8 @@ object StringsE {
     }.let { String.format(it, total) }
     val playStoreChangeApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "更换应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Change app"
+        AppLanguage.TURKISH -> "Uygulamayı değiştir"
+        AppLanguage.ENGLISH -> "Change app"
         AppLanguage.ARABIC -> "تغيير التطبيق"
         AppLanguage.PORTUGUESE -> "Trocar app"
         AppLanguage.SPANISH -> "Cambiar app"
@@ -11004,7 +11773,8 @@ object StringsE {
     }
     val playStoreNoMatch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有匹配的应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No matching apps"
+        AppLanguage.TURKISH -> "Eşleşen uygulama yok"
+        AppLanguage.ENGLISH -> "No matching apps"
         AppLanguage.ARABIC -> "لا توجد تطبيقات مطابقة"
         AppLanguage.PORTUGUESE -> "Nenhum app correspondente"
         AppLanguage.SPANISH -> "No hay apps coincidentes"
@@ -11016,7 +11786,8 @@ object StringsE {
     }
     val playStoreHasApkHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已找到可用 APK。导出 AAB 时会先做一次增量构建以确保对应当前配置，未改动时速度很快。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "A built APK is available. AAB export first runs an incremental build to match the current config; it is fast when nothing changed."
+        AppLanguage.TURKISH -> "Derlenmiş bir APK mevcut. AAB dışa aktarma, mevcut yapılandırmayla eşleşmesi için önce artımlı derleme çalıştırır; hiçbir şey değişmediyse hızlıdır."
+        AppLanguage.ENGLISH -> "A built APK is available. AAB export first runs an incremental build to match the current config; it is fast when nothing changed."
         AppLanguage.ARABIC -> "يتوفر APK مبني. يبدأ تصدير AAB ببناء تزايدي ليطابق الإعدادات الحالية، ويكون سريعًا عندما لا يتغير شيء."
         AppLanguage.PORTUGUESE -> "Há um APK pronto. A exportação do AAB faz primeiro uma compilação incremental para corresponder à configuração atual; é rápida quando nada mudou."
         AppLanguage.SPANISH -> "Hay un APK listo. La exportación del AAB realiza primero una compilación incremental para coincidir con la configuración actual; es rápida si no hay cambios."
@@ -11028,7 +11799,8 @@ object StringsE {
     }
     val playStoreNoApkHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "尚未找到已构建 APK，导出时会先构建 APK 再打包 AAB。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No built APK found yet. Export will build an APK first, then package the AAB."
+        AppLanguage.TURKISH -> "Henüz derlenmiş APK bulunamadı. Dışa aktarma önce bir APK derleyecek, ardından AAB'yi paketleyecek."
+        AppLanguage.ENGLISH -> "No built APK found yet. Export will build an APK first, then package the AAB."
         AppLanguage.ARABIC -> "لم يتم العثور على APK مبني بعد. سيُبنى APK أولاً ثم يُحزم AAB."
         AppLanguage.PORTUGUESE -> "Nenhum APK pronto ainda. A exportação fará o APK primeiro e depois o AAB."
         AppLanguage.SPANISH -> "Aún no hay un APK listo. La exportación construirá el APK y luego empaquetará el AAB."
@@ -11040,7 +11812,8 @@ object StringsE {
     }
     val playStoreExportBlockedHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "存在阻塞问题，请先修复后再导出 AAB。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Blocking issues found. Fix them before exporting an AAB."
+        AppLanguage.TURKISH -> "Engelleyici sorunlar bulundu. AAB dışa aktarmadan önce bunları düzeltin."
+        AppLanguage.ENGLISH -> "Blocking issues found. Fix them before exporting an AAB."
         AppLanguage.ARABIC -> "توجد مشكلات مانعة. أصلحها قبل تصدير AAB."
         AppLanguage.PORTUGUESE -> "Há problemas bloqueantes. Corrija-os antes de exportar o AAB."
         AppLanguage.SPANISH -> "Hay problemas bloqueantes. Corrígelos antes de exportar el AAB."
@@ -11052,7 +11825,8 @@ object StringsE {
     }
     val playStoreFixBeforeExport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "先修复阻塞项"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fix blockers first"
+        AppLanguage.TURKISH -> "Önce engelleyicileri düzeltin"
+        AppLanguage.ENGLISH -> "Fix blockers first"
         AppLanguage.ARABIC -> "أصلح العناصر المانعة أولاً"
         AppLanguage.PORTUGUESE -> "Corrija os bloqueios primeiro"
         AppLanguage.SPANISH -> "Corrige los bloqueos primero"
@@ -11064,7 +11838,8 @@ object StringsE {
     }
     val playStoreExportWarningTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "仍要导出吗？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export anyway?"
+        AppLanguage.TURKISH -> "Yine de dışa aktarılsın mı?"
+        AppLanguage.ENGLISH -> "Export anyway?"
         AppLanguage.ARABIC -> "هل تريد التصدير على أي حال؟"
         AppLanguage.PORTUGUESE -> "Exportar mesmo assim?"
         AppLanguage.SPANISH -> "¿Exportar de todos modos?"
@@ -11076,7 +11851,8 @@ object StringsE {
     }
     val playStoreExportWarningBody: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到 %d 个警告项。它们不一定阻止导出，但可能影响 Google Play 审核。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d warning(s) found. They may not block export, but can affect Google Play review."
+        AppLanguage.TURKISH -> "%d uyarı bulundu. Dışa aktarmayı engellemeyebilirler ancak Google Play incelemesini etkileyebilirler."
+        AppLanguage.ENGLISH -> "%d warning(s) found. They may not block export, but can affect Google Play review."
         AppLanguage.ARABIC -> "تم العثور على %d تحذير(ات). قد لا تمنع التصدير، لكنها قد تؤثر على مراجعة Google Play."
         AppLanguage.PORTUGUESE -> "%d aviso(s) encontrado(s). Eles podem não bloquear a exportação, mas podem afetar a revisão do Google Play."
         AppLanguage.SPANISH -> "Se encontraron %d aviso(s). Puede que no bloqueen la exportación, pero pueden afectar la revisión de Google Play."
@@ -11088,7 +11864,8 @@ object StringsE {
     }
     val playStoreExportContinueAnyway: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "仍然导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export anyway"
+        AppLanguage.TURKISH -> "Yine de dışa aktar"
+        AppLanguage.ENGLISH -> "Export anyway"
         AppLanguage.ARABIC -> "التصدير على أي حال"
         AppLanguage.PORTUGUESE -> "Exportar mesmo assim"
         AppLanguage.SPANISH -> "Exportar de todos modos"
@@ -11100,7 +11877,8 @@ object StringsE {
     }
     val playStoreRecentAabs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最近导出的 AAB"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Recent AAB exports"
+        AppLanguage.TURKISH -> "Son AAB dışa aktarmaları"
+        AppLanguage.ENGLISH -> "Recent AAB exports"
         AppLanguage.ARABIC -> "عمليات تصدير AAB الأخيرة"
         AppLanguage.PORTUGUESE -> "Exportações AAB recentes"
         AppLanguage.SPANISH -> "Exportaciones AAB recientes"
@@ -11112,7 +11890,8 @@ object StringsE {
     }
     val apkExportPreflightTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出前检查"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export preflight"
+        AppLanguage.TURKISH -> "Dışa aktarma ön denetimi"
+        AppLanguage.ENGLISH -> "Export preflight"
         AppLanguage.ARABIC -> "فحص ما قبل التصدير"
         AppLanguage.PORTUGUESE -> "Verificação pré-exportação"
         AppLanguage.SPANISH -> "Verificación pre-exportación"
@@ -11124,7 +11903,8 @@ object StringsE {
     }
     val apkExportPreflightBlocked: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "发现 %d 个阻塞问题，修复后才能开始构建。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d blocking issue(s) found. Fix them before starting the build."
+        AppLanguage.TURKISH -> "%d engelleyici sorun bulundu. Derlemeyi başlatmadan önce bunları düzeltin."
+        AppLanguage.ENGLISH -> "%d blocking issue(s) found. Fix them before starting the build."
         AppLanguage.ARABIC -> "تم العثور على %d مشكلة مانعة. أصلحها قبل بدء البناء."
         AppLanguage.PORTUGUESE -> "%d problema(s) bloqueante(s) encontrado(s). Corrija-os antes de iniciar o build."
         AppLanguage.SPANISH -> "%d problema(s) bloqueante(s) encontrado(s). Corrígelos antes de iniciar la compilación."
@@ -11137,7 +11917,8 @@ object StringsE {
 
     val nEnabledOfTotal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d/%d 已启用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d/%d enabled"
+        AppLanguage.TURKISH -> "%d/%d etkin"
+        AppLanguage.ENGLISH -> "%d/%d enabled"
         AppLanguage.ARABIC -> "%d/%d مفعّل"
         AppLanguage.PORTUGUESE -> "%d/%d ativado(s)"
         AppLanguage.SPANISH -> "%d/%d activado(s)"
@@ -11150,7 +11931,8 @@ object StringsE {
 
     val frontendDetectFoundDistDir: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到已构建的输出目录: %s，可直接导入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Found a pre-built output directory: %s — ready to import as-is"
+        AppLanguage.TURKISH -> "Önceden derlenmiş bir çıktı dizini bulundu: %s — olduğu gibi içe aktarılmaya hazır"
+        AppLanguage.ENGLISH -> "Found a pre-built output directory: %s — ready to import as-is"
         AppLanguage.ARABIC -> "تم العثور على مجلد إخراج مُجهَّز: %s — جاهز للاستيراد مباشرة"
         AppLanguage.PORTUGUESE -> "Encontrado um diretório de saída pré-construído: %s — pronto para importar como está"
         AppLanguage.SPANISH -> "Se encontró un directorio de salida preconstruido: %s — listo para importar tal cual"
@@ -11162,7 +11944,8 @@ object StringsE {
     }
     val frontendDetectNoIndexHtml: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到 index.html 文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "index.html was not found"
+        AppLanguage.TURKISH -> "index.html bulunamadı"
+        AppLanguage.ENGLISH -> "index.html was not found"
         AppLanguage.ARABIC -> "لم يتم العثور على ملف index.html"
         AppLanguage.PORTUGUESE -> "index.html não encontrado"
         AppLanguage.SPANISH -> "index.html no encontrado"
@@ -11174,7 +11957,8 @@ object StringsE {
     }
     val frontendDetectStaticImport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到静态网站项目，将直接导入所有文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Detected a static-site project — every file will be imported as-is"
+        AppLanguage.TURKISH -> "Statik site projesi algılandı — tüm dosyalar olduğu gibi içe aktarılacak"
+        AppLanguage.ENGLISH -> "Detected a static-site project — every file will be imported as-is"
         AppLanguage.ARABIC -> "تم اكتشاف مشروع موقع ثابت — سيتم استيراد كل الملفات كما هي"
         AppLanguage.PORTUGUESE -> "Detectado um projeto de site estático — todos os arquivos serão importados como estão"
         AppLanguage.SPANISH -> "Detectado un proyecto de sitio estático — todos los archivos se importarán tal cual"
@@ -11186,7 +11970,8 @@ object StringsE {
     }
     val frontendDetectNoPackageJson: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到 package.json 文件，也没有检测到静态文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No package.json found, and no static assets were detected either"
+        AppLanguage.TURKISH -> "package.json bulunamadı, statik varlık da algılanmadı"
+        AppLanguage.ENGLISH -> "No package.json found, and no static assets were detected either"
         AppLanguage.ARABIC -> "لم يتم العثور على package.json ولا على أي ملفات ثابتة"
         AppLanguage.PORTUGUESE -> "Nenhum package.json encontrado, e nenhum arquivo estático foi detectado"
         AppLanguage.SPANISH -> "No se encontró package.json, ni se detectaron archivos estáticos"
@@ -11198,7 +11983,8 @@ object StringsE {
     }
     val frontendDetectInvalidPackageJson: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "package.json 格式错误: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "package.json is malformed: %s"
+        AppLanguage.TURKISH -> "package.json hatalı biçimlendirilmiş: %s"
+        AppLanguage.ENGLISH -> "package.json is malformed: %s"
         AppLanguage.ARABIC -> "ملف package.json غير صالح: %s"
         AppLanguage.PORTUGUESE -> "package.json mal formatado: %s"
         AppLanguage.SPANISH -> "package.json mal formado: %s"
@@ -11210,7 +11996,8 @@ object StringsE {
     }
     val frontendDetectNoDistFolder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未检测到构建输出目录（dist/build）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No build output directory (dist/build) detected"
+        AppLanguage.TURKISH -> "Derleme çıktı dizini (dist/build) algılanmadı"
+        AppLanguage.ENGLISH -> "No build output directory (dist/build) detected"
         AppLanguage.ARABIC -> "لم يتم اكتشاف مجلد إخراج البناء (dist/build)"
         AppLanguage.PORTUGUESE -> "Nenhum diretório de saída de build (dist/build) detectado"
         AppLanguage.SPANISH -> "No se detectó directorio de salida de compilación (dist/build)"
@@ -11222,7 +12009,8 @@ object StringsE {
     }
     val frontendDetectNoDistSuggestion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请先在电脑上运行 npm run build 构建项目，然后导入构建后的文件夹"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run `npm run build` on your computer first, then import the produced folder"
+        AppLanguage.TURKISH -> "Önce bilgisayarınızda `npm run build` komutunu çalıştırın, ardından oluşan klasörü içe aktarın"
+        AppLanguage.ENGLISH -> "Run `npm run build` on your computer first, then import the produced folder"
         AppLanguage.ARABIC -> "نفّذ `npm run build` على الكمبيوتر أولًا، ثم استورد المجلد الناتج"
         AppLanguage.PORTUGUESE -> "Execute `npm run build` no computador primeiro, depois importe a pasta gerada"
         AppLanguage.SPANISH -> "Ejecuta `npm run build` en tu computadora primero, luego importa la carpeta generada"
@@ -11234,7 +12022,8 @@ object StringsE {
     }
     val frontendDetectConfigureEnvVar: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请配置环境变量 %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please configure environment variable %s"
+        AppLanguage.TURKISH -> "Lütfen %s ortam değişkenini yapılandırın"
+        AppLanguage.ENGLISH -> "Please configure environment variable %s"
         AppLanguage.ARABIC -> "يرجى ضبط متغير البيئة %s"
         AppLanguage.PORTUGUESE -> "Configure a variável de ambiente %s"
         AppLanguage.SPANISH -> "Configura la variable de entorno %s"
@@ -11246,7 +12035,8 @@ object StringsE {
     }
     val frontendSuggestBackendDetected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到 %s 后端框架，建议使用 Node.js 应用模式打包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Detected %s backend framework — packaging as a Node.js app is recommended"
+        AppLanguage.TURKISH -> "%s arka uç çatısı algılandı — Node.js uygulaması olarak paketlemeniz önerilir"
+        AppLanguage.ENGLISH -> "Detected %s backend framework — packaging as a Node.js app is recommended"
         AppLanguage.ARABIC -> "تم اكتشاف إطار خلفي %s — يُنصح بالتعبئة كتطبيق Node.js"
         AppLanguage.PORTUGUESE -> "Detectado o framework backend %s — empacotar como app Node.js é recomendado"
         AppLanguage.SPANISH -> "Detectado el framework backend %s — se recomienda empaquetar como app Node.js"
@@ -11258,7 +12048,8 @@ object StringsE {
     }
     val frontendSuggestSsrDetected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到 SSR 框架，需要 Node.js 运行时或切换到静态导出模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "SSR framework detected — needs the Node.js runtime, or switch to static export"
+        AppLanguage.TURKISH -> "SSR çatısı algılandı — Node.js çalışma zamanı gerekir veya statik dışa aktarmaya geçin"
+        AppLanguage.ENGLISH -> "SSR framework detected — needs the Node.js runtime, or switch to static export"
         AppLanguage.ARABIC -> "تم اكتشاف إطار SSR — يحتاج وقت تشغيل Node.js أو التحوّل إلى وضع التصدير الثابت"
         AppLanguage.PORTUGUESE -> "Framework SSR detectado — precisa do runtime do Node.js, ou mude para exportação estática"
         AppLanguage.SPANISH -> "Framework SSR detectado — necesita el runtime de Node.js, o cambia a exportación estática"
@@ -11270,7 +12061,8 @@ object StringsE {
     }
     val frontendSuggestBackendEntry: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "后端入口文件: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Backend entry file: %s"
+        AppLanguage.TURKISH -> "Arka uç giriş dosyası: %s"
+        AppLanguage.ENGLISH -> "Backend entry file: %s"
         AppLanguage.ARABIC -> "ملف الدخول للخلفية: %s"
         AppLanguage.PORTUGUESE -> "Arquivo de entrada do backend: %s"
         AppLanguage.SPANISH -> "Archivo de entrada del backend: %s"
@@ -11282,7 +12074,8 @@ object StringsE {
     }
     val frontendSuggestRunBuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请先在电脑上构建项目：npm run build"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build the project on your computer first: npm run build"
+        AppLanguage.TURKISH -> "Önce projeyi bilgisayarınızda derleyin: npm run build"
+        AppLanguage.ENGLISH -> "Build the project on your computer first: npm run build"
         AppLanguage.ARABIC -> "ابنِ المشروع على الكمبيوتر أولًا: npm run build"
         AppLanguage.PORTUGUESE -> "Construa o projeto no computador primeiro: npm run build"
         AppLanguage.SPANISH -> "Compila el proyecto en tu computadora primero: npm run build"
@@ -11294,7 +12087,8 @@ object StringsE {
     }
     val frontendSuggestSelectDist: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "然后选择构建输出目录（通常是 dist 或 build）导入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Then pick the build output directory (usually dist or build) to import"
+        AppLanguage.TURKISH -> "Ardından içe aktarmak için derleme çıktı dizinini (genellikle dist veya build) seçin"
+        AppLanguage.ENGLISH -> "Then pick the build output directory (usually dist or build) to import"
         AppLanguage.ARABIC -> "ثم اختر مجلد إخراج البناء (عادةً dist أو build) للاستيراد"
         AppLanguage.PORTUGUESE -> "Depois escolha o diretório de saída do build (geralmente dist ou build) para importar"
         AppLanguage.SPANISH -> "Luego elige el directorio de salida de compilación (normalmente dist o build) para importar"
@@ -11306,7 +12100,8 @@ object StringsE {
     }
     val frontendSuggestEnvVars: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到 %d 个环境变量需要配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Detected %d environment variable(s) that need to be configured"
+        AppLanguage.TURKISH -> "Yapılandırılması gereken %d ortam değişkeni algılandı"
+        AppLanguage.ENGLISH -> "Detected %d environment variable(s) that need to be configured"
         AppLanguage.ARABIC -> "تم اكتشاف %d متغير بيئة بحاجة إلى ضبط"
         AppLanguage.PORTUGUESE -> "Detectadas %d variável(is) de ambiente que precisam ser configuradas"
         AppLanguage.SPANISH -> "Detectadas %d variable(s) de entorno que deben configurarse"
@@ -11318,7 +12113,8 @@ object StringsE {
     }
     val frontendSuggestDbWithNode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到数据库依赖，Node.js 模式下可使用 SQLite"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Database dependency detected — SQLite is available in Node.js mode"
+        AppLanguage.TURKISH -> "Veritabanı bağımlılığı algılandı — Node.js modunda SQLite kullanılabilir"
+        AppLanguage.ENGLISH -> "Database dependency detected — SQLite is available in Node.js mode"
         AppLanguage.ARABIC -> "تم اكتشاف تبعية قاعدة بيانات — يمكن استخدام SQLite في وضع Node.js"
         AppLanguage.PORTUGUESE -> "Dependência de banco de dados detectada — SQLite está disponível no modo Node.js"
         AppLanguage.SPANISH -> "Dependencia de base de datos detectada — SQLite está disponible en modo Node.js"
@@ -11330,7 +12126,8 @@ object StringsE {
     }
     val frontendSuggestDbStaticOnly: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到数据库依赖，纯静态模式无法使用后端数据库"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Database dependency detected — a pure static build cannot use a backend database"
+        AppLanguage.TURKISH -> "Veritabanı bağımlılığı algılandı — tamamen statik bir derleme arka uç veritabanı kullanamaz"
+        AppLanguage.ENGLISH -> "Database dependency detected — a pure static build cannot use a backend database"
         AppLanguage.ARABIC -> "تم اكتشاف تبعية قاعدة بيانات — لا يمكن لوضع ثابت بحت استخدام قاعدة بيانات خلفية"
         AppLanguage.PORTUGUESE -> "Dependência de banco de dados detectada — um build puramente estático não pode usar um banco de dados backend"
         AppLanguage.SPANISH -> "Dependencia de base de datos detectada — una compilación puramente estática no puede usar una base de datos backend"
@@ -11343,7 +12140,8 @@ object StringsE {
 
     val scrapeAnalyzing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分析页面结构..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Analysing page structure..."
+        AppLanguage.TURKISH -> "Sayfa yapısı analiz ediliyor..."
+        AppLanguage.ENGLISH -> "Analysing page structure..."
         AppLanguage.ARABIC -> "تحليل بنية الصفحة..."
         AppLanguage.PORTUGUESE -> "Analisando a estrutura da página..."
         AppLanguage.SPANISH -> "Analizando la estructura de la página..."
@@ -11356,7 +12154,8 @@ object StringsE {
 
     val scrapeDownloadingProgress: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载中: %d 个文件..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading: %d file(s)..."
+        AppLanguage.TURKISH -> "İndiriliyor: %d dosya..."
+        AppLanguage.ENGLISH -> "Downloading: %d file(s)..."
         AppLanguage.ARABIC -> "جارٍ التنزيل: %d ملف..."
         AppLanguage.PORTUGUESE -> "Baixando: %d arquivo(s)..."
         AppLanguage.SPANISH -> "Descargando: %d archivo(s)..."
@@ -11368,7 +12167,8 @@ object StringsE {
     }
     val scrapeRewritingPaths: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重写资源路径..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Rewriting asset paths..."
+        AppLanguage.TURKISH -> "Varlık yolları yeniden yazılıyor..."
+        AppLanguage.ENGLISH -> "Rewriting asset paths..."
         AppLanguage.ARABIC -> "إعادة كتابة مسارات الموارد..."
         AppLanguage.PORTUGUESE -> "Reescrevendo caminhos de recursos..."
         AppLanguage.SPANISH -> "Reescribiendo rutas de recursos..."
@@ -11380,7 +12180,8 @@ object StringsE {
     }
     val scrapeComplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完成: %d 个文件, %d KB"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Done: %d file(s), %d KB"
+        AppLanguage.TURKISH -> "Tamamlandı: %d dosya, %d KB"
+        AppLanguage.ENGLISH -> "Done: %d file(s), %d KB"
         AppLanguage.ARABIC -> "اكتمل: %d ملف، %d ك.بايت"
         AppLanguage.PORTUGUESE -> "Concluído: %d arquivo(s), %d KB"
         AppLanguage.SPANISH -> "Completado: %d archivo(s), %d KB"
@@ -11392,7 +12193,8 @@ object StringsE {
     }
     val scrapeFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "抓取失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scrape failed: %s"
+        AppLanguage.TURKISH -> "Sayfa kazıma başarısız: %s"
+        AppLanguage.ENGLISH -> "Scrape failed: %s"
         AppLanguage.ARABIC -> "فشل النسخ: %s"
         AppLanguage.PORTUGUESE -> "Falha na extração: %s"
         AppLanguage.SPANISH -> "Error en la extracción: %s"
@@ -11405,7 +12207,8 @@ object StringsE {
 
     val pwaAnalyzeEmptyPage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "站点返回了空页面，无法完成分析"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The site returned an empty page; analysis can't continue"
+        AppLanguage.TURKISH -> "Site boş bir sayfa döndürdü; analize devam edilemiyor"
+        AppLanguage.ENGLISH -> "The site returned an empty page; analysis can't continue"
         AppLanguage.ARABIC -> "أعاد الموقع صفحة فارغة، فلا يمكن إكمال التحليل"
         AppLanguage.PORTUGUESE -> "O site retornou uma página vazia; a análise não pode continuar"
         AppLanguage.SPANISH -> "El sitio devolvió una página vacía; el análisis no puede continuar"
@@ -11417,7 +12220,8 @@ object StringsE {
     }
     val pwaAnalyzeFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分析失败: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Analysis failed: %s"
+        AppLanguage.TURKISH -> "Analiz başarısız: %s"
+        AppLanguage.ENGLISH -> "Analysis failed: %s"
         AppLanguage.ARABIC -> "فشل التحليل: %s"
         AppLanguage.PORTUGUESE -> "Falha na análise: %s"
         AppLanguage.SPANISH -> "Error en el análisis: %s"
@@ -11429,7 +12233,8 @@ object StringsE {
     }
     val pwaAnalyzeUnknownError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未知错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unknown error"
+        AppLanguage.TURKISH -> "Bilinmeyen hata"
+        AppLanguage.ENGLISH -> "Unknown error"
         AppLanguage.ARABIC -> "خطأ غير معروف"
         AppLanguage.PORTUGUESE -> "Erro desconhecido"
         AppLanguage.SPANISH -> "Error desconocido"
@@ -11442,7 +12247,8 @@ object StringsE {
 
     val integrityInstallerSource: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装来源: %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Installer source: %s"
+        AppLanguage.TURKISH -> "Yükleyici kaynağı: %s"
+        AppLanguage.ENGLISH -> "Installer source: %s"
         AppLanguage.ARABIC -> "مصدر التثبيت: %s"
         AppLanguage.PORTUGUESE -> "Origem da instalação: %s"
         AppLanguage.SPANISH -> "Origen de la instalación: %s"
@@ -11454,7 +12260,8 @@ object StringsE {
     }
     val integrityInstallerUnknown: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未知"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "unknown"
+        AppLanguage.TURKISH -> "bilinmiyor"
+        AppLanguage.ENGLISH -> "unknown"
         AppLanguage.ARABIC -> "غير معروف"
         AppLanguage.PORTUGUESE -> "desconhecido"
         AppLanguage.SPANISH -> "desconocido"
@@ -11466,7 +12273,8 @@ object StringsE {
     }
     val integrityInstallerCannotDetect: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法获取安装来源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Couldn't determine the installer source"
+        AppLanguage.TURKISH -> "Yükleyici kaynağı belirlenemedi"
+        AppLanguage.ENGLISH -> "Couldn't determine the installer source"
         AppLanguage.ARABIC -> "تعذّر تحديد مصدر التثبيت"
         AppLanguage.PORTUGUESE -> "Não foi possível determinar a origem da instalação"
         AppLanguage.SPANISH -> "No se pudo determinar el origen de la instalación"
@@ -11479,7 +12287,8 @@ object StringsE {
 
     val errorPageModeSuppressed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "屏蔽错误信息"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Suppress Errors"
+        AppLanguage.TURKISH -> "Hataları Bastır"
+        AppLanguage.ENGLISH -> "Suppress Errors"
         AppLanguage.ARABIC -> "إخفاء معلومات الخطأ"
         AppLanguage.PORTUGUESE -> "Suprimir Erros"
         AppLanguage.SPANISH -> "Suprimir Errores"
@@ -11492,7 +12301,8 @@ object StringsE {
 
     val printStarted: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打印对话框已打开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Print dialog opened"
+        AppLanguage.TURKISH -> "Yazdırma iletişim kutusu açıldı"
+        AppLanguage.ENGLISH -> "Print dialog opened"
         AppLanguage.ARABIC -> "تم فتح مربع حوار الطباعة"
         AppLanguage.PORTUGUESE -> "Caixa de diálogo de impressão aberta"
         AppLanguage.SPANISH -> "Cuadro de diálogo de impresión abierto"
@@ -11505,7 +12315,8 @@ object StringsE {
 
     val printNotAvailable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打印功能不可用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Printing is not available"
+        AppLanguage.TURKISH -> "Yazdırma kullanılamıyor"
+        AppLanguage.ENGLISH -> "Printing is not available"
         AppLanguage.ARABIC -> "الطباعة غير متاحة"
         AppLanguage.PORTUGUESE -> "A impressão não está disponível"
         AppLanguage.SPANISH -> "La impresión no está disponible"
@@ -11518,7 +12329,8 @@ object StringsE {
 
     val printFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打印失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Print failed"
+        AppLanguage.TURKISH -> "Yazdırma başarısız"
+        AppLanguage.ENGLISH -> "Print failed"
         AppLanguage.ARABIC -> "فشل الطباعة"
         AppLanguage.PORTUGUESE -> "Falha na impressão"
         AppLanguage.SPANISH -> "Error al imprimir"
@@ -11531,7 +12343,8 @@ object StringsE {
 
     val printPreparing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在准备打印..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preparing print..."
+        AppLanguage.TURKISH -> "Yazdırma hazırlanıyor..."
+        AppLanguage.ENGLISH -> "Preparing print..."
         AppLanguage.ARABIC -> "جاري تحضير الطباعة..."
         AppLanguage.PORTUGUESE -> "Preparando impressão..."
         AppLanguage.SPANISH -> "Preparando la impresión..."
@@ -11544,7 +12357,8 @@ object StringsE {
 
     val printDocument: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文档"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Document"
+        AppLanguage.TURKISH -> "Belge"
+        AppLanguage.ENGLISH -> "Document"
         AppLanguage.ARABIC -> "مستند"
         AppLanguage.PORTUGUESE -> "Documento"
         AppLanguage.SPANISH -> "Documento"
@@ -11557,7 +12371,8 @@ object StringsE {
 
     val enablePrintBridgeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打印支持"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Print Support"
+        AppLanguage.TURKISH -> "Yazdırma Desteği"
+        AppLanguage.ENGLISH -> "Print Support"
         AppLanguage.ARABIC -> "دعم الطباعة"
         AppLanguage.PORTUGUESE -> "Suporte à Impressão"
         AppLanguage.SPANISH -> "Soporte de Impresión"
@@ -11570,7 +12385,8 @@ object StringsE {
 
     val enablePrintBridgeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拦截 window.print() 并唤起系统打印对话框，支持网页打印和 PDF 导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Intercept window.print() to open the system print dialog, supporting web page printing and PDF export"
+        AppLanguage.TURKISH -> "Sistem yazdırma iletişim kutusunu açmak için window.print() çağrısını yakalar; web sayfası yazdırmayı ve PDF dışa aktarmayı destekler"
+        AppLanguage.ENGLISH -> "Intercept window.print() to open the system print dialog, supporting web page printing and PDF export"
         AppLanguage.ARABIC -> "اعتراض window.print() لفتح مربع حوار طباعة النظام، يدعم طباعة صفحات الويب وتصدير PDF"
         AppLanguage.PORTUGUESE -> "Interceptar window.print() para abrir a caixa de diálogo de impressão do sistema, com suporte a impressão de páginas web e exportação em PDF"
         AppLanguage.SPANISH -> "Interceptar window.print() para abrir el cuadro de diálogo de impresión del sistema, permitiendo imprimir páginas web y exportar a PDF"
@@ -11582,7 +12398,8 @@ object StringsE {
     }
     val enableMediaSessionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体会话集成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media Session Integration"
+        AppLanguage.TURKISH -> "Medya Oturumu Entegrasyonu"
+        AppLanguage.ENGLISH -> "Media Session Integration"
         AppLanguage.ARABIC -> "تكامل جلسة الوسائط"
         AppLanguage.PORTUGUESE -> "Integração de Sessão de Mídia"
         AppLanguage.SPANISH -> "Integración de Sesión de Medios"
@@ -11594,7 +12411,8 @@ object StringsE {
     }
     val enableMediaSessionDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将网页媒体桥接到系统通知栏和锁屏控制，支持蓝牙耳机、Android Auto"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bridge web media to system notification and lock-screen controls (Bluetooth, Android Auto)"
+        AppLanguage.TURKISH -> "Web medyasını sistem bildirimine ve kilit ekranı denetimlerine bağlar (Bluetooth, Android Auto)"
+        AppLanguage.ENGLISH -> "Bridge web media to system notification and lock-screen controls (Bluetooth, Android Auto)"
         AppLanguage.ARABIC -> "ربط وسائط الويب بإشعارات النظام والتحكم في شاشة القفل (Bluetooth، Android Auto)"
         AppLanguage.PORTUGUESE -> "Conectar mídia da web aos controles de notificação do sistema e tela de bloqueio (Bluetooth, Android Auto)"
         AppLanguage.SPANISH -> "Conectar medios web a controles de notificación del sistema y pantalla de bloqueo (Bluetooth, Android Auto)"
@@ -11606,7 +12424,8 @@ object StringsE {
     }
     val backgroundMediaPlaybackTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "后台继续播放"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep playing in background"
+        AppLanguage.TURKISH -> "Arka planda çalmaya devam et"
+        AppLanguage.ENGLISH -> "Keep playing in background"
         AppLanguage.ARABIC -> "متابعة التشغيل في الخلفية"
         AppLanguage.PORTUGUESE -> "Continuar a reproduzir em segundo plano"
         AppLanguage.SPANISH -> "Seguir reproduciendo en segundo plano"
@@ -11618,7 +12437,8 @@ object StringsE {
     }
     val audioMixingTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "与其他应用同时播放"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Play alongside other apps"
+        AppLanguage.TURKISH -> "Diğer uygulamalarla birlikte çal"
+        AppLanguage.ENGLISH -> "Play alongside other apps"
         AppLanguage.ARABIC -> "التشغيل بالتزامن مع التطبيقات الأخرى"
         AppLanguage.PORTUGUESE -> "Reproduzir junto com outros apps"
         AppLanguage.SPANISH -> "Reproducir junto con otras apps"
@@ -11631,7 +12451,8 @@ object StringsE {
 
     val audioMixingDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通过 GeckoView 播放网页声音，让其他应用也能同时播放"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use GeckoView to play web audio alongside other apps"
+        AppLanguage.TURKISH -> "Web sesini diğer uygulamalarla birlikte çalmak için GeckoView kullan"
+        AppLanguage.ENGLISH -> "Use GeckoView to play web audio alongside other apps"
         AppLanguage.ARABIC -> "استخدم GeckoView لتشغيل صوت الويب بالتزامن مع التطبيقات الأخرى"
         AppLanguage.PORTUGUESE -> "Use o GeckoView para reproduzir áudio da web junto com outros apps"
         AppLanguage.SPANISH -> "Usa GeckoView para reproducir audio web junto con otras apps"
@@ -11644,7 +12465,8 @@ object StringsE {
 
     val audioMixingEnableDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此应用的预览和导出将使用 GeckoView。网页声音可以和其他应用同时播放。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This app will use GeckoView for preview and export. Web audio can play alongside other apps."
+        AppLanguage.TURKISH -> "Bu uygulama önizleme ve dışa aktarma için GeckoView kullanacak. Web sesi diğer uygulamalarla birlikte çalabilir."
+        AppLanguage.ENGLISH -> "This app will use GeckoView for preview and export. Web audio can play alongside other apps."
         AppLanguage.ARABIC -> "سيستخدم هذا التطبيق GeckoView للمعاينة والتصدير. يمكن تشغيل صوت الويب بالتزامن مع التطبيقات الأخرى."
         AppLanguage.PORTUGUESE -> "Este app usará GeckoView na prévia e na exportação. O áudio da web poderá tocar junto com outros apps."
         AppLanguage.SPANISH -> "Esta app usará GeckoView en la vista previa y al exportar. El audio web podrá sonar junto con otras apps."
@@ -11657,7 +12479,8 @@ object StringsE {
 
     val audioMixingDisableDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此应用的预览和导出将切换到系统 WebView，并使用其音频焦点策略。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This app will switch to System WebView for preview and export and use its audio focus policy."
+        AppLanguage.TURKISH -> "Bu uygulama önizleme ve dışa aktarma için System WebView'e geçecek ve onun ses odağı politikasını kullanacak."
+        AppLanguage.ENGLISH -> "This app will switch to System WebView for preview and export and use its audio focus policy."
         AppLanguage.ARABIC -> "سينتقل هذا التطبيق إلى WebView الخاص بالنظام للمعاينة والتصدير وسيستخدم سياسة التركيز الصوتي الخاصة به."
         AppLanguage.PORTUGUESE -> "Este app passará a usar o WebView do sistema na prévia e na exportação, com a política de foco de áudio correspondente."
         AppLanguage.SPANISH -> "Esta app pasará al WebView del sistema para la vista previa y la exportación, y usará su política de foco de audio."
@@ -11670,7 +12493,8 @@ object StringsE {
 
     val audioMixingEchRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前 ECH 需要 GeckoView。关闭 ECH 后即可切换到系统 WebView。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "ECH currently requires GeckoView. Turn off ECH to switch to System WebView."
+        AppLanguage.TURKISH -> "ECH şu anda GeckoView gerektiriyor. System WebView'e geçmek için ECH'yi kapatın."
+        AppLanguage.ENGLISH -> "ECH currently requires GeckoView. Turn off ECH to switch to System WebView."
         AppLanguage.ARABIC -> "تتطلب ميزة ECH حاليًا GeckoView. أوقف ECH للانتقال إلى WebView الخاص بالنظام."
         AppLanguage.PORTUGUESE -> "O ECH requer GeckoView. Desative o ECH para mudar para o WebView do sistema."
         AppLanguage.SPANISH -> "ECH requiere GeckoView. Desactiva ECH para cambiar al WebView del sistema."
@@ -11683,7 +12507,8 @@ object StringsE {
 
     val backgroundMediaPlaybackDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "离开应用后，正在播放的声音会继续。通知栏可以暂停。画面会停，回到应用后从刚才的进度接着播"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Audio that is already playing continues after you leave. Pause it from the notification. The picture stops until you come back, then picks up where it left off"
+        AppLanguage.TURKISH -> "Çalmakta olan ses siz ayrıldıktan sonra da devam eder. Bildirimden duraklatabilirsiniz. Görüntü siz dönene kadar durur, sonra kaldığı yerden devam eder"
+        AppLanguage.ENGLISH -> "Audio that is already playing continues after you leave. Pause it from the notification. The picture stops until you come back, then picks up where it left off"
         AppLanguage.ARABIC -> "يستمر الصوت الذي يعمل عند مغادرة التطبيق. يمكن إيقافه من الإشعار. تتوقف الصورة حتى تعود، ثم تكمل من حيث توقفت"
         AppLanguage.PORTUGUESE -> "O áudio que já está a tocar continua quando sai da aplicação. Pause pelo aviso. A imagem para até voltar e retoma de onde ficou"
         AppLanguage.SPANISH -> "El audio que ya se está reproduciendo continúa al salir. Puedes pausarlo desde la notificación. La imagen se detiene hasta que vuelves y sigue desde el mismo punto"
@@ -11695,7 +12520,8 @@ object StringsE {
     }
     val previewBackendAppIntro: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此项目是 %s 后端应用。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This project is a %s backend app."
+        AppLanguage.TURKISH -> "Bu proje bir %s arka uç uygulaması."
+        AppLanguage.ENGLISH -> "This project is a %s backend app."
         AppLanguage.ARABIC -> "هذا المشروع تطبيق خلفي بإطار %s."
         AppLanguage.PORTUGUESE -> "Este projeto é um app backend %s."
         AppLanguage.SPANISH -> "Este proyecto es una app backend %s."
@@ -11708,7 +12534,8 @@ object StringsE {
 
     val previewEntryNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到入口文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Entry file not found"
+        AppLanguage.TURKISH -> "Giriş dosyası bulunamadı"
+        AppLanguage.ENGLISH -> "Entry file not found"
         AppLanguage.ARABIC -> "لم يُعثر على ملف الدخول"
         AppLanguage.PORTUGUESE -> "Arquivo de entrada não encontrado"
         AppLanguage.SPANISH -> "Archivo de entrada no encontrado"
@@ -11721,7 +12548,8 @@ object StringsE {
 
     val previewFileNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件不存在：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File not found: %s"
+        AppLanguage.TURKISH -> "Dosya bulunamadı: %s"
+        AppLanguage.ENGLISH -> "File not found: %s"
         AppLanguage.ARABIC -> "الملف غير موجود: %s"
         AppLanguage.PORTUGUESE -> "Arquivo não encontrado: %s"
         AppLanguage.SPANISH -> "Archivo no encontrado: %s"
@@ -11734,7 +12562,8 @@ object StringsE {
 
     val previewFileUnreadable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法读取文件内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unable to read file contents"
+        AppLanguage.TURKISH -> "Dosya içeriği okunamıyor"
+        AppLanguage.ENGLISH -> "Unable to read file contents"
         AppLanguage.ARABIC -> "تعذّرت قراءة محتوى الملف"
         AppLanguage.PORTUGUESE -> "Não foi possível ler o conteúdo do arquivo"
         AppLanguage.SPANISH -> "No se pudo leer el contenido del archivo"
@@ -11747,7 +12576,8 @@ object StringsE {
 
     val previewGoBinaryMissingBadge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "缺少预编译二进制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Missing precompiled binary"
+        AppLanguage.TURKISH -> "Önceden derlenmiş ikili dosya eksik"
+        AppLanguage.ENGLISH -> "Missing precompiled binary"
         AppLanguage.ARABIC -> "ملف ثنائي مُترجَم مفقود"
         AppLanguage.PORTUGUESE -> "Binário pré-compilado ausente"
         AppLanguage.SPANISH -> "Binario precompilado faltante"
@@ -11760,7 +12590,8 @@ object StringsE {
 
     val previewGoBinaryReadyBadge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可运行二进制已就绪：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runnable binary ready: %s"
+        AppLanguage.TURKISH -> "Çalıştırılabilir ikili dosya hazır: %s"
+        AppLanguage.ENGLISH -> "Runnable binary ready: %s"
         AppLanguage.ARABIC -> "الملف الثنائي القابل للتشغيل جاهز: %s"
         AppLanguage.PORTUGUESE -> "Binário executável pronto: %s"
         AppLanguage.SPANISH -> "Binario ejecutable listo: %s"
@@ -11773,7 +12604,8 @@ object StringsE {
 
     val previewGoNoGoMod: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无 go.mod"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No go.mod"
+        AppLanguage.TURKISH -> "go.mod yok"
+        AppLanguage.ENGLISH -> "No go.mod"
         AppLanguage.ARABIC -> "لا يوجد go.mod"
         AppLanguage.PORTUGUESE -> "Sem go.mod"
         AppLanguage.SPANISH -> "Sin go.mod"
@@ -11786,7 +12618,8 @@ object StringsE {
 
     val previewGoTipNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前 GO_APP 仅支持运行预编译二进制。请先为目标 ABI 构建可执行文件。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "GO_APP currently only runs precompiled binaries. Build an executable for the target ABI first."
+        AppLanguage.TURKISH -> "GO_APP şu anda yalnızca önceden derlenmiş ikili dosyaları çalıştırır. Önce hedef ABI için bir çalıştırılabilir dosya derleyin."
+        AppLanguage.ENGLISH -> "GO_APP currently only runs precompiled binaries. Build an executable for the target ABI first."
         AppLanguage.ARABIC -> "يشغّل GO_APP حاليًا الملفات الثنائية المُترجَمة مسبقًا فقط. ابنِ ملفًا تنفيذيًا لمعمارية الـ ABI المستهدفة أولاً."
         AppLanguage.PORTUGUESE -> "O GO_APP atualmente executa apenas binários pré-compilados. Compile um executável para a ABI de destino primeiro."
         AppLanguage.SPANISH -> "GO_APP actualmente solo ejecuta binarios precompilados. Compila un ejecutable para la ABI de destino primero."
@@ -11799,7 +12632,8 @@ object StringsE {
 
     val previewGoTipReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已检测到可运行二进制（%s），可直接启动服务器。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "A runnable binary was detected (%s); the server can start directly."
+        AppLanguage.TURKISH -> "Çalıştırılabilir bir ikili dosya algılandı (%s); sunucu doğrudan başlatılabilir."
+        AppLanguage.ENGLISH -> "A runnable binary was detected (%s); the server can start directly."
         AppLanguage.ARABIC -> "تم اكتشاف ملف ثنائي قابل للتشغيل (%s)؛ يمكن تشغيل الخادم مباشرة."
         AppLanguage.PORTUGUESE -> "Um binário executável foi detectado (%s); o servidor pode iniciar diretamente."
         AppLanguage.SPANISH -> "Se detectó un binario ejecutable (%s); el servidor puede iniciar directamente."
@@ -11812,7 +12646,8 @@ object StringsE {
 
     val previewNodeNeedRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要下载 Node.js 运行时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js runtime required"
+        AppLanguage.TURKISH -> "Node.js çalışma zamanı gerekli"
+        AppLanguage.ENGLISH -> "Node.js runtime required"
         AppLanguage.ARABIC -> "مطلوب وقت تشغيل Node.js"
         AppLanguage.PORTUGUESE -> "Runtime do Node.js necessário"
         AppLanguage.SPANISH -> "Se requiere el runtime de Node.js"
@@ -11825,7 +12660,8 @@ object StringsE {
 
     val previewNodeTipNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "这是一个 %s 后端应用。当前在预览模式（仅显示源码）。请到「运行时管理」下载 Node.js 运行时后再回来即可正常运行。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This is a %s backend app, currently in preview mode (source only). Download the Node.js runtime in Runtime Management, then come back to run it."
+        AppLanguage.TURKISH -> "Bu bir %s arka uç uygulaması, şu anda önizleme modunda (yalnızca kaynak). Çalışma Zamanı Yönetimi'nden Node.js çalışma zamanını indirin, sonra çalıştırmak için geri dönün."
+        AppLanguage.ENGLISH -> "This is a %s backend app, currently in preview mode (source only). Download the Node.js runtime in Runtime Management, then come back to run it."
         AppLanguage.ARABIC -> "هذا تطبيق خلفي بإطار %s، وهو حاليًا في وضع المعاينة (الكود المصدري فقط). نزّل وقت تشغيل Node.js من إدارة أوقات التشغيل ثم عُد لتشغيله."
         AppLanguage.PORTUGUESE -> "Este é um app backend %s, atualmente em modo de pré-visualização (somente código-fonte). Baixe o runtime do Node.js em Gerenciamento de Runtime e volte para executá-lo."
         AppLanguage.SPANISH -> "Esta es una app backend %s, actualmente en modo vista previa (solo código fuente). Descarga el runtime de Node.js en Gestión de Runtimes y vuelve para ejecutarla."
@@ -11838,7 +12674,8 @@ object StringsE {
 
     val previewNodeTipReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 运行时已就绪，但本次启动 server 失败 / 未配置入口。检查 entryFile 是否存在、package.json 的 dependencies 是否需要先 npm install。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js runtime is ready, but the server failed to start or no entry is configured. Check that entryFile exists and whether package.json dependencies need npm install first."
+        AppLanguage.TURKISH -> "Node.js çalışma zamanı hazır ancak sunucu başlatılamadı veya giriş dosyası yapılandırılmamış. entryFile dosyasının var olduğunu ve package.json bağımlılıkları için önce npm install gerekip gerekmediğini kontrol edin."
+        AppLanguage.ENGLISH -> "Node.js runtime is ready, but the server failed to start or no entry is configured. Check that entryFile exists and whether package.json dependencies need npm install first."
         AppLanguage.ARABIC -> "وقت تشغيل Node.js جاهز، لكن فشل تشغيل الخادم أو لم يُضبط ملف الدخول. تحقق من وجود entryFile وما إذا كانت تبعيات package.json تحتاج إلى npm install أولاً."
         AppLanguage.PORTUGUESE -> "O runtime do Node.js está pronto, mas o servidor falhou ao iniciar ou nenhum entry foi configurado. Verifique se o entryFile existe e se as dependências do package.json precisam de npm install primeiro."
         AppLanguage.SPANISH -> "El runtime de Node.js está listo, pero el servidor falló al iniciar o no se configuró un entry. Verifica si entryFile existe y si las dependencias de package.json necesitan npm install primero."
@@ -11851,7 +12688,8 @@ object StringsE {
 
     val previewProjectFilesLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project Files"
+        AppLanguage.TURKISH -> "Proje Dosyaları"
+        AppLanguage.ENGLISH -> "Project Files"
         AppLanguage.ARABIC -> "ملفات المشروع"
         AppLanguage.PORTUGUESE -> "Arquivos do Projeto"
         AppLanguage.SPANISH -> "Archivos del Proyecto"
@@ -11864,7 +12702,8 @@ object StringsE {
 
     val previewProjectSuffix: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project Preview"
+        AppLanguage.TURKISH -> "Proje Önizlemesi"
+        AppLanguage.ENGLISH -> "Project Preview"
         AppLanguage.ARABIC -> "معاينة المشروع"
         AppLanguage.PORTUGUESE -> "Pré-visualização do Projeto"
         AppLanguage.SPANISH -> "Vista Previa del Proyecto"
@@ -11877,7 +12716,8 @@ object StringsE {
 
     val previewPythonNeedRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要下载 Python 运行时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python runtime required"
+        AppLanguage.TURKISH -> "Python çalışma zamanı gerekli"
+        AppLanguage.ENGLISH -> "Python runtime required"
         AppLanguage.ARABIC -> "مطلوب وقت تشغيل Python"
         AppLanguage.PORTUGUESE -> "Runtime do Python necessário"
         AppLanguage.SPANISH -> "Se requiere el runtime de Python"
@@ -11890,7 +12730,8 @@ object StringsE {
 
     val previewPythonTipNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要先下载 Python 运行时才能运行。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Download the Python runtime first to run it."
+        AppLanguage.TURKISH -> "Çalıştırmak için önce Python çalışma zamanını indirin."
+        AppLanguage.ENGLISH -> "Download the Python runtime first to run it."
         AppLanguage.ARABIC -> "نزّل وقت تشغيل Python أولاً لتتمكن من تشغيله."
         AppLanguage.PORTUGUESE -> "Baixe o runtime do Python primeiro para executá-lo."
         AppLanguage.SPANISH -> "Descarga el runtime de Python primero para ejecutarlo."
@@ -11903,7 +12744,8 @@ object StringsE {
 
     val previewPythonTipReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python 运行时已就绪，可直接启动服务器。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python runtime is ready; the server can start directly."
+        AppLanguage.TURKISH -> "Python çalışma zamanı hazır; sunucu doğrudan başlatılabilir."
+        AppLanguage.ENGLISH -> "Python runtime is ready; the server can start directly."
         AppLanguage.ARABIC -> "وقت تشغيل Python جاهز؛ يمكن تشغيل الخادم مباشرة."
         AppLanguage.PORTUGUESE -> "O runtime do Python está pronto; o servidor pode iniciar diretamente."
         AppLanguage.SPANISH -> "El runtime de Python está listo; el servidor puede iniciar directamente."
@@ -11916,7 +12758,8 @@ object StringsE {
 
     val previewRuntimeReadyBadge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时就绪"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime Ready"
+        AppLanguage.TURKISH -> "Çalışma Zamanı Hazır"
+        AppLanguage.ENGLISH -> "Runtime Ready"
         AppLanguage.ARABIC -> "وقت التشغيل جاهز"
         AppLanguage.PORTUGUESE -> "Runtime Pronto"
         AppLanguage.SPANISH -> "Runtime Listo"
@@ -11929,7 +12772,8 @@ object StringsE {
 
     val previewServerStartFailedTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "服务器启动失败 — 详细错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Server startup failed — details"
+        AppLanguage.TURKISH -> "Sunucu başlatılamadı — ayrıntılar"
+        AppLanguage.ENGLISH -> "Server startup failed — details"
         AppLanguage.ARABIC -> "فشل تشغيل الخادم — التفاصيل"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar o servidor — detalhes"
         AppLanguage.SPANISH -> "Error al iniciar el servidor — detalles"
@@ -11942,7 +12786,8 @@ object StringsE {
 
     val previewStartupFailedBadge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Startup Failed"
+        AppLanguage.TURKISH -> "Başlatma Başarısız"
+        AppLanguage.ENGLISH -> "Startup Failed"
         AppLanguage.ARABIC -> "فشل بدء التشغيل"
         AppLanguage.PORTUGUESE -> "Falha na Inicialização"
         AppLanguage.SPANISH -> "Error de Inicio"
@@ -11955,7 +12800,8 @@ object StringsE {
 
     val rulePathApkEncryption: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → APK 导出 → APK 加密"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → APK Export → APK Encryption"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → APK Dışa Aktarma → APK Şifreleme"
+        AppLanguage.ENGLISH -> "App Editor → APK Export → APK Encryption"
         AppLanguage.ARABIC -> "محرر التطبيق ← تصدير APK ← تشفير APK"
         AppLanguage.PORTUGUESE -> "Editor do App → Exportar APK → Criptografia de APK"
         AppLanguage.SPANISH -> "Editor de App → Exportar APK → Cifrado de APK"
@@ -11968,7 +12814,8 @@ object StringsE {
 
     val ruleAreaApkEncryption: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "恶意行为（隐藏代码意图）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Malicious Behavior (Code Concealment)"
+        AppLanguage.TURKISH -> "Kötü Amaçlı Davranış (Kod Gizleme)"
+        AppLanguage.ENGLISH -> "Malicious Behavior (Code Concealment)"
         AppLanguage.ARABIC -> "السلوك الخبيث (إخفاء الكود)"
         AppLanguage.PORTUGUESE -> "Comportamento Malicioso (Ocultação de Código)"
         AppLanguage.SPANISH -> "Comportamiento Malicioso (Ocultación de Código)"
@@ -11981,7 +12828,8 @@ object StringsE {
 
     val ruleFixApkEncryption: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭「APK 加密」。Play 要求应用代码可被审核，加密后的 APK 会被识别为隐藏意图。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disable APK Encryption. Play requires app code to be auditable; encrypted APKs are flagged as concealing intent."
+        AppLanguage.TURKISH -> "APK Şifreleme'yi kapatın. Play, uygulama kodunun denetlenebilir olmasını şart koşar; şifreli APK'lar niyet gizliyor olarak işaretlenir."
+        AppLanguage.ENGLISH -> "Disable APK Encryption. Play requires app code to be auditable; encrypted APKs are flagged as concealing intent."
         AppLanguage.ARABIC -> "عطّل تشفير APK. تتطلب Play أن يكون كود التطبيق قابلاً للتدقيق؛ يتم وضع علامة على APKs المشفرة على أنها تخفي النية."
         AppLanguage.PORTUGUESE -> "Desative a Criptografia de APK. O Play exige que o código do app seja auditável; APKs criptografados são sinalizados como ocultando intenção."
         AppLanguage.SPANISH -> "Desactiva el Cifrado de APK. Play requiere que el código de la app sea auditable; los APK cifrados se marcan como ocultamiento de intenciones."
@@ -11994,7 +12842,8 @@ object StringsE {
 
     val rulePathSslIgnore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → 特殊设置 → 忽略 SSL 证书错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → Special Settings → Ignore SSL certificate errors"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → Özel Ayarlar → SSL sertifika hatalarını yoksay"
+        AppLanguage.ENGLISH -> "App Editor → Special Settings → Ignore SSL certificate errors"
         AppLanguage.ARABIC -> "محرر التطبيق ← الإعدادات الخاصة ← تجاهل أخطاء شهادة SSL"
         AppLanguage.PORTUGUESE -> "Editor do App → Configurações Especiais → Ignorar erros de certificado SSL"
         AppLanguage.SPANISH -> "Editor de App → Ajustes Especiales → Ignorar errores de certificado SSL"
@@ -12007,7 +12856,8 @@ object StringsE {
 
     val ruleAreaSslIgnore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设备和网络滥用（不安全实现）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Device and Network Abuse (Unsafe Implementation)"
+        AppLanguage.TURKISH -> "Cihaz ve Ağın Kötüye Kullanımı (Güvenli Olmayan Uygulama)"
+        AppLanguage.ENGLISH -> "Device and Network Abuse (Unsafe Implementation)"
         AppLanguage.ARABIC -> "إساءة استخدام الجهاز والشبكة (تنفيذ غير آمن)"
         AppLanguage.PORTUGUESE -> "Abuso de Dispositivo e Rede (Implementação Insegura)"
         AppLanguage.SPANISH -> "Abuso de Dispositivo y Red (Implementación Insegura)"
@@ -12020,7 +12870,8 @@ object StringsE {
 
     val ruleFixSslIgnore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "为上架 Play 关闭「忽略 SSL 证书错误」。该功能会无条件放行证书校验失败(含过期/域名不匹配/不受信任),属于 Play 政策明确列出的不安全实现,审核大概率被拒。仅侧载分发时无此限制。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disable Ignore SSL certificate errors before publishing to Play. Proceeding past all certificate failures (expired, mismatched, untrusted) is an unsafe implementation explicitly called out by Play policy and will most likely be rejected. Sideload-only distribution is unaffected."
+        AppLanguage.TURKISH -> "Play'de yayınlamadan önce SSL sertifika hatalarını yoksay seçeneğini kapatın. Tüm sertifika hatalarını (süresi dolmuş, uyuşmayan, güvenilmeyen) geçip devam etmek, Play politikasında açıkça belirtilen güvenli olmayan bir uygulamadır ve büyük olasılıkla reddedilir. Yalnızca yan yükleme ile dağıtım etkilenmez."
+        AppLanguage.ENGLISH -> "Disable Ignore SSL certificate errors before publishing to Play. Proceeding past all certificate failures (expired, mismatched, untrusted) is an unsafe implementation explicitly called out by Play policy and will most likely be rejected. Sideload-only distribution is unaffected."
         AppLanguage.ARABIC -> "عطّل تجاهل أخطاء شهادة SSL قبل النشر على Play. تجاوز جميع حالات فشل الشهادة (منتهية، غير مطابقة، غير موثوقة) تنفيذ غير آمن تنص عليه سياسة Play صراحةً وسيُرفض على الأرجح. التوزيع بالتثبيت الجانبي غير متأثر."
         AppLanguage.PORTUGUESE -> "Desative Ignorar erros de certificado SSL antes de publicar no Play. Prosseguir além de todas as falhas de certificado (expirado, incompatível, não confiável) é uma implementação insegura explicitamente citada pela política do Play e provavelmente será rejeitada. Distribuição apenas por sideload não é afetada."
         AppLanguage.SPANISH -> "Desactiva Ignorar errores de certificado SSL antes de publicar en Play. Continuar ante cualquier fallo de certificado (caducado, no coincidente, no confiable) es una implementación insegura señalada expresamente por la política de Play y lo más probable es que se rechace. La distribución solo por instalación lateral no se ve afectada."
@@ -12033,7 +12884,8 @@ object StringsE {
 
     val rulePathBrowserDisguise: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → 浏览器指纹伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → Browser Fingerprint Disguise"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → Tarayıcı Parmak İzi Gizleme"
+        AppLanguage.ENGLISH -> "App Editor → Browser Fingerprint Disguise"
         AppLanguage.ARABIC -> "محرر التطبيق ← تمويه بصمة المتصفح"
         AppLanguage.PORTUGUESE -> "Editor do App → Disfarce de Impressão Digital do Navegador"
         AppLanguage.SPANISH -> "Editor de App → Disfraz de Huella del Navegador"
@@ -12046,7 +12898,8 @@ object StringsE {
 
     val ruleAreaBrowserDisguise: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "误导性行为"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Misrepresentation"
+        AppLanguage.TURKISH -> "Yanlış Beyan"
+        AppLanguage.ENGLISH -> "Misrepresentation"
         AppLanguage.ARABIC -> "التضليل"
         AppLanguage.PORTUGUESE -> "Deturpação"
         AppLanguage.SPANISH -> "Tergiversación"
@@ -12059,7 +12912,8 @@ object StringsE {
 
     val ruleFixBrowserDisguise: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "建议关闭浏览器指纹伪装。如果你的应用确实需要伪装来访问目标站点，可保留，但 Play 审核可能会问询用途。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Consider disabling browser fingerprint disguise. If your app legitimately needs it for site access, keep it but be ready to justify during Play review."
+        AppLanguage.TURKISH -> "Tarayıcı parmak izi gizlemeyi kapatmayı düşünün. Uygulamanızın site erişimi için buna gerçekten ihtiyacı varsa açık bırakın ancak Play incelemesinde gerekçelendirmeye hazır olun."
+        AppLanguage.ENGLISH -> "Consider disabling browser fingerprint disguise. If your app legitimately needs it for site access, keep it but be ready to justify during Play review."
         AppLanguage.ARABIC -> "فكر في تعطيل تمويه بصمة المتصفح. إذا كان تطبيقك يحتاجه فعلاً للوصول إلى المواقع، احتفظ به لكن استعد لتبريره أثناء مراجعة Play."
         AppLanguage.PORTUGUESE -> "Considere desativar o disfarce de impressão digital do navegador. Se o seu app legitimamente precisar disso para acesso ao site, mantenha, mas esteja pronto para justificar durante a revisão do Play."
         AppLanguage.SPANISH -> "Considera desactivar el disfraz de huella del navegador. Si tu app legítimamente lo necesita para acceder al sitio, manténlo, pero prepárate para justificarlo durante la revisión de Play."
@@ -12072,7 +12926,8 @@ object StringsE {
 
     val rulePathDeviceDisguise: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → 设备伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → Device Disguise"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → Cihaz Gizleme"
+        AppLanguage.ENGLISH -> "App Editor → Device Disguise"
         AppLanguage.ARABIC -> "محرر التطبيق ← تمويه الجهاز"
         AppLanguage.PORTUGUESE -> "Editor do App → Disfarce de Dispositivo"
         AppLanguage.SPANISH -> "Editor de App → Disfraz de Dispositivo"
@@ -12085,7 +12940,8 @@ object StringsE {
 
     val ruleAreaDeviceDisguise: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "误导性行为"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Misrepresentation"
+        AppLanguage.TURKISH -> "Yanlış Beyan"
+        AppLanguage.ENGLISH -> "Misrepresentation"
         AppLanguage.ARABIC -> "التضليل"
         AppLanguage.PORTUGUESE -> "Deturpação"
         AppLanguage.SPANISH -> "Tergiversación"
@@ -12098,7 +12954,8 @@ object StringsE {
 
     val ruleFixDeviceDisguise: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭「设备伪装」。把 Android 设备伪装成 iPhone / 桌面浏览器等通常会被 Play 视为误导。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disable Device Disguise. Disguising an Android device as iPhone/Desktop browser is generally treated as misrepresentation by Play."
+        AppLanguage.TURKISH -> "Cihaz Gizleme'yi kapatın. Bir Android cihazı iPhone/masaüstü tarayıcısı gibi göstermek Play tarafından genellikle yanlış beyan sayılır."
+        AppLanguage.ENGLISH -> "Disable Device Disguise. Disguising an Android device as iPhone/Desktop browser is generally treated as misrepresentation by Play."
         AppLanguage.ARABIC -> "عطّل تمويه الجهاز. تمويه جهاز Android كـ iPhone/متصفح سطح المكتب يُعتبر عادةً تضليلاً من قبل Play."
         AppLanguage.PORTUGUESE -> "Desative o Disfarce de Dispositivo. Disfarçar um dispositivo Android como iPhone/navegador de desktop geralmente é tratado como deturpação pelo Play."
         AppLanguage.SPANISH -> "Desactiva el Disfraz de Dispositivo. Disfrazar un dispositivo Android como iPhone/navegador de escritorio generalmente se considera tergiversación por Play."
@@ -12111,7 +12968,8 @@ object StringsE {
 
     val rulePathExtensions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → 扩展模块"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → Extension Modules"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → Uzantı Modülleri"
+        AppLanguage.ENGLISH -> "App Editor → Extension Modules"
         AppLanguage.ARABIC -> "محرر التطبيق ← وحدات الامتدادات"
         AppLanguage.PORTUGUESE -> "Editor do App → Módulos de Extensão"
         AppLanguage.SPANISH -> "Editor de App → Módulos de Extensión"
@@ -12124,7 +12982,8 @@ object StringsE {
 
     val ruleAreaExtensions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "动态代码加载（设备和网络滥用 6.1）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dynamic Code Loading (Device & Network Abuse 6.1)"
+        AppLanguage.TURKISH -> "Dinamik Kod Yükleme (Cihaz ve Ağın Kötüye Kullanımı 6.1)"
+        AppLanguage.ENGLISH -> "Dynamic Code Loading (Device & Network Abuse 6.1)"
         AppLanguage.ARABIC -> "تحميل الكود الديناميكي"
         AppLanguage.PORTUGUESE -> "Carregamento Dinâmico de Código (Uso Indiscriminado de Dispositivo e Rede 6.1)"
         AppLanguage.SPANISH -> "Carga Dinámica de Código (Uso Indebido de Dispositivo y Red 6.1)"
@@ -12137,7 +12996,8 @@ object StringsE {
 
     val ruleFixExtensions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "移除所有外部扩展模块。Play 6.1 政策禁止应用执行非 Play 提供的代码，但来自模块市场的代码也算外部代码。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remove all external extension modules. Play policy 6.1 prohibits apps from executing code not delivered by Play, including module-market modules."
+        AppLanguage.TURKISH -> "Tüm harici uzantı modüllerini kaldırın. Play politikası 6.1, modül marketi modülleri dahil, uygulamaların Play tarafından sunulmayan kodu çalıştırmasını yasaklar."
+        AppLanguage.ENGLISH -> "Remove all external extension modules. Play policy 6.1 prohibits apps from executing code not delivered by Play, including module-market modules."
         AppLanguage.ARABIC -> "أزل جميع وحدات الامتدادات الخارجية. تحظر سياسة Play 6.1 التطبيقات من تنفيذ التعليمات البرمجية التي لم تقدمها Play."
         AppLanguage.PORTUGUESE -> "Remova todos os módulos de extensão externos. A política 6.1 do Play proíbe apps de executar código não entregue pelo Play, incluindo módulos do mercado de módulos."
         AppLanguage.SPANISH -> "Elimina todos los módulos de extensión externos. La política 6.1 de Play prohíbe a las apps ejecutar código no entregado por Play, incluidos los módulos del mercado de módulos."
@@ -12150,7 +13010,8 @@ object StringsE {
 
     val rulePathAutostart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → 自启动 + 后台运行"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → Auto-start + Background Run"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → Otomatik Başlatma + Arka Planda Çalışma"
+        AppLanguage.ENGLISH -> "App Editor → Auto-start + Background Run"
         AppLanguage.ARABIC -> "محرر التطبيق ← التشغيل التلقائي + التشغيل في الخلفية"
         AppLanguage.PORTUGUESE -> "Editor do App → Início Automático + Execução em Segundo Plano"
         AppLanguage.SPANISH -> "Editor de App → Inicio Automático + Ejecución en Segundo Plano"
@@ -12163,7 +13024,8 @@ object StringsE {
 
     val ruleAreaAutostart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "后台服务限制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Background Service Restrictions"
+        AppLanguage.TURKISH -> "Arka Plan Hizmeti Kısıtlamaları"
+        AppLanguage.ENGLISH -> "Background Service Restrictions"
         AppLanguage.ARABIC -> "قيود الخدمة في الخلفية"
         AppLanguage.PORTUGUESE -> "Restrições de Serviço em Segundo Plano"
         AppLanguage.SPANISH -> "Restricciones de Servicio en Segundo Plano"
@@ -12176,7 +13038,8 @@ object StringsE {
 
     val ruleFixAutostart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭「自启动」或「后台运行」其中一项。开机自启 + 持续后台 的组合在 Play 上需要明确的功能正当理由。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disable either Auto-start or Background Run. The combination of boot-start + persistent background requires a clear functional justification on Play."
+        AppLanguage.TURKISH -> "Otomatik Başlatma veya Arka Planda Çalışma seçeneklerinden birini kapatın. Açılışta başlatma ile kalıcı arka plan çalışmasının birleşimi Play'de açık bir işlevsel gerekçe gerektirir."
+        AppLanguage.ENGLISH -> "Disable either Auto-start or Background Run. The combination of boot-start + persistent background requires a clear functional justification on Play."
         AppLanguage.ARABIC -> "عطّل إما التشغيل التلقائي أو التشغيل في الخلفية. مزيج بدء التشغيل + الخلفية المستمرة يتطلب تبريرًا وظيفيًا واضحًا في Play."
         AppLanguage.PORTUGUESE -> "Desative o Início Automático ou a Execução em Segundo Plano. A combinação de início no boot + segundo plano persistente requer uma justificativa funcional clara no Play."
         AppLanguage.SPANISH -> "Desactiva el Inicio Automático o la Ejecución en Segundo Plano. La combinación de inicio en arranque + segundo plano persistente requiere una justificación funcional clara en Play."
@@ -12189,7 +13052,8 @@ object StringsE {
 
     val rulePathUserScripts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → 注入脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → Injected Scripts"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → Enjekte Edilen Betikler"
+        AppLanguage.ENGLISH -> "App Editor → Injected Scripts"
         AppLanguage.ARABIC -> "محرر التطبيق ← النصوص المحقونة"
         AppLanguage.PORTUGUESE -> "Editor do App → Scripts Injetados"
         AppLanguage.SPANISH -> "Editor de App → Scripts Inyectados"
@@ -12202,7 +13066,8 @@ object StringsE {
 
     val ruleAreaUserScripts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代码内容审核（参考）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Code Content Review (Informational)"
+        AppLanguage.TURKISH -> "Kod İçeriği İncelemesi (Bilgilendirme)"
+        AppLanguage.ENGLISH -> "Code Content Review (Informational)"
         AppLanguage.ARABIC -> "مراجعة محتوى الكود (إعلامي)"
         AppLanguage.PORTUGUESE -> "Revisão de Conteúdo de Código (Informativo)"
         AppLanguage.SPANISH -> "Revisión de Contenido de Código (Informativo)"
@@ -12215,7 +13080,8 @@ object StringsE {
 
     val ruleFixUserScripts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确保你注入的 JS/CSS 不含恶意行为（追踪、键盘记录、密码窃取等）。Play 审核会扫描这些脚本。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ensure your injected JS/CSS contains no malicious behavior (tracking, keylogging, credential theft). Play review will scan these scripts."
+        AppLanguage.TURKISH -> "Enjekte ettiğiniz JS/CSS'in kötü amaçlı davranış (izleme, tuş kaydı, kimlik bilgisi hırsızlığı) içermediğinden emin olun. Play incelemesi bu betikleri tarayacaktır."
+        AppLanguage.ENGLISH -> "Ensure your injected JS/CSS contains no malicious behavior (tracking, keylogging, credential theft). Play review will scan these scripts."
         AppLanguage.ARABIC -> "تأكد من أن JS/CSS المحقون لا يحتوي على سلوك ضار (تتبع، تسجيل المفاتيح، سرقة بيانات الاعتماد). ستقوم مراجعة Play بفحص هذه النصوص."
         AppLanguage.PORTUGUESE -> "Garanta que o JS/CSS injetado não contenha comportamento malicioso (rastreamento, keylogging, roubo de credenciais). A revisão do Play examinará esses scripts."
         AppLanguage.SPANISH -> "Asegúrate de que el JS/CSS inyectado no contenga comportamiento malicioso (rastreo, keylogging, robo de credenciales). La revisión de Play escaneará estos scripts."
@@ -12228,7 +13094,8 @@ object StringsE {
 
     val rulePathPackageName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 导出 → 自定义包名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK Export → Custom Package Name"
+        AppLanguage.TURKISH -> "APK Dışa Aktarma → Özel Paket Adı"
+        AppLanguage.ENGLISH -> "APK Export → Custom Package Name"
         AppLanguage.ARABIC -> "تصدير APK ← اسم الحزمة المخصص"
         AppLanguage.PORTUGUESE -> "Exportar APK → Nome de Pacote Personalizado"
         AppLanguage.SPANISH -> "Exportar APK → Nombre de Paquete Personalizado"
@@ -12241,7 +13108,8 @@ object StringsE {
 
     val ruleAreaPackageName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "假冒 / 知识产权"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Impersonation / IP"
+        AppLanguage.TURKISH -> "Kimliğe Bürünme / Fikri Mülkiyet"
+        AppLanguage.ENGLISH -> "Impersonation / IP"
         AppLanguage.ARABIC -> "انتحال الشخصية / الملكية الفكرية"
         AppLanguage.PORTUGUESE -> "Falsa Identidade / PI"
         AppLanguage.SPANISH -> "Suplantación / PI"
@@ -12254,7 +13122,8 @@ object StringsE {
 
     val ruleFixPackageName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包名疑似包含主流应用品牌词。换成你自有的反向域名（如 com.yourname.appname）。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package name appears to contain a major brand keyword. Change it to your own reverse-domain name (e.g. com.yourname.appname)."
+        AppLanguage.TURKISH -> "Paket adı büyük bir markaya ait anahtar kelime içeriyor gibi görünüyor. Kendi ters alan adınızla değiştirin (ör. com.yourname.appname)."
+        AppLanguage.ENGLISH -> "Package name appears to contain a major brand keyword. Change it to your own reverse-domain name (e.g. com.yourname.appname)."
         AppLanguage.ARABIC -> "يبدو أن اسم الحزمة يحتوي على كلمة علامة تجارية رئيسية. غيّره إلى اسم نطاق عكسي خاص بك."
         AppLanguage.PORTUGUESE -> "O nome do pacote parece conter uma palavra-chave de marca importante. Altere para seu próprio nome de domínio reverso (ex. com.yourname.appname)."
         AppLanguage.SPANISH -> "El nombre del paquete parece contener una palabra clave de una marca importante. Cámbialo por tu propio nombre de dominio inverso (p. ej. com.yourname.appname)."
@@ -12267,7 +13136,8 @@ object StringsE {
 
     val rulePathActivation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用编辑 → 激活码门控"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Editor → Activation Code Gating"
+        AppLanguage.TURKISH -> "Uygulama Düzenleyici → Etkinleştirme Kodu ile Erişim"
+        AppLanguage.ENGLISH -> "App Editor → Activation Code Gating"
         AppLanguage.ARABIC -> "محرر التطبيق ← بوابة رمز التفعيل"
         AppLanguage.PORTUGUESE -> "Editor do App → Restrição por Código de Ativação"
         AppLanguage.SPANISH -> "Editor de App → Restricción por Código de Activación"
@@ -12280,7 +13150,8 @@ object StringsE {
 
     val ruleAreaActivation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "支付与功能解锁"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Payments & Feature Unlock"
+        AppLanguage.TURKISH -> "Ödemeler ve Özellik Kilidi Açma"
+        AppLanguage.ENGLISH -> "Payments & Feature Unlock"
         AppLanguage.ARABIC -> "المدفوعات وإلغاء قفل الميزات"
         AppLanguage.PORTUGUESE -> "Pagamentos & Desbloqueio de Recursos"
         AppLanguage.SPANISH -> "Pagos & Desbloqueo de Funciones"
@@ -12293,7 +13164,8 @@ object StringsE {
 
     val ruleFixActivation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Play 上付费墙必须使用 Play Billing。如果你用激活码解锁付费内容，需要改成 Play 内购，否则可能违反「支付」政策。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Paywalls on Play must use Play Billing. If activation codes unlock paid content, switch to Play in-app purchase or you may violate Payments policy."
+        AppLanguage.TURKISH -> "Play'deki ödeme duvarları Play Billing kullanmalıdır. Etkinleştirme kodları ücretli içeriğin kilidini açıyorsa Play uygulama içi satın alma yöntemine geçin; aksi halde Ödemeler politikasını ihlal edebilirsiniz."
+        AppLanguage.ENGLISH -> "Paywalls on Play must use Play Billing. If activation codes unlock paid content, switch to Play in-app purchase or you may violate Payments policy."
         AppLanguage.ARABIC -> "يجب أن تستخدم البوابات المدفوعة على Play خدمة Play Billing. إذا كانت رموز التفعيل تفتح محتوى مدفوعًا، فقم بالتبديل إلى الشراء داخل تطبيق Play."
         AppLanguage.PORTUGUESE -> "Paywalls no Play devem usar o Play Billing. Se códigos de ativação desbloqueiam conteúdo pago, mude para compra no app do Play ou você pode violar a política de Pagamentos."
         AppLanguage.SPANISH -> "Los muros de pago en Play deben usar Play Billing. Si los códigos de activación desbloquean contenido de pago, cambia a compra integrada de Play o podrías violar la política de Pagos."
@@ -12306,7 +13178,8 @@ object StringsE {
 
     val rulePathServerRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用类型 → PHP / Node.js / Python / Go / WordPress"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Type → PHP / Node.js / Python / Go / WordPress"
+        AppLanguage.TURKISH -> "Uygulama Türü → PHP / Node.js / Python / Go / WordPress"
+        AppLanguage.ENGLISH -> "App Type → PHP / Node.js / Python / Go / WordPress"
         AppLanguage.ARABIC -> "نوع التطبيق ← PHP / Node.js / Python / Go / WordPress"
         AppLanguage.PORTUGUESE -> "Tipo de App → PHP / Node.js / Python / Go / WordPress"
         AppLanguage.SPANISH -> "Tipo de App → PHP / Node.js / Python / Go / WordPress"
@@ -12319,7 +13192,8 @@ object StringsE {
 
     val ruleAreaServerRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时兼容性（targetSdk ≥ 29 限制）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime Compatibility (targetSdk ≥ 29 restrictions)"
+        AppLanguage.TURKISH -> "Çalışma Zamanı Uyumluluğu (targetSdk ≥ 29 kısıtlamaları)"
+        AppLanguage.ENGLISH -> "Runtime Compatibility (targetSdk ≥ 29 restrictions)"
         AppLanguage.ARABIC -> "توافق وقت التشغيل (قيود targetSdk ≥ 29)"
         AppLanguage.PORTUGUESE -> "Compatibilidade de Runtime (restrições do targetSdk ≥ 29)"
         AppLanguage.SPANISH -> "Compatibilidad de Runtime (restricciones de targetSdk ≥ 29)"
@@ -12332,7 +13206,8 @@ object StringsE {
 
     val ruleFixServerRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此应用类型依赖 fork+exec 应用数据目录里的 ELF 二进制（PHP/Node/Python/Go 解释器、WordPress 用的 PHP）。Play 当前要求 targetSdk ≥ 36，但 Android 10 起 SELinux 不允许这种 exec，应用安装后无法启动。请把应用类型改为 Website / HTML / React / Vue / Image / Video / Gallery / Multi-Web 等纯前端类型，再考虑上架 Play。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This app type depends on fork+exec of ELF binaries inside the app data directory (PHP/Node/Python/Go interpreters, WordPress's bundled PHP). Play requires targetSdk ≥ 36, but Android 10+ SELinux blocks that exec — installed apps will fail to start. Switch the app type to a pure frontend (Website / HTML / React / Vue / Image / Video / Gallery / Multi-Web) before targeting Play."
+        AppLanguage.TURKISH -> "Bu uygulama türü, uygulama veri dizini içindeki ELF ikili dosyalarının fork+exec ile çalıştırılmasına bağlıdır (PHP/Node/Python/Go yorumlayıcıları, WordPress ile gelen PHP). Play targetSdk ≥ 36 gerektirir ancak Android 10+ SELinux bu exec işlemini engeller; yüklenen uygulamalar başlatılamaz. Play'i hedeflemeden önce uygulama türünü tamamen ön uç olan bir türe (Website / HTML / React / Vue / Image / Video / Gallery / Multi-Web) değiştirin."
+        AppLanguage.ENGLISH -> "This app type depends on fork+exec of ELF binaries inside the app data directory (PHP/Node/Python/Go interpreters, WordPress's bundled PHP). Play requires targetSdk ≥ 36, but Android 10+ SELinux blocks that exec — installed apps will fail to start. Switch the app type to a pure frontend (Website / HTML / React / Vue / Image / Video / Gallery / Multi-Web) before targeting Play."
         AppLanguage.ARABIC -> "يعتمد نوع التطبيق هذا على fork+exec للملفات الثنائية ELF داخل دليل بيانات التطبيق (PHP/Node/Python/Go، PHP المضمن في WordPress). يتطلب Play الآن targetSdk ≥ 36، لكن SELinux في Android 10+ يحظر ذلك — لن يتمكن المستخدمون من تشغيل التطبيق بعد التثبيت. غيّر نوع التطبيق إلى أحد الأنواع الأمامية الخالصة (Website / HTML / React / Vue / Image / Video / Gallery / Multi-Web) قبل التفكير في النشر على Play."
         AppLanguage.PORTUGUESE -> "Este tipo de app depende do fork+exec de binários ELF dentro do diretório de dados do app (interpretadores PHP/Node/Python/Go, PHP embutido do WordPress). O Play exige targetSdk ≥ 36, mas o SELinux do Android 10+ bloqueia esse exec — apps instalados falham ao iniciar. Mude o tipo de app para um frontend puro (Website / HTML / React / Vue / Image / Video / Gallery / Multi-Web) antes de publicar no Play."
         AppLanguage.SPANISH -> "Este tipo de app depende de fork+exec de binarios ELF dentro del directorio de datos de la app (intérpretes PHP/Node/Python/Go, PHP integrado de WordPress). Play exige targetSdk ≥ 36, pero SELinux de Android 10+ bloquea ese exec — las apps instaladas no arrancarán. Cambia el tipo de app a un frontend puro (Website / HTML / React / Vue / Image / Video / Gallery / Multi-Web) antes de publicar en Play."
@@ -12345,7 +13220,8 @@ object StringsE {
 
     val appModifierSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择应用，重塑名称、图标与启动体验"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pick an app, then reshape its name, icon, and launch experience"
+        AppLanguage.TURKISH -> "Bir uygulama seçin, ardından adını, simgesini ve açılış deneyimini yeniden biçimlendirin"
+        AppLanguage.ENGLISH -> "Pick an app, then reshape its name, icon, and launch experience"
         AppLanguage.ARABIC -> "اختر تطبيقًا ثم أعد تشكيل اسمه وأيقونته وتجربة التشغيل"
         AppLanguage.PORTUGUESE -> "Escolha um app e redefina nome, ícone e experiência de abertura"
         AppLanguage.SPANISH -> "Elige una app y redefine nombre, icono y experiencia de apertura"
@@ -12358,7 +13234,8 @@ object StringsE {
 
     val appModifierLoading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在扫描已安装应用…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scanning installed apps…"
+        AppLanguage.TURKISH -> "Yüklü uygulamalar taranıyor…"
+        AppLanguage.ENGLISH -> "Scanning installed apps…"
         AppLanguage.ARABIC -> "جارٍ فحص التطبيقات المثبتة…"
         AppLanguage.PORTUGUESE -> "Verificando apps instalados…"
         AppLanguage.SPANISH -> "Escaneando apps instaladas…"
@@ -12371,7 +13248,8 @@ object StringsE {
 
     val appModifierLoadFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法加载应用列表"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not load app list"
+        AppLanguage.TURKISH -> "Uygulama listesi yüklenemedi"
+        AppLanguage.ENGLISH -> "Could not load app list"
         AppLanguage.ARABIC -> "تعذّر تحميل قائمة التطبيقات"
         AppLanguage.PORTUGUESE -> "Não foi possível carregar a lista de apps"
         AppLanguage.SPANISH -> "No se pudo cargar la lista de apps"
@@ -12384,7 +13262,8 @@ object StringsE {
 
     val appModifierSortName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Name"
+        AppLanguage.TURKISH -> "Ad"
+        AppLanguage.ENGLISH -> "Name"
         AppLanguage.ARABIC -> "الاسم"
         AppLanguage.PORTUGUESE -> "Nome"
         AppLanguage.SPANISH -> "Nombre"
@@ -12397,7 +13276,8 @@ object StringsE {
 
     val appModifierSortSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "体积"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Size"
+        AppLanguage.TURKISH -> "Boyut"
+        AppLanguage.ENGLISH -> "Size"
         AppLanguage.ARABIC -> "الحجم"
         AppLanguage.PORTUGUESE -> "Tamanho"
         AppLanguage.SPANISH -> "Tamaño"
@@ -12410,7 +13290,8 @@ object StringsE {
 
     val appModifierSortRecent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最近更新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Recently updated"
+        AppLanguage.TURKISH -> "Son güncellenen"
+        AppLanguage.ENGLISH -> "Recently updated"
         AppLanguage.ARABIC -> "حدّث مؤخرًا"
         AppLanguage.PORTUGUESE -> "Atualizados recentemente"
         AppLanguage.SPANISH -> "Actualizados recientemente"
@@ -12423,7 +13304,8 @@ object StringsE {
 
     val appModifierBadgeUser: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "User"
+        AppLanguage.TURKISH -> "Kullanıcı"
+        AppLanguage.ENGLISH -> "User"
         AppLanguage.ARABIC -> "مستخدم"
         AppLanguage.PORTUGUESE -> "Usuário"
         AppLanguage.SPANISH -> "Usuario"
@@ -12436,7 +13318,8 @@ object StringsE {
 
     val appModifierBadgeSystem: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "系统"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "System"
+        AppLanguage.TURKISH -> "Sistem"
+        AppLanguage.ENGLISH -> "System"
         AppLanguage.ARABIC -> "نظام"
         AppLanguage.PORTUGUESE -> "Sistema"
         AppLanguage.SPANISH -> "Sistema"
@@ -12449,7 +13332,8 @@ object StringsE {
 
     val appModifierIdentitySection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "身份改造"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Identity reshape"
+        AppLanguage.TURKISH -> "Kimlik yeniden biçimlendirme"
+        AppLanguage.ENGLISH -> "Identity reshape"
         AppLanguage.ARABIC -> "إعادة تشكيل الهوية"
         AppLanguage.PORTUGUESE -> "Reconstrução de identidade"
         AppLanguage.SPANISH -> "Reforma de identidad"
@@ -12462,7 +13346,8 @@ object StringsE {
 
     val appModifierPreviewTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "改造预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Identity preview"
+        AppLanguage.TURKISH -> "Kimlik önizlemesi"
+        AppLanguage.ENGLISH -> "Identity preview"
         AppLanguage.ARABIC -> "معاينة الهوية"
         AppLanguage.PORTUGUESE -> "Prévia da identidade"
         AppLanguage.SPANISH -> "Vista previa de identidad"
@@ -12475,7 +13360,8 @@ object StringsE {
 
     val appModifierNewIdentity: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "新身份"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "New identity"
+        AppLanguage.TURKISH -> "Yeni kimlik"
+        AppLanguage.ENGLISH -> "New identity"
         AppLanguage.ARABIC -> "هوية جديدة"
         AppLanguage.PORTUGUESE -> "Nova identidade"
         AppLanguage.SPANISH -> "Nueva identidad"
@@ -12488,7 +13374,8 @@ object StringsE {
 
     val appModifierOutputMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输出方式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Output mode"
+        AppLanguage.TURKISH -> "Çıktı modu"
+        AppLanguage.ENGLISH -> "Output mode"
         AppLanguage.ARABIC -> "وضع الإخراج"
         AppLanguage.PORTUGUESE -> "Modo de saída"
         AppLanguage.SPANISH -> "Modo de salida"
@@ -12501,7 +13388,8 @@ object StringsE {
 
     val appModifierModeShortcutDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "桌面快捷方式，兼容性最好，可附带开屏/激活/公告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Home-screen shortcut with best compatibility; splash, activation, and notice supported"
+        AppLanguage.TURKISH -> "En iyi uyumluluğa sahip ana ekran kısayolu; açılış ekranı, etkinleştirme ve duyuru desteklenir"
+        AppLanguage.ENGLISH -> "Home-screen shortcut with best compatibility; splash, activation, and notice supported"
         AppLanguage.ARABIC -> "اختصار على الشاشة الرئيسية بأفضل توافق، مع شاشة افتتاح/تفعيل/إعلان"
         AppLanguage.PORTUGUESE -> "Atalho na tela inicial com melhor compatibilidade; splash, ativação e aviso suportados"
         AppLanguage.SPANISH -> "Acceso directo con mejor compatibilidad; admite splash, activación y aviso"
@@ -12514,7 +13402,8 @@ object StringsE {
 
     val appModifierModeCloneDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重打包并安装独立副本，仅适合无签名校验的应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Repackage and install a separate copy; only for apps without signature checks"
+        AppLanguage.TURKISH -> "Ayrı bir kopyayı yeniden paketleyip yükler; yalnızca imza denetimi olmayan uygulamalar için"
+        AppLanguage.ENGLISH -> "Repackage and install a separate copy; only for apps without signature checks"
         AppLanguage.ARABIC -> "إعادة تعبئة وتثبيت نسخة منفصلة؛ فقط للتطبيقات بدون تحقق توقيع"
         AppLanguage.PORTUGUESE -> "Reempacota e instala uma cópia separada; só para apps sem verificação de assinatura"
         AppLanguage.SPANISH -> "Reempaqueta e instala una copia aparte; solo apps sin verificación de firma"
@@ -12527,7 +13416,8 @@ object StringsE {
 
     val appModifierRecommended: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "推荐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Recommended"
+        AppLanguage.TURKISH -> "Önerilen"
+        AppLanguage.ENGLISH -> "Recommended"
         AppLanguage.ARABIC -> "موصى به"
         AppLanguage.PORTUGUESE -> "Recomendado"
         AppLanguage.SPANISH -> "Recomendado"
@@ -12540,7 +13430,8 @@ object StringsE {
 
     val appModifierCloneNeedsOriginalIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义图标时暂不支持克隆安装，请改用快捷方式或恢复原图标"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clone install is unavailable with a custom icon. Use shortcut mode or restore the original icon"
+        AppLanguage.TURKISH -> "Özel simgeyle klon yükleme kullanılamaz. Kısayol modunu kullanın veya özgün simgeyi geri yükleyin"
+        AppLanguage.ENGLISH -> "Clone install is unavailable with a custom icon. Use shortcut mode or restore the original icon"
         AppLanguage.ARABIC -> "تثبيت النسخة غير متاح مع أيقونة مخصصة. استخدم الاختصار أو استعد الأيقونة الأصلية"
         AppLanguage.PORTUGUESE -> "Clone indisponível com ícone personalizado. Use atalho ou restaure o ícone original"
         AppLanguage.SPANISH -> "El clon no está disponible con icono personalizado. Usa acceso directo o restaura el icono original"
@@ -12553,7 +13444,8 @@ object StringsE {
 
     val appModifierCloneNoEnhancements: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "克隆安装暂不支持开屏、激活码与公告，请改用快捷方式或关闭这些增强"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clone install does not support splash, activation, or announcement. Use shortcut mode or turn these off"
+        AppLanguage.TURKISH -> "Klon yükleme açılış ekranını, etkinleştirmeyi ve duyuruyu desteklemez. Kısayol modunu kullanın veya bunları kapatın"
+        AppLanguage.ENGLISH -> "Clone install does not support splash, activation, or announcement. Use shortcut mode or turn these off"
         AppLanguage.ARABIC -> "تثبيت النسخة لا يدعم الافتتاح أو التفعيل أو الإعلان. استخدم الاختصار أو أوقف هذه الميزات"
         AppLanguage.PORTUGUESE -> "O clone não suporta splash, ativação nem anúncio. Use atalho ou desative esses recursos"
         AppLanguage.SPANISH -> "El clon no admite splash, activación ni aviso. Usa acceso directo o desactiva estas funciones"
@@ -12566,7 +13458,8 @@ object StringsE {
 
     val appModifierSplitApkUnsupported: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此应用由多个 APK 组成，暂不支持克隆。仍可创建快捷方式。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cloning split APKs is unsupported. You can still create a shortcut."
+        AppLanguage.TURKISH -> "Bölünmüş APK'ların klonlanması desteklenmiyor. Yine de kısayol oluşturabilirsiniz."
+        AppLanguage.ENGLISH -> "Cloning split APKs is unsupported. You can still create a shortcut."
         AppLanguage.ARABIC -> "استنساخ حزم APK المجزأة غير مدعوم. لا يزال بإمكانك إنشاء اختصار."
         AppLanguage.PORTUGUESE -> "A clonagem de APKs divididos não é compatível. Você ainda pode criar um atalho."
         AppLanguage.SPANISH -> "No se admite la clonación de APK divididos. Aún puedes crear un acceso directo."
@@ -12579,7 +13472,8 @@ object StringsE {
 
     val appModifierInstallerUnavailable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 已生成，安装程序未打开。可以重试，或稍后在文件管理器中安装。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The APK is ready. The installer did not open. Try again or install it later from File Manager."
+        AppLanguage.TURKISH -> "APK hazır. Yükleyici açılmadı. Tekrar deneyin veya daha sonra Dosya Yöneticisi'nden yükleyin."
+        AppLanguage.ENGLISH -> "The APK is ready. The installer did not open. Try again or install it later from File Manager."
         AppLanguage.ARABIC -> "حزمة APK جاهزة. لم يفتح المثبّت. أعد المحاولة أو ثبّتها لاحقًا من مدير الملفات."
         AppLanguage.PORTUGUESE -> "O APK está pronto. O instalador não abriu. Tente novamente ou instale mais tarde no Gerenciador de arquivos."
         AppLanguage.SPANISH -> "El APK está listo. El instalador no se abrió. Vuelve a intentarlo o instálalo más tarde desde el gestor de archivos."
@@ -12592,7 +13486,8 @@ object StringsE {
 
     val appModifierCloneEncryptedUnsupported: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "该应用启用了签名绑定加密，克隆后包名与签名改变将无法解密内容。请改用快捷方式，或以内嵌密钥/不加密方式重新导出后再克隆"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This app uses signature-bound encryption. A clone changes the package and signature, so its content can no longer be decrypted. Use shortcut mode, or re-export with an embedded key or without encryption before cloning"
+        AppLanguage.TURKISH -> "Bu uygulama imzaya bağlı şifreleme kullanıyor. Klon, paketi ve imzayı değiştirdiği için içeriğin şifresi artık çözülemez. Kısayol modunu kullanın veya klonlamadan önce gömülü anahtarla ya da şifreleme olmadan yeniden dışa aktarın"
+        AppLanguage.ENGLISH -> "This app uses signature-bound encryption. A clone changes the package and signature, so its content can no longer be decrypted. Use shortcut mode, or re-export with an embedded key or without encryption before cloning"
         AppLanguage.ARABIC -> "يستخدم هذا التطبيق تشفيرًا مرتبطًا بالتوقيع. تغيير الحزمة والتوقيع في النسخة يمنع فك التشفير. استخدم الاختصار أو أعد التصدير بمفتاح مضمّن أو بدون تشفير قبل الاستنساخ"
         AppLanguage.PORTUGUESE -> "Este app usa criptografia vinculada à assinatura. O clone altera pacote e assinatura, impedindo a descriptografia. Use atalho ou reexporte com chave embutida ou sem criptografia antes de clonar"
         AppLanguage.SPANISH -> "Esta app usa cifrado ligado a la firma. El clon cambia paquete y firma, impidiendo el descifrado. Usa acceso directo o reexporta con clave incrustada o sin cifrado antes de clonar"
@@ -12605,7 +13500,8 @@ object StringsE {
 
     val appModifierPackageInUse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "该包名已被安装，请换一个包名，或先卸载占用该包名的应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This package is already installed. Choose another package or uninstall that app first"
+        AppLanguage.TURKISH -> "Bu paket zaten yüklü. Başka bir paket seçin veya önce o uygulamayı kaldırın"
+        AppLanguage.ENGLISH -> "This package is already installed. Choose another package or uninstall that app first"
         AppLanguage.ARABIC -> "هذه الحزمة مثبتة بالفعل. اختر حزمة أخرى أو أزل التطبيق الذي يستخدمها أولاً"
         AppLanguage.PORTUGUESE -> "Este pacote já está instalado. Escolha outro pacote ou desinstale esse app primeiro"
         AppLanguage.SPANISH -> "Este paquete ya está instalado. Elige otro paquete o desinstala primero"
@@ -12618,7 +13514,8 @@ object StringsE {
 
     val appModifierShortcutHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "快捷方式会请求桌面固定权限，并尽量保留开屏、激活码与公告配置。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shortcut mode asks to pin on the home screen and keeps splash, activation, and announcement settings when possible."
+        AppLanguage.TURKISH -> "Kısayol modu ana ekrana sabitleme izni ister ve mümkün olduğunda açılış ekranı, etkinleştirme ve duyuru ayarlarını korur."
+        AppLanguage.ENGLISH -> "Shortcut mode asks to pin on the home screen and keeps splash, activation, and announcement settings when possible."
         AppLanguage.ARABIC -> "وضع الاختصار يطلب التثبيت على الشاشة الرئيسية ويحتفظ بإعدادات الافتتاح والتفعيل والإعلان قدر الإمكان."
         AppLanguage.PORTUGUESE -> "O modo atalho pede fixação na tela inicial e mantém splash, ativação e anúncio quando possível."
         AppLanguage.SPANISH -> "El modo acceso directo pide fijar en el inicio y conserva splash, activación y aviso cuando es posible."
@@ -12631,7 +13528,8 @@ object StringsE {
 
     val appModifierWorking: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "处理中…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Working…"
+        AppLanguage.TURKISH -> "Çalışıyor…"
+        AppLanguage.ENGLISH -> "Working…"
         AppLanguage.ARABIC -> "جارٍ العمل…"
         AppLanguage.PORTUGUESE -> "Processando…"
         AppLanguage.SPANISH -> "Procesando…"
@@ -12644,7 +13542,8 @@ object StringsE {
 
     fun appModifierResultCount(count: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$count 个应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$count apps"
+        AppLanguage.TURKISH -> "$count uygulama"
+        AppLanguage.ENGLISH -> "$count apps"
         AppLanguage.ARABIC -> "$count تطبيقات"
         AppLanguage.PORTUGUESE -> "$count apps"
         AppLanguage.SPANISH -> "$count apps"
@@ -12657,7 +13556,8 @@ object StringsE {
 
     val linuxEnvSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "把手机变成可构建 React / Vue / PHP / Python 项目的工作站"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Turn this device into a workstation for React, Vue, PHP, and Python builds"
+        AppLanguage.TURKISH -> "Bu cihazı React, Vue, PHP ve Python derlemeleri için bir iş istasyonuna dönüştürün"
+        AppLanguage.ENGLISH -> "Turn this device into a workstation for React, Vue, PHP, and Python builds"
         AppLanguage.ARABIC -> "حوّل هذا الجهاز إلى محطة عمل لبناء React و Vue و PHP و Python"
         AppLanguage.PORTUGUESE -> "Transforme este dispositivo em uma estação de build para React, Vue, PHP e Python"
         AppLanguage.SPANISH -> "Convierte este dispositivo en una estación de build para React, Vue, PHP y Python"
@@ -12670,7 +13570,8 @@ object StringsE {
 
     val linuxEnvCoreTools: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "核心工具链"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Core toolchain"
+        AppLanguage.TURKISH -> "Çekirdek araç zinciri"
+        AppLanguage.ENGLISH -> "Core toolchain"
         AppLanguage.ARABIC -> "سلسلة الأدوات الأساسية"
         AppLanguage.PORTUGUESE -> "Toolchain principal"
         AppLanguage.SPANISH -> "Toolchain principal"
@@ -12683,7 +13584,8 @@ object StringsE {
 
     val linuxEnvCoreHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js + npm 是前端本地构建的最小完备集"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js + npm is the minimum complete set for local frontend builds"
+        AppLanguage.TURKISH -> "Node.js + npm, yerel ön uç derlemeleri için gereken en küçük eksiksiz settir"
+        AppLanguage.ENGLISH -> "Node.js + npm is the minimum complete set for local frontend builds"
         AppLanguage.ARABIC -> "Node.js + npm هما الحد الأدنى الكامل للبناء المحلي للواجهات"
         AppLanguage.PORTUGUESE -> "Node.js + npm é o conjunto mínimo completo para builds frontend locais"
         AppLanguage.SPANISH -> "Node.js + npm es el conjunto mínimo completo para builds frontend locales"
@@ -12696,7 +13598,8 @@ object StringsE {
 
     val linuxEnvPackageManagers: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包管理与加速器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package managers & accelerators"
+        AppLanguage.TURKISH -> "Paket yöneticileri ve hızlandırıcılar"
+        AppLanguage.ENGLISH -> "Package managers & accelerators"
         AppLanguage.ARABIC -> "مديري الحزم والمسرّعات"
         AppLanguage.PORTUGUESE -> "Gerenciadores e aceleradores"
         AppLanguage.SPANISH -> "Gestores y aceleradores"
@@ -12709,7 +13612,8 @@ object StringsE {
 
     val linuxEnvPmHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "随核心工具链一起准备；esbuild 可显著加快部分构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Prepared with the core toolchain; esbuild can speed up many builds"
+        AppLanguage.TURKISH -> "Çekirdek araç zinciriyle birlikte hazırlanır; esbuild birçok derlemeyi hızlandırabilir"
+        AppLanguage.ENGLISH -> "Prepared with the core toolchain; esbuild can speed up many builds"
         AppLanguage.ARABIC -> "تُجهَّز مع السلسلة الأساسية؛ يمكن لـ esbuild تسريع كثير من عمليات البناء"
         AppLanguage.PORTUGUESE -> "Preparados com a toolchain principal; o esbuild pode acelerar vários builds"
         AppLanguage.SPANISH -> "Se preparan con la toolchain principal; esbuild puede acelerar muchos builds"
@@ -12722,7 +13626,8 @@ object StringsE {
 
     val linuxEnvOptionalRuntimes: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可选运行时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optional runtimes"
+        AppLanguage.TURKISH -> "İsteğe bağlı çalışma zamanları"
+        AppLanguage.ENGLISH -> "Optional runtimes"
         AppLanguage.ARABIC -> "أوقات تشغيل اختيارية"
         AppLanguage.PORTUGUESE -> "Runtimes opcionais"
         AppLanguage.SPANISH -> "Runtimes opcionales"
@@ -12735,7 +13640,8 @@ object StringsE {
 
     val linuxEnvOptionalHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "按项目需要安装。Composer 依赖 PHP"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install only what your projects need. Composer requires PHP"
+        AppLanguage.TURKISH -> "Yalnızca projelerinizin ihtiyaç duyduklarını yükleyin. Composer, PHP gerektirir"
+        AppLanguage.ENGLISH -> "Install only what your projects need. Composer requires PHP"
         AppLanguage.ARABIC -> "ثبّت ما تحتاجه مشاريعك فقط. Composer يحتاج PHP"
         AppLanguage.PORTUGUESE -> "Instale só o que seus projetos precisam. Composer exige PHP"
         AppLanguage.SPANISH -> "Instala solo lo que necesiten tus proyectos. Composer requiere PHP"
@@ -12748,7 +13654,8 @@ object StringsE {
 
     val linuxEnvMaintenance: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "维护"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Maintenance"
+        AppLanguage.TURKISH -> "Bakım"
+        AppLanguage.ENGLISH -> "Maintenance"
         AppLanguage.ARABIC -> "الصيانة"
         AppLanguage.PORTUGUESE -> "Manutenção"
         AppLanguage.SPANISH -> "Mantenimiento"
@@ -12761,7 +13668,8 @@ object StringsE {
 
     val linuxEnvCapabilities: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "这台工作站能做什么"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "What this workstation can do"
+        AppLanguage.TURKISH -> "Bu iş istasyonu neler yapabilir"
+        AppLanguage.ENGLISH -> "What this workstation can do"
         AppLanguage.ARABIC -> "ما الذي يمكن لمحطة العمل هذه فعله"
         AppLanguage.PORTUGUESE -> "O que esta estação pode fazer"
         AppLanguage.SPANISH -> "Qué puede hacer esta estación"
@@ -12774,7 +13682,8 @@ object StringsE {
 
     val linuxEnvInstallCore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装核心构建环境"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install core build environment"
+        AppLanguage.TURKISH -> "Çekirdek derleme ortamını yükle"
+        AppLanguage.ENGLISH -> "Install core build environment"
         AppLanguage.ARABIC -> "تثبيت بيئة البناء الأساسية"
         AppLanguage.PORTUGUESE -> "Instalar ambiente de build principal"
         AppLanguage.SPANISH -> "Instalar entorno de build principal"
@@ -12787,7 +13696,8 @@ object StringsE {
 
     val linuxEnvRepair: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "修复 / 补齐工具链"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Repair / complete toolchain"
+        AppLanguage.TURKISH -> "Araç zincirini onar / tamamla"
+        AppLanguage.ENGLISH -> "Repair / complete toolchain"
         AppLanguage.ARABIC -> "إصلاح / إكمال سلسلة الأدوات"
         AppLanguage.PORTUGUESE -> "Reparar / completar toolchain"
         AppLanguage.SPANISH -> "Reparar / completar toolchain"
@@ -12800,7 +13710,8 @@ object StringsE {
 
     val linuxEnvToolReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "就绪"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ready"
+        AppLanguage.TURKISH -> "Hazır"
+        AppLanguage.ENGLISH -> "Ready"
         AppLanguage.ARABIC -> "جاهز"
         AppLanguage.PORTUGUESE -> "Pronto"
         AppLanguage.SPANISH -> "Listo"
@@ -12813,7 +13724,8 @@ object StringsE {
 
     val linuxEnvToolMissing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "缺失"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Missing"
+        AppLanguage.TURKISH -> "Eksik"
+        AppLanguage.ENGLISH -> "Missing"
         AppLanguage.ARABIC -> "مفقود"
         AppLanguage.PORTUGUESE -> "Ausente"
         AppLanguage.SPANISH -> "Falta"
@@ -12826,7 +13738,8 @@ object StringsE {
 
     val linuxEnvRoleRuntime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时 · 执行脚本与构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime · execute scripts and builds"
+        AppLanguage.TURKISH -> "Çalışma zamanı · betikleri ve derlemeleri yürütür"
+        AppLanguage.ENGLISH -> "Runtime · execute scripts and builds"
         AppLanguage.ARABIC -> "وقت تشغيل · تنفيذ السكربتات والبناء"
         AppLanguage.PORTUGUESE -> "Runtime · executar scripts e builds"
         AppLanguage.SPANISH -> "Runtime · ejecutar scripts y builds"
@@ -12839,7 +13752,8 @@ object StringsE {
 
     val linuxEnvRolePackageManager: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包管理 · 安装项目依赖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package manager · install project dependencies"
+        AppLanguage.TURKISH -> "Paket yöneticisi · proje bağımlılıklarını yükler"
+        AppLanguage.ENGLISH -> "Package manager · install project dependencies"
         AppLanguage.ARABIC -> "مدير حزم · تثبيت تبعيات المشروع"
         AppLanguage.PORTUGUESE -> "Gerenciador · instalar dependências do projeto"
         AppLanguage.SPANISH -> "Gestor · instalar dependencias del proyecto"
@@ -12852,7 +13766,8 @@ object StringsE {
 
     val linuxEnvEsbuildReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "原生加速可用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Native acceleration ready"
+        AppLanguage.TURKISH -> "Yerel hızlandırma hazır"
+        AppLanguage.ENGLISH -> "Native acceleration ready"
         AppLanguage.ARABIC -> "التسريع الأصلي جاهز"
         AppLanguage.PORTUGUESE -> "Aceleração nativa pronta"
         AppLanguage.SPANISH -> "Aceleración nativa lista"
@@ -12865,7 +13780,8 @@ object StringsE {
 
     val linuxEnvEsbuildMissing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装核心环境时一并准备"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Prepared when you install the core environment"
+        AppLanguage.TURKISH -> "Çekirdek ortamı yüklediğinizde hazırlanır"
+        AppLanguage.ENGLISH -> "Prepared when you install the core environment"
         AppLanguage.ARABIC -> "يُجهَّز عند تثبيت البيئة الأساسية"
         AppLanguage.PORTUGUESE -> "Preparado ao instalar o ambiente principal"
         AppLanguage.SPANISH -> "Se prepara al instalar el entorno principal"
@@ -12878,7 +13794,8 @@ object StringsE {
 
     val linuxEnvNpmDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认包管理器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default package manager"
+        AppLanguage.TURKISH -> "Varsayılan paket yöneticisi"
+        AppLanguage.ENGLISH -> "Default package manager"
         AppLanguage.ARABIC -> "مدير الحزم الافتراضي"
         AppLanguage.PORTUGUESE -> "Gerenciador de pacotes padrão"
         AppLanguage.SPANISH -> "Gestor de paquetes predeterminado"
@@ -12891,7 +13808,8 @@ object StringsE {
 
     val linuxEnvPipFollowsPython: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "随 Python 一起可用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Available with Python"
+        AppLanguage.TURKISH -> "Python ile birlikte kullanılabilir"
+        AppLanguage.ENGLISH -> "Available with Python"
         AppLanguage.ARABIC -> "متاح مع Python"
         AppLanguage.PORTUGUESE -> "Disponível com Python"
         AppLanguage.SPANISH -> "Disponible con Python"
@@ -12904,7 +13822,8 @@ object StringsE {
 
     val linuxEnvLocked: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需先装 PHP"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Needs PHP first"
+        AppLanguage.TURKISH -> "Önce PHP gerekli"
+        AppLanguage.ENGLISH -> "Needs PHP first"
         AppLanguage.ARABIC -> "يحتاج PHP أولاً"
         AppLanguage.PORTUGUESE -> "Precisa de PHP antes"
         AppLanguage.SPANISH -> "Requiere PHP primero"
@@ -12917,7 +13836,8 @@ object StringsE {
 
     val linuxEnvResetDone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建环境已重置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build environment reset"
+        AppLanguage.TURKISH -> "Derleme ortamı sıfırlandı"
+        AppLanguage.ENGLISH -> "Build environment reset"
         AppLanguage.ARABIC -> "تمت إعادة تعيين بيئة البناء"
         AppLanguage.PORTUGUESE -> "Ambiente de build redefinido"
         AppLanguage.SPANISH -> "Entorno de build restablecido"
@@ -12930,7 +13850,8 @@ object StringsE {
 
     val linuxEnvCapFrontend: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "React / Vue / Next / Nuxt / Vite"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "React / Vue / Next / Nuxt / Vite"
+        AppLanguage.TURKISH -> "React / Vue / Next / Nuxt / Vite"
+        AppLanguage.ENGLISH -> "React / Vue / Next / Nuxt / Vite"
         AppLanguage.ARABIC -> "React / Vue / Next / Nuxt / Vite"
         AppLanguage.PORTUGUESE -> "React / Vue / Next / Nuxt / Vite"
         AppLanguage.SPANISH -> "React / Vue / Next / Nuxt / Vite"
@@ -12943,7 +13864,8 @@ object StringsE {
 
     val linuxEnvCapStatic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "静态 HTML 直接打包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Static HTML packaging"
+        AppLanguage.TURKISH -> "Statik HTML paketleme"
+        AppLanguage.ENGLISH -> "Static HTML packaging"
         AppLanguage.ARABIC -> "تعبئة HTML ثابت"
         AppLanguage.PORTUGUESE -> "Empacotamento de HTML estático"
         AppLanguage.SPANISH -> "Empaquetado de HTML estático"
@@ -12956,7 +13878,8 @@ object StringsE {
 
     val linuxEnvCapNode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 本地服务模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js local server mode"
+        AppLanguage.TURKISH -> "Node.js yerel sunucu modu"
+        AppLanguage.ENGLISH -> "Node.js local server mode"
         AppLanguage.ARABIC -> "وضع خادم Node.js المحلي"
         AppLanguage.PORTUGUESE -> "Modo servidor local Node.js"
         AppLanguage.SPANISH -> "Modo servidor local de Node.js"
@@ -12969,7 +13892,8 @@ object StringsE {
 
     val linuxEnvCapPhp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP + Composer 依赖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP + Composer dependencies"
+        AppLanguage.TURKISH -> "PHP + Composer bağımlılıkları"
+        AppLanguage.ENGLISH -> "PHP + Composer dependencies"
         AppLanguage.ARABIC -> "تبعيات PHP + Composer"
         AppLanguage.PORTUGUESE -> "Dependências PHP + Composer"
         AppLanguage.SPANISH -> "Dependencias PHP + Composer"
@@ -12982,7 +13906,8 @@ object StringsE {
 
     val linuxEnvCapPython: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python + pip 依赖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python + pip dependencies"
+        AppLanguage.TURKISH -> "Python + pip bağımlılıkları"
+        AppLanguage.ENGLISH -> "Python + pip dependencies"
         AppLanguage.ARABIC -> "تبعيات Python + pip"
         AppLanguage.PORTUGUESE -> "Dependências Python + pip"
         AppLanguage.SPANISH -> "Dependencias Python + pip"
@@ -12995,7 +13920,8 @@ object StringsE {
 
     val linuxEnvCapEsbuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "esbuild 原生加速"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Native esbuild acceleration"
+        AppLanguage.TURKISH -> "Yerel esbuild hızlandırması"
+        AppLanguage.ENGLISH -> "Native esbuild acceleration"
         AppLanguage.ARABIC -> "تسريع esbuild الأصلي"
         AppLanguage.PORTUGUESE -> "Aceleração nativa do esbuild"
         AppLanguage.SPANISH -> "Aceleración nativa de esbuild"
@@ -13008,7 +13934,8 @@ object StringsE {
 
     val linuxEnvCapAutoDetect: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动检测框架与包管理器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-detect framework & package manager"
+        AppLanguage.TURKISH -> "Çatıyı ve paket yöneticisini otomatik algılama"
+        AppLanguage.ENGLISH -> "Auto-detect framework & package manager"
         AppLanguage.ARABIC -> "اكتشاف تلقائي للإطار ومدير الحزم"
         AppLanguage.PORTUGUESE -> "Detectar framework e gerenciador automaticamente"
         AppLanguage.SPANISH -> "Detectar framework y gestor automáticamente"
@@ -13021,7 +13948,8 @@ object StringsE {
 
     val linuxEnvCapComposerDep: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Composer 依赖 PHP 先安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Composer depends on PHP first"
+        AppLanguage.TURKISH -> "Composer için önce PHP gerekir"
+        AppLanguage.ENGLISH -> "Composer depends on PHP first"
         AppLanguage.ARABIC -> "Composer يعتمد على تثبيت PHP أولاً"
         AppLanguage.PORTUGUESE -> "Composer depende do PHP primeiro"
         AppLanguage.SPANISH -> "Composer depende de PHP primero"
@@ -13034,7 +13962,8 @@ object StringsE {
 
     val linuxEnvCapFooter: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "先装核心链，再按项目补可选运行时。工具链全部跑在设备本地。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install the core chain first, then add optional runtimes per project. Everything runs on-device."
+        AppLanguage.TURKISH -> "Önce çekirdek zinciri yükleyin, ardından projeye göre isteğe bağlı çalışma zamanlarını ekleyin. Her şey cihazda çalışır."
+        AppLanguage.ENGLISH -> "Install the core chain first, then add optional runtimes per project. Everything runs on-device."
         AppLanguage.ARABIC -> "ثبّت السلسلة الأساسية أولاً، ثم أضف أوقات التشغيل الاختيارية حسب المشروع. كل شيء يعمل على الجهاز."
         AppLanguage.PORTUGUESE -> "Instale a cadeia principal primeiro e depois adicione runtimes opcionais por projeto. Tudo roda no dispositivo."
         AppLanguage.SPANISH -> "Instala primero la cadena principal y luego añade runtimes opcionales por proyecto. Todo corre en el dispositivo."
@@ -13047,7 +13976,8 @@ object StringsE {
 
     fun linuxEnvReadinessScore(ready: Int, total: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "就绪度 $ready / $total"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Readiness $ready / $total"
+        AppLanguage.TURKISH -> "Hazırlık $ready / $total"
+        AppLanguage.ENGLISH -> "Readiness $ready / $total"
         AppLanguage.ARABIC -> "الجاهزية $ready / $total"
         AppLanguage.PORTUGUESE -> "Prontidão $ready / $total"
         AppLanguage.SPANISH -> "Preparación $ready / $total"
@@ -13060,7 +13990,8 @@ object StringsE {
 
     fun linuxEnvInstalledToast(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$name 已安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$name installed"
+        AppLanguage.TURKISH -> "$name yüklendi"
+        AppLanguage.ENGLISH -> "$name installed"
         AppLanguage.ARABIC -> "تم تثبيت $name"
         AppLanguage.PORTUGUESE -> "$name instalado"
         AppLanguage.SPANISH -> "$name instalado"
@@ -13073,7 +14004,8 @@ object StringsE {
 
     fun linuxEnvInstallFailedToast(name: String, message: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$name 安装失败：$message"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$name install failed: $message"
+        AppLanguage.TURKISH -> "$name yüklenemedi: $message"
+        AppLanguage.ENGLISH -> "$name install failed: $message"
         AppLanguage.ARABIC -> "فشل تثبيت $name: $message"
         AppLanguage.PORTUGUESE -> "Falha ao instalar $name: $message"
         AppLanguage.SPANISH -> "Error al instalar $name: $message"
@@ -13086,7 +14018,8 @@ object StringsE {
 
     fun linuxEnvCacheFreed(size: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "已释放 $size 缓存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Freed $size of cache"
+        AppLanguage.TURKISH -> "$size önbellek boşaltıldı"
+        AppLanguage.ENGLISH -> "Freed $size of cache"
         AppLanguage.ARABIC -> "تم تحرير $size من ذاكرة التخزين المؤقت"
         AppLanguage.PORTUGUESE -> "Liberados $size de cache"
         AppLanguage.SPANISH -> "Se liberaron $size de caché"
@@ -13099,7 +14032,8 @@ object StringsE {
 
     fun linuxEnvInstallingTool(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在安装 $name…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Installing $name…"
+        AppLanguage.TURKISH -> "$name yükleniyor…"
+        AppLanguage.ENGLISH -> "Installing $name…"
         AppLanguage.ARABIC -> "جارٍ تثبيت $name…"
         AppLanguage.PORTUGUESE -> "Instalando $name…"
         AppLanguage.SPANISH -> "Instalando $name…"
@@ -13112,7 +14046,8 @@ object StringsE {
 
     val runtimeDepsSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装、更新并管理打包所需的运行时与依赖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install, update, and manage runtimes needed for packaging"
+        AppLanguage.TURKISH -> "Paketleme için gereken çalışma zamanlarını yükleyin, güncelleyin ve yönetin"
+        AppLanguage.ENGLISH -> "Install, update, and manage runtimes needed for packaging"
         AppLanguage.ARABIC -> "ثبّت وحدّث وأدر أوقات التشغيل اللازمة للتعبئة"
         AppLanguage.PORTUGUESE -> "Instale, atualize e gerencie runtimes necessários para empacotar"
         AppLanguage.SPANISH -> "Instala, actualiza y gestiona runtimes necesarios para empaquetar"
@@ -13125,7 +14060,8 @@ object StringsE {
 
     val depReinstall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重新安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reinstall"
+        AppLanguage.TURKISH -> "Yeniden yükle"
+        AppLanguage.ENGLISH -> "Reinstall"
         AppLanguage.ARABIC -> "إعادة التثبيت"
         AppLanguage.PORTUGUESE -> "Reinstalar"
         AppLanguage.SPANISH -> "Reinstalar"
@@ -13152,7 +14088,8 @@ object StringsE {
 
     val depInstallSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Installation complete"
+        AppLanguage.TURKISH -> "Yükleme tamamlandı"
+        AppLanguage.ENGLISH -> "Installation complete"
         AppLanguage.ARABIC -> "اكتمل التثبيت"
         AppLanguage.PORTUGUESE -> "Instalação concluída"
         AppLanguage.SPANISH -> "Instalación completada"
@@ -13165,7 +14102,8 @@ object StringsE {
 
     val depInstallFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装失败，请检查网络后重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install failed. Check your network and try again"
+        AppLanguage.TURKISH -> "Yükleme başarısız. Ağınızı kontrol edip tekrar deneyin"
+        AppLanguage.ENGLISH -> "Install failed. Check your network and try again"
         AppLanguage.ARABIC -> "فشل التثبيت. تحقق من الشبكة وحاول مجددًا"
         AppLanguage.PORTUGUESE -> "Falha na instalação. Verifique a rede e tente novamente"
         AppLanguage.SPANISH -> "Error de instalación. Revisa la red e inténtalo de nuevo"
@@ -13178,7 +14116,8 @@ object StringsE {
 
     val depStorageEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无缓存占用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No cache storage used yet"
+        AppLanguage.TURKISH -> "Henüz önbellek alanı kullanılmadı"
+        AppLanguage.ENGLISH -> "No cache storage used yet"
         AppLanguage.ARABIC -> "لا يوجد استخدام لذاكرة التخزين المؤقت بعد"
         AppLanguage.PORTUGUESE -> "Nenhum armazenamento de cache em uso"
         AppLanguage.SPANISH -> "Aún no se usa almacenamiento de caché"
@@ -13191,7 +14130,8 @@ object StringsE {
 
     fun depReadyOfTotal(ready: Int, total: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$ready / $total 已就绪"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$ready / $total ready"
+        AppLanguage.TURKISH -> "$ready / $total hazır"
+        AppLanguage.ENGLISH -> "$ready / $total ready"
         AppLanguage.ARABIC -> "$ready / $total جاهز"
         AppLanguage.PORTUGUESE -> "$ready / $total prontos"
         AppLanguage.SPANISH -> "$ready / $total listos"
@@ -13204,7 +14144,8 @@ object StringsE {
 
     fun depConfirmClearCache(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "确认清理 $name 缓存？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear $name cache?"
+        AppLanguage.TURKISH -> "$name önbelleği temizlensin mi?"
+        AppLanguage.ENGLISH -> "Clear $name cache?"
         AppLanguage.ARABIC -> "مسح ذاكرة التخزين المؤقت $name؟"
         AppLanguage.PORTUGUESE -> "Limpar cache de $name?"
         AppLanguage.SPANISH -> "¿Borrar caché de $name?"
@@ -13217,7 +14158,8 @@ object StringsE {
 
     val buildOptionsSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建选项"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build options"
+        AppLanguage.TURKISH -> "Derleme seçenekleri"
+        AppLanguage.ENGLISH -> "Build options"
         AppLanguage.ARABIC -> "خيارات البناء"
         AppLanguage.PORTUGUESE -> "Opções de build"
         AppLanguage.SPANISH -> "Opciones de compilación"
@@ -13230,7 +14172,8 @@ object StringsE {
 
     val androidTvMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "兼容 Android TV"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Android TV compatibility"
+        AppLanguage.TURKISH -> "Android TV uyumluluğu"
+        AppLanguage.ENGLISH -> "Android TV compatibility"
         AppLanguage.ARABIC -> "التوافق مع Android TV"
         AppLanguage.PORTUGUESE -> "Compatibilidade com Android TV"
         AppLanguage.SPANISH -> "Compatibilidad con Android TV"
@@ -13243,7 +14186,8 @@ object StringsE {
 
     val androidTvCompatibilityHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保留手机设置。在电视上，网页使用系统 WebView、JavaScript、全屏和遥控器光标。GeckoView 的 ECH 不可用。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keeps your phone settings. On TV, web pages use System WebView, JavaScript, fullscreen and a remote cursor. GeckoView ECH is unavailable on TV."
+        AppLanguage.TURKISH -> "Telefon ayarlarınız korunur. TV'de web sayfaları System WebView, JavaScript, tam ekran ve uzaktan kumanda imleci kullanır. GeckoView ECH, TV'de kullanılamaz."
+        AppLanguage.ENGLISH -> "Keeps your phone settings. On TV, web pages use System WebView, JavaScript, fullscreen and a remote cursor. GeckoView ECH is unavailable on TV."
         AppLanguage.ARABIC -> "تُحفظ إعدادات الهاتف. على التلفزيون تستخدم الصفحات WebView النظام وJavaScript وملء الشاشة ومؤشر الريموت. لا يتوفر ECH الخاص بـ GeckoView على التلفزيون."
         AppLanguage.PORTUGUESE -> "Mantém as configurações do celular. Na TV, as páginas usam WebView do sistema, JavaScript, tela cheia e cursor do controle remoto. O ECH do GeckoView fica indisponível na TV."
         AppLanguage.SPANISH -> "Conserva los ajustes del móvil. En la TV, las páginas usan WebView del sistema, JavaScript, pantalla completa y cursor del mando. ECH de GeckoView no está disponible en la TV."
@@ -13256,7 +14200,8 @@ object StringsE {
 
     val forceFullRebuild: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "强制完整构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Force full rebuild"
+        AppLanguage.TURKISH -> "Tam yeniden derlemeyi zorla"
+        AppLanguage.ENGLISH -> "Force full rebuild"
         AppLanguage.ARABIC -> "فرض إعادة بناء كاملة"
         AppLanguage.PORTUGUESE -> "Forçar rebuild completo"
         AppLanguage.SPANISH -> "Forzar rebuild completo"
@@ -13269,7 +14214,8 @@ object StringsE {
 
     val forceFullRebuildDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "忽略增量缓存，始终从模板完整打包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ignore incremental cache and always pack from template"
+        AppLanguage.TURKISH -> "Artımlı önbelleği yoksay ve her zaman şablondan paketle"
+        AppLanguage.ENGLISH -> "Ignore incremental cache and always pack from template"
         AppLanguage.ARABIC -> "تجاهل ذاكرة التخزين المؤقت التدريجية والتعبئة دائمًا من القالب"
         AppLanguage.PORTUGUESE -> "Ignorar cache incremental e empacotar sempre a partir do template"
         AppLanguage.SPANISH -> "Ignorar caché incremental y empaquetar siempre desde la plantilla"
@@ -13282,7 +14228,8 @@ object StringsE {
 
     val clearIncrementalCache: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清除增量缓存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear incremental cache"
+        AppLanguage.TURKISH -> "Artımlı önbelleği temizle"
+        AppLanguage.ENGLISH -> "Clear incremental cache"
         AppLanguage.ARABIC -> "مسح ذاكرة التخزين المؤقت التدريجية"
         AppLanguage.PORTUGUESE -> "Limpar cache incremental"
         AppLanguage.SPANISH -> "Borrar caché incremental"
@@ -13295,7 +14242,8 @@ object StringsE {
 
     val incrementalCacheCleared: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已清除增量缓存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Incremental cache cleared"
+        AppLanguage.TURKISH -> "Artımlı önbellek temizlendi"
+        AppLanguage.ENGLISH -> "Incremental cache cleared"
         AppLanguage.ARABIC -> "تم مسح ذاكرة التخزين المؤقت التدريجية"
         AppLanguage.PORTUGUESE -> "Cache incremental limpo"
         AppLanguage.SPANISH -> "Caché incremental borrada"
@@ -13308,7 +14256,8 @@ object StringsE {
 
     val buildModeFull: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完整构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Full rebuild"
+        AppLanguage.TURKISH -> "Tam yeniden derleme"
+        AppLanguage.ENGLISH -> "Full rebuild"
         AppLanguage.ARABIC -> "إعادة بناء كاملة"
         AppLanguage.PORTUGUESE -> "Rebuild completo"
         AppLanguage.SPANISH -> "Rebuild completo"
@@ -13321,7 +14270,8 @@ object StringsE {
 
     val buildModeContentOverlay: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内容增量覆盖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Content overlay"
+        AppLanguage.TURKISH -> "İçerik katmanı"
+        AppLanguage.ENGLISH -> "Content overlay"
         AppLanguage.ARABIC -> "تراكب المحتوى"
         AppLanguage.PORTUGUESE -> "Sobreposição de conteúdo"
         AppLanguage.SPANISH -> "Superposición de contenido"
@@ -13334,7 +14284,8 @@ object StringsE {
 
     val buildModeReuseUnsigned: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复用未签名包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reuse unsigned APK"
+        AppLanguage.TURKISH -> "İmzasız APK'yı yeniden kullanma"
+        AppLanguage.ENGLISH -> "Reuse unsigned APK"
         AppLanguage.ARABIC -> "إعادة استخدام APK غير موقّع"
         AppLanguage.PORTUGUESE -> "Reutilizar APK não assinado"
         AppLanguage.SPANISH -> "Reutilizar APK sin firmar"
@@ -13347,7 +14298,8 @@ object StringsE {
 
     val buildModeUsed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建模式：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build mode: %s"
+        AppLanguage.TURKISH -> "Derleme modu: %s"
+        AppLanguage.ENGLISH -> "Build mode: %s"
         AppLanguage.ARABIC -> "وضع البناء: %s"
         AppLanguage.PORTUGUESE -> "Modo de build: %s"
         AppLanguage.SPANISH -> "Modo de build: %s"
@@ -13360,7 +14312,8 @@ object StringsE {
 
     val buildSummaryMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build mode"
+        AppLanguage.TURKISH -> "Derleme modu"
+        AppLanguage.ENGLISH -> "Build mode"
         AppLanguage.ARABIC -> "وضع البناء"
         AppLanguage.PORTUGUESE -> "Modo de build"
         AppLanguage.SPANISH -> "Modo de build"
@@ -13373,7 +14326,8 @@ object StringsE {
 
     val buildSummaryReason: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "增量判定"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Incremental reason"
+        AppLanguage.TURKISH -> "Artımlı derleme nedeni"
+        AppLanguage.ENGLISH -> "Incremental reason"
         AppLanguage.ARABIC -> "سبب الزيادة"
         AppLanguage.PORTUGUESE -> "Motivo incremental"
         AppLanguage.SPANISH -> "Motivo incremental"
@@ -13386,7 +14340,8 @@ object StringsE {
 
     val buildAgain: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "再次构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build again"
+        AppLanguage.TURKISH -> "Yeniden derle"
+        AppLanguage.ENGLISH -> "Build again"
         AppLanguage.ARABIC -> "البناء مجددًا"
         AppLanguage.PORTUGUESE -> "Construir novamente"
         AppLanguage.SPANISH -> "Construir de nuevo"
@@ -13414,7 +14369,8 @@ object StringsE {
 
     val agentToolViewFull: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看完整内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View full output"
+        AppLanguage.TURKISH -> "Tüm çıktıyı görüntüle"
+        AppLanguage.ENGLISH -> "View full output"
         AppLanguage.ARABIC -> "عرض المحتوى الكامل"
         AppLanguage.PORTUGUESE -> "Ver conteúdo completo"
         AppLanguage.SPANISH -> "Ver contenido completo"
@@ -13427,7 +14383,8 @@ object StringsE {
 
     val agentCopyThinkingHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "思考过程"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Thinking"
+        AppLanguage.TURKISH -> "Düşünme"
+        AppLanguage.ENGLISH -> "Thinking"
         AppLanguage.ARABIC -> "عملية التفكير"
         AppLanguage.PORTUGUESE -> "Processo de pensamento"
         AppLanguage.SPANISH -> "Proceso de pensamiento"
@@ -13440,7 +14397,8 @@ object StringsE {
 
     val agentSessionRename: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重命名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Rename"
+        AppLanguage.TURKISH -> "Yeniden adlandır"
+        AppLanguage.ENGLISH -> "Rename"
         AppLanguage.ARABIC -> "إعادة تسمية"
         AppLanguage.PORTUGUESE -> "Renomear"
         AppLanguage.SPANISH -> "Renombrar"
@@ -13453,7 +14411,8 @@ object StringsE {
 
     val agentSessionRenameTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重命名会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Rename session"
+        AppLanguage.TURKISH -> "Oturumu yeniden adlandır"
+        AppLanguage.ENGLISH -> "Rename session"
         AppLanguage.ARABIC -> "إعادة تسمية الجلسة"
         AppLanguage.PORTUGUESE -> "Renomear sessão"
         AppLanguage.SPANISH -> "Renombrar sesión"
@@ -13466,7 +14425,8 @@ object StringsE {
 
     val agentSessionRenameHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "会话名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Session name"
+        AppLanguage.TURKISH -> "Oturum adı"
+        AppLanguage.ENGLISH -> "Session name"
         AppLanguage.ARABIC -> "اسم الجلسة"
         AppLanguage.PORTUGUESE -> "Nome da sessão"
         AppLanguage.SPANISH -> "Nombre de la sesión"
@@ -13479,7 +14439,8 @@ object StringsE {
 
     val agentSessionDeleteConfirmTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除会话？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete session?"
+        AppLanguage.TURKISH -> "Oturum silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete session?"
         AppLanguage.ARABIC -> "حذف الجلسة؟"
         AppLanguage.PORTUGUESE -> "Excluir sessão?"
         AppLanguage.SPANISH -> "¿Eliminar sesión?"
@@ -13492,7 +14453,8 @@ object StringsE {
 
     val agentSessionDeleteConfirmMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将永久删除该会话及其全部消息记录，无法恢复。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This session and all its messages will be permanently deleted. This cannot be undone."
+        AppLanguage.TURKISH -> "Bu oturum ve tüm mesajları kalıcı olarak silinecek. Bu işlem geri alınamaz."
+        AppLanguage.ENGLISH -> "This session and all its messages will be permanently deleted. This cannot be undone."
         AppLanguage.ARABIC -> "سيتم حذف هذه الجلسة وجميع رسائلها نهائياً. لا يمكن التراجع عن هذا الإجراء."
         AppLanguage.PORTUGUESE -> "Esta sessão e todas as suas mensagens serão excluídas permanentemente. Isto não pode ser desfeito."
         AppLanguage.SPANISH -> "Esta sesión y todos sus mensajes se eliminarán permanentemente. No se puede deshacer."
@@ -13505,7 +14467,8 @@ object StringsE {
 
     val agentSessionExport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export"
+        AppLanguage.TURKISH -> "Dışa aktar"
+        AppLanguage.ENGLISH -> "Export"
         AppLanguage.ARABIC -> "تصدير"
         AppLanguage.PORTUGUESE -> "Exportar"
         AppLanguage.SPANISH -> "Exportar"
@@ -13518,7 +14481,8 @@ object StringsE {
 
     val agentFileDeleteConfirmTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除文件？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete file?"
+        AppLanguage.TURKISH -> "Dosya silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete file?"
         AppLanguage.ARABIC -> "حذف الملف؟"
         AppLanguage.PORTUGUESE -> "Excluir arquivo?"
         AppLanguage.SPANISH -> "¿Eliminar archivo?"
@@ -13531,7 +14495,8 @@ object StringsE {
 
     val agentFileDeleteConfirmMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将永久删除文件 %s，无法恢复。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The file %s will be permanently deleted. This cannot be undone."
+        AppLanguage.TURKISH -> "%s dosyası kalıcı olarak silinecek. Bu işlem geri alınamaz."
+        AppLanguage.ENGLISH -> "The file %s will be permanently deleted. This cannot be undone."
         AppLanguage.ARABIC -> "سيتم حذف الملف %s نهائياً. لا يمكن التراجع عن هذا الإجراء."
         AppLanguage.PORTUGUESE -> "O arquivo %s será excluído permanentemente. Isto não pode ser desfeito."
         AppLanguage.SPANISH -> "El archivo %s se eliminará permanentemente. No se puede deshacer."
@@ -13545,7 +14510,8 @@ object StringsE {
 
     val lrcEmptyLine: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "(空行)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "(empty line)"
+        AppLanguage.TURKISH -> "(boş satır)"
+        AppLanguage.ENGLISH -> "(empty line)"
         AppLanguage.ARABIC -> "(سطر فارغ)"
         AppLanguage.PORTUGUESE -> "(linha vazia)"
         AppLanguage.SPANISH -> "(línea vacía)"
@@ -13558,7 +14524,8 @@ object StringsE {
 
     fun videoTrimSeconds(seconds: Int, tenths: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$seconds.$tenths 秒"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "${seconds}.${tenths}s"
+        AppLanguage.TURKISH -> "${seconds}.${tenths} sn"
+        AppLanguage.ENGLISH -> "${seconds}.${tenths}s"
         AppLanguage.ARABIC -> "$seconds.$tenths ث"
         AppLanguage.PORTUGUESE -> "${seconds}.${tenths}s"
         AppLanguage.SPANISH -> "${seconds}.${tenths}s"
@@ -13571,7 +14538,8 @@ object StringsE {
 
     val copySuffix: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> " (副本)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> " (copy)"
+        AppLanguage.TURKISH -> " (kopya)"
+        AppLanguage.ENGLISH -> " (copy)"
         AppLanguage.ARABIC -> " (نسخة)"
         AppLanguage.PORTUGUESE -> " (cópia)"
         AppLanguage.SPANISH -> " (copia)"
@@ -13584,7 +14552,8 @@ object StringsE {
 
     val downloadingNotificationText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在下载..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloading..."
+        AppLanguage.TURKISH -> "İndiriliyor..."
+        AppLanguage.ENGLISH -> "Downloading..."
         AppLanguage.ARABIC -> "جارٍ التنزيل..."
         AppLanguage.PORTUGUESE -> "Baixando..."
         AppLanguage.SPANISH -> "Descargando..."
@@ -13610,7 +14579,8 @@ object StringsE {
 
     val filePrefixVideo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "video"
+        AppLanguage.TURKISH -> "video"
+        AppLanguage.ENGLISH -> "video"
         AppLanguage.ARABIC -> "فيديو"
         AppLanguage.PORTUGUESE -> "vídeo"
         AppLanguage.SPANISH -> "vídeo"
@@ -13636,7 +14606,8 @@ object StringsE {
 
     fun httpErrorCode(code: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTTP 错误: $code"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTTP error: $code"
+        AppLanguage.TURKISH -> "HTTP hatası: $code"
+        AppLanguage.ENGLISH -> "HTTP error: $code"
         AppLanguage.ARABIC -> "خطأ HTTP: $code"
         AppLanguage.PORTUGUESE -> "Erro HTTP: $code"
         AppLanguage.SPANISH -> "Error HTTP: $code"
@@ -13649,7 +14620,8 @@ object StringsE {
 
     fun wpProjectDirMissing(path: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "WordPress 项目目录意外丢失: $path"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WordPress project directory unexpectedly missing: $path"
+        AppLanguage.TURKISH -> "WordPress proje dizini beklenmedik şekilde eksik: $path"
+        AppLanguage.ENGLISH -> "WordPress project directory unexpectedly missing: $path"
         AppLanguage.ARABIC -> "اختفى دليل مشروع WordPress بشكل غير متوقع: $path"
         AppLanguage.PORTUGUESE -> "O diretório do projeto WordPress desapareceu inesperadamente: $path"
         AppLanguage.SPANISH -> "El directorio del proyecto WordPress desapareció inesperadamente: $path"
@@ -13662,7 +14634,8 @@ object StringsE {
 
     val translateEngineAuto: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动选择"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto"
+        AppLanguage.TURKISH -> "Otomatik"
+        AppLanguage.ENGLISH -> "Auto"
         AppLanguage.ARABIC -> "تلقائي"
         AppLanguage.PORTUGUESE -> "Automático"
         AppLanguage.SPANISH -> "Automático"
@@ -13675,7 +14648,8 @@ object StringsE {
 
     val blobImageUsePageDownload: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Blob 图片需要通过页面下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Blob images must be downloaded via the page"
+        AppLanguage.TURKISH -> "Blob görselleri sayfa üzerinden indirilmelidir"
+        AppLanguage.ENGLISH -> "Blob images must be downloaded via the page"
         AppLanguage.ARABIC -> "يجب تنزيل صور Blob من الصفحة"
         AppLanguage.PORTUGUESE -> "Imagens Blob precisam ser baixadas pela página"
         AppLanguage.SPANISH -> "Las imágenes Blob deben descargarse desde la página"
@@ -13688,7 +14662,8 @@ object StringsE {
 
     val blobVideoUsePageDownload: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Blob 视频需要通过页面下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Blob videos must be downloaded via the page"
+        AppLanguage.TURKISH -> "Blob videoları sayfa üzerinden indirilmelidir"
+        AppLanguage.ENGLISH -> "Blob videos must be downloaded via the page"
         AppLanguage.ARABIC -> "يجب تنزيل فيديوهات Blob من الصفحة"
         AppLanguage.PORTUGUESE -> "Vídeos Blob precisam ser baixados pela página"
         AppLanguage.SPANISH -> "Los vídeos Blob deben descargarse desde la página"
@@ -13702,7 +14677,8 @@ object StringsE {
 
     fun aiErrBadRequest(detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "请求参数错误: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bad request: $detail"
+        AppLanguage.TURKISH -> "Hatalı istek: $detail"
+        AppLanguage.ENGLISH -> "Bad request: $detail"
         AppLanguage.ARABIC -> "طلب غير صالح: $detail"
         AppLanguage.PORTUGUESE -> "Requisição inválida: $detail"
         AppLanguage.SPANISH -> "Solicitud inválida: $detail"
@@ -13715,7 +14691,8 @@ object StringsE {
 
     val aiErrInvalidKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "API Key 无效或已过期，请检查设置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API key invalid or expired — check your settings"
+        AppLanguage.TURKISH -> "API anahtarı geçersiz veya süresi dolmuş — ayarlarınızı kontrol edin"
+        AppLanguage.ENGLISH -> "API key invalid or expired — check your settings"
         AppLanguage.ARABIC -> "مفتاح API غير صالح أو منتهي — تحقق من الإعدادات"
         AppLanguage.PORTUGUESE -> "Chave de API inválida ou expirada — verifique as configurações"
         AppLanguage.SPANISH -> "Clave de API inválida o caducada — revisa la configuración"
@@ -13728,7 +14705,8 @@ object StringsE {
 
     val aiErrForbidden: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "API 访问被拒绝，请检查权限或配额"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API access denied — check permissions or quota"
+        AppLanguage.TURKISH -> "API erişimi reddedildi — izinleri veya kotayı kontrol edin"
+        AppLanguage.ENGLISH -> "API access denied — check permissions or quota"
         AppLanguage.ARABIC -> "تم رفض الوصول إلى API — تحقق من الأذونات أو الحصة"
         AppLanguage.PORTUGUESE -> "Acesso à API negado — verifique permissões ou cota"
         AppLanguage.SPANISH -> "Acceso a la API denegado — revisa permisos o cuota"
@@ -13741,7 +14719,8 @@ object StringsE {
 
     val aiErrNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型或端点不存在 (404)，请检查模型名称与 Base URL"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Model or endpoint not found (404) — check the model name and Base URL"
+        AppLanguage.TURKISH -> "Model veya uç nokta bulunamadı (404) — model adını ve Base URL'yi kontrol edin"
+        AppLanguage.ENGLISH -> "Model or endpoint not found (404) — check the model name and Base URL"
         AppLanguage.ARABIC -> "النموذج أو نقطة النهاية غير موجودة (404) — تحقق من اسم النموذج و Base URL"
         AppLanguage.PORTUGUESE -> "Modelo ou endpoint não encontrado (404) — verifique o nome do modelo e a Base URL"
         AppLanguage.SPANISH -> "Modelo o endpoint no encontrado (404) — revisa el nombre del modelo y la Base URL"
@@ -13754,7 +14733,8 @@ object StringsE {
 
     val aiErrRateLimited: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请求过于频繁，请稍后重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Rate limited — please retry later"
+        AppLanguage.TURKISH -> "İstek sınırına ulaşıldı — lütfen daha sonra tekrar deneyin"
+        AppLanguage.ENGLISH -> "Rate limited — please retry later"
         AppLanguage.ARABIC -> "تم تجاوز حد الطلبات — حاول لاحقاً"
         AppLanguage.PORTUGUESE -> "Limite de requisições excedido — tente novamente mais tarde"
         AppLanguage.SPANISH -> "Límite de solicitudes excedido — inténtalo más tarde"
@@ -13767,7 +14747,8 @@ object StringsE {
 
     val aiErrServer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "服务器错误，请稍后重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Server error — please retry later"
+        AppLanguage.TURKISH -> "Sunucu hatası — lütfen daha sonra tekrar deneyin"
+        AppLanguage.ENGLISH -> "Server error — please retry later"
         AppLanguage.ARABIC -> "خطأ في الخادم — حاول لاحقاً"
         AppLanguage.PORTUGUESE -> "Erro do servidor — tente novamente mais tarde"
         AppLanguage.SPANISH -> "Error del servidor — inténtalo más tarde"
@@ -13780,7 +14761,8 @@ object StringsE {
 
     fun aiErrHttp(code: Int, detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "请求失败: $code - $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Request failed: $code - $detail"
+        AppLanguage.TURKISH -> "İstek başarısız: $code - $detail"
+        AppLanguage.ENGLISH -> "Request failed: $code - $detail"
         AppLanguage.ARABIC -> "فشل الطلب: $code - $detail"
         AppLanguage.PORTUGUESE -> "Falha na requisição: $code - $detail"
         AppLanguage.SPANISH -> "Solicitud fallida: $code - $detail"
@@ -13793,7 +14775,8 @@ object StringsE {
 
     val aiNoImageData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未找到图像数据"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No image data found"
+        AppLanguage.TURKISH -> "Görsel verisi bulunamadı"
+        AppLanguage.ENGLISH -> "No image data found"
         AppLanguage.ARABIC -> "لم يتم العثور على بيانات الصورة"
         AppLanguage.PORTUGUESE -> "Nenhum dado de imagem encontrado"
         AppLanguage.SPANISH -> "No se encontraron datos de imagen"
@@ -13806,7 +14789,8 @@ object StringsE {
 
     val aiNotConfigured: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未配置 API 地址，请在设置中填写 Base URL"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API endpoint not configured — set the Base URL in settings"
+        AppLanguage.TURKISH -> "API uç noktası yapılandırılmamış — ayarlardan Base URL'yi belirleyin"
+        AppLanguage.ENGLISH -> "API endpoint not configured — set the Base URL in settings"
         AppLanguage.ARABIC -> "لم يتم تكوين عنوان API — قم بتعيين Base URL في الإعدادات"
         AppLanguage.PORTUGUESE -> "Endpoint de API não configurado — defina a Base URL nas configurações"
         AppLanguage.SPANISH -> "Endpoint de API no configurado — define la Base URL en ajustes"
@@ -13819,7 +14803,8 @@ object StringsE {
 
     val aiNetworkInterrupted: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络连接中断，请检查网络后重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network connection interrupted — check your network and retry"
+        AppLanguage.TURKISH -> "Ağ bağlantısı kesildi — ağınızı kontrol edip tekrar deneyin"
+        AppLanguage.ENGLISH -> "Network connection interrupted — check your network and retry"
         AppLanguage.ARABIC -> "انقطع الاتصال بالشبكة — تحقق من الشبكة وحاول مجدداً"
         AppLanguage.PORTUGUESE -> "Conexão de rede interrompida — verifique a rede e tente novamente"
         AppLanguage.SPANISH -> "Conexión de red interrumpida — revisa la red y reintenta"
@@ -13832,7 +14817,8 @@ object StringsE {
 
     val aiRequestTimeout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请求超时，请检查网络连接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Request timed out — check your network connection"
+        AppLanguage.TURKISH -> "İstek zaman aşımına uğradı — ağ bağlantınızı kontrol edin"
+        AppLanguage.ENGLISH -> "Request timed out — check your network connection"
         AppLanguage.ARABIC -> "انتهت مهلة الطلب — تحقق من اتصال الشبكة"
         AppLanguage.PORTUGUESE -> "Requisição expirou — verifique a conexão de rede"
         AppLanguage.SPANISH -> "La solicitud expiró — revisa tu conexión de red"
@@ -13845,7 +14831,8 @@ object StringsE {
 
     val aiCannotConnect: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法连接服务器，请检查网络或 API 地址"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot connect to server — check network or API address"
+        AppLanguage.TURKISH -> "Sunucuya bağlanılamıyor — ağı veya API adresini kontrol edin"
+        AppLanguage.ENGLISH -> "Cannot connect to server — check network or API address"
         AppLanguage.ARABIC -> "تعذر الاتصال بالخادم — تحقق من الشبكة أو عنوان API"
         AppLanguage.PORTUGUESE -> "Não foi possível conectar ao servidor — verifique a rede ou o endereço da API"
         AppLanguage.SPANISH -> "No se puede conectar al servidor — revisa la red o la dirección de la API"
@@ -13858,7 +14845,8 @@ object StringsE {
 
     val aiConnectionRefused: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "服务器拒绝连接，请检查 API 地址是否正确"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Server refused the connection — check the API address"
+        AppLanguage.TURKISH -> "Sunucu bağlantıyı reddetti — API adresini kontrol edin"
+        AppLanguage.ENGLISH -> "Server refused the connection — check the API address"
         AppLanguage.ARABIC -> "رفض الخادم الاتصال — تحقق من صحة عنوان API"
         AppLanguage.PORTUGUESE -> "Servidor recusou a conexão — verifique o endereço da API"
         AppLanguage.SPANISH -> "El servidor rechazó la conexión — revisa la dirección de la API"
@@ -13871,7 +14859,8 @@ object StringsE {
 
     val aiNetworkFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络连接失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network request failed"
+        AppLanguage.TURKISH -> "Ağ isteği başarısız"
+        AppLanguage.ENGLISH -> "Network request failed"
         AppLanguage.ARABIC -> "فشل طلب الشبكة"
         AppLanguage.PORTUGUESE -> "Falha na requisição de rede"
         AppLanguage.SPANISH -> "Error de solicitud de red"
@@ -13884,7 +14873,8 @@ object StringsE {
 
     val aiEmptyResponse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "响应体为空"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Empty response body"
+        AppLanguage.TURKISH -> "Yanıt gövdesi boş"
+        AppLanguage.ENGLISH -> "Empty response body"
         AppLanguage.ARABIC -> "جسم الاستجابة فارغ"
         AppLanguage.PORTUGUESE -> "Corpo da resposta vazio"
         AppLanguage.SPANISH -> "Cuerpo de respuesta vacío"
@@ -13897,7 +14887,8 @@ object StringsE {
 
     val aiReturnedError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "API 返回错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API returned an error"
+        AppLanguage.TURKISH -> "API bir hata döndürdü"
+        AppLanguage.ENGLISH -> "API returned an error"
         AppLanguage.ARABIC -> "أعادت API خطأ"
         AppLanguage.PORTUGUESE -> "A API retornou um erro"
         AppLanguage.SPANISH -> "La API devolvió un error"
@@ -13910,7 +14901,8 @@ object StringsE {
 
     val aiNoStreamData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未收到任何数据，API 可能不支持流式输出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No data received — the API may not support streaming"
+        AppLanguage.TURKISH -> "Veri alınmadı — API akışı desteklemiyor olabilir"
+        AppLanguage.ENGLISH -> "No data received — the API may not support streaming"
         AppLanguage.ARABIC -> "لم يتم استلام أي بيانات — قد لا تدعم API البث"
         AppLanguage.PORTUGUESE -> "Nenhum dado recebido — a API pode não suportar streaming"
         AppLanguage.SPANISH -> "No se recibieron datos — la API puede no admitir streaming"
@@ -13923,7 +14915,8 @@ object StringsE {
 
     fun aiDataFormatError(preview: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "API 返回数据格式异常，请查看日志或尝试其他模型。数据预览: $preview..."
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Malformed API response data — check logs or try another model. Preview: $preview..."
+        AppLanguage.TURKISH -> "Hatalı biçimlendirilmiş API yanıt verisi — günlükleri kontrol edin veya başka bir model deneyin. Önizleme: $preview..."
+        AppLanguage.ENGLISH -> "Malformed API response data — check logs or try another model. Preview: $preview..."
         AppLanguage.ARABIC -> "بيانات استجابة API غير صالحة — تحقق من السجلات أو جرب نموذجاً آخر. معاينة: $preview..."
         AppLanguage.PORTUGUESE -> "Dados de resposta da API malformados — verifique os logs ou tente outro modelo. Prévia: $preview..."
         AppLanguage.SPANISH -> "Datos de respuesta de la API mal formados — revisa los registros o prueba otro modelo. Vista previa: $preview..."
@@ -13936,7 +14929,8 @@ object StringsE {
 
     val aiReadResponseFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "读取响应失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to read response"
+        AppLanguage.TURKISH -> "Yanıt okunamadı"
+        AppLanguage.ENGLISH -> "Failed to read response"
         AppLanguage.ARABIC -> "فشل قراءة الاستجابة"
         AppLanguage.PORTUGUESE -> "Falha ao ler a resposta"
         AppLanguage.SPANISH -> "Error al leer la respuesta"
@@ -13949,7 +14943,8 @@ object StringsE {
 
     val developerTools: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开发者工具"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Developer tools"
+        AppLanguage.TURKISH -> "Geliştirici araçları"
+        AppLanguage.ENGLISH -> "Developer tools"
         AppLanguage.ARABIC -> "أدوات المطور"
         AppLanguage.PORTUGUESE -> "Ferramentas do desenvolvedor"
         AppLanguage.SPANISH -> "Herramientas del desarrollador"
@@ -13963,7 +14958,8 @@ object StringsE {
 
     val runtimeNotReadyDownloadDeps: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时未就绪，请先下载依赖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime not ready — please download dependencies first"
+        AppLanguage.TURKISH -> "Çalışma zamanı hazır değil — lütfen önce bağımlılıkları indirin"
+        AppLanguage.ENGLISH -> "Runtime not ready — please download dependencies first"
         AppLanguage.ARABIC -> "وقت التشغيل غير جاهز — يرجى تنزيل التبعيات أولاً"
         AppLanguage.PORTUGUESE -> "Runtime não está pronto — baixe as dependências primeiro"
         AppLanguage.SPANISH -> "El runtime no está listo — descarga las dependencias primero"
@@ -13976,7 +14972,8 @@ object StringsE {
 
     fun runtimeStartFailed(detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动失败: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Start failed: $detail"
+        AppLanguage.TURKISH -> "Başlatma başarısız: $detail"
+        AppLanguage.ENGLISH -> "Start failed: $detail"
         AppLanguage.ARABIC -> "فشل البدء: $detail"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar: $detail"
         AppLanguage.SPANISH -> "Error al iniciar: $detail"
@@ -13989,7 +14986,8 @@ object StringsE {
 
     val runtimePortAllocFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法分配端口"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unable to allocate a port"
+        AppLanguage.TURKISH -> "Bağlantı noktası ayrılamadı"
+        AppLanguage.ENGLISH -> "Unable to allocate a port"
         AppLanguage.ARABIC -> "تعذر تخصيص منفذ"
         AppLanguage.PORTUGUESE -> "Não foi possível alocar uma porta"
         AppLanguage.SPANISH -> "No se pudo asignar un puerto"
@@ -14002,7 +15000,8 @@ object StringsE {
 
     fun runtimePortInUse(port: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "端口被占用: $port"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Port already in use: $port"
+        AppLanguage.TURKISH -> "Bağlantı noktası zaten kullanımda: $port"
+        AppLanguage.ENGLISH -> "Port already in use: $port"
         AppLanguage.ARABIC -> "المنفذ قيد الاستخدام: $port"
         AppLanguage.PORTUGUESE -> "Porta em uso: $port"
         AppLanguage.SPANISH -> "Puerto en uso: $port"
@@ -14015,7 +15014,8 @@ object StringsE {
 
     fun runtimeEntryMissing(entryFile: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "入口文件不存在: $entryFile"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Entry file not found: $entryFile"
+        AppLanguage.TURKISH -> "Giriş dosyası bulunamadı: $entryFile"
+        AppLanguage.ENGLISH -> "Entry file not found: $entryFile"
         AppLanguage.ARABIC -> "ملف الدخول غير موجود: $entryFile"
         AppLanguage.PORTUGUESE -> "Arquivo de entrada não encontrado: $entryFile"
         AppLanguage.SPANISH -> "Archivo de entrada no encontrado: $entryFile"
@@ -14028,7 +15028,8 @@ object StringsE {
 
     val phpBinaryNotReady: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP 二进制未就绪，请先下载依赖"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP binary not ready — please download dependencies first"
+        AppLanguage.TURKISH -> "PHP ikili dosyası hazır değil — lütfen önce bağımlılıkları indirin"
+        AppLanguage.ENGLISH -> "PHP binary not ready — please download dependencies first"
         AppLanguage.ARABIC -> "ثنائي PHP غير جاهز — يرجى تنزيل التبعيات أولاً"
         AppLanguage.PORTUGUESE -> "Binário PHP não está pronto — baixe as dependências primeiro"
         AppLanguage.SPANISH -> "El binario PHP no está listo — descarga las dependencias primero"
@@ -14041,7 +15042,8 @@ object StringsE {
 
     fun phpDocRootMissing(docRoot: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "Document root 不存在: $docRoot"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Document root does not exist: $docRoot"
+        AppLanguage.TURKISH -> "Belge kök dizini mevcut değil: $docRoot"
+        AppLanguage.ENGLISH -> "Document root does not exist: $docRoot"
         AppLanguage.ARABIC -> "جذر المستند غير موجود: $docRoot"
         AppLanguage.PORTUGUESE -> "Document root não existe: $docRoot"
         AppLanguage.SPANISH -> "Document root no existe: $docRoot"
@@ -14054,7 +15056,8 @@ object StringsE {
 
     val phpServerStartTimeout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP 服务器启动超时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP server start timed out"
+        AppLanguage.TURKISH -> "PHP sunucusunu başlatma zaman aşımına uğradı"
+        AppLanguage.ENGLISH -> "PHP server start timed out"
         AppLanguage.ARABIC -> "انتهت مهلة بدء خادم PHP"
         AppLanguage.PORTUGUESE -> "Tempo limite de inicialização do servidor PHP"
         AppLanguage.SPANISH -> "Tiempo de inicio del servidor PHP agotado"
@@ -14067,7 +15070,8 @@ object StringsE {
 
     val goBinaryInvalid: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go 二进制无效或 ABI 不兼容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go binary invalid or ABI incompatible"
+        AppLanguage.TURKISH -> "Go ikili dosyası geçersiz veya ABI uyumsuz"
+        AppLanguage.ENGLISH -> "Go binary invalid or ABI incompatible"
         AppLanguage.ARABIC -> "ثنائي Go غير صالح أو ABI غير متوافق"
         AppLanguage.PORTUGUESE -> "Binário Go inválido ou ABI incompatível"
         AppLanguage.SPANISH -> "Binario Go inválido o ABI incompatible"
@@ -14080,7 +15084,8 @@ object StringsE {
 
     val goServerStartTimeout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go 服务器启动超时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go server start timed out"
+        AppLanguage.TURKISH -> "Go sunucusunu başlatma zaman aşımına uğradı"
+        AppLanguage.ENGLISH -> "Go server start timed out"
         AppLanguage.ARABIC -> "انتهت مهلة بدء خادم Go"
         AppLanguage.PORTUGUESE -> "Tempo limite de inicialização do servidor Go"
         AppLanguage.SPANISH -> "Tiempo de inicio del servidor Go agotado"
@@ -14093,7 +15098,8 @@ object StringsE {
 
     fun goStartFailedWithChannel(detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动失败: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Start failed: $detail"
+        AppLanguage.TURKISH -> "Başlatma başarısız: $detail"
+        AppLanguage.ENGLISH -> "Start failed: $detail"
         AppLanguage.ARABIC -> "فشل البدء: $detail"
         AppLanguage.PORTUGUESE -> "Falha ao iniciar: $detail"
         AppLanguage.SPANISH -> "Error al iniciar: $detail"
@@ -14106,7 +15112,8 @@ object StringsE {
 
     fun goToolchainUnsupportedAbi(abi: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前设备架构 ($abi) 暂不支持 Go 工具链，仅支持 arm64-v8a"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Current device ABI ($abi) is not supported by the Go toolchain — only arm64-v8a is supported"
+        AppLanguage.TURKISH -> "Mevcut cihaz ABI'si ($abi) Go araç zinciri tarafından desteklenmiyor — yalnızca arm64-v8a desteklenir"
+        AppLanguage.ENGLISH -> "Current device ABI ($abi) is not supported by the Go toolchain — only arm64-v8a is supported"
         AppLanguage.ARABIC -> "بنية الجهاز الحالية ($abi) غير مدعومة من سلسلة أدوات Go — يدعم فقط arm64-v8a"
         AppLanguage.PORTUGUESE -> "A ABI do dispositivo ($abi) não é suportada pela toolchain Go — apenas arm64-v8a"
         AppLanguage.SPANISH -> "La ABI del dispositivo ($abi) no es compatible con la toolchain de Go — solo arm64-v8a"
@@ -14119,7 +15126,8 @@ object StringsE {
 
     val goToolchainExtractIncomplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go 工具链解压不完整，请重试"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go toolchain extraction incomplete — please retry"
+        AppLanguage.TURKISH -> "Go araç zinciri tam olarak ayıklanamadı — lütfen tekrar deneyin"
+        AppLanguage.ENGLISH -> "Go toolchain extraction incomplete — please retry"
         AppLanguage.ARABIC -> "استخراج سلسلة أدوات Go غير مكتمل — يرجى المحاولة مرة أخرى"
         AppLanguage.PORTUGUESE -> "Extração da toolchain Go incompleta — tente novamente"
         AppLanguage.SPANISH -> "Extracción de la toolchain de Go incompleta — reintenta"
@@ -14132,7 +15140,8 @@ object StringsE {
 
     val goToolchainNotInstalled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go 工具链未安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go toolchain not installed"
+        AppLanguage.TURKISH -> "Go araç zinciri yüklü değil"
+        AppLanguage.ENGLISH -> "Go toolchain not installed"
         AppLanguage.ARABIC -> "سلسلة أدوات Go غير مثبتة"
         AppLanguage.PORTUGUESE -> "Toolchain Go não instalada"
         AppLanguage.SPANISH -> "Toolchain de Go no instalada"
@@ -14145,7 +15154,8 @@ object StringsE {
 
     fun nodeRuntimeNotFound(abi: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压后未找到 Node.js 运行时 (ABI: $abi)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js runtime not found after extraction (ABI: $abi)"
+        AppLanguage.TURKISH -> "Ayıklamadan sonra Node.js çalışma zamanı bulunamadı (ABI: $abi)"
+        AppLanguage.ENGLISH -> "Node.js runtime not found after extraction (ABI: $abi)"
         AppLanguage.ARABIC -> "لم يتم العثور على وقت تشغيل Node.js بعد الاستخراج (ABI: $abi)"
         AppLanguage.PORTUGUESE -> "Runtime Node.js não encontrado após extração (ABI: $abi)"
         AppLanguage.SPANISH -> "Runtime de Node.js no encontrado tras la extracción (ABI: $abi)"
@@ -14158,7 +15168,8 @@ object StringsE {
 
     fun nodeExtractFailed(detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压 Node.js 失败: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to extract Node.js: $detail"
+        AppLanguage.TURKISH -> "Node.js ayıklanamadı: $detail"
+        AppLanguage.ENGLISH -> "Failed to extract Node.js: $detail"
         AppLanguage.ARABIC -> "فشل استخراج Node.js: $detail"
         AppLanguage.PORTUGUESE -> "Falha ao extrair Node.js: $detail"
         AppLanguage.SPANISH -> "Error al extraer Node.js: $detail"
@@ -14171,7 +15182,8 @@ object StringsE {
 
     fun nodeBridgeLoadFailed(detail: String, channelNote: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "libnode_bridge.so 加载失败 ($detail)。导出的 NODEJS_APP 需包含 libnode_bridge.so 与 libc++_shared.so；请用最新构建器重新导出。$channelNote"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "libnode_bridge.so failed to load ($detail). Exported NODEJS_APP must include libnode_bridge.so and libc++_shared.so; re-export with the latest builder. $channelNote"
+        AppLanguage.TURKISH -> "libnode_bridge.so yüklenemedi ($detail). Dışa aktarılan NODEJS_APP, libnode_bridge.so ve libc++_shared.so içermelidir; en son derleyiciyle yeniden dışa aktarın. $channelNote"
+        AppLanguage.ENGLISH -> "libnode_bridge.so failed to load ($detail). Exported NODEJS_APP must include libnode_bridge.so and libc++_shared.so; re-export with the latest builder. $channelNote"
         AppLanguage.ARABIC -> "فشل تحميل libnode_bridge.so ($detail). يجب أن يتضمن NODEJS_APP المُصدَّر libnode_bridge.so و libc++_shared.so؛ أعد التصدير بأحدث أداة بناء. $channelNote"
         AppLanguage.PORTUGUESE -> "Falha ao carregar libnode_bridge.so ($detail). NODEJS_APP exportado deve incluir libnode_bridge.so e libc++_shared.so; reexporte com o construtor mais recente. $channelNote"
         AppLanguage.SPANISH -> "Error al cargar libnode_bridge.so ($detail). El NODEJS_APP exportado debe incluir libnode_bridge.so y libc++_shared.so; reexporta con el constructor más reciente. $channelNote"
@@ -14184,7 +15196,8 @@ object StringsE {
 
     fun nodeLibLoadFailed(path: String, channelNote: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "libnode.so 加载失败 ($path)。请确认 APK 含 16KB 对齐的 libnode.so，或在主机下载 Node 运行时后重新导出。$channelNote"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "libnode.so failed to load ($path). Ensure the APK contains a 16KB-aligned libnode.so, or download the Node runtime on the host and re-export. $channelNote"
+        AppLanguage.TURKISH -> "libnode.so yüklenemedi ($path). APK'nın 16KB hizalı bir libnode.so içerdiğinden emin olun veya Node çalışma zamanını ana uygulamada indirip yeniden dışa aktarın. $channelNote"
+        AppLanguage.ENGLISH -> "libnode.so failed to load ($path). Ensure the APK contains a 16KB-aligned libnode.so, or download the Node runtime on the host and re-export. $channelNote"
         AppLanguage.ARABIC -> "فشل تحميل libnode.so ($path). تأكد من أن APK يحتوي على libnode.so بمحاذاة 16KB، أو نزّل وقت تشغيل Node على المضيف وأعد التصدير. $channelNote"
         AppLanguage.PORTUGUESE -> "Falha ao carregar libnode.so ($path). Certifique-se de que o APK contém libnode.so alinhado a 16KB, ou baixe o runtime Node no host e reexporte. $channelNote"
         AppLanguage.SPANISH -> "Error al cargar libnode.so ($path). Asegúrate de que el APK contiene libnode.so alineado a 16KB, o descarga el runtime de Node en el host y reexporta. $channelNote"
@@ -14197,7 +15210,8 @@ object StringsE {
 
     val nodeV8AlreadyInit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "V8 已初始化且服务器未运行，请发送 MSG_KILL_ENGINE 重建子进程"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "V8 already initialized and server not running — send MSG_KILL_ENGINE to rebuild the child process"
+        AppLanguage.TURKISH -> "V8 zaten başlatılmış ve sunucu çalışmıyor — alt süreci yeniden oluşturmak için MSG_KILL_ENGINE gönderin"
+        AppLanguage.ENGLISH -> "V8 already initialized and server not running — send MSG_KILL_ENGINE to rebuild the child process"
         AppLanguage.ARABIC -> "تم تهيئة V8 بالفعل والخادم لا يعمل — أرسل MSG_KILL_ENGINE لإعادة بناء العملية الفرعية"
         AppLanguage.PORTUGUESE -> "V8 já inicializado e servidor não em execução — envie MSG_KILL_ENGINE para reconstruir o processo filho"
         AppLanguage.SPANISH -> "V8 ya inicializado y servidor no en ejecución — envía MSG_KILL_ENGINE para reconstruir el proceso hijo"
@@ -14210,7 +15224,8 @@ object StringsE {
 
     fun nodeExitedImmediately(exitCode: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 启动后立即退出$exitCode"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js exited immediately after start$exitCode"
+        AppLanguage.TURKISH -> "Node.js başlatıldıktan hemen sonra kapandı$exitCode"
+        AppLanguage.ENGLISH -> "Node.js exited immediately after start$exitCode"
         AppLanguage.ARABIC -> "خرج Node.js فور البدء$exitCode"
         AppLanguage.PORTUGUESE -> "Node.js saiu imediatamente após iniciar$exitCode"
         AppLanguage.SPANISH -> "Node.js salió inmediatamente después de iniciar$exitCode"
@@ -14223,7 +15238,8 @@ object StringsE {
 
     fun nodeProcessExited(exitCode: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 进程已退出$exitCode"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js process exited$exitCode"
+        AppLanguage.TURKISH -> "Node.js süreci sonlandı$exitCode"
+        AppLanguage.ENGLISH -> "Node.js process exited$exitCode"
         AppLanguage.ARABIC -> "عملية Node.js خرجت$exitCode"
         AppLanguage.PORTUGUESE -> "Processo Node.js encerrado$exitCode"
         AppLanguage.SPANISH -> "El proceso Node.js salió$exitCode"
@@ -14236,7 +15252,8 @@ object StringsE {
 
     val nodeEntryScriptFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 入口脚本执行失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js entry script execution failed"
+        AppLanguage.TURKISH -> "Node.js giriş betiği yürütülemedi"
+        AppLanguage.ENGLISH -> "Node.js entry script execution failed"
         AppLanguage.ARABIC -> "فشل تنفيذ سكربت دخول Node.js"
         AppLanguage.PORTUGUESE -> "Falha na execução do script de entrada Node.js"
         AppLanguage.SPANISH -> "Error en la ejecución del script de entrada de Node.js"
@@ -14249,7 +15266,8 @@ object StringsE {
 
     val nodeServerStartTimeout: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js 服务器启动超时"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js server start timed out"
+        AppLanguage.TURKISH -> "Node.js sunucusunu başlatma zaman aşımına uğradı"
+        AppLanguage.ENGLISH -> "Node.js server start timed out"
         AppLanguage.ARABIC -> "انتهت مهلة بدء خادم Node.js"
         AppLanguage.PORTUGUESE -> "Tempo limite de inicialização do servidor Node.js"
         AppLanguage.SPANISH -> "Tiempo de inicio del servidor Node.js agotado"
@@ -14262,7 +15280,8 @@ object StringsE {
 
     val phpArmOnly: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP 二进制仅支持 arm64 设备"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP binary supports arm64 devices only"
+        AppLanguage.TURKISH -> "PHP ikili dosyası yalnızca arm64 cihazları destekler"
+        AppLanguage.ENGLISH -> "PHP binary supports arm64 devices only"
         AppLanguage.ARABIC -> "ثنائي PHP يدعم أجهزة arm64 فقط"
         AppLanguage.PORTUGUESE -> "O binário PHP suporta apenas dispositivos arm64"
         AppLanguage.SPANISH -> "El binario PHP solo admite dispositivos arm64"
@@ -14275,7 +15294,8 @@ object StringsE {
 
     val phpBinaryNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压后未找到 PHP 二进制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP binary not found after extraction"
+        AppLanguage.TURKISH -> "Ayıklamadan sonra PHP ikili dosyası bulunamadı"
+        AppLanguage.ENGLISH -> "PHP binary not found after extraction"
         AppLanguage.ARABIC -> "لم يتم العثور على ثنائي PHP بعد الاستخراج"
         AppLanguage.PORTUGUESE -> "Binário PHP não encontrado após extração"
         AppLanguage.SPANISH -> "Binario PHP no encontrado tras la extracción"
@@ -14288,7 +15308,8 @@ object StringsE {
 
     fun phpExtractFailed(detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压 PHP 失败: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to extract PHP: $detail"
+        AppLanguage.TURKISH -> "PHP ayıklanamadı: $detail"
+        AppLanguage.ENGLISH -> "Failed to extract PHP: $detail"
         AppLanguage.ARABIC -> "فشل استخراج PHP: $detail"
         AppLanguage.PORTUGUESE -> "Falha ao extrair PHP: $detail"
         AppLanguage.SPANISH -> "Error al extraer PHP: $detail"
@@ -14301,7 +15322,8 @@ object StringsE {
 
     val wpExtractIncomplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WordPress 解压不完整"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WordPress extraction incomplete"
+        AppLanguage.TURKISH -> "WordPress tam olarak ayıklanamadı"
+        AppLanguage.ENGLISH -> "WordPress extraction incomplete"
         AppLanguage.ARABIC -> "استخراج WordPress غير مكتمل"
         AppLanguage.PORTUGUESE -> "Extração do WordPress incompleta"
         AppLanguage.SPANISH -> "Extracción de WordPress incompleta"
@@ -14314,7 +15336,8 @@ object StringsE {
 
     fun wpExtractFailed(detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压 WordPress 失败: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to extract WordPress: $detail"
+        AppLanguage.TURKISH -> "WordPress ayıklanamadı: $detail"
+        AppLanguage.ENGLISH -> "Failed to extract WordPress: $detail"
         AppLanguage.ARABIC -> "فشل استخراج WordPress: $detail"
         AppLanguage.PORTUGUESE -> "Falha ao extrair WordPress: $detail"
         AppLanguage.SPANISH -> "Error al extraer WordPress: $detail"
@@ -14327,7 +15350,8 @@ object StringsE {
 
     val sqlitePluginExtractIncomplete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "SQLite 插件解压不完整"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "SQLite plugin extraction incomplete"
+        AppLanguage.TURKISH -> "SQLite eklentisi tam olarak ayıklanamadı"
+        AppLanguage.ENGLISH -> "SQLite plugin extraction incomplete"
         AppLanguage.ARABIC -> "استخراج إضافة SQLite غير مكتمل"
         AppLanguage.PORTUGUESE -> "Extração do plugin SQLite incompleta"
         AppLanguage.SPANISH -> "Extracción del plugin SQLite incompleta"
@@ -14340,7 +15364,8 @@ object StringsE {
 
     fun sqlitePluginExtractFailed(detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "解压 SQLite 插件失败: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to extract SQLite plugin: $detail"
+        AppLanguage.TURKISH -> "SQLite eklentisi ayıklanamadı: $detail"
+        AppLanguage.ENGLISH -> "Failed to extract SQLite plugin: $detail"
         AppLanguage.ARABIC -> "فشل استخراج إضافة SQLite: $detail"
         AppLanguage.PORTUGUESE -> "Falha ao extrair o plugin SQLite: $detail"
         AppLanguage.SPANISH -> "Error al extraer el plugin SQLite: $detail"
@@ -14353,7 +15378,8 @@ object StringsE {
 
     fun downloadTooSmall(label: String, size: Long): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$label 下载内容过小（${size} bytes），可能是错误页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$label download too small (${size} bytes) — possibly an error page"
+        AppLanguage.TURKISH -> "$label indirmesi çok küçük (${size} bayt) — büyük olasılıkla bir hata sayfası"
+        AppLanguage.ENGLISH -> "$label download too small (${size} bytes) — possibly an error page"
         AppLanguage.ARABIC -> "تنزيل $label صغير جداً (${size} بايت) — ربما صفحة خطأ"
         AppLanguage.PORTUGUESE -> "Download de $label muito pequeno (${size} bytes) — possivelmente uma página de erro"
         AppLanguage.SPANISH -> "Descarga de $label demasiado pequeña (${size} bytes) — posiblemente una página de error"
@@ -14366,7 +15392,8 @@ object StringsE {
 
     fun downloadVersionMismatch(label: String, expected: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$label 下载到的 phar 版本不匹配（期望 $expected）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloaded $label phar version mismatch (expected $expected)"
+        AppLanguage.TURKISH -> "İndirilen $label phar sürümü uyuşmuyor (beklenen $expected)"
+        AppLanguage.ENGLISH -> "Downloaded $label phar version mismatch (expected $expected)"
         AppLanguage.ARABIC -> "إصدار phar لـ $label الذي تم تنزيله غير مطابق (متوقع $expected)"
         AppLanguage.PORTUGUESE -> "A versão phar de $label baixada não corresponde (esperada $expected)"
         AppLanguage.SPANISH -> "La versión phar de $label descargada no coincide (esperada $expected)"
@@ -14379,7 +15406,8 @@ object StringsE {
 
     fun downloadFailed(label: String, detail: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "$label 下载失败: $detail"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$label download failed: $detail"
+        AppLanguage.TURKISH -> "$label indirilemedi: $detail"
+        AppLanguage.ENGLISH -> "$label download failed: $detail"
         AppLanguage.ARABIC -> "فشل تنزيل $label: $detail"
         AppLanguage.PORTUGUESE -> "Falha no download de $label: $detail"
         AppLanguage.SPANISH -> "Error de descarga de $label: $detail"
@@ -14392,7 +15420,8 @@ object StringsE {
 
     val packageJsonMissing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "package.json 不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "package.json not found"
+        AppLanguage.TURKISH -> "package.json bulunamadı"
+        AppLanguage.ENGLISH -> "package.json not found"
         AppLanguage.ARABIC -> "package.json غير موجود"
         AppLanguage.PORTUGUESE -> "package.json não encontrado"
         AppLanguage.SPANISH -> "package.json no encontrado"
@@ -14406,7 +15435,8 @@ object StringsE {
 
     val outboundShareTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页分享"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Share from the page"
+        AppLanguage.TURKISH -> "Sayfadan paylaşma"
+        AppLanguage.ENGLISH -> "Share from the page"
         AppLanguage.ARABIC -> "مشاركة من الصفحة"
         AppLanguage.PORTUGUESE -> "Compartilhar a partir da página"
         AppLanguage.SPANISH -> "Compartir desde la página"
@@ -14419,7 +15449,8 @@ object StringsE {
 
     val outboundShareDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页可以把文字和文件交给系统分享面板，再由你选择 WhatsApp、Telegram 或其他应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The page can hand text and files to the system share sheet. You then pick WhatsApp, Telegram, or any other app"
+        AppLanguage.TURKISH -> "Sayfa, metin ve dosyaları sistem paylaşım menüsüne aktarabilir. Ardından WhatsApp, Telegram veya başka bir uygulama seçersiniz"
+        AppLanguage.ENGLISH -> "The page can hand text and files to the system share sheet. You then pick WhatsApp, Telegram, or any other app"
         AppLanguage.ARABIC -> "يمكن للصفحة تسليم النص والملفات إلى لوحة مشاركة النظام، ثم تختار واتساب أو تيليغرام أو أي تطبيق آخر"
         AppLanguage.PORTUGUESE -> "A página pode entregar texto e arquivos ao menu de compartilhamento do sistema. Você escolhe o WhatsApp, o Telegram ou qualquer outro app"
         AppLanguage.SPANISH -> "La página puede entregar texto y archivos a la hoja de compartir del sistema. Tú eliges WhatsApp, Telegram u otra aplicación"
@@ -14433,7 +15464,8 @@ object StringsE {
 
     val receiveShare: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "接收分享内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Receive shared content"
+        AppLanguage.TURKISH -> "Paylaşılan içeriği alma"
+        AppLanguage.ENGLISH -> "Receive shared content"
         AppLanguage.ARABIC -> "استقبال المحتوى المُشارَك"
         AppLanguage.PORTUGUESE -> "Receber conteúdo compartilhado"
         AppLanguage.SPANISH -> "Recibir contenido compartido"
@@ -14446,7 +15478,8 @@ object StringsE {
 
     val receiveShareHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "让本应用出现在系统分享面板中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Let this app appear in the system share sheet"
+        AppLanguage.TURKISH -> "Bu uygulamanın sistem paylaşım menüsünde görünmesine izin ver"
+        AppLanguage.ENGLISH -> "Let this app appear in the system share sheet"
         AppLanguage.ARABIC -> "اجعل هذا التطبيق يظهر في قائمة المشاركة بالنظام"
         AppLanguage.PORTUGUESE -> "Fazer este app aparecer no menu de compartilhamento do sistema"
         AppLanguage.SPANISH -> "Hacer que esta app aparezca en el menú de compartir del sistema"
@@ -14459,7 +15492,8 @@ object StringsE {
 
     val receiveShareImages: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "接收图片"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Receive images"
+        AppLanguage.TURKISH -> "Görsel alma"
+        AppLanguage.ENGLISH -> "Receive images"
         AppLanguage.ARABIC -> "استقبال الصور"
         AppLanguage.PORTUGUESE -> "Receber imagens"
         AppLanguage.SPANISH -> "Recibir imágenes"
@@ -14472,7 +15506,8 @@ object StringsE {
 
     val receiveShareImagesHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在分享面板中作为图片分享目标出现"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Appear as a target when sharing images"
+        AppLanguage.TURKISH -> "Görsel paylaşırken hedef olarak görün"
+        AppLanguage.ENGLISH -> "Appear as a target when sharing images"
         AppLanguage.ARABIC -> "الظهور كهدف عند مشاركة الصور"
         AppLanguage.PORTUGUESE -> "Aparecer como destino ao compartilhar imagens"
         AppLanguage.SPANISH -> "Aparecer como destino al compartir imágenes"
@@ -14485,7 +15520,8 @@ object StringsE {
 
     val receiveShareText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "接收文本与链接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Receive text and links"
+        AppLanguage.TURKISH -> "Metin ve bağlantı alma"
+        AppLanguage.ENGLISH -> "Receive text and links"
         AppLanguage.ARABIC -> "استقبال النصوص والروابط"
         AppLanguage.PORTUGUESE -> "Receber texto e links"
         AppLanguage.SPANISH -> "Recibir texto y enlaces"
@@ -14498,7 +15534,8 @@ object StringsE {
 
     val receiveShareTextHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "同时接收以纯文本形式分享的内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Also accept content shared as plain text"
+        AppLanguage.TURKISH -> "Düz metin olarak paylaşılan içeriği de kabul et"
+        AppLanguage.ENGLISH -> "Also accept content shared as plain text"
         AppLanguage.ARABIC -> "قبول المحتوى المُشارَك كنص عادي أيضًا"
         AppLanguage.PORTUGUESE -> "Também aceitar conteúdo compartilhado como texto simples"
         AppLanguage.SPANISH -> "Aceptar también contenido compartido como texto sin formato"
@@ -14511,7 +15548,8 @@ object StringsE {
 
     val receiveShareDeliveryMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "投递方式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delivery method"
+        AppLanguage.TURKISH -> "Teslim yöntemi"
+        AppLanguage.ENGLISH -> "Delivery method"
         AppLanguage.ARABIC -> "طريقة التسليم"
         AppLanguage.PORTUGUESE -> "Método de entrega"
         AppLanguage.SPANISH -> "Método de entrega"
@@ -14524,7 +15562,8 @@ object StringsE {
 
     val receiveShareModeEvent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面事件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Page event"
+        AppLanguage.TURKISH -> "Sayfa olayı"
+        AppLanguage.ENGLISH -> "Page event"
         AppLanguage.ARABIC -> "حدث الصفحة"
         AppLanguage.PORTUGUESE -> "Evento da página"
         AppLanguage.SPANISH -> "Evento de la página"
@@ -14537,7 +15576,8 @@ object StringsE {
 
     val receiveShareModeEventHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "派发 wta:share 事件，零点击；需要页面或扩展模块主动监听"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dispatch a wta:share event — zero taps, but the page or a module must listen"
+        AppLanguage.TURKISH -> "Bir wta:share olayı gönderir — dokunuş gerekmez ancak sayfanın veya bir modülün dinlemesi gerekir"
+        AppLanguage.ENGLISH -> "Dispatch a wta:share event — zero taps, but the page or a module must listen"
         AppLanguage.ARABIC -> "إرسال حدث wta:share — بدون نقرات، لكن يجب أن تستمع الصفحة أو الوحدة"
         AppLanguage.PORTUGUESE -> "Disparar um evento wta:share — sem toques, mas a página ou um módulo precisa escutar"
         AppLanguage.SPANISH -> "Lanzar un evento wta:share — sin toques, pero la página o un módulo debe escuchar"
@@ -14550,7 +15590,8 @@ object StringsE {
 
     val receiveShareModeChooser: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "预填文件选择器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pre-fill file chooser"
+        AppLanguage.TURKISH -> "Dosya seçiciyi önceden doldur"
+        AppLanguage.ENGLISH -> "Pre-fill file chooser"
         AppLanguage.ARABIC -> "تعبئة منتقي الملفات مسبقًا"
         AppLanguage.PORTUGUESE -> "Preencher o seletor de arquivos"
         AppLanguage.SPANISH -> "Rellenar el selector de archivos"
@@ -14563,7 +15604,8 @@ object StringsE {
 
     val receiveShareModeChooserHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面点击上传时直接使用分享内容，对任意网站生效"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use the shared content when the page asks for a file — works on any site"
+        AppLanguage.TURKISH -> "Sayfa dosya istediğinde paylaşılan içeriği kullanır — her sitede çalışır"
+        AppLanguage.ENGLISH -> "Use the shared content when the page asks for a file — works on any site"
         AppLanguage.ARABIC -> "استخدام المحتوى المُشارَك عندما تطلب الصفحة ملفًا — يعمل على أي موقع"
         AppLanguage.PORTUGUESE -> "Usar o conteúdo compartilhado quando a página pedir um arquivo — funciona em qualquer site"
         AppLanguage.SPANISH -> "Usar el contenido compartido cuando la página pida un archivo — funciona en cualquier sitio"
@@ -14576,7 +15618,8 @@ object StringsE {
 
     val receiveShareModeBoth: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "两者都使用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Both"
+        AppLanguage.TURKISH -> "İkisi de"
+        AppLanguage.ENGLISH -> "Both"
         AppLanguage.ARABIC -> "كلاهما"
         AppLanguage.PORTUGUESE -> "Ambos"
         AppLanguage.SPANISH -> "Ambos"
@@ -14589,7 +15632,8 @@ object StringsE {
 
     val receiveShareModeBothHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "事件优先，文件选择器兜底（推荐）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Event first, file chooser as fallback (recommended)"
+        AppLanguage.TURKISH -> "Önce olay, yedek olarak dosya seçici (önerilen)"
+        AppLanguage.ENGLISH -> "Event first, file chooser as fallback (recommended)"
         AppLanguage.ARABIC -> "الحدث أولًا ومنتقي الملفات كبديل (موصى به)"
         AppLanguage.PORTUGUESE -> "Evento primeiro, seletor de arquivos como alternativa (recomendado)"
         AppLanguage.SPANISH -> "Evento primero, selector de archivos como respaldo (recomendado)"
@@ -14602,7 +15646,8 @@ object StringsE {
 
     val receiveSharePromptBeforeUse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用前先询问"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ask before using"
+        AppLanguage.TURKISH -> "Kullanmadan önce sor"
+        AppLanguage.ENGLISH -> "Ask before using"
         AppLanguage.ARABIC -> "اسأل قبل الاستخدام"
         AppLanguage.PORTUGUESE -> "Perguntar antes de usar"
         AppLanguage.SPANISH -> "Preguntar antes de usar"
@@ -14615,7 +15660,8 @@ object StringsE {
 
     val receiveSharePromptBeforeUseHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭后直接用分享内容应答上传，不再询问"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When off, uploads are answered with the shared content without asking"
+        AppLanguage.TURKISH -> "Kapalıyken, yükleme isteklerine sormadan paylaşılan içerikle yanıt verilir"
+        AppLanguage.ENGLISH -> "When off, uploads are answered with the shared content without asking"
         AppLanguage.ARABIC -> "عند الإيقاف، تُجاب عمليات الرفع بالمحتوى المُشارَك دون سؤال"
         AppLanguage.PORTUGUESE -> "Desativado, os envios usam o conteúdo compartilhado sem perguntar"
         AppLanguage.SPANISH -> "Desactivado, las subidas usan el contenido compartido sin preguntar"
@@ -14628,7 +15674,8 @@ object StringsE {
 
     val receiveShareShowToast: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "收到分享时弹出提示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Toast when content arrives"
+        AppLanguage.TURKISH -> "İçerik geldiğinde kısa bildirim göster"
+        AppLanguage.ENGLISH -> "Toast when content arrives"
         AppLanguage.ARABIC -> "إشعار عند وصول المحتوى"
         AppLanguage.PORTUGUESE -> "Aviso ao receber conteúdo"
         AppLanguage.SPANISH -> "Aviso al recibir contenido"
@@ -14641,7 +15688,8 @@ object StringsE {
 
     val receiveShareShowToastHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "提示用户去点页面上的上传按钮。页面自己处理 wta:share 时请关掉"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tells the user to tap the page's upload button. Turn off if the page handles wta:share itself"
+        AppLanguage.TURKISH -> "Kullanıcıya sayfanın yükleme düğmesine dokunmasını söyler. Sayfa wta:share olayını kendisi işliyorsa kapatın"
+        AppLanguage.ENGLISH -> "Tells the user to tap the page's upload button. Turn off if the page handles wta:share itself"
         AppLanguage.ARABIC -> "يخبر المستخدم بالنقر على زر الرفع في الصفحة. أوقفها إذا كانت الصفحة تعالج wta:share بنفسها"
         AppLanguage.PORTUGUESE -> "Pede para tocar no botão de envio da página. Desligue se a página trata wta:share sozinha"
         AppLanguage.SPANISH -> "Indica que pulse el botón de subida de la página. Apágalo si la página gestiona wta:share"
@@ -14654,7 +15702,8 @@ object StringsE {
 
     val receiveShareCaveat: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "第三方网站无法自动提交，需要在页面点击上传时选择已分享的内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Third-party sites cannot be submitted to automatically — tap the page's upload control and the shared content is used"
+        AppLanguage.TURKISH -> "Üçüncü taraf sitelere otomatik gönderim yapılamaz — sayfanın yükleme denetimine dokunun, paylaşılan içerik kullanılır"
+        AppLanguage.ENGLISH -> "Third-party sites cannot be submitted to automatically — tap the page's upload control and the shared content is used"
         AppLanguage.ARABIC -> "لا يمكن الإرسال تلقائيًا في مواقع الطرف الثالث — انقر زر الرفع في الصفحة وسيُستخدم المحتوى المُشارَك"
         AppLanguage.PORTUGUESE -> "Sites de terceiros não podem ser enviados automaticamente — toque no botão de envio da página e o conteúdo compartilhado será usado"
         AppLanguage.SPANISH -> "Los sitios de terceros no pueden enviarse automáticamente — pulsa el botón de subida de la página y se usará el contenido compartido"
@@ -14667,7 +15716,8 @@ object StringsE {
 
     val shareReceivedToast: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已接收分享内容，点击页面上传即可使用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shared content received — use the page's upload button"
+        AppLanguage.TURKISH -> "Paylaşılan içerik alındı — sayfanın yükleme düğmesini kullanın"
+        AppLanguage.ENGLISH -> "Shared content received — use the page's upload button"
         AppLanguage.ARABIC -> "تم استقبال المحتوى المُشارَك — استخدم زر الرفع في الصفحة"
         AppLanguage.PORTUGUESE -> "Conteúdo compartilhado recebido — use o botão de envio da página"
         AppLanguage.SPANISH -> "Contenido compartido recibido — usa el botón de subida de la página"
@@ -14680,7 +15730,8 @@ object StringsE {
 
     val shareReceivedPickTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用已分享的内容？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use the shared content?"
+        AppLanguage.TURKISH -> "Paylaşılan içerik kullanılsın mı?"
+        AppLanguage.ENGLISH -> "Use the shared content?"
         AppLanguage.ARABIC -> "استخدام المحتوى المُشارَك؟"
         AppLanguage.PORTUGUESE -> "Usar o conteúdo compartilhado?"
         AppLanguage.SPANISH -> "¿Usar el contenido compartido?"
@@ -14693,7 +15744,8 @@ object StringsE {
 
     val shareReceivedPickMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "刚分享进来的内容可以直接用于这次上传。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The content you just shared can be used for this upload."
+        AppLanguage.TURKISH -> "Az önce paylaştığınız içerik bu yükleme için kullanılabilir."
+        AppLanguage.ENGLISH -> "The content you just shared can be used for this upload."
         AppLanguage.ARABIC -> "يمكن استخدام المحتوى الذي شاركته للتو في عملية الرفع هذه."
         AppLanguage.PORTUGUESE -> "O conteúdo que você acabou de compartilhar pode ser usado neste envio."
         AppLanguage.SPANISH -> "El contenido que acabas de compartir puede usarse en esta subida."
@@ -14706,7 +15758,8 @@ object StringsE {
 
     fun shareReceivedPickMessageNamed(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "「$name」可以直接用于这次上传。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "\"$name\" can be used for this upload."
+        AppLanguage.TURKISH -> "\"$name\" bu yükleme için kullanılabilir."
+        AppLanguage.ENGLISH -> "\"$name\" can be used for this upload."
         AppLanguage.ARABIC -> "يمكن استخدام «$name» في عملية الرفع هذه."
         AppLanguage.PORTUGUESE -> "\"$name\" pode ser usado neste envio."
         AppLanguage.SPANISH -> "\"$name\" puede usarse en esta subida."
@@ -14719,7 +15772,8 @@ object StringsE {
 
     val shareReceivedPickUse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用它"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use it"
+        AppLanguage.TURKISH -> "Kullan"
+        AppLanguage.ENGLISH -> "Use it"
         AppLanguage.ARABIC -> "استخدامه"
         AppLanguage.PORTUGUESE -> "Usar"
         AppLanguage.SPANISH -> "Usarlo"
@@ -14732,7 +15786,8 @@ object StringsE {
 
     val shareReceivedPickChoose: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重新选择"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose another"
+        AppLanguage.TURKISH -> "Başka seç"
+        AppLanguage.ENGLISH -> "Choose another"
         AppLanguage.ARABIC -> "اختيار آخر"
         AppLanguage.PORTUGUESE -> "Escolher outro"
         AppLanguage.SPANISH -> "Elegir otro"
@@ -14745,7 +15800,8 @@ object StringsE {
 
     val buildServiceChannelName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 构建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK builds"
+        AppLanguage.TURKISH -> "APK derlemeleri"
+        AppLanguage.ENGLISH -> "APK builds"
         AppLanguage.ARABIC -> "بناء حزم APK"
         AppLanguage.PORTUGUESE -> "Compilações de APK"
         AppLanguage.SPANISH -> "Compilaciones de APK"
@@ -14758,7 +15814,8 @@ object StringsE {
 
     val buildServiceTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在构建 APK"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Building APK"
+        AppLanguage.TURKISH -> "APK derleniyor"
+        AppLanguage.ENGLISH -> "Building APK"
         AppLanguage.ARABIC -> "جارٍ بناء APK"
         AppLanguage.PORTUGUESE -> "Compilando APK"
         AppLanguage.SPANISH -> "Compilando APK"
@@ -14771,7 +15828,8 @@ object StringsE {
 
     fun buildServiceRunning(appName: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在打包「$appName」，可切到后台等待完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Packaging \"$appName\" — safe to leave running in the background"
+        AppLanguage.TURKISH -> "\"$appName\" paketleniyor — arka planda çalışır durumda bırakabilirsiniz"
+        AppLanguage.ENGLISH -> "Packaging \"$appName\" — safe to leave running in the background"
         AppLanguage.ARABIC -> "جارٍ تجميع «$appName» — يمكنك تركه يعمل في الخلفية"
         AppLanguage.PORTUGUESE -> "Empacotando \"$appName\" — pode continuar em segundo plano"
         AppLanguage.SPANISH -> "Empaquetando \"$appName\" — puede seguir en segundo plano"
@@ -14784,7 +15842,8 @@ object StringsE {
 
     val openWithTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "注册为文件「打开方式」"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Register as file \"Open with\""
+        AppLanguage.TURKISH -> "Dosyalar için \"Birlikte aç\" seçeneğine kaydol"
+        AppLanguage.ENGLISH -> "Register as file \"Open with\""
         AppLanguage.ARABIC -> "التسجيل كخيار «فتح باستخدام» للملفات"
         AppLanguage.PORTUGUESE -> "Registrar como \"Abrir com\" para arquivos"
         AppLanguage.SPANISH -> "Registrarse como \"Abrir con\" para archivos"
@@ -14797,7 +15856,8 @@ object StringsE {
 
     val openWithHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "生成的应用可接收文本、配置和代码文件（txt/json/xml/py/js 等），内容进入分享收件箱"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The exported app can receive text, config and code files (txt/json/xml/py/js…); content lands in the share inbox"
+        AppLanguage.TURKISH -> "Dışa aktarılan uygulama metin, yapılandırma ve kod dosyalarını (txt/json/xml/py/js…) alabilir; içerik paylaşım gelen kutusuna düşer"
+        AppLanguage.ENGLISH -> "The exported app can receive text, config and code files (txt/json/xml/py/js…); content lands in the share inbox"
         AppLanguage.ARABIC -> "يمكن للتطبيق المُصدَّر استقبال ملفات النصوص والإعدادات والشيفرة (txt/json/xml/py/js…)؛ يصل المحتوى إلى صندوق المشاركة"
         AppLanguage.PORTUGUESE -> "O app exportado pode receber arquivos de texto, configuração e código (txt/json/xml/py/js…); o conteúdo vai para a caixa de compartilhamento"
         AppLanguage.SPANISH -> "La app exportada puede recibir archivos de texto, configuración y código (txt/json/xml/py/js…); el contenido llega a la bandeja de compartidos"
@@ -14810,7 +15870,8 @@ object StringsE {
 
     val galleryContinueWatching: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "继续观看"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Continue watching"
+        AppLanguage.TURKISH -> "İzlemeye devam et"
+        AppLanguage.ENGLISH -> "Continue watching"
         AppLanguage.ARABIC -> "متابعة المشاهدة"
         AppLanguage.PORTUGUESE -> "Continuar assistindo"
         AppLanguage.SPANISH -> "Seguir viendo"
@@ -14823,7 +15884,8 @@ object StringsE {
 
     val galleryResumeUnavailable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "找不到上次观看的视频。它可能已移动或删除。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The last watched video could not be found. It may have been moved or deleted."
+        AppLanguage.TURKISH -> "Son izlenen video bulunamadı. Taşınmış veya silinmiş olabilir."
+        AppLanguage.ENGLISH -> "The last watched video could not be found. It may have been moved or deleted."
         AppLanguage.ARABIC -> "تعذّر العثور على آخر فيديو شاهدته. ربما نُقل أو حُذف."
         AppLanguage.PORTUGUESE -> "O último vídeo assistido não foi encontrado. Ele pode ter sido movido ou apagado."
         AppLanguage.SPANISH -> "No se ha encontrado el último vídeo visto. Es posible que se haya movido o eliminado."
@@ -14836,7 +15898,8 @@ object StringsE {
 
     val offlinePackPreviewTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "离线预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Offline preview"
+        AppLanguage.TURKISH -> "Çevrimdışı önizleme"
+        AppLanguage.ENGLISH -> "Offline preview"
         AppLanguage.ARABIC -> "معاينة دون اتصال"
         AppLanguage.PORTUGUESE -> "Prévia offline"
         AppLanguage.SPANISH -> "Vista previa sin conexión"
@@ -14849,7 +15912,8 @@ object StringsE {
 
     val offlinePackMissingResources: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "离线不可用的资源（%d）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resources unavailable offline (%d)"
+        AppLanguage.TURKISH -> "Çevrimdışı kullanılamayan kaynaklar (%d)"
+        AppLanguage.ENGLISH -> "Resources unavailable offline (%d)"
         AppLanguage.ARABIC -> "موارد غير متاحة دون اتصال (%d)"
         AppLanguage.PORTUGUESE -> "Recursos indisponíveis offline (%d)"
         AppLanguage.SPANISH -> "Recursos no disponibles sin conexión (%d)"
@@ -14862,7 +15926,8 @@ object StringsE {
 
     val offlinePackNoMissingResources: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前预览未发现缺失资源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No missing resources found in this preview"
+        AppLanguage.TURKISH -> "Bu önizlemede eksik kaynak bulunamadı"
+        AppLanguage.ENGLISH -> "No missing resources found in this preview"
         AppLanguage.ARABIC -> "لم يُعثر على موارد ناقصة في هذه المعاينة"
         AppLanguage.PORTUGUESE -> "Nenhum recurso ausente nesta prévia"
         AppLanguage.SPANISH -> "No se han encontrado recursos faltantes en esta vista previa"
@@ -14875,7 +15940,8 @@ object StringsE {
 
     val signingBackupTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "备份独立签名密钥"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Back up per-app signing keys"
+        AppLanguage.TURKISH -> "Uygulamaya özel imzalama anahtarlarını yedekle"
+        AppLanguage.ENGLISH -> "Back up per-app signing keys"
         AppLanguage.ARABIC -> "نسخ مفاتيح التوقيع الخاصة بالتطبيقات احتياطيًا"
         AppLanguage.PORTUGUESE -> "Backup das chaves de assinatura dos apps"
         AppLanguage.SPANISH -> "Copia de claves de firma de las aplicaciones"
@@ -14888,7 +15954,8 @@ object StringsE {
 
     val signingBackupUnlock: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解锁备份中的签名密钥"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unlock the signing keys in this backup"
+        AppLanguage.TURKISH -> "Bu yedekteki imzalama anahtarlarının kilidini aç"
+        AppLanguage.ENGLISH -> "Unlock the signing keys in this backup"
         AppLanguage.ARABIC -> "فتح مفاتيح التوقيع في هذه النسخة الاحتياطية"
         AppLanguage.PORTUGUESE -> "Desbloquear as chaves de assinatura deste backup"
         AppLanguage.SPANISH -> "Desbloquear las claves de firma de esta copia"
@@ -14901,7 +15968,8 @@ object StringsE {
 
     val signingBackupPassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "备份密码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Backup password"
+        AppLanguage.TURKISH -> "Yedek parolası"
+        AppLanguage.ENGLISH -> "Backup password"
         AppLanguage.ARABIC -> "كلمة مرور النسخة الاحتياطية"
         AppLanguage.PORTUGUESE -> "Senha do backup"
         AppLanguage.SPANISH -> "Contraseña de la copia"
@@ -14914,7 +15982,8 @@ object StringsE {
 
     val signingBackupConfirmPassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "再次输入密码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Confirm password"
+        AppLanguage.TURKISH -> "Parolayı doğrula"
+        AppLanguage.ENGLISH -> "Confirm password"
         AppLanguage.ARABIC -> "تأكيد كلمة المرور"
         AppLanguage.PORTUGUESE -> "Confirme a senha"
         AppLanguage.SPANISH -> "Confirma la contraseña"
@@ -14927,7 +15996,8 @@ object StringsE {
 
     val signingBackupPasswordHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设定至少 12 个字符的密码。恢复时需要此密码，才能用原密钥更新已安装应用。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use at least 12 characters. You’ll need this password to restore the keys and update installed apps."
+        AppLanguage.TURKISH -> "En az 12 karakter kullanın. Anahtarları geri yüklemek ve yüklü uygulamaları güncellemek için bu parolaya ihtiyacınız olacak."
+        AppLanguage.ENGLISH -> "Use at least 12 characters. You’ll need this password to restore the keys and update installed apps."
         AppLanguage.ARABIC -> "استخدم 12 حرفًا على الأقل. ستحتاج إلى كلمة المرور لاستعادة المفاتيح وتحديث التطبيقات المثبّتة."
         AppLanguage.PORTUGUESE -> "Use pelo menos 12 caracteres. Você precisará da senha para restaurar as chaves e atualizar os apps instalados."
         AppLanguage.SPANISH -> "Usa al menos 12 caracteres. Necesitarás esta contraseña para restaurar las claves y actualizar las aplicaciones instaladas."
@@ -14940,7 +16010,8 @@ object StringsE {
 
     val signingBackupExport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "连同密钥备份"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Back up with keys"
+        AppLanguage.TURKISH -> "Anahtarlarla yedekle"
+        AppLanguage.ENGLISH -> "Back up with keys"
         AppLanguage.ARABIC -> "نسخ مع المفاتيح"
         AppLanguage.PORTUGUESE -> "Incluir chaves"
         AppLanguage.SPANISH -> "Incluir claves"
@@ -14953,7 +16024,8 @@ object StringsE {
 
     val signingBackupWithoutKeys: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跳过密钥"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Skip keys"
+        AppLanguage.TURKISH -> "Anahtarları atla"
+        AppLanguage.ENGLISH -> "Skip keys"
         AppLanguage.ARABIC -> "تخطّي المفاتيح"
         AppLanguage.PORTUGUESE -> "Ignorar chaves"
         AppLanguage.SPANISH -> "Omitir claves"
@@ -14966,7 +16038,8 @@ object StringsE {
 
     val signingBackupNoKeys: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "备份已导出，目前没有已生成的独立签名密钥。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Backup exported. No per-app signing keys have been generated yet."
+        AppLanguage.TURKISH -> "Yedek dışa aktarıldı. Henüz uygulamaya özel imzalama anahtarı oluşturulmamış."
+        AppLanguage.ENGLISH -> "Backup exported. No per-app signing keys have been generated yet."
         AppLanguage.ARABIC -> "تم تصدير النسخة الاحتياطية. لم تُنشأ مفاتيح توقيع خاصة بالتطبيقات بعد."
         AppLanguage.PORTUGUESE -> "Backup exportado. Nenhuma chave de assinatura por app foi gerada ainda."
         AppLanguage.SPANISH -> "Copia exportada. Todavía no se han generado claves de firma por aplicación."
@@ -14979,7 +16052,8 @@ object StringsE {
 
     val signingBackupMissingKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "原签名密钥不可用。请从原设备创建含密钥的备份，并在数据备份中导入。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The original signing key is unavailable. Create a backup with keys on the original device and import it in Data Backup."
+        AppLanguage.TURKISH -> "Özgün imzalama anahtarı kullanılamıyor. Özgün cihazda anahtarlarla bir yedek oluşturun ve Veri Yedekleme bölümünden içe aktarın."
+        AppLanguage.ENGLISH -> "The original signing key is unavailable. Create a backup with keys on the original device and import it in Data Backup."
         AppLanguage.ARABIC -> "مفتاح التوقيع الأصلي غير متاح. أنشئ نسخة مع المفاتيح على الجهاز الأصلي واستوردها من النسخ الاحتياطي للبيانات."
         AppLanguage.PORTUGUESE -> "A chave original está indisponível. Crie um backup com as chaves no dispositivo original e importe-o em Backup de dados."
         AppLanguage.SPANISH -> "La clave original no está disponible. Crea una copia con las claves en el dispositivo original e impórtala desde Copia de datos."
@@ -14992,7 +16066,8 @@ object StringsE {
 
     val signingBackupConflict: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此包名已有不同的签名证书。现有密钥已保留。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "A different signing certificate already exists for this package. The existing key was kept."
+        AppLanguage.TURKISH -> "Bu paket için farklı bir imzalama sertifikası zaten var. Mevcut anahtar korundu."
+        AppLanguage.ENGLISH -> "A different signing certificate already exists for this package. The existing key was kept."
         AppLanguage.ARABIC -> "توجد شهادة توقيع مختلفة لهذه الحزمة. تم الاحتفاظ بالمفتاح الحالي."
         AppLanguage.PORTUGUESE -> "Já existe outro certificado de assinatura para este pacote. A chave atual foi preservada."
         AppLanguage.SPANISH -> "Ya existe un certificado de firma distinto para este paquete. Se ha conservado la clave existente."
@@ -15005,7 +16080,8 @@ object StringsE {
 
     val signingBackupUnreadable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法解锁签名密钥。请检查密码和备份文件。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not unlock the signing keys. Check the password and the backup file."
+        AppLanguage.TURKISH -> "İmzalama anahtarlarının kilidi açılamadı. Parolayı ve yedek dosyasını kontrol edin."
+        AppLanguage.ENGLISH -> "Could not unlock the signing keys. Check the password and the backup file."
         AppLanguage.ARABIC -> "تعذّر فتح مفاتيح التوقيع. تحقّق من كلمة المرور وملف النسخة الاحتياطية."
         AppLanguage.PORTUGUESE -> "Não foi possível desbloquear as chaves. Verifique a senha e o arquivo de backup."
         AppLanguage.SPANISH -> "No se han podido desbloquear las claves. Comprueba la contraseña y el archivo de copia."
@@ -15018,7 +16094,8 @@ object StringsE {
 
     val signingBackupInvalid: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名密钥与备份中的项目不匹配。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The signing keys do not match the projects in this backup."
+        AppLanguage.TURKISH -> "İmzalama anahtarları bu yedekteki projelerle eşleşmiyor."
+        AppLanguage.ENGLISH -> "The signing keys do not match the projects in this backup."
         AppLanguage.ARABIC -> "مفاتيح التوقيع لا تتطابق مع المشاريع في هذه النسخة الاحتياطية."
         AppLanguage.PORTUGUESE -> "As chaves de assinatura não correspondem aos projetos deste backup."
         AppLanguage.SPANISH -> "Las claves de firma no coinciden con los proyectos de esta copia."
@@ -15031,7 +16108,8 @@ object StringsE {
 
     val perAppSigningTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每应用独立签名身份"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Per-app signing identity"
+        AppLanguage.TURKISH -> "Uygulamaya özel imzalama kimliği"
+        AppLanguage.ENGLISH -> "Per-app signing identity"
         AppLanguage.ARABIC -> "هوية توقيع مستقلة لكل تطبيق"
         AppLanguage.PORTUGUESE -> "Identidade de assinatura por app"
         AppLanguage.SPANISH -> "Identidad de firma por aplicación"
@@ -15044,7 +16122,8 @@ object StringsE {
 
     val perAppSigningHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每个包名独立证书，更新时签名不变"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dedicated certificate per package name; signing identity stays stable across updates"
+        AppLanguage.TURKISH -> "Her paket adı için ayrı sertifika; imzalama kimliği güncellemeler boyunca sabit kalır"
+        AppLanguage.ENGLISH -> "Dedicated certificate per package name; signing identity stays stable across updates"
         AppLanguage.ARABIC -> "شهادة مخصصة لكل اسم حزمة؛ تبقى هوية التوقيع ثابتة عبر التحديثات"
         AppLanguage.PORTUGUESE -> "Certificado dedicado por nome de pacote; identidade de assinatura estável entre atualizações"
         AppLanguage.SPANISH -> "Certificado dedicado por nombre de paquete; la identidad de firma se mantiene entre actualizaciones"
@@ -15058,7 +16137,8 @@ object StringsE {
 
     val pluginsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plugins"
+        AppLanguage.TURKISH -> "Eklentiler"
+        AppLanguage.ENGLISH -> "Plugins"
         AppLanguage.ARABIC -> "الإضافات"
         AppLanguage.PORTUGUESE -> "Plugins"
         AppLanguage.SPANISH -> "Plugins"
@@ -15085,7 +16165,8 @@ object StringsE {
 
     val searchPlugins: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索插件…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search plugins…"
+        AppLanguage.TURKISH -> "Eklenti ara…"
+        AppLanguage.ENGLISH -> "Search plugins…"
         AppLanguage.ARABIC -> "ابحث في الإضافات…"
         AppLanguage.PORTUGUESE -> "Pesquisar plugins…"
         AppLanguage.SPANISH -> "Buscar plugins…"
@@ -15098,7 +16179,8 @@ object StringsE {
 
     val pluginSectionInstalled: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Installed"
+        AppLanguage.TURKISH -> "Yüklü"
+        AppLanguage.ENGLISH -> "Installed"
         AppLanguage.ARABIC -> "المثبّتة"
         AppLanguage.PORTUGUESE -> "Instalados"
         AppLanguage.SPANISH -> "Instalados"
@@ -15111,7 +16193,8 @@ object StringsE {
 
     val pluginSectionBuiltIn: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Built-in"
+        AppLanguage.TURKISH -> "Yerleşik"
+        AppLanguage.ENGLISH -> "Built-in"
         AppLanguage.ARABIC -> "مضمّنة"
         AppLanguage.PORTUGUESE -> "Integrados"
         AppLanguage.SPANISH -> "Integrados"
@@ -15124,7 +16207,8 @@ object StringsE {
 
     val pluginsEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "还没有插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No plugins yet"
+        AppLanguage.TURKISH -> "Henüz eklenti yok"
+        AppLanguage.ENGLISH -> "No plugins yet"
         AppLanguage.ARABIC -> "لا توجد إضافات بعد"
         AppLanguage.PORTUGUESE -> "Nenhum plugin ainda"
         AppLanguage.SPANISH -> "Aún no hay plugins"
@@ -15137,7 +16221,8 @@ object StringsE {
 
     val pluginsEmptyHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入 .hcj 包、.user.js 脚本或 Chrome 扩展，或新建一个插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import a .hcj package, a .user.js script or a Chrome extension — or create a new plugin"
+        AppLanguage.TURKISH -> "Bir .hcj paketi, bir .user.js betiği veya bir Chrome uzantısı içe aktarın — ya da yeni bir eklenti oluşturun"
+        AppLanguage.ENGLISH -> "Import a .hcj package, a .user.js script or a Chrome extension — or create a new plugin"
         AppLanguage.ARABIC -> "استورد حزمة .hcj أو نص .user.js أو إضافة Chrome — أو أنشئ إضافة جديدة"
         AppLanguage.PORTUGUESE -> "Importe um pacote .hcj, um script .user.js ou uma extensão do Chrome — ou crie um novo plugin"
         AppLanguage.SPANISH -> "Importa un paquete .hcj, un script .user.js o una extensión de Chrome — o crea un nuevo plugin"
@@ -15150,7 +16235,8 @@ object StringsE {
 
     val pluginImport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import plugin"
+        AppLanguage.TURKISH -> "Eklenti içe aktar"
+        AppLanguage.ENGLISH -> "Import plugin"
         AppLanguage.ARABIC -> "استيراد إضافة"
         AppLanguage.PORTUGUESE -> "Importar plugin"
         AppLanguage.SPANISH -> "Importar plugin"
@@ -15163,7 +16249,8 @@ object StringsE {
 
     val pluginNew: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "新建插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "New plugin"
+        AppLanguage.TURKISH -> "Yeni eklenti"
+        AppLanguage.ENGLISH -> "New plugin"
         AppLanguage.ARABIC -> "إضافة جديدة"
         AppLanguage.PORTUGUESE -> "Novo plugin"
         AppLanguage.SPANISH -> "Nuevo plugin"
@@ -15176,7 +16263,8 @@ object StringsE {
 
     val pluginHostStyle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "入口与面板样式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Entry & panel style"
+        AppLanguage.TURKISH -> "Giriş ve panel stili"
+        AppLanguage.ENGLISH -> "Entry & panel style"
         AppLanguage.ARABIC -> "نمط الدخول واللوحة"
         AppLanguage.PORTUGUESE -> "Estilo de entrada e painel"
         AppLanguage.SPANISH -> "Estilo de entrada y panel"
@@ -15189,7 +16277,8 @@ object StringsE {
 
     val pluginEntryStyle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "插件入口"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plugin entry"
+        AppLanguage.TURKISH -> "Eklenti girişi"
+        AppLanguage.ENGLISH -> "Plugin entry"
         AppLanguage.ARABIC -> "مدخل الإضافات"
         AppLanguage.PORTUGUESE -> "Entrada de plugins"
         AppLanguage.SPANISH -> "Entrada de plugins"
@@ -15202,7 +16291,8 @@ object StringsE {
 
     val pluginPanelStyleLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "面板样式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Panel style"
+        AppLanguage.TURKISH -> "Panel stili"
+        AppLanguage.ENGLISH -> "Panel style"
         AppLanguage.ARABIC -> "نمط اللوحة"
         AppLanguage.PORTUGUESE -> "Estilo do painel"
         AppLanguage.SPANISH -> "Estilo del panel"
@@ -15229,7 +16319,8 @@ object StringsE {
 
     val entryStyleMenu: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "菜单"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Menu"
+        AppLanguage.TURKISH -> "Menü"
+        AppLanguage.ENGLISH -> "Menu"
         AppLanguage.ARABIC -> "القائمة"
         AppLanguage.PORTUGUESE -> "Menu"
         AppLanguage.SPANISH -> "Menú"
@@ -15242,7 +16333,8 @@ object StringsE {
 
     val entryStyleFloating: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮手柄"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating handle"
+        AppLanguage.TURKISH -> "Kayan tutamaç"
+        AppLanguage.ENGLISH -> "Floating handle"
         AppLanguage.ARABIC -> "مقبض عائم"
         AppLanguage.PORTUGUESE -> "Alça flutuante"
         AppLanguage.SPANISH -> "Control flotante"
@@ -15255,7 +16347,8 @@ object StringsE {
 
     val panelStyleSheet: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "底部面板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bottom sheet"
+        AppLanguage.TURKISH -> "Alt sayfa"
+        AppLanguage.ENGLISH -> "Bottom sheet"
         AppLanguage.ARABIC -> "لوحة سفلية"
         AppLanguage.PORTUGUESE -> "Folha inferior"
         AppLanguage.SPANISH -> "Hoja inferior"
@@ -15268,7 +16361,8 @@ object StringsE {
 
     val panelStyleWindow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮窗"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating window"
+        AppLanguage.TURKISH -> "Kayan pencere"
+        AppLanguage.ENGLISH -> "Floating window"
         AppLanguage.ARABIC -> "نافذة عائمة"
         AppLanguage.PORTUGUESE -> "Janela flutuante"
         AppLanguage.SPANISH -> "Ventana flotante"
@@ -15281,7 +16375,8 @@ object StringsE {
 
     val panelStyleFullscreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全屏对话框"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fullscreen dialog"
+        AppLanguage.TURKISH -> "Tam ekran iletişim kutusu"
+        AppLanguage.ENGLISH -> "Fullscreen dialog"
         AppLanguage.ARABIC -> "حوار بملء الشاشة"
         AppLanguage.PORTUGUESE -> "Diálogo em tela cheia"
         AppLanguage.SPANISH -> "Diálogo a pantalla completa"
@@ -15294,7 +16389,8 @@ object StringsE {
 
     val pluginRestoreBuiltIns: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "恢复内置插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Restore built-in plugins"
+        AppLanguage.TURKISH -> "Yerleşik eklentileri geri yükle"
+        AppLanguage.ENGLISH -> "Restore built-in plugins"
         AppLanguage.ARABIC -> "استعادة الإضافات المدمجة"
         AppLanguage.PORTUGUESE -> "Restaurar plugins integrados"
         AppLanguage.SPANISH -> "Restaurar plugins integrados"
@@ -15307,7 +16403,8 @@ object StringsE {
 
     val pluginExportHcj: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出 .hcj 包"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export .hcj package"
+        AppLanguage.TURKISH -> ".hcj paketi dışa aktar"
+        AppLanguage.ENGLISH -> "Export .hcj package"
         AppLanguage.ARABIC -> "تصدير حزمة .hcj"
         AppLanguage.PORTUGUESE -> "Exportar pacote .hcj"
         AppLanguage.SPANISH -> "Exportar paquete .hcj"
@@ -15320,7 +16417,8 @@ object StringsE {
 
     val pluginDeleteConfirmTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除插件？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete plugin?"
+        AppLanguage.TURKISH -> "Eklenti silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete plugin?"
         AppLanguage.ARABIC -> "حذف الإضافة؟"
         AppLanguage.PORTUGUESE -> "Excluir plugin?"
         AppLanguage.SPANISH -> "¿Eliminar plugin?"
@@ -15333,7 +16431,8 @@ object StringsE {
 
     fun pluginImportSuccess(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "已导入：$name"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Imported: $name"
+        AppLanguage.TURKISH -> "İçe aktarıldı: $name"
+        AppLanguage.ENGLISH -> "Imported: $name"
         AppLanguage.ARABIC -> "تم الاستيراد: $name"
         AppLanguage.PORTUGUESE -> "Importado: $name"
         AppLanguage.SPANISH -> "Importado: $name"
@@ -15346,7 +16445,8 @@ object StringsE {
 
     val pluginEditorEdit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit plugin"
+        AppLanguage.TURKISH -> "Eklentiyi düzenle"
+        AppLanguage.ENGLISH -> "Edit plugin"
         AppLanguage.ARABIC -> "تحرير الإضافة"
         AppLanguage.PORTUGUESE -> "Editar plugin"
         AppLanguage.SPANISH -> "Editar plugin"
@@ -15359,7 +16459,8 @@ object StringsE {
 
     val pluginFieldName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Name"
+        AppLanguage.TURKISH -> "Ad"
+        AppLanguage.ENGLISH -> "Name"
         AppLanguage.ARABIC -> "الاسم"
         AppLanguage.PORTUGUESE -> "Nome"
         AppLanguage.SPANISH -> "Nombre"
@@ -15372,7 +16473,8 @@ object StringsE {
 
     val pluginNamePlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "我的插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "My plugin"
+        AppLanguage.TURKISH -> "Eklentim"
+        AppLanguage.ENGLISH -> "My plugin"
         AppLanguage.ARABIC -> "إضافتي"
         AppLanguage.PORTUGUESE -> "Meu plugin"
         AppLanguage.SPANISH -> "Mi plugin"
@@ -15385,7 +16487,8 @@ object StringsE {
 
     val pluginDescriptionPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "简要说明这个插件的功能"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Briefly describe what this plugin does"
+        AppLanguage.TURKISH -> "Bu eklentinin ne yaptığını kısaca açıklayın"
+        AppLanguage.ENGLISH -> "Briefly describe what this plugin does"
         AppLanguage.ARABIC -> "صف باختصار ما تفعله هذه الإضافة"
         AppLanguage.PORTUGUESE -> "Descreva brevemente o que este plugin faz"
         AppLanguage.SPANISH -> "Describe brevemente qué hace este plugin"
@@ -15398,7 +16501,8 @@ object StringsE {
 
     val pluginMatchesHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每行一个匹配规则，* 表示所有页面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "One match pattern per line; * matches every page"
+        AppLanguage.TURKISH -> "Her satıra bir eşleşme kalıbı; * tüm sayfalarla eşleşir"
+        AppLanguage.ENGLISH -> "One match pattern per line; * matches every page"
         AppLanguage.ARABIC -> "نمط مطابقة واحد في كل سطر؛ * يطابق كل الصفحات"
         AppLanguage.PORTUGUESE -> "Um padrão de correspondência por linha; * corresponde a todas as páginas"
         AppLanguage.SPANISH -> "Un patrón de coincidencia por línea; * coincide con todas las páginas"
@@ -15411,7 +16515,8 @@ object StringsE {
 
     val pluginFieldVersion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "版本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Version"
+        AppLanguage.TURKISH -> "Sürüm"
+        AppLanguage.ENGLISH -> "Version"
         AppLanguage.ARABIC -> "الإصدار"
         AppLanguage.PORTUGUESE -> "Versão"
         AppLanguage.SPANISH -> "Versión"
@@ -15424,7 +16529,8 @@ object StringsE {
 
     val pluginFieldRunAt: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "注入时机"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run at"
+        AppLanguage.TURKISH -> "Çalışma zamanlaması"
+        AppLanguage.ENGLISH -> "Run at"
         AppLanguage.ARABIC -> "وقت التشغيل"
         AppLanguage.PORTUGUESE -> "Executar em"
         AppLanguage.SPANISH -> "Ejecutar en"
@@ -15437,7 +16543,8 @@ object StringsE {
 
     val runAtStart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面加载前"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Before page load"
+        AppLanguage.TURKISH -> "Sayfa yüklenmeden önce"
+        AppLanguage.ENGLISH -> "Before page load"
         AppLanguage.ARABIC -> "قبل تحميل الصفحة"
         AppLanguage.PORTUGUESE -> "Antes do carregamento"
         AppLanguage.SPANISH -> "Antes de cargar la página"
@@ -15450,7 +16557,8 @@ object StringsE {
 
     val runAtEnd: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "DOM 就绪后"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "After DOM ready"
+        AppLanguage.TURKISH -> "DOM hazır olduktan sonra"
+        AppLanguage.ENGLISH -> "After DOM ready"
         AppLanguage.ARABIC -> "بعد جاهزية DOM"
         AppLanguage.PORTUGUESE -> "Após o DOM pronto"
         AppLanguage.SPANISH -> "Tras el DOM listo"
@@ -15463,7 +16571,8 @@ object StringsE {
 
     val runAtIdle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面加载完成后"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "After page load"
+        AppLanguage.TURKISH -> "Sayfa yüklendikten sonra"
+        AppLanguage.ENGLISH -> "After page load"
         AppLanguage.ARABIC -> "بعد تحميل الصفحة"
         AppLanguage.PORTUGUESE -> "Após o carregamento"
         AppLanguage.SPANISH -> "Tras cargar la página"
@@ -15476,7 +16585,8 @@ object StringsE {
 
     val pluginFieldPermissions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "权限"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Permissions"
+        AppLanguage.TURKISH -> "İzinler"
+        AppLanguage.ENGLISH -> "Permissions"
         AppLanguage.ARABIC -> "الأذونات"
         AppLanguage.PORTUGUESE -> "Permissões"
         AppLanguage.SPANISH -> "Permisos"
@@ -15489,7 +16599,8 @@ object StringsE {
 
     val pluginPermStorage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "存储（hcj.config)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Storage (hcj.config)"
+        AppLanguage.TURKISH -> "Depolama (hcj.config)"
+        AppLanguage.ENGLISH -> "Storage (hcj.config)"
         AppLanguage.ARABIC -> "التخزين (hcj.config)"
         AppLanguage.PORTUGUESE -> "Armazenamento (hcj.config)"
         AppLanguage.SPANISH -> "Almacenamiento (hcj.config)"
@@ -15502,7 +16613,8 @@ object StringsE {
 
     val pluginPermFetch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跨域请求（hcj.fetch)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cross-origin fetch (hcj.fetch)"
+        AppLanguage.TURKISH -> "Çapraz kaynak isteği (hcj.fetch)"
+        AppLanguage.ENGLISH -> "Cross-origin fetch (hcj.fetch)"
         AppLanguage.ARABIC -> "طلبات عبر المصادر (hcj.fetch)"
         AppLanguage.PORTUGUESE -> "Requisições entre origens (hcj.fetch)"
         AppLanguage.SPANISH -> "Solicitudes entre orígenes (hcj.fetch)"
@@ -15515,7 +16627,8 @@ object StringsE {
 
     val pluginPermNotify: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知（hcj.notify)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications (hcj.notify)"
+        AppLanguage.TURKISH -> "Bildirimler (hcj.notify)"
+        AppLanguage.ENGLISH -> "Notifications (hcj.notify)"
         AppLanguage.ARABIC -> "الإشعارات (hcj.notify)"
         AppLanguage.PORTUGUESE -> "Notificações (hcj.notify)"
         AppLanguage.SPANISH -> "Notificaciones (hcj.notify)"
@@ -15528,7 +16641,8 @@ object StringsE {
 
     val pluginPermBadge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "工具栏角标（hcj.badge)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Toolbar badge (hcj.badge)"
+        AppLanguage.TURKISH -> "Araç çubuğu rozeti (hcj.badge)"
+        AppLanguage.ENGLISH -> "Toolbar badge (hcj.badge)"
         AppLanguage.ARABIC -> "شارة شريط الأدوات (hcj.badge)"
         AppLanguage.PORTUGUESE -> "Emblema da barra (hcj.badge)"
         AppLanguage.SPANISH -> "Insignia de barra (hcj.badge)"
@@ -15541,7 +16655,8 @@ object StringsE {
 
     val pluginPermClipboard: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "剪贴板（hcj.clipboard)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clipboard (hcj.clipboard)"
+        AppLanguage.TURKISH -> "Pano (hcj.clipboard)"
+        AppLanguage.ENGLISH -> "Clipboard (hcj.clipboard)"
         AppLanguage.ARABIC -> "الحافظة (hcj.clipboard)"
         AppLanguage.PORTUGUESE -> "Área de transferência (hcj.clipboard)"
         AppLanguage.SPANISH -> "Portapapeles (hcj.clipboard)"
@@ -15554,7 +16669,8 @@ object StringsE {
 
     val pluginPermDownload: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下载（hcj.download)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Downloads (hcj.download)"
+        AppLanguage.TURKISH -> "İndirmeler (hcj.download)"
+        AppLanguage.ENGLISH -> "Downloads (hcj.download)"
         AppLanguage.ARABIC -> "التنزيلات (hcj.download)"
         AppLanguage.PORTUGUESE -> "Downloads (hcj.download)"
         AppLanguage.SPANISH -> "Descargas (hcj.download)"
@@ -15567,7 +16683,8 @@ object StringsE {
 
     val pluginPermShare: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享（hcj.share)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Share (hcj.share)"
+        AppLanguage.TURKISH -> "Paylaşma (hcj.share)"
+        AppLanguage.ENGLISH -> "Share (hcj.share)"
         AppLanguage.ARABIC -> "مشاركة (hcj.share)"
         AppLanguage.PORTUGUESE -> "Compartilhar (hcj.share)"
         AppLanguage.SPANISH -> "Compartir (hcj.share)"
@@ -15580,7 +16697,8 @@ object StringsE {
 
     val pluginPermOpenExternal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "外部打开（hcj.openExternal)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open externally (hcj.openExternal)"
+        AppLanguage.TURKISH -> "Harici olarak açma (hcj.openExternal)"
+        AppLanguage.ENGLISH -> "Open externally (hcj.openExternal)"
         AppLanguage.ARABIC -> "فتح خارجيًا (hcj.openExternal)"
         AppLanguage.PORTUGUESE -> "Abrir externamente (hcj.openExternal)"
         AppLanguage.SPANISH -> "Abrir externamente (hcj.openExternal)"
@@ -15593,7 +16711,8 @@ object StringsE {
 
     val pluginPermClearData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清除数据（hcj.clearData)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear data (hcj.clearData)"
+        AppLanguage.TURKISH -> "Verileri temizleme (hcj.clearData)"
+        AppLanguage.ENGLISH -> "Clear data (hcj.clearData)"
         AppLanguage.ARABIC -> "مسح البيانات (hcj.clearData)"
         AppLanguage.PORTUGUESE -> "Limpar dados (hcj.clearData)"
         AppLanguage.SPANISH -> "Borrar datos (hcj.clearData)"
@@ -15606,7 +16725,8 @@ object StringsE {
 
     val pluginPermExitApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "退出应用（hcj.exitApp)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exit app (hcj.exitApp)"
+        AppLanguage.TURKISH -> "Uygulamadan çıkma (hcj.exitApp)"
+        AppLanguage.ENGLISH -> "Exit app (hcj.exitApp)"
         AppLanguage.ARABIC -> "إنهاء التطبيق (hcj.exitApp)"
         AppLanguage.PORTUGUESE -> "Sair do app (hcj.exitApp)"
         AppLanguage.SPANISH -> "Salir de la app (hcj.exitApp)"
@@ -15619,7 +16739,8 @@ object StringsE {
 
     val pluginShowEntry: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在插件入口中显示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show in plugin entry"
+        AppLanguage.TURKISH -> "Eklenti girişinde göster"
+        AppLanguage.ENGLISH -> "Show in plugin entry"
         AppLanguage.ARABIC -> "إظهار في مدخل الإضافات"
         AppLanguage.PORTUGUESE -> "Mostrar na entrada de plugins"
         AppLanguage.SPANISH -> "Mostrar en la entrada de plugins"
@@ -15632,7 +16753,8 @@ object StringsE {
 
     val pluginNameRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "名称必填"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Name is required"
+        AppLanguage.TURKISH -> "Ad gerekli"
+        AppLanguage.ENGLISH -> "Name is required"
         AppLanguage.ARABIC -> "الاسم مطلوب"
         AppLanguage.PORTUGUESE -> "O nome é obrigatório"
         AppLanguage.SPANISH -> "El nombre es obligatorio"
@@ -15645,7 +16767,8 @@ object StringsE {
 
     val pluginAttachEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未单独选择，运行全部已安装插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "None picked; runs all installed plugins"
+        AppLanguage.TURKISH -> "Seçim yapılmadı; yüklü tüm eklentiler çalışır"
+        AppLanguage.ENGLISH -> "None picked; runs all installed plugins"
         AppLanguage.ARABIC -> "لم يُحدَّد شيء؛ تُشغّل كل الإضافات المثبتة"
         AppLanguage.PORTUGUESE -> "Nenhum escolhido; executa todos os plugins instalados"
         AppLanguage.SPANISH -> "Ninguno elegido; ejecuta todos los plugins instalados"
@@ -15658,7 +16781,8 @@ object StringsE {
 
     val pluginAttachHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开启后默认运行全部已安装插件；单独选择后只运行所选。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When on, all installed plugins run by default; pick a list to run only those."
+        AppLanguage.TURKISH -> "Açıkken yüklü tüm eklentiler varsayılan olarak çalışır; yalnızca belirli eklentileri çalıştırmak için bir liste seçin."
+        AppLanguage.ENGLISH -> "When on, all installed plugins run by default; pick a list to run only those."
         AppLanguage.ARABIC -> "عند التفعيل تعمل كل الإضافات المثبتة افتراضيًا؛ اختر قائمة لتشغيلها وحدها."
         AppLanguage.PORTUGUESE -> "Ativado, todos os plugins instalados rodam por padrão; escolha uma lista para rodar só esses."
         AppLanguage.SPANISH -> "Activado, todos los plugins instalados se ejecutan por defecto; elige una lista para ejecutar solo esos."
@@ -15671,7 +16795,8 @@ object StringsE {
 
     val pluginAdd: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add plugins"
+        AppLanguage.TURKISH -> "Eklenti ekle"
+        AppLanguage.ENGLISH -> "Add plugins"
         AppLanguage.ARABIC -> "إضافة إضافات"
         AppLanguage.PORTUGUESE -> "Adicionar plugins"
         AppLanguage.SPANISH -> "Añadir plugins"
@@ -15684,7 +16809,8 @@ object StringsE {
 
     val pluginSelectTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select plugins"
+        AppLanguage.TURKISH -> "Eklentileri seç"
+        AppLanguage.ENGLISH -> "Select plugins"
         AppLanguage.ARABIC -> "اختيار الإضافات"
         AppLanguage.PORTUGUESE -> "Selecionar plugins"
         AppLanguage.SPANISH -> "Seleccionar plugins"
@@ -15697,7 +16823,8 @@ object StringsE {
 
     fun pluginSelectedCount(count: Int): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选 $count 个插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$count selected"
+        AppLanguage.TURKISH -> "$count seçildi"
+        AppLanguage.ENGLISH -> "$count selected"
         AppLanguage.ARABIC -> "تم اختيار $count"
         AppLanguage.PORTUGUESE -> "$count selecionados"
         AppLanguage.SPANISH -> "$count seleccionados"
@@ -15710,7 +16837,8 @@ object StringsE {
 
     val buildHistoryTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建历史"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build History"
+        AppLanguage.TURKISH -> "Derleme Geçmişi"
+        AppLanguage.ENGLISH -> "Build History"
         AppLanguage.ARABIC -> "سجل البناء"
         AppLanguage.PORTUGUESE -> "Histórico de builds"
         AppLanguage.SPANISH -> "Historial de compilación"
@@ -15723,7 +16851,8 @@ object StringsE {
 
     val buildHistoryFileMissing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件已被清理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File removed"
+        AppLanguage.TURKISH -> "Dosya kaldırılmış"
+        AppLanguage.ENGLISH -> "File removed"
         AppLanguage.ARABIC -> "تمت إزالة الملف"
         AppLanguage.PORTUGUESE -> "Arquivo removido"
         AppLanguage.SPANISH -> "Archivo eliminado"
@@ -15736,7 +16865,8 @@ object StringsE {
 
     val buildHistoryDeleteConfirm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除此 APK 及其构建记录？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete this APK and its build record?"
+        AppLanguage.TURKISH -> "Bu APK ve derleme kaydı silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete this APK and its build record?"
         AppLanguage.ARABIC -> "حذف ملف APK هذا وسجل البناء؟"
         AppLanguage.PORTUGUESE -> "Excluir este APK e o registro de build?"
         AppLanguage.SPANISH -> "¿Eliminar este APK y su registro de compilación?"
@@ -15749,7 +16879,8 @@ object StringsE {
 
     val buildHistoryRecordOnly: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除此构建记录？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete this build record?"
+        AppLanguage.TURKISH -> "Bu derleme kaydı silinsin mi?"
+        AppLanguage.ENGLISH -> "Delete this build record?"
         AppLanguage.ARABIC -> "حذف سجل البناء هذا؟"
         AppLanguage.PORTUGUESE -> "Excluir este registro de build?"
         AppLanguage.SPANISH -> "¿Eliminar este registro de compilación?"
@@ -15776,7 +16907,8 @@ object StringsE {
 
     val appListSortUpdated: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最近更新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Recently updated"
+        AppLanguage.TURKISH -> "Son güncellenen"
+        AppLanguage.ENGLISH -> "Recently updated"
         AppLanguage.ARABIC -> "الأحدث تحديثًا"
         AppLanguage.PORTUGUESE -> "Atualizados recentemente"
         AppLanguage.SPANISH -> "Actualizados recientemente"
@@ -15789,7 +16921,8 @@ object StringsE {
 
     val appListSortCreated: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最近创建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Recently created"
+        AppLanguage.TURKISH -> "Son oluşturulanlar"
+        AppLanguage.ENGLISH -> "Recently created"
         AppLanguage.ARABIC -> "الأحدث إنشاءً"
         AppLanguage.PORTUGUESE -> "Criados recentemente"
         AppLanguage.SPANISH -> "Creados recientemente"
@@ -15802,7 +16935,8 @@ object StringsE {
 
     val appListSortName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "按名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "By name"
+        AppLanguage.TURKISH -> "Ada göre"
+        AppLanguage.ENGLISH -> "By name"
         AppLanguage.ARABIC -> "حسب الاسم"
         AppLanguage.PORTUGUESE -> "Por nome"
         AppLanguage.SPANISH -> "Por nombre"
@@ -15843,7 +16977,8 @@ object StringsE {
 
     val homeViewMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视图模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View mode"
+        AppLanguage.TURKISH -> "Görünüm modu"
+        AppLanguage.ENGLISH -> "View mode"
         AppLanguage.ARABIC -> "وضع العرض"
         AppLanguage.PORTUGUESE -> "Modo de exibição"
         AppLanguage.SPANISH -> "Modo de vista"
@@ -16052,7 +17187,8 @@ object StringsE {
 
     val pluginHideBuiltIn: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "隐藏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Hide"
+        AppLanguage.TURKISH -> "Gizle"
+        AppLanguage.ENGLISH -> "Hide"
         AppLanguage.ARABIC -> "إخفاء"
         AppLanguage.PORTUGUESE -> "Ocultar"
         AppLanguage.SPANISH -> "Ocultar"
@@ -16065,7 +17201,8 @@ object StringsE {
 
     val pluginHideBuiltInConfirmTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "隐藏内置插件？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Hide built-in plugin?"
+        AppLanguage.TURKISH -> "Yerleşik eklenti gizlensin mi?"
+        AppLanguage.ENGLISH -> "Hide built-in plugin?"
         AppLanguage.ARABIC -> "إخفاء الإضافة المدمجة؟"
         AppLanguage.PORTUGUESE -> "Ocultar plugin integrado?"
         AppLanguage.SPANISH -> "¿Ocultar plugin integrado?"
@@ -16078,7 +17215,8 @@ object StringsE {
 
     val pluginExcludeMatches: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "排除的网址"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Excluded URLs"
+        AppLanguage.TURKISH -> "Hariç tutulan URL'ler"
+        AppLanguage.ENGLISH -> "Excluded URLs"
         AppLanguage.ARABIC -> "الروابط المستبعدة"
         AppLanguage.PORTUGUESE -> "URLs excluídos"
         AppLanguage.SPANISH -> "URL excluidas"
@@ -16091,7 +17229,8 @@ object StringsE {
 
     val pluginExcludeMatchesHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每行一个匹配规则，命中的页面不运行此插件。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "One match rule per line; the plugin skips pages that match."
+        AppLanguage.TURKISH -> "Her satıra bir eşleşme kuralı; eklenti eşleşen sayfaları atlar."
+        AppLanguage.ENGLISH -> "One match rule per line; the plugin skips pages that match."
         AppLanguage.ARABIC -> "قاعدة مطابقة واحدة في كل سطر؛ تتخطى الإضافة الصفوف المطابقة."
         AppLanguage.PORTUGUESE -> "Uma regra por linha; o plugin ignora as páginas que correspondem."
         AppLanguage.SPANISH -> "Una regla por línea; el plugin omite las páginas que coinciden."

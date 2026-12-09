@@ -13,7 +13,8 @@ object PreviewHtmlSupport {
 
     fun htmlLang(): String = when (Strings.currentLanguage.value) {
         AppLanguage.CHINESE -> "zh"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "en"
+        AppLanguage.TURKISH -> "tr"
+        AppLanguage.ENGLISH -> "en"
         AppLanguage.ARABIC -> "ar"
         AppLanguage.PORTUGUESE -> "pt"
         AppLanguage.SPANISH -> "es"

@@ -7,7 +7,8 @@ import androidx.compose.ui.platform.LocalContext
 object StringsB {
     val apkAnalysisTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 组成分析"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK Analysis"
+        AppLanguage.TURKISH -> "APK Analizi"
+        AppLanguage.ENGLISH -> "APK Analysis"
         AppLanguage.ARABIC -> "تحليل حزمة APK"
         AppLanguage.PORTUGUESE -> "Análise do APK"
         AppLanguage.SPANISH -> "Análisis del APK"
@@ -20,7 +21,8 @@ object StringsB {
 
     val buildSummaryAppSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "体积"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Size"
+        AppLanguage.TURKISH -> "Boyut"
+        AppLanguage.ENGLISH -> "Size"
         AppLanguage.ARABIC -> "الحجم"
         AppLanguage.PORTUGUESE -> "Tamanho"
         AppLanguage.SPANISH -> "Tamaño"
@@ -33,7 +35,8 @@ object StringsB {
 
     val buildSummaryVersion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "版本号"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Version"
+        AppLanguage.TURKISH -> "Sürüm"
+        AppLanguage.ENGLISH -> "Version"
         AppLanguage.ARABIC -> "الإصدار"
         AppLanguage.PORTUGUESE -> "Versão"
         AppLanguage.SPANISH -> "Versión"
@@ -46,7 +49,8 @@ object StringsB {
 
     val buildSummaryJdk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "JDK"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "JDK"
+        AppLanguage.TURKISH -> "JDK"
+        AppLanguage.ENGLISH -> "JDK"
         AppLanguage.ARABIC -> "JDK"
         AppLanguage.PORTUGUESE -> "JDK"
         AppLanguage.SPANISH -> "JDK"
@@ -59,7 +63,8 @@ object StringsB {
 
     val buildSummarySignature: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signature"
+        AppLanguage.TURKISH -> "İmza"
+        AppLanguage.ENGLISH -> "Signature"
         AppLanguage.ARABIC -> "التوقيع"
         AppLanguage.PORTUGUESE -> "Assinatura"
         AppLanguage.SPANISH -> "Firma"
@@ -72,7 +77,8 @@ object StringsB {
 
     val buildSummaryLocation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装包目录"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK Location"
+        AppLanguage.TURKISH -> "APK Konumu"
+        AppLanguage.ENGLISH -> "APK Location"
         AppLanguage.ARABIC -> "موقع APK"
         AppLanguage.PORTUGUESE -> "Local do APK"
         AppLanguage.SPANISH -> "Ubicación del APK"
@@ -85,7 +91,8 @@ object StringsB {
 
     val buildSummaryOpenWith: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Share"
+        AppLanguage.TURKISH -> "Paylaş"
+        AppLanguage.ENGLISH -> "Share"
         AppLanguage.ARABIC -> "مشاركة"
         AppLanguage.PORTUGUESE -> "Compartilhar"
         AppLanguage.SPANISH -> "Compartir"
@@ -98,7 +105,8 @@ object StringsB {
 
     val buildSummaryCopyPath: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制路径"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copy path"
+        AppLanguage.TURKISH -> "Yolu kopyala"
+        AppLanguage.ENGLISH -> "Copy path"
         AppLanguage.ARABIC -> "نسخ المسار"
         AppLanguage.PORTUGUESE -> "Copiar caminho"
         AppLanguage.SPANISH -> "Copiar ruta"
@@ -153,7 +161,8 @@ object StringsB {
 
     val saveAsSchemeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存为方案"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save as Scheme"
+        AppLanguage.TURKISH -> "Şema Olarak Kaydet"
+        AppLanguage.ENGLISH -> "Save as Scheme"
         AppLanguage.ARABIC -> "حفظ كمخطط"
         AppLanguage.PORTUGUESE -> "Salvar como Esquema"
         AppLanguage.SPANISH -> "Guardar como Esquema"
@@ -166,7 +175,8 @@ object StringsB {
 
     val schemeName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "方案名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scheme Name"
+        AppLanguage.TURKISH -> "Şema Adı"
+        AppLanguage.ENGLISH -> "Scheme Name"
         AppLanguage.ARABIC -> "اسم المخطط"
         AppLanguage.PORTUGUESE -> "Nome do Esquema"
         AppLanguage.SPANISH -> "Nombre del Esquema"
@@ -179,7 +189,8 @@ object StringsB {
 
     val inputSchemeName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入方案名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter scheme name"
+        AppLanguage.TURKISH -> "Şema adı girin"
+        AppLanguage.ENGLISH -> "Enter scheme name"
         AppLanguage.ARABIC -> "أدخل اسم المخطط"
         AppLanguage.PORTUGUESE -> "Digite o nome do esquema"
         AppLanguage.SPANISH -> "Ingrese el nombre del esquema"
@@ -192,7 +203,8 @@ object StringsB {
 
     val selectIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Select icon"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Icon"
+        AppLanguage.TURKISH -> "Simge Seç"
+        AppLanguage.ENGLISH -> "Select Icon"
         AppLanguage.ARABIC -> "اختيار أيقونة"
         AppLanguage.PORTUGUESE -> "Selecionar Ícone"
         AppLanguage.SPANISH -> "Seleccionar Icono"
@@ -205,7 +217,8 @@ object StringsB {
 
     val exportData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出数据"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export Data"
+        AppLanguage.TURKISH -> "Verileri Dışa Aktar"
+        AppLanguage.ENGLISH -> "Export Data"
         AppLanguage.ARABIC -> "تصدير البيانات"
         AppLanguage.PORTUGUESE -> "Exportar Dados"
         AppLanguage.SPANISH -> "Exportar Datos"
@@ -218,7 +231,8 @@ object StringsB {
 
     val importData: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入数据"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import Data"
+        AppLanguage.TURKISH -> "Verileri İçe Aktar"
+        AppLanguage.ENGLISH -> "Import Data"
         AppLanguage.ARABIC -> "استيراد البيانات"
         AppLanguage.PORTUGUESE -> "Importar Dados"
         AppLanguage.SPANISH -> "Importar Datos"
@@ -231,7 +245,8 @@ object StringsB {
 
     val launchTime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动时间"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Launch Time"
+        AppLanguage.TURKISH -> "Başlatma Zamanı"
+        AppLanguage.ENGLISH -> "Launch Time"
         AppLanguage.ARABIC -> "وقت التشغيل"
         AppLanguage.PORTUGUESE -> "Hora de Inicialização"
         AppLanguage.SPANISH -> "Hora de Inicio"
@@ -244,7 +259,8 @@ object StringsB {
 
     val selectLaunchTime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择启动时间"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Launch Time"
+        AppLanguage.TURKISH -> "Başlatma Zamanını Seç"
+        AppLanguage.ENGLISH -> "Select Launch Time"
         AppLanguage.ARABIC -> "اختيار وقت التشغيل"
         AppLanguage.PORTUGUESE -> "Selecionar Hora de Inicialização"
         AppLanguage.SPANISH -> "Seleccionar Hora de Inicio"
@@ -257,7 +273,8 @@ object StringsB {
 
     val refresh: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "刷新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Refresh"
+        AppLanguage.TURKISH -> "Yenile"
+        AppLanguage.ENGLISH -> "Refresh"
         AppLanguage.ARABIC -> "تحديث"
         AppLanguage.PORTUGUESE -> "Atualizar"
         AppLanguage.SPANISH -> "Actualizar"
@@ -270,7 +287,8 @@ object StringsB {
 
     val goBack: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "后退"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Back"
+        AppLanguage.TURKISH -> "Geri"
+        AppLanguage.ENGLISH -> "Back"
         AppLanguage.ARABIC -> "رجوع"
         AppLanguage.PORTUGUESE -> "Voltar"
         AppLanguage.SPANISH -> "Atrás"
@@ -283,7 +301,8 @@ object StringsB {
 
     val goForward: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "前进"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Forward"
+        AppLanguage.TURKISH -> "İleri"
+        AppLanguage.ENGLISH -> "Forward"
         AppLanguage.ARABIC -> "إلى الأمام"
         AppLanguage.PORTUGUESE -> "Avançar"
         AppLanguage.SPANISH -> "Adelante"
@@ -296,7 +315,8 @@ object StringsB {
 
     val code: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Code"
+        AppLanguage.TURKISH -> "Kod"
+        AppLanguage.ENGLISH -> "Code"
         AppLanguage.ARABIC -> "الكود"
         AppLanguage.PORTUGUESE -> "Código"
         AppLanguage.SPANISH -> "Código"
@@ -323,7 +343,8 @@ object StringsB {
 
     val configTemplates: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "配置模板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Config Templates"
+        AppLanguage.TURKISH -> "Yapılandırma Şablonları"
+        AppLanguage.ENGLISH -> "Config Templates"
         AppLanguage.ARABIC -> "قوالب الإعداد"
         AppLanguage.PORTUGUESE -> "Modelos de Configuração"
         AppLanguage.SPANISH -> "Plantillas de Configuración"
@@ -336,7 +357,8 @@ object StringsB {
 
     val configTemplatesDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "把当前通用配置保存为模板，创建或编辑任何应用时一键套用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save the current common config as a template and apply it to any app in one tap"
+        AppLanguage.TURKISH -> "Geçerli ortak yapılandırmayı şablon olarak kaydedin ve tek dokunuşla herhangi bir uygulamaya uygulayın"
+        AppLanguage.ENGLISH -> "Save the current common config as a template and apply it to any app in one tap"
         AppLanguage.ARABIC -> "احفظ الإعداد العام الحالي كقالب وطبّقه على أي تطبيق بلمسة واحدة"
         AppLanguage.PORTUGUESE -> "Salve a configuração comum atual como modelo e aplique-a a qualquer app com um toque"
         AppLanguage.SPANISH -> "Guarde la configuración común actual como plantilla y aplíquela a cualquier app con un toque"
@@ -349,7 +371,8 @@ object StringsB {
 
     val templateSaveAs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存为模板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save as template"
+        AppLanguage.TURKISH -> "Şablon olarak kaydet"
+        AppLanguage.ENGLISH -> "Save as template"
         AppLanguage.ARABIC -> "حفظ كقالب"
         AppLanguage.PORTUGUESE -> "Salvar como modelo"
         AppLanguage.SPANISH -> "Guardar como plantilla"
@@ -362,7 +385,8 @@ object StringsB {
 
     val templateNameLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模板名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Template name"
+        AppLanguage.TURKISH -> "Şablon adı"
+        AppLanguage.ENGLISH -> "Template name"
         AppLanguage.ARABIC -> "اسم القالب"
         AppLanguage.PORTUGUESE -> "Nome do modelo"
         AppLanguage.SPANISH -> "Nombre de la plantilla"
@@ -375,7 +399,8 @@ object StringsB {
 
     val templateApplyHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击模板名称，将其套用到当前应用（整体替换通用配置）："
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tap a template name to apply it to the current app (replaces the whole common config):"
+        AppLanguage.TURKISH -> "Geçerli uygulamaya uygulamak için bir şablon adına dokunun (ortak yapılandırmanın tamamının yerini alır):"
+        AppLanguage.ENGLISH -> "Tap a template name to apply it to the current app (replaces the whole common config):"
         AppLanguage.ARABIC -> "اضغط على اسم القالب لتطبيقه على التطبيق الحالي (يستبدل الإعداد العام بالكامل):"
         AppLanguage.PORTUGUESE -> "Toque no nome de um modelo para aplicá-lo ao app atual (substitui toda a configuração comum):"
         AppLanguage.SPANISH -> "Toque el nombre de una plantilla para aplicarla a la app actual (reemplaza toda la configuración común):"
@@ -388,7 +413,8 @@ object StringsB {
 
     val templateManage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "管理模板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Manage templates"
+        AppLanguage.TURKISH -> "Şablonları yönet"
+        AppLanguage.ENGLISH -> "Manage templates"
         AppLanguage.ARABIC -> "إدارة القوالب"
         AppLanguage.PORTUGUESE -> "Gerenciar modelos"
         AppLanguage.SPANISH -> "Gestionar plantillas"
@@ -401,7 +427,8 @@ object StringsB {
 
     val templateRename: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重命名模板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Rename template"
+        AppLanguage.TURKISH -> "Şablonu yeniden adlandır"
+        AppLanguage.ENGLISH -> "Rename template"
         AppLanguage.ARABIC -> "إعادة تسمية القالب"
         AppLanguage.PORTUGUESE -> "Renomear modelo"
         AppLanguage.SPANISH -> "Renombrar plantilla"
@@ -414,7 +441,8 @@ object StringsB {
 
     val templateEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无模板"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No templates yet"
+        AppLanguage.TURKISH -> "Henüz şablon yok"
+        AppLanguage.ENGLISH -> "No templates yet"
         AppLanguage.ARABIC -> "لا توجد قوالب بعد"
         AppLanguage.PORTUGUESE -> "Ainda não há modelos"
         AppLanguage.SPANISH -> "Aún no hay plantillas"
@@ -427,7 +455,8 @@ object StringsB {
 
     val templateOverwriteHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "同名模板已存在，保存将覆盖它"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "A template with this name exists; saving will overwrite it"
+        AppLanguage.TURKISH -> "Bu adda bir şablon var; kaydetmek üzerine yazacak"
+        AppLanguage.ENGLISH -> "A template with this name exists; saving will overwrite it"
         AppLanguage.ARABIC -> "يوجد قالب بهذا الاسم؛ الحفظ سيستبدله"
         AppLanguage.PORTUGUESE -> "Já existe um modelo com este nome; salvar o substituirá"
         AppLanguage.SPANISH -> "Ya existe una plantilla con este nombre; guardar la sobrescribirá"
@@ -440,7 +469,8 @@ object StringsB {
 
     fun templateApplied(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "已套用模板「$name」"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Applied template \"$name\""
+        AppLanguage.TURKISH -> "\"$name\" şablonu uygulandı"
+        AppLanguage.ENGLISH -> "Applied template \"$name\""
         AppLanguage.ARABIC -> "تم تطبيق القالب \"$name\""
         AppLanguage.PORTUGUESE -> "Modelo \"$name\" aplicado"
         AppLanguage.SPANISH -> "Plantilla \"$name\" aplicada"
@@ -453,7 +483,8 @@ object StringsB {
 
     fun templateSaved(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "模板「$name」已保存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Template \"$name\" saved"
+        AppLanguage.TURKISH -> "\"$name\" şablonu kaydedildi"
+        AppLanguage.ENGLISH -> "Template \"$name\" saved"
         AppLanguage.ARABIC -> "تم حفظ القالب \"$name\""
         AppLanguage.PORTUGUESE -> "Modelo \"$name\" salvo"
         AppLanguage.SPANISH -> "Plantilla \"$name\" guardada"
@@ -466,7 +497,8 @@ object StringsB {
 
     val templateExportCurrent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出当前配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export current config"
+        AppLanguage.TURKISH -> "Geçerli yapılandırmayı dışa aktar"
+        AppLanguage.ENGLISH -> "Export current config"
         AppLanguage.ARABIC -> "تصدير الإعداد الحالي"
         AppLanguage.PORTUGUESE -> "Exportar configuração atual"
         AppLanguage.SPANISH -> "Exportar configuración actual"
@@ -479,7 +511,8 @@ object StringsB {
 
     val templateImport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import config"
+        AppLanguage.TURKISH -> "Yapılandırmayı içe aktar"
+        AppLanguage.ENGLISH -> "Import config"
         AppLanguage.ARABIC -> "استيراد إعداد"
         AppLanguage.PORTUGUESE -> "Importar configuração"
         AppLanguage.SPANISH -> "Importar configuración"
@@ -492,7 +525,8 @@ object StringsB {
 
     val templateExport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export"
+        AppLanguage.TURKISH -> "Dışa aktar"
+        AppLanguage.ENGLISH -> "Export"
         AppLanguage.ARABIC -> "تصدير"
         AppLanguage.PORTUGUESE -> "Exportar"
         AppLanguage.SPANISH -> "Exportar"
@@ -505,7 +539,8 @@ object StringsB {
 
     val templateExported: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "配置已导出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Config exported"
+        AppLanguage.TURKISH -> "Yapılandırma dışa aktarıldı"
+        AppLanguage.ENGLISH -> "Config exported"
         AppLanguage.ARABIC -> "تم تصدير الإعداد"
         AppLanguage.PORTUGUESE -> "Configuração exportada"
         AppLanguage.SPANISH -> "Configuración exportada"
@@ -518,7 +553,8 @@ object StringsB {
 
     val templateExportFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出配置失败"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not export the config"
+        AppLanguage.TURKISH -> "Yapılandırma dışa aktarılamadı"
+        AppLanguage.ENGLISH -> "Could not export the config"
         AppLanguage.ARABIC -> "تعذر تصدير الإعداد"
         AppLanguage.PORTUGUESE -> "Não foi possível exportar a configuração"
         AppLanguage.SPANISH -> "No se pudo exportar la configuración"
@@ -531,7 +567,8 @@ object StringsB {
 
     val templateImportFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法读取这份配置"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Could not read this config"
+        AppLanguage.TURKISH -> "Bu yapılandırma okunamadı"
+        AppLanguage.ENGLISH -> "Could not read this config"
         AppLanguage.ARABIC -> "تعذر قراءة هذا الإعداد"
         AppLanguage.PORTUGUESE -> "Não foi possível ler esta configuração"
         AppLanguage.SPANISH -> "No se pudo leer esta configuración"
@@ -544,7 +581,8 @@ object StringsB {
 
     fun templateImported(name: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "已导入并套用「$name」"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Imported and applied \"$name\""
+        AppLanguage.TURKISH -> "\"$name\" içe aktarıldı ve uygulandı"
+        AppLanguage.ENGLISH -> "Imported and applied \"$name\""
         AppLanguage.ARABIC -> "تم استيراد \"$name\" وتطبيقه"
         AppLanguage.PORTUGUESE -> "\"$name\" importado e aplicado"
         AppLanguage.SPANISH -> "\"$name\" importada y aplicada"
@@ -585,7 +623,8 @@ object StringsB {
 
     val sectionOfflinePerformance: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络与离线"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network & Offline"
+        AppLanguage.TURKISH -> "Ağ ve Çevrimdışı"
+        AppLanguage.ENGLISH -> "Network & Offline"
         AppLanguage.ARABIC -> "الشبكة وعدم الاتصال"
         AppLanguage.PORTUGUESE -> "Rede & Offline"
         AppLanguage.SPANISH -> "Red & Sin Conexión"
@@ -654,7 +693,8 @@ object StringsB {
 
     val selectCategory: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择分类"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Category"
+        AppLanguage.TURKISH -> "Kategori Seç"
+        AppLanguage.ENGLISH -> "Select Category"
         AppLanguage.ARABIC -> "اختيار الفئة"
         AppLanguage.PORTUGUESE -> "Selecionar Categoria"
         AppLanguage.SPANISH -> "Seleccionar Categoría"
@@ -667,7 +707,8 @@ object StringsB {
 
     val sensitive: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "敏感"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sensitive"
+        AppLanguage.TURKISH -> "Hassas"
+        AppLanguage.ENGLISH -> "Sensitive"
         AppLanguage.ARABIC -> "حساس"
         AppLanguage.PORTUGUESE -> "Sensível"
         AppLanguage.SPANISH -> "Sensible"
@@ -694,7 +735,8 @@ object StringsB {
 
     val category: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分类"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Category"
+        AppLanguage.TURKISH -> "Kategori"
+        AppLanguage.ENGLISH -> "Category"
         AppLanguage.ARABIC -> "الفئة"
         AppLanguage.PORTUGUESE -> "Categoria"
         AppLanguage.SPANISH -> "Categoría"
@@ -707,7 +749,8 @@ object StringsB {
 
     val urlMatchRules: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "URL match rules"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "URL Match Rules"
+        AppLanguage.TURKISH -> "URL Eşleştirme Kuralları"
+        AppLanguage.ENGLISH -> "URL Match Rules"
         AppLanguage.ARABIC -> "قواعد مطابقة URL"
         AppLanguage.PORTUGUESE -> "Regras de Correspondência de URL"
         AppLanguage.SPANISH -> "Reglas de Coincidencia de URL"
@@ -734,7 +777,8 @@ object StringsB {
 
     val regex: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正则"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Regex"
+        AppLanguage.TURKISH -> "Düzenli ifade"
+        AppLanguage.ENGLISH -> "Regex"
         AppLanguage.ARABIC -> "تعبير نمطي"
         AppLanguage.PORTUGUESE -> "Regex"
         AppLanguage.SPANISH -> "Regex"
@@ -747,7 +791,8 @@ object StringsB {
 
     val exclude: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "排除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exclude"
+        AppLanguage.TURKISH -> "Hariç tut"
+        AppLanguage.ENGLISH -> "Exclude"
         AppLanguage.ARABIC -> "استبعاد"
         AppLanguage.PORTUGUESE -> "Excluir"
         AppLanguage.SPANISH -> "Excluir"
@@ -760,7 +805,8 @@ object StringsB {
 
     val include: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包含"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Include"
+        AppLanguage.TURKISH -> "Dahil et"
+        AppLanguage.ENGLISH -> "Include"
         AppLanguage.ARABIC -> "تضمين"
         AppLanguage.PORTUGUESE -> "Incluir"
         AppLanguage.SPANISH -> "Incluir"
@@ -773,7 +819,8 @@ object StringsB {
 
     val description: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "描述"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Description"
+        AppLanguage.TURKISH -> "Açıklama"
+        AppLanguage.ENGLISH -> "Description"
         AppLanguage.ARABIC -> "الوصف"
         AppLanguage.PORTUGUESE -> "Descrição"
         AppLanguage.SPANISH -> "Descripción"
@@ -786,7 +833,8 @@ object StringsB {
 
     val tags: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "标签"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tags"
+        AppLanguage.TURKISH -> "Etiketler"
+        AppLanguage.ENGLISH -> "Tags"
         AppLanguage.ARABIC -> "العلامات"
         AppLanguage.PORTUGUESE -> "Etiquetas"
         AppLanguage.SPANISH -> "Etiquetas"
@@ -799,7 +847,8 @@ object StringsB {
 
     val author: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "作者"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Author"
+        AppLanguage.TURKISH -> "Yazar"
+        AppLanguage.ENGLISH -> "Author"
         AppLanguage.ARABIC -> "المؤلف"
         AppLanguage.PORTUGUESE -> "Autor"
         AppLanguage.SPANISH -> "Autor"
@@ -812,7 +861,8 @@ object StringsB {
 
     val provider: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "供应商"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Provider"
+        AppLanguage.TURKISH -> "Sağlayıcı"
+        AppLanguage.ENGLISH -> "Provider"
         AppLanguage.ARABIC -> "المزود"
         AppLanguage.PORTUGUESE -> "Fornecedor"
         AppLanguage.SPANISH -> "Proveedor"
@@ -825,7 +875,8 @@ object StringsB {
 
     val modelId: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型 ID"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Model ID"
+        AppLanguage.TURKISH -> "Model Kimliği"
+        AppLanguage.ENGLISH -> "Model ID"
         AppLanguage.ARABIC -> "معرف النموذج"
         AppLanguage.PORTUGUESE -> "ID do Modelo"
         AppLanguage.SPANISH -> "ID del Modelo"
@@ -838,7 +889,8 @@ object StringsB {
 
     val aliasOptional: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "别名（可选）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Alias (optional)"
+        AppLanguage.TURKISH -> "Takma ad (isteğe bağlı)"
+        AppLanguage.ENGLISH -> "Alias (optional)"
         AppLanguage.ARABIC -> "الاسم المستعار (اختياري)"
         AppLanguage.PORTUGUESE -> "Alias (opcional)"
         AppLanguage.SPANISH -> "Alias (opcional)"
@@ -851,7 +903,8 @@ object StringsB {
 
     val alias: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "别名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Alias"
+        AppLanguage.TURKISH -> "Takma ad"
+        AppLanguage.ENGLISH -> "Alias"
         AppLanguage.ARABIC -> "الاسم المستعار"
         AppLanguage.PORTUGUESE -> "Apelido"
         AppLanguage.SPANISH -> "Alias"
@@ -864,7 +917,8 @@ object StringsB {
 
     val activationCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "激活码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Activation Code"
+        AppLanguage.TURKISH -> "Etkinleştirme Kodu"
+        AppLanguage.ENGLISH -> "Activation Code"
         AppLanguage.ARABIC -> "رمز التفعيل"
         AppLanguage.PORTUGUESE -> "Código de Ativação"
         AppLanguage.SPANISH -> "Código de Activación"
@@ -1100,7 +1154,8 @@ object StringsB {
 
     val adBlockSubscriptions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "过滤规则源"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Filter Lists"
+        AppLanguage.TURKISH -> "Filtre Listeleri"
+        AppLanguage.ENGLISH -> "Filter Lists"
         AppLanguage.ARABIC -> "قوائم التصفية"
         AppLanguage.PORTUGUESE -> "Listas de Filtro"
         AppLanguage.SPANISH -> "Listas de Filtros"
@@ -1183,7 +1238,8 @@ object StringsB {
 
     val done: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Done"
+        AppLanguage.TURKISH -> "Bitti"
+        AppLanguage.ENGLISH -> "Done"
         AppLanguage.ARABIC -> "تم"
         AppLanguage.PORTUGUESE -> "Concluído"
         AppLanguage.SPANISH -> "Listo"
@@ -1196,7 +1252,8 @@ object StringsB {
 
     val edit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit"
+        AppLanguage.TURKISH -> "Düzenle"
+        AppLanguage.ENGLISH -> "Edit"
         AppLanguage.ARABIC -> "تعديل"
         AppLanguage.PORTUGUESE -> "Editar"
         AppLanguage.SPANISH -> "Editar"
@@ -1209,7 +1266,8 @@ object StringsB {
 
     val loading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加载中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Loading"
+        AppLanguage.TURKISH -> "Yükleniyor"
+        AppLanguage.ENGLISH -> "Loading"
         AppLanguage.ARABIC -> "جاري التحميل..."
         AppLanguage.PORTUGUESE -> "Carregando"
         AppLanguage.SPANISH -> "Cargando"
@@ -1222,7 +1280,8 @@ object StringsB {
 
     val unknownError: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未知错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unknown error"
+        AppLanguage.TURKISH -> "Bilinmeyen hata"
+        AppLanguage.ENGLISH -> "Unknown error"
         AppLanguage.ARABIC -> "خطأ غير معروف"
         AppLanguage.PORTUGUESE -> "Erro desconhecido"
         AppLanguage.SPANISH -> "Error desconocido"
@@ -1670,7 +1729,8 @@ object StringsB {
 
     val expand: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "展开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Expand"
+        AppLanguage.TURKISH -> "Genişlet"
+        AppLanguage.ENGLISH -> "Expand"
         AppLanguage.ARABIC -> "توسيع"
         AppLanguage.PORTUGUESE -> "Expandir"
         AppLanguage.SPANISH -> "Expandir"
@@ -1683,7 +1743,8 @@ object StringsB {
 
     val collapse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "收起"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Collapse"
+        AppLanguage.TURKISH -> "Daralt"
+        AppLanguage.ENGLISH -> "Collapse"
         AppLanguage.ARABIC -> "طي"
         AppLanguage.PORTUGUESE -> "Recolher"
         AppLanguage.SPANISH -> "Contraer"
@@ -1696,7 +1757,8 @@ object StringsB {
 
     val expandAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "展开全部"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Expand All"
+        AppLanguage.TURKISH -> "Tümünü Genişlet"
+        AppLanguage.ENGLISH -> "Expand All"
         AppLanguage.ARABIC -> "توسيع الكل"
         AppLanguage.PORTUGUESE -> "Expandir Tudo"
         AppLanguage.SPANISH -> "Expandir Todo"
@@ -1709,7 +1771,8 @@ object StringsB {
 
     val depClearDone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已清除"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cleared"
+        AppLanguage.TURKISH -> "Temizlendi"
+        AppLanguage.ENGLISH -> "Cleared"
         AppLanguage.ARABIC -> "تم المسح"
         AppLanguage.PORTUGUESE -> "Limpo"
         AppLanguage.SPANISH -> "Borrado"
@@ -1722,7 +1785,8 @@ object StringsB {
 
     val maximum: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最高"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Maximum"
+        AppLanguage.TURKISH -> "En fazla"
+        AppLanguage.ENGLISH -> "Maximum"
         AppLanguage.ARABIC -> "الأقصى"
         AppLanguage.PORTUGUESE -> "Máximo"
         AppLanguage.SPANISH -> "Máximo"
@@ -1735,7 +1799,8 @@ object StringsB {
 
     val canvasProtection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Canvas 防护"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Canvas Protection"
+        AppLanguage.TURKISH -> "Canvas Koruması"
+        AppLanguage.ENGLISH -> "Canvas Protection"
         AppLanguage.ARABIC -> "حماية Canvas"
         AppLanguage.PORTUGUESE -> "Proteção de Canvas"
         AppLanguage.SPANISH -> "Protección de Canvas"
@@ -1748,7 +1813,8 @@ object StringsB {
 
     val webglProtection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebGL 防护"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebGL Protection"
+        AppLanguage.TURKISH -> "WebGL Koruması"
+        AppLanguage.ENGLISH -> "WebGL Protection"
         AppLanguage.ARABIC -> "حماية WebGL"
         AppLanguage.PORTUGUESE -> "Proteção de WebGL"
         AppLanguage.SPANISH -> "Protección de WebGL"
@@ -1761,7 +1827,8 @@ object StringsB {
 
     val audioProtection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Audio 防护"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Audio Protection"
+        AppLanguage.TURKISH -> "Ses Koruması"
+        AppLanguage.ENGLISH -> "Audio Protection"
         AppLanguage.ARABIC -> "حماية الصوت"
         AppLanguage.PORTUGUESE -> "Proteção de Áudio"
         AppLanguage.SPANISH -> "Protección de Audio"
@@ -1774,7 +1841,8 @@ object StringsB {
 
     val webrtcProtection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebRTC 防泄漏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebRTC Leak Protection"
+        AppLanguage.TURKISH -> "WebRTC Sızıntı Koruması"
+        AppLanguage.ENGLISH -> "WebRTC Leak Protection"
         AppLanguage.ARABIC -> "حماية تسرب WebRTC"
         AppLanguage.PORTUGUESE -> "Proteção contra Vazamento WebRTC"
         AppLanguage.SPANISH -> "Protección contra Fuga WebRTC"
@@ -1787,7 +1855,8 @@ object StringsB {
 
     val randomFingerprint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Random fingerprint"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Random Fingerprint"
+        AppLanguage.TURKISH -> "Rastgele Parmak İzi"
+        AppLanguage.ENGLISH -> "Random Fingerprint"
         AppLanguage.ARABIC -> "بصمة عشوائية"
         AppLanguage.PORTUGUESE -> "Impressão Digital Aleatória"
         AppLanguage.SPANISH -> "Huella Digital Aleatoria"
@@ -1800,7 +1869,8 @@ object StringsB {
 
     val fontProtection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "字体防护"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Font Protection"
+        AppLanguage.TURKISH -> "Yazı Tipi Koruması"
+        AppLanguage.ENGLISH -> "Font Protection"
         AppLanguage.ARABIC -> "حماية الخطوط"
         AppLanguage.PORTUGUESE -> "Proteção de Fontes"
         AppLanguage.SPANISH -> "Protección de Fuentes"
@@ -1813,7 +1883,8 @@ object StringsB {
 
     val timezoneSpoofing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "时区伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Timezone Spoofing"
+        AppLanguage.TURKISH -> "Saat Dilimi Yanıltma"
+        AppLanguage.ENGLISH -> "Timezone Spoofing"
         AppLanguage.ARABIC -> "تزييف المنطقة الزمنية"
         AppLanguage.PORTUGUESE -> "Falsificação de Fuso Horário"
         AppLanguage.SPANISH -> "Falsificación de Zona Horaria"
@@ -1826,7 +1897,8 @@ object StringsB {
 
     val languageSpoofing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "语言伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Language Spoofing"
+        AppLanguage.TURKISH -> "Dil Yanıltma"
+        AppLanguage.ENGLISH -> "Language Spoofing"
         AppLanguage.ARABIC -> "تزييف اللغة"
         AppLanguage.PORTUGUESE -> "Falsificação de Idioma"
         AppLanguage.SPANISH -> "Falsificación de Idioma"
@@ -1839,7 +1911,8 @@ object StringsB {
 
     val resolutionSpoofing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分辨率伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resolution Spoofing"
+        AppLanguage.TURKISH -> "Çözünürlük Yanıltma"
+        AppLanguage.ENGLISH -> "Resolution Spoofing"
         AppLanguage.ARABIC -> "تزييف الدقة"
         AppLanguage.PORTUGUESE -> "Falsificação de Resolução"
         AppLanguage.SPANISH -> "Falsificación de Resolución"
@@ -1852,7 +1925,8 @@ object StringsB {
 
     val regenerateOnLaunch: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "每次启动重新生成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Regenerate on Launch"
+        AppLanguage.TURKISH -> "Her Başlatmada Yeniden Oluştur"
+        AppLanguage.ENGLISH -> "Regenerate on Launch"
         AppLanguage.ARABIC -> "إعادة الإنشاء عند التشغيل"
         AppLanguage.PORTUGUESE -> "Regenerar ao Iniciar"
         AppLanguage.SPANISH -> "Regenerar al Iniciar"
@@ -1865,7 +1939,8 @@ object StringsB {
 
     val environmentSpoofing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "环境伪装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Environment Spoofing"
+        AppLanguage.TURKISH -> "Ortam Yanıltma"
+        AppLanguage.ENGLISH -> "Environment Spoofing"
         AppLanguage.ARABIC -> "انتحال البيئة"
         AppLanguage.PORTUGUESE -> "Falsificação de Ambiente"
         AppLanguage.SPANISH -> "Falsificación de Entorno"
@@ -1878,7 +1953,8 @@ object StringsB {
 
     val followFingerprint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跟随指纹"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Follow fingerprint"
+        AppLanguage.TURKISH -> "Parmak izini izle"
+        AppLanguage.ENGLISH -> "Follow fingerprint"
         AppLanguage.ARABIC -> "اتباع البصمة"
         AppLanguage.PORTUGUESE -> "Seguir impressão digital"
         AppLanguage.SPANISH -> "Seguir huella"
@@ -1891,7 +1967,8 @@ object StringsB {
 
     val isolationOff: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Off"
+        AppLanguage.TURKISH -> "Kapalı"
+        AppLanguage.ENGLISH -> "Off"
         AppLanguage.ARABIC -> "إيقاف"
         AppLanguage.PORTUGUESE -> "Desativado"
         AppLanguage.SPANISH -> "Desactivado"
@@ -1918,7 +1995,8 @@ object StringsB {
 
     val customCombination: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义组合"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom mix"
+        AppLanguage.TURKISH -> "Özel karışım"
+        AppLanguage.ENGLISH -> "Custom mix"
         AppLanguage.ARABIC -> "مزيج مخصص"
         AppLanguage.PORTUGUESE -> "Combinação personalizada"
         AppLanguage.SPANISH -> "Combinación personalizada"
@@ -1931,7 +2009,8 @@ object StringsB {
 
     val regenerateFingerprint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "换一组"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shuffle"
+        AppLanguage.TURKISH -> "Karıştır"
+        AppLanguage.ENGLISH -> "Shuffle"
         AppLanguage.ARABIC -> "تبديل"
         AppLanguage.PORTUGUESE -> "Trocar"
         AppLanguage.SPANISH -> "Cambiar"
@@ -1944,7 +2023,8 @@ object StringsB {
 
     val languageTagLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "语言标签"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Language tag"
+        AppLanguage.TURKISH -> "Dil etiketi"
+        AppLanguage.ENGLISH -> "Language tag"
         AppLanguage.ARABIC -> "وسم اللغة"
         AppLanguage.PORTUGUESE -> "Tag de idioma"
         AppLanguage.SPANISH -> "Etiqueta de idioma"
@@ -1957,7 +2037,8 @@ object StringsB {
 
     val timezoneIdLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "时区 ID（IANA）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Timezone ID (IANA)"
+        AppLanguage.TURKISH -> "Saat dilimi kimliği (IANA)"
+        AppLanguage.ENGLISH -> "Timezone ID (IANA)"
         AppLanguage.ARABIC -> "معرّف المنطقة الزمنية (IANA)"
         AppLanguage.PORTUGUESE -> "ID de fuso horário (IANA)"
         AppLanguage.SPANISH -> "ID de zona horaria (IANA)"
@@ -1970,7 +2051,8 @@ object StringsB {
 
     val widthLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "宽"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Width"
+        AppLanguage.TURKISH -> "Genişlik"
+        AppLanguage.ENGLISH -> "Width"
         AppLanguage.ARABIC -> "العرض"
         AppLanguage.PORTUGUESE -> "Largura"
         AppLanguage.SPANISH -> "Ancho"
@@ -1983,7 +2065,8 @@ object StringsB {
 
     val heightLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "高"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Height"
+        AppLanguage.TURKISH -> "Yükseklik"
+        AppLanguage.ENGLISH -> "Height"
         AppLanguage.ARABIC -> "الارتفاع"
         AppLanguage.PORTUGUESE -> "Altura"
         AppLanguage.SPANISH -> "Alto"
@@ -1996,7 +2079,8 @@ object StringsB {
 
     val invalidValue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无效值"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Invalid value"
+        AppLanguage.TURKISH -> "Geçersiz değer"
+        AppLanguage.ENGLISH -> "Invalid value"
         AppLanguage.ARABIC -> "قيمة غير صالحة"
         AppLanguage.PORTUGUESE -> "Valor inválido"
         AppLanguage.SPANISH -> "Valor no válido"
@@ -2009,7 +2093,8 @@ object StringsB {
 
     val isoLevelBasicSummary: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "指纹随机化 · Canvas 噪音 · WebRTC 屏蔽"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Random fingerprint · Canvas noise · WebRTC shielding"
+        AppLanguage.TURKISH -> "Rastgele parmak izi · Canvas gürültüsü · WebRTC koruması"
+        AppLanguage.ENGLISH -> "Random fingerprint · Canvas noise · WebRTC shielding"
         AppLanguage.ARABIC -> "بصمة عشوائية · ضجيج Canvas · حجب WebRTC"
         AppLanguage.PORTUGUESE -> "Impressão aleatória · Ruído de Canvas · Bloqueio de WebRTC"
         AppLanguage.SPANISH -> "Huella aleatoria · Ruido de Canvas · Bloqueo de WebRTC"
@@ -2022,7 +2107,8 @@ object StringsB {
 
     val isoLevelStandardSummary: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完整指纹防护 · 不改变语言/时区/分辨率"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Full fingerprint protection · keeps your locale/timezone/screen"
+        AppLanguage.TURKISH -> "Tam parmak izi koruması · yerel ayarınız/saat diliminiz/ekranınız korunur"
+        AppLanguage.ENGLISH -> "Full fingerprint protection · keeps your locale/timezone/screen"
         AppLanguage.ARABIC -> "حماية كاملة للبصمة · دون تغيير اللغة/المنطقة/الدقة"
         AppLanguage.PORTUGUESE -> "Proteção completa · mantém idioma/fuso/resolução"
         AppLanguage.SPANISH -> "Protección completa · conserva idioma/zona/resolución"
@@ -2035,7 +2121,8 @@ object StringsB {
 
     val isoLevelMaximumSummary: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全部防护 + 语言/时区/分辨率伪装 + 每次启动换指纹"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "All protections + locale/timezone/screen spoofing + new identity every launch"
+        AppLanguage.TURKISH -> "Tüm korumalar + yerel ayar/saat dilimi/ekran yanıltma + her başlatmada yeni kimlik"
+        AppLanguage.ENGLISH -> "All protections + locale/timezone/screen spoofing + new identity every launch"
         AppLanguage.ARABIC -> "كل الحمايات + انتحال اللغة/المنطقة/الدقة + هوية جديدة كل تشغيل"
         AppLanguage.PORTUGUESE -> "Todas as proteções + falsificação de idioma/fuso/resolução + nova identidade a cada início"
         AppLanguage.SPANISH -> "Todas las protecciones + falsificación de idioma/zona/resolución + nueva identidad cada inicio"
@@ -2048,7 +2135,8 @@ object StringsB {
 
     val frameworkLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "框架"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Framework"
+        AppLanguage.TURKISH -> "Framework"
+        AppLanguage.ENGLISH -> "Framework"
         AppLanguage.ARABIC -> "إطار العمل"
         AppLanguage.PORTUGUESE -> "Framework"
         AppLanguage.SPANISH -> "Framework"
@@ -2061,7 +2149,8 @@ object StringsB {
 
     val versionLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "版本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Version"
+        AppLanguage.TURKISH -> "Sürüm"
+        AppLanguage.ENGLISH -> "Version"
         AppLanguage.ARABIC -> "الإصدار"
         AppLanguage.PORTUGUESE -> "Versão"
         AppLanguage.SPANISH -> "Versión"
@@ -2074,7 +2163,8 @@ object StringsB {
 
     val packageManagerLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包管理器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package Manager"
+        AppLanguage.TURKISH -> "Paket Yöneticisi"
+        AppLanguage.ENGLISH -> "Package Manager"
         AppLanguage.ARABIC -> "مدير الحزم"
         AppLanguage.PORTUGUESE -> "Gerenciador de Pacotes"
         AppLanguage.SPANISH -> "Gestor de Paquetes"
@@ -2087,7 +2177,8 @@ object StringsB {
 
     val dependencyCountLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "依赖数量"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dependency Count"
+        AppLanguage.TURKISH -> "Bağımlılık Sayısı"
+        AppLanguage.ENGLISH -> "Dependency Count"
         AppLanguage.ARABIC -> "عدد التبعيات"
         AppLanguage.PORTUGUESE -> "Contagem de Dependências"
         AppLanguage.SPANISH -> "Conteo de Dependencias"
@@ -2100,7 +2191,8 @@ object StringsB {
 
     val outputDirLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输出目录"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Output Directory"
+        AppLanguage.TURKISH -> "Çıktı Dizini"
+        AppLanguage.ENGLISH -> "Output Directory"
         AppLanguage.ARABIC -> "دليل الإخراج"
         AppLanguage.PORTUGUESE -> "Diretório de Saída"
         AppLanguage.SPANISH -> "Directorio de Salida"
@@ -2113,7 +2205,8 @@ object StringsB {
 
     val dependencyCountValue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d"
+        AppLanguage.TURKISH -> "%d"
+        AppLanguage.ENGLISH -> "%d"
         AppLanguage.ARABIC -> "%d"
         AppLanguage.PORTUGUESE -> "%d"
         AppLanguage.SPANISH -> "%d"
@@ -2126,7 +2219,8 @@ object StringsB {
 
     val urlPattern: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "URL 模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "URL Pattern"
+        AppLanguage.TURKISH -> "URL Kalıbı"
+        AppLanguage.ENGLISH -> "URL Pattern"
         AppLanguage.ARABIC -> "نمط URL"
         AppLanguage.PORTUGUESE -> "Padrão de URL"
         AppLanguage.SPANISH -> "Patrón de URL"
@@ -2139,7 +2233,8 @@ object StringsB {
 
     val typeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "类型"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Type"
+        AppLanguage.TURKISH -> "Tür"
+        AppLanguage.ENGLISH -> "Type"
         AppLanguage.ARABIC -> "النوع"
         AppLanguage.PORTUGUESE -> "Tipo"
         AppLanguage.SPANISH -> "Tipo"
@@ -2152,7 +2247,8 @@ object StringsB {
 
     val jsCodePlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "// 在这里编写 JavaScript 代码\nconsole.log('Hello from module!');"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "// Write JavaScript code here\nconsole.log('Hello from module!');"
+        AppLanguage.TURKISH -> "// JavaScript kodunu buraya yazın\nconsole.log('Hello from module!');"
+        AppLanguage.ENGLISH -> "// Write JavaScript code here\nconsole.log('Hello from module!');"
         AppLanguage.ARABIC -> "// اكتب كود JavaScript هنا\nconsole.log('Hello from module!');"
         AppLanguage.PORTUGUESE -> "// Escreva código JavaScript aqui\nconsole.log('Hello from module!');"
         AppLanguage.SPANISH -> "// Escriba código JavaScript aquí\nconsole.log('Hello from module!');"
@@ -2165,7 +2261,8 @@ object StringsB {
 
     val cssCodePlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "/* 在这里编写 CSS 样式 */\n.ad-banner {\n   display: none !important;\n}"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "/* Write CSS styles here */\n.ad-banner {\n   display: none !important;\n}"
+        AppLanguage.TURKISH -> "/* CSS stillerini buraya yazın */\n.ad-banner {\n   display: none !important;\n}"
+        AppLanguage.ENGLISH -> "/* Write CSS styles here */\n.ad-banner {\n   display: none !important;\n}"
         AppLanguage.ARABIC -> "/* اكتب أنماط CSS هنا */\n.ad-banner {\n   display: none !important;\n}"
         AppLanguage.PORTUGUESE -> "/* Escreva estilos CSS aqui */\n.ad-banner {\n   display: none !important;\n}"
         AppLanguage.SPANISH -> "/* Escriba estilos CSS aquí */\n.ad-banner {\n   display: none !important;\n}"
@@ -2178,7 +2275,8 @@ object StringsB {
 
     val authorAvatar: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "作者头像"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Author Avatar"
+        AppLanguage.TURKISH -> "Yazar Avatarı"
+        AppLanguage.ENGLISH -> "Author Avatar"
         AppLanguage.ARABIC -> "صورة المؤلف"
         AppLanguage.PORTUGUESE -> "Avatar do Autor"
         AppLanguage.SPANISH -> "Avatar del Autor"
@@ -2191,7 +2289,8 @@ object StringsB {
 
     val selectBgm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择背景音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Background Music"
+        AppLanguage.TURKISH -> "Arka Plan Müziği Seç"
+        AppLanguage.ENGLISH -> "Select Background Music"
         AppLanguage.ARABIC -> "اختيار موسيقى الخلفية"
         AppLanguage.PORTUGUESE -> "Selecionar Música de Fundo"
         AppLanguage.SPANISH -> "Seleccionar Música de Fondo"
@@ -2204,7 +2303,8 @@ object StringsB {
 
     val selectedMusic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Selected Music"
+        AppLanguage.TURKISH -> "Seçili Müzik"
+        AppLanguage.ENGLISH -> "Selected Music"
         AppLanguage.ARABIC -> "الموسيقى المحددة"
         AppLanguage.PORTUGUESE -> "Música Selecionada"
         AppLanguage.SPANISH -> "Música Seleccionada"
@@ -2217,7 +2317,8 @@ object StringsB {
 
     val availableMusic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可用音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Available Music"
+        AppLanguage.TURKISH -> "Kullanılabilir Müzikler"
+        AppLanguage.ENGLISH -> "Available Music"
         AppLanguage.ARABIC -> "الموسيقى المتاحة"
         AppLanguage.PORTUGUESE -> "Música Disponível"
         AppLanguage.SPANISH -> "Música Disponible"
@@ -2230,7 +2331,8 @@ object StringsB {
 
     val uploadMusic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上传音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Upload Music"
+        AppLanguage.TURKISH -> "Müzik Yükle"
+        AppLanguage.ENGLISH -> "Upload Music"
         AppLanguage.ARABIC -> "رفع موسيقى"
         AppLanguage.PORTUGUESE -> "Carregar Música"
         AppLanguage.SPANISH -> "Subir Música"
@@ -2243,7 +2345,8 @@ object StringsB {
 
     val clickArrowToReorder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击箭头调整顺序"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Click arrows to reorder"
+        AppLanguage.TURKISH -> "Sıralamayı değiştirmek için oklara tıklayın"
+        AppLanguage.ENGLISH -> "Click arrows to reorder"
         AppLanguage.ARABIC -> "انقر على الأسهم لإعادة الترتيب"
         AppLanguage.PORTUGUESE -> "Clique nas setas para reordenar"
         AppLanguage.SPANISH -> "Haga clic en las flechas para reordenar"
@@ -2256,7 +2359,8 @@ object StringsB {
 
     val noMusicAvailable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No music available"
+        AppLanguage.TURKISH -> "Kullanılabilir müzik yok"
+        AppLanguage.ENGLISH -> "No music available"
         AppLanguage.ARABIC -> "لا توجد موسيقى متاحة"
         AppLanguage.PORTUGUESE -> "Sem música disponível"
         AppLanguage.SPANISH -> "Sin música disponible"
@@ -2269,7 +2373,8 @@ object StringsB {
 
     val bgmEmptyHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上传本地音频，或在线搜索下载"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Upload local audio, or search online"
+        AppLanguage.TURKISH -> "Yerel ses dosyası yükleyin veya çevrimiçi arayın"
+        AppLanguage.ENGLISH -> "Upload local audio, or search online"
         AppLanguage.ARABIC -> "ارفع ملفًا صوتيًا محليًا أو ابحث عبر الإنترنت"
         AppLanguage.PORTUGUESE -> "Envie áudio local ou pesquise online"
         AppLanguage.SPANISH -> "Sube audio local o busca en línea"
@@ -2282,7 +2387,8 @@ object StringsB {
 
     val noMusicWithTag: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有此标签的音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No music with this tag"
+        AppLanguage.TURKISH -> "Bu etikete sahip müzik yok"
+        AppLanguage.ENGLISH -> "No music with this tag"
         AppLanguage.ARABIC -> "لا توجد موسيقى بهذه العلامة"
         AppLanguage.PORTUGUESE -> "Sem música com esta tag"
         AppLanguage.SPANISH -> "Sin música con esta etiqueta"
@@ -2295,7 +2401,8 @@ object StringsB {
 
     val playMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "播放模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Play Mode"
+        AppLanguage.TURKISH -> "Çalma Modu"
+        AppLanguage.ENGLISH -> "Play Mode"
         AppLanguage.ARABIC -> "وضع التشغيل"
         AppLanguage.PORTUGUESE -> "Modo de Reprodução"
         AppLanguage.SPANISH -> "Modo de Reproducción"
@@ -2308,7 +2415,8 @@ object StringsB {
 
     val loopMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "循环"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Loop"
+        AppLanguage.TURKISH -> "Döngü"
+        AppLanguage.ENGLISH -> "Loop"
         AppLanguage.ARABIC -> "تكرار"
         AppLanguage.PORTUGUESE -> "Repetir"
         AppLanguage.SPANISH -> "Bucle"
@@ -2321,7 +2429,8 @@ object StringsB {
 
     val sequentialMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "顺序"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sequential"
+        AppLanguage.TURKISH -> "Sırayla"
+        AppLanguage.ENGLISH -> "Sequential"
         AppLanguage.ARABIC -> "تسلسلي"
         AppLanguage.PORTUGUESE -> "Sequencial"
         AppLanguage.SPANISH -> "Secuencial"
@@ -2334,7 +2443,8 @@ object StringsB {
 
     val shuffleMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "随机"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shuffle"
+        AppLanguage.TURKISH -> "Karıştır"
+        AppLanguage.ENGLISH -> "Shuffle"
         AppLanguage.ARABIC -> "عشوائي"
         AppLanguage.PORTUGUESE -> "Aleatório"
         AppLanguage.SPANISH -> "Aleatorio"
@@ -2347,7 +2457,8 @@ object StringsB {
 
     val volume: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "音量"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Volume"
+        AppLanguage.TURKISH -> "Ses Düzeyi"
+        AppLanguage.ENGLISH -> "Volume"
         AppLanguage.ARABIC -> "مستوى الصوت"
         AppLanguage.PORTUGUESE -> "Volume"
         AppLanguage.SPANISH -> "Volumen"
@@ -2360,7 +2471,8 @@ object StringsB {
 
     val showLyrics: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示歌词"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Lyrics"
+        AppLanguage.TURKISH -> "Şarkı Sözlerini Göster"
+        AppLanguage.ENGLISH -> "Show Lyrics"
         AppLanguage.ARABIC -> "عرض كلمات الأغنية"
         AppLanguage.PORTUGUESE -> "Mostrar Letras"
         AppLanguage.SPANISH -> "Mostrar Letras"
@@ -2373,7 +2485,8 @@ object StringsB {
 
     val bgmFloatingPlayer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮播放器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating player"
+        AppLanguage.TURKISH -> "Yüzen oynatıcı"
+        AppLanguage.ENGLISH -> "Floating player"
         AppLanguage.ARABIC -> "مشغل عائم"
         AppLanguage.PORTUGUESE -> "Reprodutor flutuante"
         AppLanguage.SPANISH -> "Reproductor flotante"
@@ -2386,7 +2499,8 @@ object StringsB {
 
     val bgmFloatingPlayerHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "平时是一颗浮在网页上的小球，点开才出现切歌和关闭。拖动会吸到左右边缘，几秒不用会自己收回去。关闭只停音乐，小球还在。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "A ball above the page. Tap it for previous, next, and close. Drag snaps it to either edge, and it folds away after a few seconds. Close stops the music and leaves the ball."
+        AppLanguage.TURKISH -> "Sayfanın üzerinde duran bir top. Önceki, sonraki ve kapat için dokunun. Sürüklendiğinde kenarlardan birine yapışır ve birkaç saniye sonra katlanır. Kapat, müziği durdurur ve topu bırakır."
+        AppLanguage.ENGLISH -> "A ball above the page. Tap it for previous, next, and close. Drag snaps it to either edge, and it folds away after a few seconds. Close stops the music and leaves the ball."
         AppLanguage.ARABIC -> "كرة فوق الصفحة. انقرها للسابق والتالي والإغلاق. اسحبها فتلتصق بأحد الجانبين، ثم تنطوي بعد ثوانٍ. الإغلاق يوقف الموسيقى ويبقي الكرة."
         AppLanguage.PORTUGUESE -> "Uma bola sobre a página. Toque para anterior, próxima e fechar. Arrastar gruda na borda e ela se recolhe sozinha. Fechar para a música e deixa a bola."
         AppLanguage.SPANISH -> "Una bola sobre la página. Tócala para anterior, siguiente y cerrar. Al arrastrarla se pega al borde y se pliega sola. Cerrar detiene la música y deja la bola."
@@ -2399,7 +2513,8 @@ object StringsB {
 
     val bgmNotificationPlayer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知栏播放器"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification player"
+        AppLanguage.TURKISH -> "Bildirim oynatıcısı"
+        AppLanguage.ENGLISH -> "Notification player"
         AppLanguage.ARABIC -> "مشغل الإشعار"
         AppLanguage.PORTUGUESE -> "Reprodutor na notificação"
         AppLanguage.SPANISH -> "Reproductor en la notificación"
@@ -2412,7 +2527,8 @@ object StringsB {
 
     val bgmNotificationPlayerHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在通知栏和锁屏上使用系统媒体控件，可以暂停、切歌和拖动进度。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "System media controls in the notification shade and on the lock screen: pause, skip, and scrub."
+        AppLanguage.TURKISH -> "Bildirim panelinde ve kilit ekranında sistem medya denetimleri: duraklatma, atlama ve ileri geri sarma."
+        AppLanguage.ENGLISH -> "System media controls in the notification shade and on the lock screen: pause, skip, and scrub."
         AppLanguage.ARABIC -> "عناصر تحكم الوسائط في لوحة الإشعارات وشاشة القفل: إيقاف مؤقت وتخطٍ وسحب التقدم."
         AppLanguage.PORTUGUESE -> "Controles de mídia do sistema na barra de notificações e na tela de bloqueio: pausar, trocar e arrastar o progresso."
         AppLanguage.SPANISH -> "Controles de medios del sistema en las notificaciones y en la pantalla de bloqueo: pausa, cambio de pista y progreso."
@@ -2425,7 +2541,8 @@ object StringsB {
 
     val bgmPrevious: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上一首"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Previous"
+        AppLanguage.TURKISH -> "Önceki"
+        AppLanguage.ENGLISH -> "Previous"
         AppLanguage.ARABIC -> "السابق"
         AppLanguage.PORTUGUESE -> "Anterior"
         AppLanguage.SPANISH -> "Anterior"
@@ -2438,7 +2555,8 @@ object StringsB {
 
     val bgmNext: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下一首"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Next"
+        AppLanguage.TURKISH -> "Sonraki"
+        AppLanguage.ENGLISH -> "Next"
         AppLanguage.ARABIC -> "التالي"
         AppLanguage.PORTUGUESE -> "Próxima"
         AppLanguage.SPANISH -> "Siguiente"
@@ -2451,7 +2569,8 @@ object StringsB {
 
     val bgmNotificationChannel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "背景音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Background music"
+        AppLanguage.TURKISH -> "Arka plan müziği"
+        AppLanguage.ENGLISH -> "Background music"
         AppLanguage.ARABIC -> "موسيقى الخلفية"
         AppLanguage.PORTUGUESE -> "Música de fundo"
         AppLanguage.SPANISH -> "Música de fondo"
@@ -2464,7 +2583,8 @@ object StringsB {
 
     val allTag: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全部"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "All"
+        AppLanguage.TURKISH -> "Tümü"
+        AppLanguage.ENGLISH -> "All"
         AppLanguage.ARABIC -> "الكل"
         AppLanguage.PORTUGUESE -> "Todos"
         AppLanguage.SPANISH -> "Todos"
@@ -2477,7 +2597,8 @@ object StringsB {
 
     val lyricsSaved: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[OK] 歌词已保存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[OK] Lyrics saved"
+        AppLanguage.TURKISH -> "[OK] Şarkı sözleri kaydedildi"
+        AppLanguage.ENGLISH -> "[OK] Lyrics saved"
         AppLanguage.ARABIC -> "[OK] تم حفظ كلمات الأغنية"
         AppLanguage.PORTUGUESE -> "[OK] Letras salvas"
         AppLanguage.SPANISH -> "[OK] Letras guardadas"
@@ -2490,7 +2611,8 @@ object StringsB {
 
     val lines: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "行"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "lines"
+        AppLanguage.TURKISH -> "satır"
+        AppLanguage.ENGLISH -> "lines"
         AppLanguage.ARABIC -> "سطر"
         AppLanguage.PORTUGUESE -> "linhas"
         AppLanguage.SPANISH -> "líneas"
@@ -2503,7 +2625,8 @@ object StringsB {
 
     val previewLyrics: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "预览歌词"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preview Lyrics"
+        AppLanguage.TURKISH -> "Şarkı Sözlerini Önizle"
+        AppLanguage.ENGLISH -> "Preview Lyrics"
         AppLanguage.ARABIC -> "معاينة كلمات الأغنية"
         AppLanguage.PORTUGUESE -> "Pré-visualizar Letras"
         AppLanguage.SPANISH -> "Vista Previa de Letras"
@@ -2516,7 +2639,8 @@ object StringsB {
 
     val aiGenerateLyrics: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI生成歌词"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI Generate Lyrics"
+        AppLanguage.TURKISH -> "Yapay Zekâ ile Söz Üret"
+        AppLanguage.ENGLISH -> "AI Generate Lyrics"
         AppLanguage.ARABIC -> "إنشاء كلمات بالذكاء الاصطناعي"
         AppLanguage.PORTUGUESE -> "Gerar Letras com IA"
         AppLanguage.SPANISH -> "Generar Letras con IA"
@@ -2529,7 +2653,8 @@ object StringsB {
 
     val editTags: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑标签"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit Tags"
+        AppLanguage.TURKISH -> "Etiketleri Düzenle"
+        AppLanguage.ENGLISH -> "Edit Tags"
         AppLanguage.ARABIC -> "تعديل العلامات"
         AppLanguage.PORTUGUESE -> "Editar Tags"
         AppLanguage.SPANISH -> "Editar Etiquetas"
@@ -2542,7 +2667,8 @@ object StringsB {
 
     val stop: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "停止"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Stop"
+        AppLanguage.TURKISH -> "Durdur"
+        AppLanguage.ENGLISH -> "Stop"
         AppLanguage.ARABIC -> "إيقاف"
         AppLanguage.PORTUGUESE -> "Parar"
         AppLanguage.SPANISH -> "Detener"
@@ -2555,7 +2681,8 @@ object StringsB {
 
     val moveUp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上移"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Move Up"
+        AppLanguage.TURKISH -> "Yukarı Taşı"
+        AppLanguage.ENGLISH -> "Move Up"
         AppLanguage.ARABIC -> "نقل لأعلى"
         AppLanguage.PORTUGUESE -> "Mover para Cima"
         AppLanguage.SPANISH -> "Mover Arriba"
@@ -2568,7 +2695,8 @@ object StringsB {
 
     val moveDown: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下移"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Move Down"
+        AppLanguage.TURKISH -> "Aşağı Taşı"
+        AppLanguage.ENGLISH -> "Move Down"
         AppLanguage.ARABIC -> "نقل لأسفل"
         AppLanguage.PORTUGUESE -> "Mover para Baixo"
         AppLanguage.SPANISH -> "Mover Abajo"
@@ -2581,7 +2709,8 @@ object StringsB {
 
     val presetMusic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "预置音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preset Music"
+        AppLanguage.TURKISH -> "Hazır Müzikler"
+        AppLanguage.ENGLISH -> "Preset Music"
         AppLanguage.ARABIC -> "موسيقى مسبقة"
         AppLanguage.PORTUGUESE -> "Música Predefinida"
         AppLanguage.SPANISH -> "Música Predefinida"
@@ -2594,7 +2723,8 @@ object StringsB {
 
     val userUploaded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户上传"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "User Uploaded"
+        AppLanguage.TURKISH -> "Kullanıcı Yüklemeleri"
+        AppLanguage.ENGLISH -> "User Uploaded"
         AppLanguage.ARABIC -> "رفع المستخدم"
         AppLanguage.PORTUGUESE -> "Carregado pelo Usuário"
         AppLanguage.SPANISH -> "Subido por el Usuario"
@@ -2607,7 +2737,8 @@ object StringsB {
 
     val uploadMusicTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上传音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Upload Music"
+        AppLanguage.TURKISH -> "Müzik Yükle"
+        AppLanguage.ENGLISH -> "Upload Music"
         AppLanguage.ARABIC -> "رفع موسيقى"
         AppLanguage.PORTUGUESE -> "Carregar Música"
         AppLanguage.SPANISH -> "Subir Música"
@@ -2620,7 +2751,8 @@ object StringsB {
 
     val musicName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "音乐名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Music Name"
+        AppLanguage.TURKISH -> "Müzik Adı"
+        AppLanguage.ENGLISH -> "Music Name"
         AppLanguage.ARABIC -> "اسم الموسيقى"
         AppLanguage.PORTUGUESE -> "Nome da Música"
         AppLanguage.SPANISH -> "Nombre de la Música"
@@ -2633,7 +2765,8 @@ object StringsB {
 
     val selectMusic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择音乐"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Music"
+        AppLanguage.TURKISH -> "Müzik Seç"
+        AppLanguage.ENGLISH -> "Select Music"
         AppLanguage.ARABIC -> "اختيار موسيقى"
         AppLanguage.PORTUGUESE -> "Selecionar Música"
         AppLanguage.SPANISH -> "Seleccionar Música"
@@ -2646,7 +2779,8 @@ object StringsB {
 
     val selectCoverOptional: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择封面(可选)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Cover (Optional)"
+        AppLanguage.TURKISH -> "Kapak Seç (İsteğe Bağlı)"
+        AppLanguage.ENGLISH -> "Select Cover (Optional)"
         AppLanguage.ARABIC -> "اختيار غلاف (اختياري)"
         AppLanguage.PORTUGUESE -> "Selecionar Capa (Opcional)"
         AppLanguage.SPANISH -> "Seleccionar Portada (Opcional)"
@@ -2659,7 +2793,8 @@ object StringsB {
 
     val coverTip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "提示: 封面图片用于在选择界面展示"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tip: Cover image is displayed in the selection interface"
+        AppLanguage.TURKISH -> "İpucu: Kapak görseli seçim ekranında gösterilir"
+        AppLanguage.ENGLISH -> "Tip: Cover image is displayed in the selection interface"
         AppLanguage.ARABIC -> "تلميح: يتم عرض صورة الغلاف في واجهة الاختيار"
         AppLanguage.PORTUGUESE -> "Dica: A imagem de capa é exibida na interface de seleção"
         AppLanguage.SPANISH -> "Consejo: La imagen de portada se muestra en la interfaz de selección"
@@ -2672,7 +2807,8 @@ object StringsB {
 
     val upload: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上传"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Upload"
+        AppLanguage.TURKISH -> "Yükle"
+        AppLanguage.ENGLISH -> "Upload"
         AppLanguage.ARABIC -> "رفع"
         AppLanguage.PORTUGUESE -> "Carregar"
         AppLanguage.SPANISH -> "Subir"
@@ -2685,7 +2821,8 @@ object StringsB {
 
     val editTagsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑标签"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit Tags"
+        AppLanguage.TURKISH -> "Etiketleri Düzenle"
+        AppLanguage.ENGLISH -> "Edit Tags"
         AppLanguage.ARABIC -> "تعديل العلامات"
         AppLanguage.PORTUGUESE -> "Editar Tags"
         AppLanguage.SPANISH -> "Editar Etiquetas"
@@ -2698,7 +2835,8 @@ object StringsB {
 
     val selectTagsHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择适合的标签(可多选)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select suitable tags (multiple selection)"
+        AppLanguage.TURKISH -> "Uygun etiketleri seçin (çoklu seçim)"
+        AppLanguage.ENGLISH -> "Select suitable tags (multiple selection)"
         AppLanguage.ARABIC -> "اختر العلامات المناسبة (اختيار متعدد)"
         AppLanguage.PORTUGUESE -> "Selecione tags adequadas (seleção múltipla)"
         AppLanguage.SPANISH -> "Seleccione etiquetas adecuadas (selección múltiple)"
@@ -2711,7 +2849,8 @@ object StringsB {
 
     val selectLyricsTheme: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择字幕主题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select Lyrics Theme"
+        AppLanguage.TURKISH -> "Şarkı Sözü Teması Seç"
+        AppLanguage.ENGLISH -> "Select Lyrics Theme"
         AppLanguage.ARABIC -> "اختيار سمة كلمات الأغنية"
         AppLanguage.PORTUGUESE -> "Selecionar Tema de Letras"
         AppLanguage.SPANISH -> "Seleccionar Tema de Letras"
@@ -2724,7 +2863,8 @@ object StringsB {
 
     val selectLyricsThemeHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择歌词显示的视觉风格"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select visual style for lyrics display"
+        AppLanguage.TURKISH -> "Şarkı sözü gösterimi için görsel stil seçin"
+        AppLanguage.ENGLISH -> "Select visual style for lyrics display"
         AppLanguage.ARABIC -> "اختر النمط المرئي لعرض كلمات الأغنية"
         AppLanguage.PORTUGUESE -> "Selecione o estilo visual para exibição das letras"
         AppLanguage.SPANISH -> "Seleccione el estilo visual para la visualización de letras"
@@ -2737,7 +2877,8 @@ object StringsB {
 
     val sampleLyricsText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "示例歌词文本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sample Lyrics Text"
+        AppLanguage.TURKISH -> "Örnek Şarkı Sözü Metni"
+        AppLanguage.ENGLISH -> "Sample Lyrics Text"
         AppLanguage.ARABIC -> "نص كلمات نموذجي"
         AppLanguage.PORTUGUESE -> "Texto de Letras de Exemplo"
         AppLanguage.SPANISH -> "Texto de Letras de Ejemplo"
@@ -2750,7 +2891,8 @@ object StringsB {
 
     val lyricsPreview: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lyrics Preview"
+        AppLanguage.TURKISH -> "Şarkı Sözü Önizlemesi"
+        AppLanguage.ENGLISH -> "Lyrics Preview"
         AppLanguage.ARABIC -> "معاينة كلمات الأغنية"
         AppLanguage.PORTUGUESE -> "Pré-visualização de Letras"
         AppLanguage.SPANISH -> "Vista Previa de Letras"
@@ -2763,7 +2905,8 @@ object StringsB {
 
     val lyricsUpdated: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[OK] 歌词已更新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[OK] Lyrics updated"
+        AppLanguage.TURKISH -> "[OK] Şarkı sözleri güncellendi"
+        AppLanguage.ENGLISH -> "[OK] Lyrics updated"
         AppLanguage.ARABIC -> "[OK] تم تحديث كلمات الأغنية"
         AppLanguage.PORTUGUESE -> "[OK] Letras atualizadas"
         AppLanguage.SPANISH -> "[OK] Letras actualizadas"
@@ -2776,7 +2919,8 @@ object StringsB {
 
     val backward10s: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "后退10秒"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Rewind 10s"
+        AppLanguage.TURKISH -> "10 sn geri sar"
+        AppLanguage.ENGLISH -> "Rewind 10s"
         AppLanguage.ARABIC -> "ترجيع 10 ثوانٍ"
         AppLanguage.PORTUGUESE -> "Retroceder 10s"
         AppLanguage.SPANISH -> "Retroceder 10s"
@@ -2789,7 +2933,8 @@ object StringsB {
 
     val forward10s: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "前进10秒"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Forward 10s"
+        AppLanguage.TURKISH -> "10 sn ileri sar"
+        AppLanguage.ENGLISH -> "Forward 10s"
         AppLanguage.ARABIC -> "تقديم 10 ثوانٍ"
         AppLanguage.PORTUGUESE -> "Avançar 10s"
         AppLanguage.SPANISH -> "Avanzar 10s"
@@ -2816,7 +2961,8 @@ object StringsB {
 
     val deselectAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "取消全选"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deselect All"
+        AppLanguage.TURKISH -> "Tüm Seçimi Kaldır"
+        AppLanguage.ENGLISH -> "Deselect All"
         AppLanguage.ARABIC -> "إلغاء تحديد الكل"
         AppLanguage.PORTUGUESE -> "Desselecionar Tudo"
         AppLanguage.SPANISH -> "Deseleccionar Todo"
@@ -2829,7 +2975,8 @@ object StringsB {
 
     val noSearchResult: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有匹配的结果"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No matching results"
+        AppLanguage.TURKISH -> "Eşleşen sonuç yok"
+        AppLanguage.ENGLISH -> "No matching results"
         AppLanguage.ARABIC -> "لا توجد نتائج مطابقة"
         AppLanguage.PORTUGUESE -> "Sem resultados correspondentes"
         AppLanguage.SPANISH -> "Sin resultados coincidentes"
@@ -2870,7 +3017,8 @@ object StringsB {
 
     val icon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图标"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Icon"
+        AppLanguage.TURKISH -> "Simge"
+        AppLanguage.ENGLISH -> "Icon"
         AppLanguage.ARABIC -> "أيقونة"
         AppLanguage.PORTUGUESE -> "Ícone"
         AppLanguage.SPANISH -> "Icono"
@@ -2883,7 +3031,8 @@ object StringsB {
 
     val availableFor: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可用于"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Available for"
+        AppLanguage.TURKISH -> "Kullanılabildiği yerler"
+        AppLanguage.ENGLISH -> "Available for"
         AppLanguage.ARABIC -> "متاح لـ"
         AppLanguage.PORTUGUESE -> "Disponível para"
         AppLanguage.SPANISH -> "Disponible para"
@@ -2896,7 +3045,8 @@ object StringsB {
 
     val savedToGallery: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%s已保存到相册"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%s saved to gallery"
+        AppLanguage.TURKISH -> "%s galeriye kaydedildi"
+        AppLanguage.ENGLISH -> "%s saved to gallery"
         AppLanguage.ARABIC -> "تم حفظ %s في المعرض"
         AppLanguage.PORTUGUESE -> "%s salvo na galeria"
         AppLanguage.SPANISH -> "%s guardado en la galería"
@@ -2909,7 +3059,8 @@ object StringsB {
 
     val pleaseActivateApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请先激活应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please activate the app first"
+        AppLanguage.TURKISH -> "Lütfen önce uygulamayı etkinleştirin"
+        AppLanguage.ENGLISH -> "Please activate the app first"
         AppLanguage.ARABIC -> "يرجى تفعيل التطبيق أولاً"
         AppLanguage.PORTUGUESE -> "Por favor, ative o app primeiro"
         AppLanguage.SPANISH -> "Por favor, active el app primero"
@@ -2922,7 +3073,8 @@ object StringsB {
 
     val enterActivationCode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入激活码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter Activation Code"
+        AppLanguage.TURKISH -> "Etkinleştirme Kodunu Girin"
+        AppLanguage.ENGLISH -> "Enter Activation Code"
         AppLanguage.ARABIC -> "أدخل رمز التفعيل"
         AppLanguage.PORTUGUESE -> "Digite o Código de Ativação"
         AppLanguage.SPANISH -> "Ingrese el Código de Activación"
@@ -2935,7 +3087,8 @@ object StringsB {
 
     val enterCodeToContinue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入激活码以继续使用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please enter activation code to continue"
+        AppLanguage.TURKISH -> "Devam etmek için lütfen etkinleştirme kodunu girin"
+        AppLanguage.ENGLISH -> "Please enter activation code to continue"
         AppLanguage.ARABIC -> "يرجى إدخال رمز التفعيل للمتابعة"
         AppLanguage.PORTUGUESE -> "Por favor, digite o código de ativação para continuar"
         AppLanguage.SPANISH -> "Por favor, ingrese el código de activación para continuar"
@@ -2948,7 +3101,8 @@ object StringsB {
 
     val themeKimiNoNawa: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "你的名字"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Your Name"
+        AppLanguage.TURKISH -> "Adınız"
+        AppLanguage.ENGLISH -> "Your Name"
         AppLanguage.ARABIC -> "اسمك"
         AppLanguage.PORTUGUESE -> "Seu Nome"
         AppLanguage.SPANISH -> "Tu Nombre"
@@ -2961,7 +3115,8 @@ object StringsB {
 
     val themeKimiNoNawaDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "黄昏天空的彗星轨迹，新海诚式的浪漫黄昏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Comet trails across twilight sky, Shinkai-style romantic dusk"
+        AppLanguage.TURKISH -> "Alacakaranlık göğünde kuyruklu yıldız izleri, Shinkai tarzı romantik gün batımı"
+        AppLanguage.ENGLISH -> "Comet trails across twilight sky, Shinkai-style romantic dusk"
         AppLanguage.ARABIC -> "آثار المذنب عبر سماء الشفق، غسق رومانسي بأسلوب شينكاي"
         AppLanguage.PORTUGUESE -> "Trilhas de cometa pelo céu do crepúsculo, entardecer romântico estilo Shinkai"
         AppLanguage.SPANISH -> "Estelas de cometa a través del cielo del crepúsculo, anochecer romántico estilo Shinkai"
@@ -2988,7 +3143,8 @@ object StringsB {
 
     val settingsThemeColor: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "主题色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Theme color"
+        AppLanguage.TURKISH -> "Tema rengi"
+        AppLanguage.ENGLISH -> "Theme color"
         AppLanguage.ARABIC -> "لون السمة"
         AppLanguage.PORTUGUESE -> "Cor do tema"
         AppLanguage.SPANISH -> "Color del tema"
@@ -3001,7 +3157,8 @@ object StringsB {
 
     val settingsThemeColorDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "为界面选择一组强调色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pick an accent palette for the interface"
+        AppLanguage.TURKISH -> "Arayüz için bir vurgu paleti seçin"
+        AppLanguage.ENGLISH -> "Pick an accent palette for the interface"
         AppLanguage.ARABIC -> "اختر لوحة ألوان مميزة للواجهة"
         AppLanguage.PORTUGUESE -> "Escolha uma paleta de destaque para a interface"
         AppLanguage.SPANISH -> "Elige una paleta de acento para la interfaz"
@@ -3014,7 +3171,8 @@ object StringsB {
 
     val settingsDarkMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深色模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark mode"
+        AppLanguage.TURKISH -> "Koyu mod"
+        AppLanguage.ENGLISH -> "Dark mode"
         AppLanguage.ARABIC -> "الوضع الداكن"
         AppLanguage.PORTUGUESE -> "Modo escuro"
         AppLanguage.SPANISH -> "Modo oscuro"
@@ -3027,7 +3185,8 @@ object StringsB {
 
     val settingsAnimation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "动画"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Animations"
+        AppLanguage.TURKISH -> "Animasyonlar"
+        AppLanguage.ENGLISH -> "Animations"
         AppLanguage.ARABIC -> "الحركات"
         AppLanguage.PORTUGUESE -> "Animações"
         AppLanguage.SPANISH -> "Animaciones"
@@ -3040,7 +3199,8 @@ object StringsB {
 
     val animEnableAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启用动画"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enable animations"
+        AppLanguage.TURKISH -> "Animasyonları etkinleştir"
+        AppLanguage.ENGLISH -> "Enable animations"
         AppLanguage.ARABIC -> "تفعيل الحركات"
         AppLanguage.PORTUGUESE -> "Ativar animações"
         AppLanguage.SPANISH -> "Activar animaciones"
@@ -3053,7 +3213,8 @@ object StringsB {
 
     val animHaptics: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "触觉反馈"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Haptic feedback"
+        AppLanguage.TURKISH -> "Dokunsal geri bildirim"
+        AppLanguage.ENGLISH -> "Haptic feedback"
         AppLanguage.ARABIC -> "الاستجابة اللمسية"
         AppLanguage.PORTUGUESE -> "Resposta tátil"
         AppLanguage.SPANISH -> "Respuesta háptica"
@@ -3066,7 +3227,8 @@ object StringsB {
 
     val animSpeedTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "动画速度"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Animation speed"
+        AppLanguage.TURKISH -> "Animasyon hızı"
+        AppLanguage.ENGLISH -> "Animation speed"
         AppLanguage.ARABIC -> "سرعة الحركة"
         AppLanguage.PORTUGUESE -> "Velocidade da animação"
         AppLanguage.SPANISH -> "Velocidad de animación"
@@ -3079,7 +3241,8 @@ object StringsB {
 
     val accentPeriwinkleMint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "雾蓝薄荷"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Periwinkle Mint"
+        AppLanguage.TURKISH -> "Cezayir Menekşesi ve Nane"
+        AppLanguage.ENGLISH -> "Periwinkle Mint"
         AppLanguage.ARABIC -> "أزرق ونعناعي"
         AppLanguage.PORTUGUESE -> "Azul e Menta"
         AppLanguage.SPANISH -> "Azul y Menta"
@@ -3092,7 +3255,8 @@ object StringsB {
 
     val accentDynamic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跟随壁纸"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Wallpaper"
+        AppLanguage.TURKISH -> "Duvar kâğıdı"
+        AppLanguage.ENGLISH -> "Wallpaper"
         AppLanguage.ARABIC -> "من الخلفية"
         AppLanguage.PORTUGUESE -> "Do papel de parede"
         AppLanguage.SPANISH -> "Del fondo"
@@ -3105,7 +3269,8 @@ object StringsB {
 
     val accentCharcoalPink: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "甜酷粉"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sweet pink"
+        AppLanguage.TURKISH -> "Tatlı pembe"
+        AppLanguage.ENGLISH -> "Sweet pink"
         AppLanguage.ARABIC -> "وردي جريء"
         AppLanguage.PORTUGUESE -> "Rosa ousado"
         AppLanguage.SPANISH -> "Rosa audaz"
@@ -3118,7 +3283,8 @@ object StringsB {
 
     val accentRoyalPurple: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "帝王紫"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Royal purple"
+        AppLanguage.TURKISH -> "Asil mor"
+        AppLanguage.ENGLISH -> "Royal purple"
         AppLanguage.ARABIC -> "بنفسجي ملكي"
         AppLanguage.PORTUGUESE -> "Roxo real"
         AppLanguage.SPANISH -> "Púrpura real"
@@ -3131,7 +3297,8 @@ object StringsB {
 
     val accentDeepSea: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深海蓝"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deep sea"
+        AppLanguage.TURKISH -> "Derin deniz"
+        AppLanguage.ENGLISH -> "Deep sea"
         AppLanguage.ARABIC -> "أزرق أعماق البحر"
         AppLanguage.PORTUGUESE -> "Azul profundo"
         AppLanguage.SPANISH -> "Azul marino"
@@ -3144,7 +3311,8 @@ object StringsB {
 
     val accentIvyViolet: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "藤紫青柠"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ivy violet"
+        AppLanguage.TURKISH -> "Sarmaşık moru"
+        AppLanguage.ENGLISH -> "Ivy violet"
         AppLanguage.ARABIC -> "لبلاب بنفسجي"
         AppLanguage.PORTUGUESE -> "Violeta hera"
         AppLanguage.SPANISH -> "Violeta hiedra"
@@ -3157,7 +3325,8 @@ object StringsB {
 
     val accentSakuraForest: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "樱花墨绿"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sakura ink"
+        AppLanguage.TURKISH -> "Sakura mürekkebi"
+        AppLanguage.ENGLISH -> "Sakura ink"
         AppLanguage.ARABIC -> "ساكورا داكن"
         AppLanguage.PORTUGUESE -> "Sakura escura"
         AppLanguage.SPANISH -> "Sakura oscura"
@@ -3170,7 +3339,8 @@ object StringsB {
 
     val accentInkAqua: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "捣蓝清水"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ink aqua"
+        AppLanguage.TURKISH -> "Mürekkep akuası"
+        AppLanguage.ENGLISH -> "Ink aqua"
         AppLanguage.ARABIC -> "أزرق حبري"
         AppLanguage.PORTUGUESE -> "Azul tinta"
         AppLanguage.SPANISH -> "Azul tinta"
@@ -3183,7 +3353,8 @@ object StringsB {
 
     val accentSunsetHaze: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "落日橙"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sunset haze"
+        AppLanguage.TURKISH -> "Gün batımı pusu"
+        AppLanguage.ENGLISH -> "Sunset haze"
         AppLanguage.ARABIC -> "برتقالي الغروب"
         AppLanguage.PORTUGUESE -> "Laranja poente"
         AppLanguage.SPANISH -> "Naranja atardecer"
@@ -3196,7 +3367,8 @@ object StringsB {
 
     val accentCamellia: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "茶花红"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Camellia"
+        AppLanguage.TURKISH -> "Kamelya"
+        AppLanguage.ENGLISH -> "Camellia"
         AppLanguage.ARABIC -> "أحمر الكاميليا"
         AppLanguage.PORTUGUESE -> "Vermelho camélia"
         AppLanguage.SPANISH -> "Rojo camelia"
@@ -3209,7 +3381,8 @@ object StringsB {
 
     val accentFrostCyan: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "冰晶蓝青"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Frost cyan"
+        AppLanguage.TURKISH -> "Buz camgöbeği"
+        AppLanguage.ENGLISH -> "Frost cyan"
         AppLanguage.ARABIC -> "أزرق جليدي"
         AppLanguage.PORTUGUESE -> "Ciano glacial"
         AppLanguage.SPANISH -> "Cian glacial"
@@ -3222,7 +3395,8 @@ object StringsB {
 
     val accentMochaLatte: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "摩卡拿铁"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mocha latte"
+        AppLanguage.TURKISH -> "Mocha latte"
+        AppLanguage.ENGLISH -> "Mocha latte"
         AppLanguage.ARABIC -> "موكا لاتيه"
         AppLanguage.PORTUGUESE -> "Mocha latte"
         AppLanguage.SPANISH -> "Moka latte"
@@ -3235,7 +3409,8 @@ object StringsB {
 
     val settingsInterface: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "界面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Interface"
+        AppLanguage.TURKISH -> "Arayüz"
+        AppLanguage.ENGLISH -> "Interface"
         AppLanguage.ARABIC -> "الواجهة"
         AppLanguage.PORTUGUESE -> "Interface"
         AppLanguage.SPANISH -> "Interfaz"
@@ -3248,7 +3423,8 @@ object StringsB {
 
     val fontSizeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "字体大小"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Font size"
+        AppLanguage.TURKISH -> "Yazı tipi boyutu"
+        AppLanguage.ENGLISH -> "Font size"
         AppLanguage.ARABIC -> "حجم الخط"
         AppLanguage.PORTUGUESE -> "Tamanho da fonte"
         AppLanguage.SPANISH -> "Tamaño de fuente"
@@ -3261,7 +3437,8 @@ object StringsB {
 
     val fontSizeSmall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "偏小"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Small"
+        AppLanguage.TURKISH -> "Küçük"
+        AppLanguage.ENGLISH -> "Small"
         AppLanguage.ARABIC -> "صغير"
         AppLanguage.PORTUGUESE -> "Pequena"
         AppLanguage.SPANISH -> "Pequeña"
@@ -3274,7 +3451,8 @@ object StringsB {
 
     val fontSizeStandard: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "标准"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Standard"
+        AppLanguage.TURKISH -> "Standart"
+        AppLanguage.ENGLISH -> "Standard"
         AppLanguage.ARABIC -> "قياسي"
         AppLanguage.PORTUGUESE -> "Padrão"
         AppLanguage.SPANISH -> "Estándar"
@@ -3287,7 +3465,8 @@ object StringsB {
 
     val fontSizeLarge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "偏大"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Large"
+        AppLanguage.TURKISH -> "Büyük"
+        AppLanguage.ENGLISH -> "Large"
         AppLanguage.ARABIC -> "كبير"
         AppLanguage.PORTUGUESE -> "Grande"
         AppLanguage.SPANISH -> "Grande"
@@ -3300,7 +3479,8 @@ object StringsB {
 
     val fontSizeXLarge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "特大"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extra large"
+        AppLanguage.TURKISH -> "Çok büyük"
+        AppLanguage.ENGLISH -> "Extra large"
         AppLanguage.ARABIC -> "كبير جداً"
         AppLanguage.PORTUGUESE -> "Extra grande"
         AppLanguage.SPANISH -> "Extra grande"
@@ -3313,7 +3493,8 @@ object StringsB {
 
     val cornerStyleTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "圆角风格"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Corner style"
+        AppLanguage.TURKISH -> "Köşe stili"
+        AppLanguage.ENGLISH -> "Corner style"
         AppLanguage.ARABIC -> "نمط الزوايا"
         AppLanguage.PORTUGUESE -> "Estilo dos cantos"
         AppLanguage.SPANISH -> "Estilo de esquinas"
@@ -3326,7 +3507,8 @@ object StringsB {
 
     val cornerSharp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "硬朗"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sharp"
+        AppLanguage.TURKISH -> "Keskin"
+        AppLanguage.ENGLISH -> "Sharp"
         AppLanguage.ARABIC -> "حاد"
         AppLanguage.PORTUGUESE -> "Reto"
         AppLanguage.SPANISH -> "Definido"
@@ -3339,7 +3521,8 @@ object StringsB {
 
     val cornerStandard: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "标准"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Standard"
+        AppLanguage.TURKISH -> "Standart"
+        AppLanguage.ENGLISH -> "Standard"
         AppLanguage.ARABIC -> "قياسي"
         AppLanguage.PORTUGUESE -> "Padrão"
         AppLanguage.SPANISH -> "Estándar"
@@ -3352,7 +3535,8 @@ object StringsB {
 
     val cornerRounded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "圆润"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Rounded"
+        AppLanguage.TURKISH -> "Yuvarlatılmış"
+        AppLanguage.ENGLISH -> "Rounded"
         AppLanguage.ARABIC -> "مستدير"
         AppLanguage.PORTUGUESE -> "Arredondado"
         AppLanguage.SPANISH -> "Redondeado"
@@ -3365,7 +3549,8 @@ object StringsB {
 
     val catContentFilter: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内容过滤"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Content Filter"
+        AppLanguage.TURKISH -> "İçerik Filtresi"
+        AppLanguage.ENGLISH -> "Content Filter"
         AppLanguage.ARABIC -> "تصفية المحتوى"
         AppLanguage.PORTUGUESE -> "Filtro de Conteúdo"
         AppLanguage.SPANISH -> "Filtro de Contenido"
@@ -3378,7 +3563,8 @@ object StringsB {
 
     val catContentEnhance: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内容增强"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Content Enhance"
+        AppLanguage.TURKISH -> "İçerik Geliştirme"
+        AppLanguage.ENGLISH -> "Content Enhance"
         AppLanguage.ARABIC -> "تحسين المحتوى"
         AppLanguage.PORTUGUESE -> "Aprimoramento de Conteúdo"
         AppLanguage.SPANISH -> "Mejora de Contenido"
@@ -3391,7 +3577,8 @@ object StringsB {
 
     val catStyleModifier: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "样式修改"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Style Modifier"
+        AppLanguage.TURKISH -> "Stil Değiştirici"
+        AppLanguage.ENGLISH -> "Style Modifier"
         AppLanguage.ARABIC -> "معدل الأنماط"
         AppLanguage.PORTUGUESE -> "Modificador de Estilo"
         AppLanguage.SPANISH -> "Modificador de Estilo"
@@ -3404,7 +3591,8 @@ object StringsB {
 
     val catTheme: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "主题美化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Theme"
+        AppLanguage.TURKISH -> "Tema"
+        AppLanguage.ENGLISH -> "Theme"
         AppLanguage.ARABIC -> "السمة"
         AppLanguage.PORTUGUESE -> "Tema"
         AppLanguage.SPANISH -> "Tema"
@@ -3417,7 +3605,8 @@ object StringsB {
 
     val catFunctionEnhance: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "功能增强"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Function Enhance"
+        AppLanguage.TURKISH -> "İşlev Geliştirme"
+        AppLanguage.ENGLISH -> "Function Enhance"
         AppLanguage.ARABIC -> "تحسين الوظائف"
         AppLanguage.PORTUGUESE -> "Aprimoramento de Funções"
         AppLanguage.SPANISH -> "Mejora de Funciones"
@@ -3430,7 +3619,8 @@ object StringsB {
 
     val catAutomation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动化"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Automation"
+        AppLanguage.TURKISH -> "Otomasyon"
+        AppLanguage.ENGLISH -> "Automation"
         AppLanguage.ARABIC -> "الأتمتة"
         AppLanguage.PORTUGUESE -> "Automação"
         AppLanguage.SPANISH -> "Automatización"
@@ -3443,7 +3633,8 @@ object StringsB {
 
     val catNavigation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导航辅助"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Navigation"
+        AppLanguage.TURKISH -> "Gezinme"
+        AppLanguage.ENGLISH -> "Navigation"
         AppLanguage.ARABIC -> "المساعدة في التنقل"
         AppLanguage.PORTUGUESE -> "Navegação"
         AppLanguage.SPANISH -> "Navegación"
@@ -3456,7 +3647,8 @@ object StringsB {
 
     val catDataExtract: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "数据提取"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Data Extract"
+        AppLanguage.TURKISH -> "Veri Çıkarma"
+        AppLanguage.ENGLISH -> "Data Extract"
         AppLanguage.ARABIC -> "استخراج البيانات"
         AppLanguage.PORTUGUESE -> "Extração de Dados"
         AppLanguage.SPANISH -> "Extracción de Datos"
@@ -3469,7 +3661,8 @@ object StringsB {
 
     val catDataSave: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "数据保存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Data Save"
+        AppLanguage.TURKISH -> "Veri Kaydetme"
+        AppLanguage.ENGLISH -> "Data Save"
         AppLanguage.ARABIC -> "حفظ البيانات"
         AppLanguage.PORTUGUESE -> "Salvamento de Dados"
         AppLanguage.SPANISH -> "Guardado de Datos"
@@ -3482,7 +3675,8 @@ object StringsB {
 
     val catInteraction: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "交互增强"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Interaction"
+        AppLanguage.TURKISH -> "Etkileşim"
+        AppLanguage.ENGLISH -> "Interaction"
         AppLanguage.ARABIC -> "تحسين التفاعل"
         AppLanguage.PORTUGUESE -> "Interação"
         AppLanguage.SPANISH -> "Interacción"
@@ -3495,7 +3689,8 @@ object StringsB {
 
     val catAccessibility: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无障碍"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Accessibility"
+        AppLanguage.TURKISH -> "Erişilebilirlik"
+        AppLanguage.ENGLISH -> "Accessibility"
         AppLanguage.ARABIC -> "إمكانية الوصول"
         AppLanguage.PORTUGUESE -> "Acessibilidade"
         AppLanguage.SPANISH -> "Accesibilidad"
@@ -3508,7 +3703,8 @@ object StringsB {
 
     val catMedia: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体处理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media"
+        AppLanguage.TURKISH -> "Medya"
+        AppLanguage.ENGLISH -> "Media"
         AppLanguage.ARABIC -> "معالجة الوسائط"
         AppLanguage.PORTUGUESE -> "Mídia"
         AppLanguage.SPANISH -> "Multimedia"
@@ -3521,7 +3717,8 @@ object StringsB {
 
     val catVideo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频增强"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Video"
+        AppLanguage.TURKISH -> "Video"
+        AppLanguage.ENGLISH -> "Video"
         AppLanguage.ARABIC -> "تحسين الفيديو"
         AppLanguage.PORTUGUESE -> "Vídeo"
         AppLanguage.SPANISH -> "Vídeo"
@@ -3534,7 +3731,8 @@ object StringsB {
 
     val catImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图片处理"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image"
+        AppLanguage.TURKISH -> "Görsel"
+        AppLanguage.ENGLISH -> "Image"
         AppLanguage.ARABIC -> "معالجة الصور"
         AppLanguage.PORTUGUESE -> "Imagem"
         AppLanguage.SPANISH -> "Imagen"
@@ -3547,7 +3745,8 @@ object StringsB {
 
     val catAudio: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "音频控制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Audio"
+        AppLanguage.TURKISH -> "Ses"
+        AppLanguage.ENGLISH -> "Audio"
         AppLanguage.ARABIC -> "التحكم في الصوت"
         AppLanguage.PORTUGUESE -> "Áudio"
         AppLanguage.SPANISH -> "Audio"
@@ -3560,7 +3759,8 @@ object StringsB {
 
     val catSecurity: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安全隐私"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Security"
+        AppLanguage.TURKISH -> "Güvenlik"
+        AppLanguage.ENGLISH -> "Security"
         AppLanguage.ARABIC -> "الأمان والخصوصية"
         AppLanguage.PORTUGUESE -> "Segurança"
         AppLanguage.SPANISH -> "Seguridad"
@@ -3573,7 +3773,8 @@ object StringsB {
 
     val catAntiTracking: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "反追踪"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Anti-Tracking"
+        AppLanguage.TURKISH -> "İzleme Önleme"
+        AppLanguage.ENGLISH -> "Anti-Tracking"
         AppLanguage.ARABIC -> "مكافحة التتبع"
         AppLanguage.PORTUGUESE -> "Antirrastreamento"
         AppLanguage.SPANISH -> "Antirastreo"
@@ -3586,7 +3787,8 @@ object StringsB {
 
     val catSocial: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "社交增强"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Social"
+        AppLanguage.TURKISH -> "Sosyal"
+        AppLanguage.ENGLISH -> "Social"
         AppLanguage.ARABIC -> "تحسين التواصل الاجتماعي"
         AppLanguage.PORTUGUESE -> "Social"
         AppLanguage.SPANISH -> "Social"
@@ -3599,7 +3801,8 @@ object StringsB {
 
     val catShopping: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "购物助手"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shopping"
+        AppLanguage.TURKISH -> "Alışveriş"
+        AppLanguage.ENGLISH -> "Shopping"
         AppLanguage.ARABIC -> "مساعد التسوق"
         AppLanguage.PORTUGUESE -> "Compras"
         AppLanguage.SPANISH -> "Compras"
@@ -3612,7 +3815,8 @@ object StringsB {
 
     val catReading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "阅读模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reading"
+        AppLanguage.TURKISH -> "Okuma"
+        AppLanguage.ENGLISH -> "Reading"
         AppLanguage.ARABIC -> "وضع القراءة"
         AppLanguage.PORTUGUESE -> "Leitura"
         AppLanguage.SPANISH -> "Lectura"
@@ -3625,7 +3829,8 @@ object StringsB {
 
     val catTranslate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "翻译工具"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Translate"
+        AppLanguage.TURKISH -> "Çeviri"
+        AppLanguage.ENGLISH -> "Translate"
         AppLanguage.ARABIC -> "أدوات الترجمة"
         AppLanguage.PORTUGUESE -> "Tradução"
         AppLanguage.SPANISH -> "Traducción"
@@ -3652,7 +3857,8 @@ object StringsB {
 
     val catOther: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "其他"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Other"
+        AppLanguage.TURKISH -> "Diğer"
+        AppLanguage.ENGLISH -> "Other"
         AppLanguage.ARABIC -> "أخرى"
         AppLanguage.PORTUGUESE -> "Outros"
         AppLanguage.SPANISH -> "Otros"
@@ -3744,7 +3950,8 @@ object StringsB {
 
     val colorRed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "红色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Red"
+        AppLanguage.TURKISH -> "Kırmızı"
+        AppLanguage.ENGLISH -> "Red"
         AppLanguage.ARABIC -> "أحمر"
         AppLanguage.PORTUGUESE -> "Vermelho"
         AppLanguage.SPANISH -> "Rojo"
@@ -3757,7 +3964,8 @@ object StringsB {
 
     val colorPink: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "粉色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pink"
+        AppLanguage.TURKISH -> "Pembe"
+        AppLanguage.ENGLISH -> "Pink"
         AppLanguage.ARABIC -> "وردي"
         AppLanguage.PORTUGUESE -> "Rosa"
         AppLanguage.SPANISH -> "Rosa"
@@ -3770,7 +3978,8 @@ object StringsB {
 
     val colorPurple: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "紫色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Purple"
+        AppLanguage.TURKISH -> "Mor"
+        AppLanguage.ENGLISH -> "Purple"
         AppLanguage.ARABIC -> "بنفسجي"
         AppLanguage.PORTUGUESE -> "Roxo"
         AppLanguage.SPANISH -> "Púrpura"
@@ -3783,7 +3992,8 @@ object StringsB {
 
     val colorDeepPurple: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深紫"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deep Purple"
+        AppLanguage.TURKISH -> "Koyu Mor"
+        AppLanguage.ENGLISH -> "Deep Purple"
         AppLanguage.ARABIC -> "بنفسجي داكن"
         AppLanguage.PORTUGUESE -> "Roxo Escuro"
         AppLanguage.SPANISH -> "Púrpura Oscuro"
@@ -3796,7 +4006,8 @@ object StringsB {
 
     val colorIndigo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "靛蓝"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Indigo"
+        AppLanguage.TURKISH -> "Çivit Mavisi"
+        AppLanguage.ENGLISH -> "Indigo"
         AppLanguage.ARABIC -> "نيلي"
         AppLanguage.PORTUGUESE -> "Índigo"
         AppLanguage.SPANISH -> "Índigo"
@@ -3809,7 +4020,8 @@ object StringsB {
 
     val colorBlue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "蓝色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Blue"
+        AppLanguage.TURKISH -> "Mavi"
+        AppLanguage.ENGLISH -> "Blue"
         AppLanguage.ARABIC -> "أزرق"
         AppLanguage.PORTUGUESE -> "Azul"
         AppLanguage.SPANISH -> "Azul"
@@ -3822,7 +4034,8 @@ object StringsB {
 
     val colorLightBlue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浅蓝"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Light Blue"
+        AppLanguage.TURKISH -> "Açık Mavi"
+        AppLanguage.ENGLISH -> "Light Blue"
         AppLanguage.ARABIC -> "أزرق فاتح"
         AppLanguage.PORTUGUESE -> "Azul Claro"
         AppLanguage.SPANISH -> "Azul Claro"
@@ -3835,7 +4048,8 @@ object StringsB {
 
     val colorCyan: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "青色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cyan"
+        AppLanguage.TURKISH -> "Camgöbeği"
+        AppLanguage.ENGLISH -> "Cyan"
         AppLanguage.ARABIC -> "سماوي"
         AppLanguage.PORTUGUESE -> "Ciano"
         AppLanguage.SPANISH -> "Cian"
@@ -3848,7 +4062,8 @@ object StringsB {
 
     val colorTeal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "蓝绿"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Teal"
+        AppLanguage.TURKISH -> "Deniz Mavisi"
+        AppLanguage.ENGLISH -> "Teal"
         AppLanguage.ARABIC -> "أزرق مخضر"
         AppLanguage.PORTUGUESE -> "Verde-Azulado"
         AppLanguage.SPANISH -> "Verde Azulado"
@@ -3861,7 +4076,8 @@ object StringsB {
 
     val colorGreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "绿色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Green"
+        AppLanguage.TURKISH -> "Yeşil"
+        AppLanguage.ENGLISH -> "Green"
         AppLanguage.ARABIC -> "أخضر"
         AppLanguage.PORTUGUESE -> "Verde"
         AppLanguage.SPANISH -> "Verde"
@@ -3874,7 +4090,8 @@ object StringsB {
 
     val colorLightGreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浅绿"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Light Green"
+        AppLanguage.TURKISH -> "Açık Yeşil"
+        AppLanguage.ENGLISH -> "Light Green"
         AppLanguage.ARABIC -> "أخضر فاتح"
         AppLanguage.PORTUGUESE -> "Verde Claro"
         AppLanguage.SPANISH -> "Verde Claro"
@@ -3887,7 +4104,8 @@ object StringsB {
 
     val colorLime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "黄绿"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lime"
+        AppLanguage.TURKISH -> "Limon Yeşili"
+        AppLanguage.ENGLISH -> "Lime"
         AppLanguage.ARABIC -> "ليموني"
         AppLanguage.PORTUGUESE -> "Limão"
         AppLanguage.SPANISH -> "Lima"
@@ -3900,7 +4118,8 @@ object StringsB {
 
     val colorYellow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "黄色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Yellow"
+        AppLanguage.TURKISH -> "Sarı"
+        AppLanguage.ENGLISH -> "Yellow"
         AppLanguage.ARABIC -> "أصفر"
         AppLanguage.PORTUGUESE -> "Amarelo"
         AppLanguage.SPANISH -> "Amarillo"
@@ -3913,7 +4132,8 @@ object StringsB {
 
     val colorAmber: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "琥珀"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Amber"
+        AppLanguage.TURKISH -> "Kehribar"
+        AppLanguage.ENGLISH -> "Amber"
         AppLanguage.ARABIC -> "كهرماني"
         AppLanguage.PORTUGUESE -> "Âmbar"
         AppLanguage.SPANISH -> "Ámbar"
@@ -3926,7 +4146,8 @@ object StringsB {
 
     val colorOrange: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "橙色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Orange"
+        AppLanguage.TURKISH -> "Turuncu"
+        AppLanguage.ENGLISH -> "Orange"
         AppLanguage.ARABIC -> "برتقالي"
         AppLanguage.PORTUGUESE -> "Laranja"
         AppLanguage.SPANISH -> "Naranja"
@@ -3939,7 +4160,8 @@ object StringsB {
 
     val colorDeepOrange: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深橙"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deep Orange"
+        AppLanguage.TURKISH -> "Koyu Turuncu"
+        AppLanguage.ENGLISH -> "Deep Orange"
         AppLanguage.ARABIC -> "برتقالي داكن"
         AppLanguage.PORTUGUESE -> "Laranja Escuro"
         AppLanguage.SPANISH -> "Naranja Oscuro"
@@ -3952,7 +4174,8 @@ object StringsB {
 
     val colorBrown: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "棕色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Brown"
+        AppLanguage.TURKISH -> "Kahverengi"
+        AppLanguage.ENGLISH -> "Brown"
         AppLanguage.ARABIC -> "بني"
         AppLanguage.PORTUGUESE -> "Marrom"
         AppLanguage.SPANISH -> "Marrón"
@@ -3965,7 +4188,8 @@ object StringsB {
 
     val colorGrey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "灰色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Grey"
+        AppLanguage.TURKISH -> "Gri"
+        AppLanguage.ENGLISH -> "Grey"
         AppLanguage.ARABIC -> "رمادي"
         AppLanguage.PORTUGUESE -> "Cinza"
         AppLanguage.SPANISH -> "Gris"
@@ -3978,7 +4202,8 @@ object StringsB {
 
     val colorBlueGrey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "蓝灰"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Blue Grey"
+        AppLanguage.TURKISH -> "Mavi Gri"
+        AppLanguage.ENGLISH -> "Blue Grey"
         AppLanguage.ARABIC -> "رمادي مزرق"
         AppLanguage.PORTUGUESE -> "Cinza-Azulado"
         AppLanguage.SPANISH -> "Gris Azulado"
@@ -3991,7 +4216,8 @@ object StringsB {
 
     val colorBlack: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "黑色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Black"
+        AppLanguage.TURKISH -> "Siyah"
+        AppLanguage.ENGLISH -> "Black"
         AppLanguage.ARABIC -> "أسود"
         AppLanguage.PORTUGUESE -> "Preto"
         AppLanguage.SPANISH -> "Negro"
@@ -4004,7 +4230,8 @@ object StringsB {
 
     val colorWhite: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "白色"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "White"
+        AppLanguage.TURKISH -> "Beyaz"
+        AppLanguage.ENGLISH -> "White"
         AppLanguage.ARABIC -> "أبيض"
         AppLanguage.PORTUGUESE -> "Branco"
         AppLanguage.SPANISH -> "Blanco"
@@ -4017,7 +4244,8 @@ object StringsB {
 
     val colorDarkTheme: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深色主题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark Theme"
+        AppLanguage.TURKISH -> "Koyu Tema"
+        AppLanguage.ENGLISH -> "Dark Theme"
         AppLanguage.ARABIC -> "سمة داكنة"
         AppLanguage.PORTUGUESE -> "Tema Escuro"
         AppLanguage.SPANISH -> "Tema Oscuro"
@@ -4030,7 +4258,8 @@ object StringsB {
 
     val colorLightTheme: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浅色主题"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Light Theme"
+        AppLanguage.TURKISH -> "Açık Tema"
+        AppLanguage.ENGLISH -> "Light Theme"
         AppLanguage.ARABIC -> "سمة فاتحة"
         AppLanguage.PORTUGUESE -> "Tema Claro"
         AppLanguage.SPANISH -> "Tema Claro"
@@ -4043,7 +4272,8 @@ object StringsB {
 
     val colorTransparent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "透明"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Transparent"
+        AppLanguage.TURKISH -> "Saydam"
+        AppLanguage.ENGLISH -> "Transparent"
         AppLanguage.ARABIC -> "شفاف"
         AppLanguage.PORTUGUESE -> "Transparente"
         AppLanguage.SPANISH -> "Transparente"
@@ -4056,7 +4286,8 @@ object StringsB {
 
     val colorSelected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选择"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Selected"
+        AppLanguage.TURKISH -> "Seçildi"
+        AppLanguage.ENGLISH -> "Selected"
         AppLanguage.ARABIC -> "محدد"
         AppLanguage.PORTUGUESE -> "Selecionado"
         AppLanguage.SPANISH -> "Seleccionado"
@@ -4069,7 +4300,8 @@ object StringsB {
 
     val selectedCount2: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选 %d 个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d selected"
+        AppLanguage.TURKISH -> "%d seçildi"
+        AppLanguage.ENGLISH -> "%d selected"
         AppLanguage.ARABIC -> "تم اختيار %d"
         AppLanguage.PORTUGUESE -> "%d selecionado(s)"
         AppLanguage.SPANISH -> "%d seleccionado(s)"
@@ -4096,7 +4328,8 @@ object StringsB {
 
     val mediaContent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media Content"
+        AppLanguage.TURKISH -> "Medya İçeriği"
+        AppLanguage.ENGLISH -> "Media Content"
         AppLanguage.ARABIC -> "محتوى الوسائط"
         AppLanguage.PORTUGUESE -> "Conteúdo de Mídia"
         AppLanguage.SPANISH -> "Contenido Multimedia"
@@ -4109,7 +4342,8 @@ object StringsB {
 
     val statusBarBackground: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "状态栏背景"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Status Bar Background"
+        AppLanguage.TURKISH -> "Durum Çubuğu Arka Planı"
+        AppLanguage.ENGLISH -> "Status Bar Background"
         AppLanguage.ARABIC -> "خلفية شريط الحالة"
         AppLanguage.PORTUGUESE -> "Fundo da Barra de Status"
         AppLanguage.SPANISH -> "Fondo de Barra de Estado"
@@ -4122,7 +4356,8 @@ object StringsB {
 
     val appNeedsActivation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用需要激活"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App needs activation"
+        AppLanguage.TURKISH -> "Uygulamanın etkinleştirilmesi gerekiyor"
+        AppLanguage.ENGLISH -> "App needs activation"
         AppLanguage.ARABIC -> "التطبيق يحتاج إلى تفعيل"
         AppLanguage.PORTUGUESE -> "App precisa de ativação"
         AppLanguage.SPANISH -> "La app necesita activación"
@@ -4135,7 +4370,8 @@ object StringsB {
 
     val skip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跳过"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Skip"
+        AppLanguage.TURKISH -> "Atla"
+        AppLanguage.ENGLISH -> "Skip"
         AppLanguage.ARABIC -> "تخطي"
         AppLanguage.PORTUGUESE -> "Pular"
         AppLanguage.SPANISH -> "Saltar"
@@ -4148,7 +4384,8 @@ object StringsB {
 
     val insert: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "插入"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Insert"
+        AppLanguage.TURKISH -> "Ekle"
+        AppLanguage.ENGLISH -> "Insert"
         AppLanguage.ARABIC -> "إدراج"
         AppLanguage.PORTUGUESE -> "Inserir"
         AppLanguage.SPANISH -> "Insertar"
@@ -4161,7 +4398,8 @@ object StringsB {
 
     val totalLinesCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "共 %d 行歌词"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d lines of lyrics"
+        AppLanguage.TURKISH -> "%d satır şarkı sözü"
+        AppLanguage.ENGLISH -> "%d lines of lyrics"
         AppLanguage.ARABIC -> "%d سطر من الكلمات"
         AppLanguage.PORTUGUESE -> "%d linhas de letras"
         AppLanguage.SPANISH -> "%d líneas de letras"
@@ -4174,7 +4412,8 @@ object StringsB {
 
     val applied: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Applied"
+        AppLanguage.TURKISH -> "Uygulandı"
+        AppLanguage.ENGLISH -> "Applied"
         AppLanguage.ARABIC -> "مطبق"
         AppLanguage.PORTUGUESE -> "Aplicado"
         AppLanguage.SPANISH -> "Aplicado"
@@ -4187,7 +4426,8 @@ object StringsB {
 
     val optionalLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "可选"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Optional"
+        AppLanguage.TURKISH -> "İsteğe bağlı"
+        AppLanguage.ENGLISH -> "Optional"
         AppLanguage.ARABIC -> "اختياري"
         AppLanguage.PORTUGUESE -> "Opcional"
         AppLanguage.SPANISH -> "Opcional"
@@ -4200,7 +4440,8 @@ object StringsB {
 
     val previewLrcHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "预览生成的 LRC 效果，确认无误后保存"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preview generated LRC effect, save after confirmation"
+        AppLanguage.TURKISH -> "Üretilen LRC efektini önizleyin, onayladıktan sonra kaydedin"
+        AppLanguage.ENGLISH -> "Preview generated LRC effect, save after confirmation"
         AppLanguage.ARABIC -> "معاينة تأثير LRC المُنشأ، احفظ بعد التأكيد"
         AppLanguage.PORTUGUESE -> "Pré-visualize o efeito LRC gerado, salve após confirmar"
         AppLanguage.SPANISH -> "Previsualiza el efecto LRC generado, guarda tras confirmar"
@@ -4213,7 +4454,8 @@ object StringsB {
 
     val featureModuleDevelopment: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模块开发"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Module Development"
+        AppLanguage.TURKISH -> "Modül Geliştirme"
+        AppLanguage.ENGLISH -> "Module Development"
         AppLanguage.ARABIC -> "تطوير الوحدات"
         AppLanguage.PORTUGUESE -> "Desenvolvimento de Módulos"
         AppLanguage.SPANISH -> "Desarrollo de Módulos"
@@ -4226,7 +4468,8 @@ object StringsB {
 
     val featureLrcGeneration: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词生成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "LRC Generation"
+        AppLanguage.TURKISH -> "LRC Üretimi"
+        AppLanguage.ENGLISH -> "LRC Generation"
         AppLanguage.ARABIC -> "إنشاء كلمات الأغاني"
         AppLanguage.PORTUGUESE -> "Geração de LRC"
         AppLanguage.SPANISH -> "Generación de LRC"
@@ -4239,7 +4482,8 @@ object StringsB {
 
     val featureTranslation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "翻译"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Translation"
+        AppLanguage.TURKISH -> "Çeviri"
+        AppLanguage.ENGLISH -> "Translation"
         AppLanguage.ARABIC -> "ترجمة"
         AppLanguage.PORTUGUESE -> "Tradução"
         AppLanguage.SPANISH -> "Traducción"
@@ -4252,7 +4496,8 @@ object StringsB {
 
     val featureGeneralChat: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通用对话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "General Chat"
+        AppLanguage.TURKISH -> "Genel Sohbet"
+        AppLanguage.ENGLISH -> "General Chat"
         AppLanguage.ARABIC -> "محادثة عامة"
         AppLanguage.PORTUGUESE -> "Chat Geral"
         AppLanguage.SPANISH -> "Chat General"
@@ -4265,7 +4510,8 @@ object StringsB {
 
     val coding: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编程"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Coding"
+        AppLanguage.TURKISH -> "Kodlama"
+        AppLanguage.ENGLISH -> "Coding"
         AppLanguage.ARABIC -> "البرمجة"
         AppLanguage.PORTUGUESE -> "Programação"
         AppLanguage.SPANISH -> "Programación"
@@ -4278,7 +4524,8 @@ object StringsB {
 
     val agentDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用 AI 直接构建网页、模块、应用 — 在手机上"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build pages, modules, and apps with AI — directly on your phone"
+        AppLanguage.TURKISH -> "Yapay zekâ ile sayfalar, modüller ve uygulamalar derleyin — doğrudan telefonunuzda"
+        AppLanguage.ENGLISH -> "Build pages, modules, and apps with AI — directly on your phone"
         AppLanguage.ARABIC -> "بناء الصفحات والوحدات والتطبيقات باستخدام الذكاء الاصطناعي — مباشرة على هاتفك"
         AppLanguage.PORTUGUESE -> "Construa páginas, módulos e apps com IA — direto no seu telefone"
         AppLanguage.SPANISH -> "Crea páginas, módulos y apps con IA — directamente en tu teléfono"
@@ -4291,7 +4538,8 @@ object StringsB {
 
     val agentImageDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在 Agent 会话中生成、查看、迭代图像"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Generate, view, and iterate on images during Agent sessions"
+        AppLanguage.TURKISH -> "Agent oturumlarında görsel üretin, görüntüleyin ve geliştirin"
+        AppLanguage.ENGLISH -> "Generate, view, and iterate on images during Agent sessions"
         AppLanguage.ARABIC -> "إنشاء الصور وعرضها وتحسينها في جلسات Agent"
         AppLanguage.PORTUGUESE -> "Gere, visualize e itere imagens durante sessões do Agent"
         AppLanguage.SPANISH -> "Genera, visualiza e itera imágenes durante sesiones de Agent"
@@ -4304,7 +4552,8 @@ object StringsB {
 
     val moduleDevelopmentDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI Agent 辅助开发扩展模块"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI Agent assisted extension module development"
+        AppLanguage.TURKISH -> "AI Agent destekli eklenti modülü geliştirme"
+        AppLanguage.ENGLISH -> "AI Agent assisted extension module development"
         AppLanguage.ARABIC -> "تطوير وحدات الإضافة بمساعدة وكيل الذكاء الاصطناعي"
         AppLanguage.PORTUGUESE -> "Desenvolvimento de módulos de extensão assistido por AI Agent"
         AppLanguage.SPANISH -> "Desarrollo de módulos de extensión asistido por AI Agent"
@@ -4317,7 +4566,8 @@ object StringsB {
 
     val agentTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Agent"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Agent"
+        AppLanguage.TURKISH -> "Agent"
+        AppLanguage.ENGLISH -> "Agent"
         AppLanguage.ARABIC -> "Agent"
         AppLanguage.PORTUGUESE -> "Agent"
         AppLanguage.SPANISH -> "Agent"
@@ -4329,7 +4579,8 @@ object StringsB {
     }
     val agentNewSession: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "新建会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "New session"
+        AppLanguage.TURKISH -> "Yeni oturum"
+        AppLanguage.ENGLISH -> "New session"
         AppLanguage.ARABIC -> "جلسة جديدة"
         AppLanguage.PORTUGUESE -> "Nova sessão"
         AppLanguage.SPANISH -> "Nueva sesión"
@@ -4341,7 +4592,8 @@ object StringsB {
     }
     val agentTabSessions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sessions"
+        AppLanguage.TURKISH -> "Oturumlar"
+        AppLanguage.ENGLISH -> "Sessions"
         AppLanguage.ARABIC -> "الجلسات"
         AppLanguage.PORTUGUESE -> "Sessões"
         AppLanguage.SPANISH -> "Sesiones"
@@ -4353,7 +4605,8 @@ object StringsB {
     }
     val agentTabFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Files"
+        AppLanguage.TURKISH -> "Dosyalar"
+        AppLanguage.ENGLISH -> "Files"
         AppLanguage.ARABIC -> "الملفات"
         AppLanguage.PORTUGUESE -> "Arquivos"
         AppLanguage.SPANISH -> "Archivos"
@@ -4365,7 +4618,8 @@ object StringsB {
     }
     val agentDrawerSearchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search…"
+        AppLanguage.TURKISH -> "Ara…"
+        AppLanguage.ENGLISH -> "Search…"
         AppLanguage.ARABIC -> "بحث…"
         AppLanguage.PORTUGUESE -> "Pesquisar…"
         AppLanguage.SPANISH -> "Buscar…"
@@ -4377,7 +4631,8 @@ object StringsB {
     }
     val agentComposerHintIdle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "描述你想做的事"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Describe what to build"
+        AppLanguage.TURKISH -> "Ne derleneceğini açıklayın"
+        AppLanguage.ENGLISH -> "Describe what to build"
         AppLanguage.ARABIC -> "صف ما تريد بناءه"
         AppLanguage.PORTUGUESE -> "Descreva o que criar"
         AppLanguage.SPANISH -> "Describe qué crear"
@@ -4389,7 +4644,8 @@ object StringsB {
     }
     val agentComposerHintWorking: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI 工作中…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI is working…"
+        AppLanguage.TURKISH -> "Yapay zekâ çalışıyor…"
+        AppLanguage.ENGLISH -> "AI is working…"
         AppLanguage.ARABIC -> "الذكاء الاصطناعي يعمل…"
         AppLanguage.PORTUGUESE -> "IA trabalhando…"
         AppLanguage.SPANISH -> "IA trabajando…"
@@ -4401,7 +4657,8 @@ object StringsB {
     }
     val agentAttachTooltip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加附件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Attach"
+        AppLanguage.TURKISH -> "Ekle"
+        AppLanguage.ENGLISH -> "Attach"
         AppLanguage.ARABIC -> "إرفاق"
         AppLanguage.PORTUGUESE -> "Anexar"
         AppLanguage.SPANISH -> "Adjuntar"
@@ -4413,7 +4670,8 @@ object StringsB {
     }
     val agentAttachImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图片"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image"
+        AppLanguage.TURKISH -> "Görsel"
+        AppLanguage.ENGLISH -> "Image"
         AppLanguage.ARABIC -> "صورة"
         AppLanguage.PORTUGUESE -> "Imagem"
         AppLanguage.SPANISH -> "Imagen"
@@ -4425,7 +4683,8 @@ object StringsB {
     }
     val agentAttachFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File"
+        AppLanguage.TURKISH -> "Dosya"
+        AppLanguage.ENGLISH -> "File"
         AppLanguage.ARABIC -> "ملف"
         AppLanguage.PORTUGUESE -> "Arquivo"
         AppLanguage.SPANISH -> "Archivo"
@@ -4437,7 +4696,8 @@ object StringsB {
     }
     val agentAttachFolder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件夹"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Folder"
+        AppLanguage.TURKISH -> "Klasör"
+        AppLanguage.ENGLISH -> "Folder"
         AppLanguage.ARABIC -> "مجلد"
         AppLanguage.PORTUGUESE -> "Pasta"
         AppLanguage.SPANISH -> "Carpeta"
@@ -4449,7 +4709,8 @@ object StringsB {
     }
     val agentAttachImporting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在导入附件…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Importing attachment…"
+        AppLanguage.TURKISH -> "Ek içe aktarılıyor…"
+        AppLanguage.ENGLISH -> "Importing attachment…"
         AppLanguage.ARABIC -> "جارٍ استيراد المرفق…"
         AppLanguage.PORTUGUESE -> "Importando anexo…"
         AppLanguage.SPANISH -> "Importando adjunto…"
@@ -4461,7 +4722,8 @@ object StringsB {
     }
     val agentAttachFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "附件导入失败（文件过大或存储空间不足）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Attachment import failed (file too large or storage full)"
+        AppLanguage.TURKISH -> "Ek içe aktarılamadı (dosya çok büyük veya depolama dolu)"
+        AppLanguage.ENGLISH -> "Attachment import failed (file too large or storage full)"
         AppLanguage.ARABIC -> "فشل استيراد المرفق (الملف كبير جدًا أو التخزين ممتلئ)"
         AppLanguage.PORTUGUESE -> "Falha ao importar anexo (arquivo muito grande ou armazenamento cheio)"
         AppLanguage.SPANISH -> "Error al importar el adjunto (archivo demasiado grande o almacenamiento lleno)"
@@ -4473,7 +4735,8 @@ object StringsB {
     }
     val agentSkillsLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "技能"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Skills"
+        AppLanguage.TURKISH -> "Beceriler"
+        AppLanguage.ENGLISH -> "Skills"
         AppLanguage.ARABIC -> "المهارات"
         AppLanguage.PORTUGUESE -> "Skills"
         AppLanguage.SPANISH -> "Habilidades"
@@ -4486,7 +4749,8 @@ object StringsB {
 
     val agentSkillImport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入 SKILL.md"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import SKILL.md"
+        AppLanguage.TURKISH -> "SKILL.md içe aktar"
+        AppLanguage.ENGLISH -> "Import SKILL.md"
         AppLanguage.ARABIC -> "استيراد SKILL.md"
         AppLanguage.PORTUGUESE -> "Importar SKILL.md"
         AppLanguage.SPANISH -> "Importar SKILL.md"
@@ -4499,7 +4763,8 @@ object StringsB {
 
     val agentSkillsEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无技能"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No skills"
+        AppLanguage.TURKISH -> "Beceri yok"
+        AppLanguage.ENGLISH -> "No skills"
         AppLanguage.ARABIC -> "لا توجد مهارات"
         AppLanguage.PORTUGUESE -> "Nenhuma habilidade"
         AppLanguage.SPANISH -> "No hay habilidades"
@@ -4512,7 +4777,8 @@ object StringsB {
 
     val agentSkillImportFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入失败。请选择不超过 24 KB 的 UTF-8 Markdown 文件。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import failed. Choose a UTF-8 Markdown file up to 24 KB."
+        AppLanguage.TURKISH -> "İçe aktarma başarısız. En fazla 24 KB boyutunda bir UTF-8 Markdown dosyası seçin."
+        AppLanguage.ENGLISH -> "Import failed. Choose a UTF-8 Markdown file up to 24 KB."
         AppLanguage.ARABIC -> "تعذر الاستيراد. اختر ملف Markdown بترميز UTF-8 لا يتجاوز 24 كيلوبايت."
         AppLanguage.PORTUGUESE -> "Falha ao importar. Escolha um arquivo Markdown em UTF-8 de até 24 KB."
         AppLanguage.SPANISH -> "No se pudo importar. Elige un archivo Markdown UTF-8 de hasta 24 KB."
@@ -4525,7 +4791,8 @@ object StringsB {
 
     val agentSkillBudgetExceeded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "所选技能超过 32 KB。请先取消选中部分技能。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Selected skills exceed 32 KB. Deselect a skill first."
+        AppLanguage.TURKISH -> "Seçilen beceriler 32 KB sınırını aşıyor. Önce bir becerinin seçimini kaldırın."
+        AppLanguage.ENGLISH -> "Selected skills exceed 32 KB. Deselect a skill first."
         AppLanguage.ARABIC -> "تتجاوز المهارات المحددة 32 كيلوبايت. ألغِ تحديد إحدى المهارات أولًا."
         AppLanguage.PORTUGUESE -> "Os skills selecionados excedem 32 KB. Desmarque um skill primeiro."
         AppLanguage.SPANISH -> "Las habilidades seleccionadas superan 32 KB. Deselecciona una primero."
@@ -4538,7 +4805,8 @@ object StringsB {
 
     val agentToolsTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "工具与 MCP"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tools & MCP"
+        AppLanguage.TURKISH -> "Araçlar ve MCP"
+        AppLanguage.ENGLISH -> "Tools & MCP"
         AppLanguage.ARABIC -> "الأدوات وMCP"
         AppLanguage.PORTUGUESE -> "Ferramentas e MCP"
         AppLanguage.SPANISH -> "Herramientas y MCP"
@@ -4551,7 +4819,8 @@ object StringsB {
 
     val agentToolReadOnly: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "只读"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Read-only"
+        AppLanguage.TURKISH -> "Salt okunur"
+        AppLanguage.ENGLISH -> "Read-only"
         AppLanguage.ARABIC -> "للقراءة فقط"
         AppLanguage.PORTUGUESE -> "Somente leitura"
         AppLanguage.SPANISH -> "Solo lectura"
@@ -4564,7 +4833,8 @@ object StringsB {
 
     val agentToolPermissionChecked: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "受权限控制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Permission checked"
+        AppLanguage.TURKISH -> "İzin denetimli"
+        AppLanguage.ENGLISH -> "Permission checked"
         AppLanguage.ARABIC -> "خاضعة للأذونات"
         AppLanguage.PORTUGUESE -> "Sujeita a permissões"
         AppLanguage.SPANISH -> "Sujeta a permisos"
@@ -4577,7 +4847,8 @@ object StringsB {
 
     val agentContextReferencesHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "发送所选项目的索引和技能指引，源码由 Agent 按需读取。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sends selected item references and skill guidance. The Agent reads source files as needed."
+        AppLanguage.TURKISH -> "Seçilen öğe başvurularını ve beceri yönergelerini gönderir. Agent, kaynak dosyaları gerektikçe okur."
+        AppLanguage.ENGLISH -> "Sends selected item references and skill guidance. The Agent reads source files as needed."
         AppLanguage.ARABIC -> "يرسل مراجع العناصر المحددة وإرشادات المهارات. يقرأ الـAgent ملفات المصدر عند الحاجة."
         AppLanguage.PORTUGUESE -> "Envia referências dos itens e instruções dos skills. O Agent lê o código-fonte quando necessário."
         AppLanguage.SPANISH -> "Envía referencias y guías de habilidades. El Agent lee el código fuente cuando lo necesita."
@@ -4590,7 +4861,8 @@ object StringsB {
 
     val agentSkillRemoveConfirm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "从技能库移除此技能？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remove this skill from the library?"
+        AppLanguage.TURKISH -> "Bu beceri kitaplıktan kaldırılsın mı?"
+        AppLanguage.ENGLISH -> "Remove this skill from the library?"
         AppLanguage.ARABIC -> "هل تريد إزالة هذه المهارة من المكتبة؟"
         AppLanguage.PORTUGUESE -> "Remover este skill da biblioteca?"
         AppLanguage.SPANISH -> "¿Quitar esta habilidad de la biblioteca?"
@@ -4603,7 +4875,8 @@ object StringsB {
 
     val agentContextChipLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上下文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Context"
+        AppLanguage.TURKISH -> "Bağlam"
+        AppLanguage.ENGLISH -> "Context"
         AppLanguage.ARABIC -> "السياق"
         AppLanguage.PORTUGUESE -> "Contexto"
         AppLanguage.SPANISH -> "Contexto"
@@ -4615,7 +4888,8 @@ object StringsB {
     }
     val agentContextPickerTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择上下文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select context"
+        AppLanguage.TURKISH -> "Bağlam seç"
+        AppLanguage.ENGLISH -> "Select context"
         AppLanguage.ARABIC -> "اختيار السياق"
         AppLanguage.PORTUGUESE -> "Selecionar contexto"
         AppLanguage.SPANISH -> "Seleccionar contexto"
@@ -4627,7 +4901,8 @@ object StringsB {
     }
     val agentContextAppsHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Apps"
+        AppLanguage.TURKISH -> "Uygulamalar"
+        AppLanguage.ENGLISH -> "Apps"
         AppLanguage.ARABIC -> "التطبيقات"
         AppLanguage.PORTUGUESE -> "Apps"
         AppLanguage.SPANISH -> "Apps"
@@ -4639,7 +4914,8 @@ object StringsB {
     }
     val agentContextModulesHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "扩展模块"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Modules"
+        AppLanguage.TURKISH -> "Modüller"
+        AppLanguage.ENGLISH -> "Modules"
         AppLanguage.ARABIC -> "الوحدات"
         AppLanguage.PORTUGUESE -> "Módulos"
         AppLanguage.SPANISH -> "Módulos"
@@ -4651,7 +4927,8 @@ object StringsB {
     }
     val agentContextEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "还没有应用或模块。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No apps or modules yet."
+        AppLanguage.TURKISH -> "Henüz uygulama veya modül yok."
+        AppLanguage.ENGLISH -> "No apps or modules yet."
         AppLanguage.ARABIC -> "لا توجد تطبيقات أو وحدات بعد."
         AppLanguage.PORTUGUESE -> "Nenhum app ou módulo ainda."
         AppLanguage.SPANISH -> "Aún no hay apps ni módulos."
@@ -4663,7 +4940,8 @@ object StringsB {
     }
     val agentContextPickerDone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Done"
+        AppLanguage.TURKISH -> "Bitti"
+        AppLanguage.ENGLISH -> "Done"
         AppLanguage.ARABIC -> "تم"
         AppLanguage.PORTUGUESE -> "Concluído"
         AppLanguage.SPANISH -> "Listo"
@@ -4675,7 +4953,8 @@ object StringsB {
     }
     val agentContextAllCategories: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全部"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "All"
+        AppLanguage.TURKISH -> "Tümü"
+        AppLanguage.ENGLISH -> "All"
         AppLanguage.ARABIC -> "الكل"
         AppLanguage.PORTUGUESE -> "Todos"
         AppLanguage.SPANISH -> "Todos"
@@ -4687,7 +4966,8 @@ object StringsB {
     }
     val agentSaveAsApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存为应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save as app"
+        AppLanguage.TURKISH -> "Uygulama olarak kaydet"
+        AppLanguage.ENGLISH -> "Save as app"
         AppLanguage.ARABIC -> "حفظ كتطبيق"
         AppLanguage.PORTUGUESE -> "Salvar como app"
         AppLanguage.SPANISH -> "Guardar como app"
@@ -4699,7 +4979,8 @@ object StringsB {
     }
     val agentSaveAsAppTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存到我的应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save to My Apps"
+        AppLanguage.TURKISH -> "Uygulamalarım'a Kaydet"
+        AppLanguage.ENGLISH -> "Save to My Apps"
         AppLanguage.ARABIC -> "حفظ في تطبيقاتي"
         AppLanguage.PORTUGUESE -> "Salvar em Meus Apps"
         AppLanguage.SPANISH -> "Guardar en Mis Apps"
@@ -4711,7 +4992,8 @@ object StringsB {
     }
     val agentSaveAsAppDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "把当前会话生成的项目添加到主屏的应用列表"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add this session's project to your home apps list"
+        AppLanguage.TURKISH -> "Bu oturumun projesini ana ekrandaki uygulama listenize ekleyin"
+        AppLanguage.ENGLISH -> "Add this session's project to your home apps list"
         AppLanguage.ARABIC -> "أضف مشروع هذه الجلسة إلى قائمة التطبيقات في الشاشة الرئيسية"
         AppLanguage.PORTUGUESE -> "Adicione o projeto desta sessão à sua lista de apps iniciais"
         AppLanguage.SPANISH -> "Añade el proyecto de esta sesión a tu lista de apps de inicio"
@@ -4723,7 +5005,8 @@ object StringsB {
     }
     val agentSaveAsAppNameLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用名称"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App name"
+        AppLanguage.TURKISH -> "Uygulama adı"
+        AppLanguage.ENGLISH -> "App name"
         AppLanguage.ARABIC -> "اسم التطبيق"
         AppLanguage.PORTUGUESE -> "Nome do app"
         AppLanguage.SPANISH -> "Nombre de la app"
@@ -4735,7 +5018,8 @@ object StringsB {
     }
     val agentSaveAsAppPickIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择图标（可选）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose icon (optional)"
+        AppLanguage.TURKISH -> "Simge seç (isteğe bağlı)"
+        AppLanguage.ENGLISH -> "Choose icon (optional)"
         AppLanguage.ARABIC -> "اختر أيقونة (اختياري)"
         AppLanguage.PORTUGUESE -> "Escolher ícone (opcional)"
         AppLanguage.SPANISH -> "Elegir icono (opcional)"
@@ -4747,7 +5031,8 @@ object StringsB {
     }
     val agentSaveAsAppChangeIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "更换"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Change"
+        AppLanguage.TURKISH -> "Değiştir"
+        AppLanguage.ENGLISH -> "Change"
         AppLanguage.ARABIC -> "تغيير"
         AppLanguage.PORTUGUESE -> "Alterar"
         AppLanguage.SPANISH -> "Cambiar"
@@ -4772,7 +5057,8 @@ object StringsB {
     }
     val agentSaveAsAppSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已保存到我的应用：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Saved to My Apps: %s"
+        AppLanguage.TURKISH -> "Uygulamalarım'a kaydedildi: %s"
+        AppLanguage.ENGLISH -> "Saved to My Apps: %s"
         AppLanguage.ARABIC -> "تم الحفظ في تطبيقاتي: %s"
         AppLanguage.PORTUGUESE -> "Salvo em Meus Apps: %s"
         AppLanguage.SPANISH -> "Guardado en Mis Apps: %s"
@@ -4784,7 +5070,8 @@ object StringsB {
     }
     val agentSaveAsAppFailure: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存失败：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save failed: %s"
+        AppLanguage.TURKISH -> "Kaydetme başarısız: %s"
+        AppLanguage.ENGLISH -> "Save failed: %s"
         AppLanguage.ARABIC -> "فشل الحفظ: %s"
         AppLanguage.PORTUGUESE -> "Falha ao salvar: %s"
         AppLanguage.SPANISH -> "Error al guardar: %s"
@@ -4796,7 +5083,8 @@ object StringsB {
     }
     val agentSaveAsModule: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存为模块"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save as module"
+        AppLanguage.TURKISH -> "Modül olarak kaydet"
+        AppLanguage.ENGLISH -> "Save as module"
         AppLanguage.ARABIC -> "حفظ كوحدة"
         AppLanguage.PORTUGUESE -> "Salvar como módulo"
         AppLanguage.SPANISH -> "Guardar como módulo"
@@ -4808,7 +5096,8 @@ object StringsB {
     }
     val agentSaveAsModuleSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已保存到扩展模块：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Saved to Extension Modules: %s"
+        AppLanguage.TURKISH -> "Eklenti Modülleri'ne kaydedildi: %s"
+        AppLanguage.ENGLISH -> "Saved to Extension Modules: %s"
         AppLanguage.ARABIC -> "تم الحفظ في وحدات الإضافة: %s"
         AppLanguage.PORTUGUESE -> "Salvo em Módulos de Extensão: %s"
         AppLanguage.SPANISH -> "Guardado en Módulos de Extensión: %s"
@@ -4820,7 +5109,8 @@ object StringsB {
     }
     val agentSaveAsModuleSuccessMany: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已保存到扩展模块：%s 等 %d+1 个"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Saved to Extension Modules: %s + %d more"
+        AppLanguage.TURKISH -> "Eklenti Modülleri'ne kaydedildi: %s + %d tane daha"
+        AppLanguage.ENGLISH -> "Saved to Extension Modules: %s + %d more"
         AppLanguage.ARABIC -> "تم الحفظ في وحدات الإضافة: %s + %d أخرى"
         AppLanguage.PORTUGUESE -> "Salvo em Módulos de Extensão: %s + %d mais"
         AppLanguage.SPANISH -> "Guardado en Módulos de Extensión: %s + %d más"
@@ -4832,7 +5122,8 @@ object StringsB {
     }
     val agentSaveAsModuleFailure: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存模块失败：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save module failed: %s"
+        AppLanguage.TURKISH -> "Modül kaydedilemedi: %s"
+        AppLanguage.ENGLISH -> "Save module failed: %s"
         AppLanguage.ARABIC -> "فشل حفظ الوحدة: %s"
         AppLanguage.PORTUGUESE -> "Falha ao salvar módulo: %s"
         AppLanguage.SPANISH -> "Error al guardar módulo: %s"
@@ -4844,7 +5135,8 @@ object StringsB {
     }
     val agentSaveNoArtifacts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "会话里没找到可以保存的内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Nothing in this session is ready to save"
+        AppLanguage.TURKISH -> "Bu oturumda kaydedilmeye hazır bir şey yok"
+        AppLanguage.ENGLISH -> "Nothing in this session is ready to save"
         AppLanguage.ARABIC -> "لا يوجد شيء في هذه الجلسة جاهز للحفظ"
         AppLanguage.PORTUGUESE -> "Nada nesta sessão está pronto para salvar"
         AppLanguage.SPANISH -> "Nada en esta sesión está listo para guardar"
@@ -4856,7 +5148,8 @@ object StringsB {
     }
     val agentSaveDialogChooseLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择要保存的项目"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose what to save"
+        AppLanguage.TURKISH -> "Neyin kaydedileceğini seçin"
+        AppLanguage.ENGLISH -> "Choose what to save"
         AppLanguage.ARABIC -> "اختر ما تريد حفظه"
         AppLanguage.PORTUGUESE -> "Escolha o que salvar"
         AppLanguage.SPANISH -> "Elige qué guardar"
@@ -4868,7 +5161,8 @@ object StringsB {
     }
     val agentSaveDialogTargetApp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "我的应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "My Apps"
+        AppLanguage.TURKISH -> "Uygulamalarım"
+        AppLanguage.ENGLISH -> "My Apps"
         AppLanguage.ARABIC -> "تطبيقاتي"
         AppLanguage.PORTUGUESE -> "Meus aplicativos"
         AppLanguage.SPANISH -> "Mis aplicaciones"
@@ -4880,7 +5174,8 @@ object StringsB {
     }
     val agentSaveDialogTargetModule: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "扩展模块"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extension Modules"
+        AppLanguage.TURKISH -> "Eklenti Modülleri"
+        AppLanguage.ENGLISH -> "Extension Modules"
         AppLanguage.ARABIC -> "وحدات الإضافة"
         AppLanguage.PORTUGUESE -> "Módulos de extensão"
         AppLanguage.SPANISH -> "Módulos de extensión"
@@ -4892,7 +5187,8 @@ object StringsB {
     }
     val agentSaveArtifactSuffix: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 个文件 · %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d files · %s"
+        AppLanguage.TURKISH -> "%d dosya · %s"
+        AppLanguage.ENGLISH -> "%d files · %s"
         AppLanguage.ARABIC -> "%d ملفات · %s"
         AppLanguage.PORTUGUESE -> "%d arquivos · %s"
         AppLanguage.SPANISH -> "%d archivos · %s"
@@ -4904,7 +5200,8 @@ object StringsB {
     }
     val agentKindHtml: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTML"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTML"
+        AppLanguage.TURKISH -> "HTML"
+        AppLanguage.ENGLISH -> "HTML"
         AppLanguage.ARABIC -> "HTML"
         AppLanguage.PORTUGUESE -> "HTML"
         AppLanguage.SPANISH -> "HTML"
@@ -4916,7 +5213,8 @@ object StringsB {
     }
     val agentKindReact: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "React"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "React"
+        AppLanguage.TURKISH -> "React"
+        AppLanguage.ENGLISH -> "React"
         AppLanguage.ARABIC -> "React"
         AppLanguage.PORTUGUESE -> "React"
         AppLanguage.SPANISH -> "React"
@@ -4928,7 +5226,8 @@ object StringsB {
     }
     val agentKindVue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Vue"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Vue"
+        AppLanguage.TURKISH -> "Vue"
+        AppLanguage.ENGLISH -> "Vue"
         AppLanguage.ARABIC -> "Vue"
         AppLanguage.PORTUGUESE -> "Vue"
         AppLanguage.SPANISH -> "Vue"
@@ -4940,7 +5239,8 @@ object StringsB {
     }
     val agentKindNodeJs: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Node.js"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Node.js"
+        AppLanguage.TURKISH -> "Node.js"
+        AppLanguage.ENGLISH -> "Node.js"
         AppLanguage.ARABIC -> "Node.js"
         AppLanguage.PORTUGUESE -> "Node.js"
         AppLanguage.SPANISH -> "Node.js"
@@ -4952,7 +5252,8 @@ object StringsB {
     }
     val agentKindPhp: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "PHP"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "PHP"
+        AppLanguage.TURKISH -> "PHP"
+        AppLanguage.ENGLISH -> "PHP"
         AppLanguage.ARABIC -> "PHP"
         AppLanguage.PORTUGUESE -> "PHP"
         AppLanguage.SPANISH -> "PHP"
@@ -4964,7 +5265,8 @@ object StringsB {
     }
     val agentKindPython: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Python"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Python"
+        AppLanguage.TURKISH -> "Python"
+        AppLanguage.ENGLISH -> "Python"
         AppLanguage.ARABIC -> "Python"
         AppLanguage.PORTUGUESE -> "Python"
         AppLanguage.SPANISH -> "Python"
@@ -4976,7 +5278,8 @@ object StringsB {
     }
     val agentKindGo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Go"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Go"
+        AppLanguage.TURKISH -> "Go"
+        AppLanguage.ENGLISH -> "Go"
         AppLanguage.ARABIC -> "Go"
         AppLanguage.PORTUGUESE -> "Go"
         AppLanguage.SPANISH -> "Go"
@@ -4988,7 +5291,8 @@ object StringsB {
     }
     val agentKindMultiWeb: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "多站点"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Multi-Web"
+        AppLanguage.TURKISH -> "Çoklu Web"
+        AppLanguage.ENGLISH -> "Multi-Web"
         AppLanguage.ARABIC -> "متعدد المواقع"
         AppLanguage.PORTUGUESE -> "Multi-Web"
         AppLanguage.SPANISH -> "Multi-Web"
@@ -5000,7 +5304,8 @@ object StringsB {
     }
     val agentKindGallery: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图库"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Gallery"
+        AppLanguage.TURKISH -> "Galeri"
+        AppLanguage.ENGLISH -> "Gallery"
         AppLanguage.ARABIC -> "معرض"
         AppLanguage.PORTUGUESE -> "Galeria"
         AppLanguage.SPANISH -> "Galería"
@@ -5012,7 +5317,8 @@ object StringsB {
     }
     val agentKindJsModule: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "JS 模块"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "JS Module"
+        AppLanguage.TURKISH -> "JS Modülü"
+        AppLanguage.ENGLISH -> "JS Module"
         AppLanguage.ARABIC -> "وحدة JS"
         AppLanguage.PORTUGUESE -> "Módulo JS"
         AppLanguage.SPANISH -> "Módulo JS"
@@ -5024,7 +5330,8 @@ object StringsB {
     }
     val agentKindStyleModule: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "样式模块"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Style Module"
+        AppLanguage.TURKISH -> "Stil Modülü"
+        AppLanguage.ENGLISH -> "Style Module"
         AppLanguage.ARABIC -> "وحدة نمط"
         AppLanguage.PORTUGUESE -> "Módulo de estilo"
         AppLanguage.SPANISH -> "Módulo de estilo"
@@ -5036,7 +5343,8 @@ object StringsB {
     }
     val agentKindUserScript: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户脚本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Userscript"
+        AppLanguage.TURKISH -> "Kullanıcı betiği"
+        AppLanguage.ENGLISH -> "Userscript"
         AppLanguage.ARABIC -> "نص مستخدم"
         AppLanguage.PORTUGUESE -> "Userscript"
         AppLanguage.SPANISH -> "Userscript"
@@ -5048,7 +5356,8 @@ object StringsB {
     }
     val agentKindChromeExtension: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Chrome 扩展"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Chrome Extension"
+        AppLanguage.TURKISH -> "Chrome Uzantısı"
+        AppLanguage.ENGLISH -> "Chrome Extension"
         AppLanguage.ARABIC -> "إضافة Chrome"
         AppLanguage.PORTUGUESE -> "Extensão do Chrome"
         AppLanguage.SPANISH -> "Extensión de Chrome"
@@ -5061,7 +5370,8 @@ object StringsB {
 
     val agentAutoModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto"
+        AppLanguage.TURKISH -> "Otomatik"
+        AppLanguage.ENGLISH -> "Auto"
         AppLanguage.ARABIC -> "تلقائي"
         AppLanguage.PORTUGUESE -> "Automático"
         AppLanguage.SPANISH -> "Automático"
@@ -5073,7 +5383,8 @@ object StringsB {
     }
     val agentManualModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "手动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Manual"
+        AppLanguage.TURKISH -> "Elle"
+        AppLanguage.ENGLISH -> "Manual"
         AppLanguage.ARABIC -> "يدوي"
         AppLanguage.PORTUGUESE -> "Manual"
         AppLanguage.SPANISH -> "Manual"
@@ -5086,7 +5397,8 @@ object StringsB {
 
     val agentSlashChipLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "命令"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Commands"
+        AppLanguage.TURKISH -> "Komutlar"
+        AppLanguage.ENGLISH -> "Commands"
         AppLanguage.ARABIC -> "الأوامر"
         AppLanguage.PORTUGUESE -> "Comandos"
         AppLanguage.SPANISH -> "Comandos"
@@ -5098,7 +5410,8 @@ object StringsB {
     }
     val agentChangesReviewHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 个改动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d changes"
+        AppLanguage.TURKISH -> "%d değişiklik"
+        AppLanguage.ENGLISH -> "%d changes"
         AppLanguage.ARABIC -> "%d تغييرات"
         AppLanguage.PORTUGUESE -> "%d alterações"
         AppLanguage.SPANISH -> "%d cambios"
@@ -5110,7 +5423,8 @@ object StringsB {
     }
     val agentChangesReviewUndoAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全部撤销"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Undo all"
+        AppLanguage.TURKISH -> "Tümünü geri al"
+        AppLanguage.ENGLISH -> "Undo all"
         AppLanguage.ARABIC -> "تراجع عن الكل"
         AppLanguage.PORTUGUESE -> "Desfazer tudo"
         AppLanguage.SPANISH -> "Deshacer todo"
@@ -5135,7 +5449,8 @@ object StringsB {
     }
     val agentChangesReviewUndoOne: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "撤销"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Undo"
+        AppLanguage.TURKISH -> "Geri al"
+        AppLanguage.ENGLISH -> "Undo"
         AppLanguage.ARABIC -> "تراجع"
         AppLanguage.PORTUGUESE -> "Desfazer"
         AppLanguage.SPANISH -> "Deshacer"
@@ -5147,7 +5462,8 @@ object StringsB {
     }
     val agentChangesReviewExpand: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "展开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Expand"
+        AppLanguage.TURKISH -> "Genişlet"
+        AppLanguage.ENGLISH -> "Expand"
         AppLanguage.ARABIC -> "توسيع"
         AppLanguage.PORTUGUESE -> "Expandir"
         AppLanguage.SPANISH -> "Expandir"
@@ -5159,7 +5475,8 @@ object StringsB {
     }
     val agentChangesReviewCollapse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "折叠"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Collapse"
+        AppLanguage.TURKISH -> "Daralt"
+        AppLanguage.ENGLISH -> "Collapse"
         AppLanguage.ARABIC -> "طي"
         AppLanguage.PORTUGUESE -> "Recolher"
         AppLanguage.SPANISH -> "Contraer"
@@ -5171,7 +5488,8 @@ object StringsB {
     }
     val agentChangesUndoneToast: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已撤销 %d 个改动"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Undid %d changes"
+        AppLanguage.TURKISH -> "%d değişiklik geri alındı"
+        AppLanguage.ENGLISH -> "Undid %d changes"
         AppLanguage.ARABIC -> "تم التراجع عن %d تغييرات"
         AppLanguage.PORTUGUESE -> "%d alterações desfeitas"
         AppLanguage.SPANISH -> "%d cambios deshechos"
@@ -5183,7 +5501,8 @@ object StringsB {
     }
     val agentAppChangesHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 个应用变更"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d app changes"
+        AppLanguage.TURKISH -> "%d uygulama değişikliği"
+        AppLanguage.ENGLISH -> "%d app changes"
         AppLanguage.ARABIC -> "%d تغييرات على التطبيقات"
         AppLanguage.PORTUGUESE -> "%d alterações em apps"
         AppLanguage.SPANISH -> "%d cambios de apps"
@@ -5195,7 +5514,8 @@ object StringsB {
     }
     val agentAppChangesKindCreate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "新建"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Created"
+        AppLanguage.TURKISH -> "Oluşturuldu"
+        AppLanguage.ENGLISH -> "Created"
         AppLanguage.ARABIC -> "إنشاء"
         AppLanguage.PORTUGUESE -> "Criado"
         AppLanguage.SPANISH -> "Creado"
@@ -5207,7 +5527,8 @@ object StringsB {
     }
     val agentAppChangesKindUpdate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "更新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Updated"
+        AppLanguage.TURKISH -> "Güncellendi"
+        AppLanguage.ENGLISH -> "Updated"
         AppLanguage.ARABIC -> "تحديث"
         AppLanguage.PORTUGUESE -> "Atualizado"
         AppLanguage.SPANISH -> "Actualizado"
@@ -5219,7 +5540,8 @@ object StringsB {
     }
     val agentAppChangesOpen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打开应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open app"
+        AppLanguage.TURKISH -> "Uygulamayı aç"
+        AppLanguage.ENGLISH -> "Open app"
         AppLanguage.ARABIC -> "فتح التطبيق"
         AppLanguage.PORTUGUESE -> "Abrir app"
         AppLanguage.SPANISH -> "Abrir app"
@@ -5231,7 +5553,8 @@ object StringsB {
     }
     val agentAppChangesFields: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "变更字段：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fields: %s"
+        AppLanguage.TURKISH -> "Alanlar: %s"
+        AppLanguage.ENGLISH -> "Fields: %s"
         AppLanguage.ARABIC -> "الحقول: %s"
         AppLanguage.PORTUGUESE -> "Campos: %s"
         AppLanguage.SPANISH -> "Campos: %s"
@@ -5243,7 +5566,8 @@ object StringsB {
     }
     val agentPlanModeBadge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "计划模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plan Mode"
+        AppLanguage.TURKISH -> "Plan Modu"
+        AppLanguage.ENGLISH -> "Plan Mode"
         AppLanguage.ARABIC -> "وضع التخطيط"
         AppLanguage.PORTUGUESE -> "Modo Plan"
         AppLanguage.SPANISH -> "Modo Plan"
@@ -5255,7 +5579,8 @@ object StringsB {
     }
     val agentPlanReview: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "审阅计划"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Review plan"
+        AppLanguage.TURKISH -> "Planı incele"
+        AppLanguage.ENGLISH -> "Review plan"
         AppLanguage.ARABIC -> "مراجعة الخطة"
         AppLanguage.PORTUGUESE -> "Revisar plano"
         AppLanguage.SPANISH -> "Revisar plan"
@@ -5267,7 +5592,8 @@ object StringsB {
     }
     val agentPlanModeNoPath: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未指定"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "(no path)"
+        AppLanguage.TURKISH -> "(yol yok)"
+        AppLanguage.ENGLISH -> "(no path)"
         AppLanguage.ARABIC -> "(لا يوجد مسار)"
         AppLanguage.PORTUGUESE -> "(sem caminho)"
         AppLanguage.SPANISH -> "(sin ruta)"
@@ -5279,7 +5605,8 @@ object StringsB {
     }
     val agentPlanModeExitTooltip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "退出 Plan 模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exit plan mode"
+        AppLanguage.TURKISH -> "Plan modundan çık"
+        AppLanguage.ENGLISH -> "Exit plan mode"
         AppLanguage.ARABIC -> "الخروج من وضع التخطيط"
         AppLanguage.PORTUGUESE -> "Sair do modo Plan"
         AppLanguage.SPANISH -> "Salir del modo Plan"
@@ -5291,7 +5618,8 @@ object StringsB {
     }
     val agentOpenDrawer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打开侧边栏"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open drawer"
+        AppLanguage.TURKISH -> "Çekmeceyi aç"
+        AppLanguage.ENGLISH -> "Open drawer"
         AppLanguage.ARABIC -> "فتح اللوحة الجانبية"
         AppLanguage.PORTUGUESE -> "Abrir painel"
         AppLanguage.SPANISH -> "Abrir panel"
@@ -5303,7 +5631,8 @@ object StringsB {
     }
     val agentHomeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "想做点什么？"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "What would you like to build?"
+        AppLanguage.TURKISH -> "Ne derlemek istersiniz?"
+        AppLanguage.ENGLISH -> "What would you like to build?"
         AppLanguage.ARABIC -> "ماذا تريد أن تبني؟"
         AppLanguage.PORTUGUESE -> "O que você quer criar?"
         AppLanguage.SPANISH -> "¿Qué quieres crear?"
@@ -5315,7 +5644,8 @@ object StringsB {
     }
     val agentHomeSubtitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "写下你的想法，或点一个快捷任务开始。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Describe your idea or choose a starter task."
+        AppLanguage.TURKISH -> "Fikrinizi açıklayın veya bir başlangıç görevi seçin."
+        AppLanguage.ENGLISH -> "Describe your idea or choose a starter task."
         AppLanguage.ARABIC -> "صف فكرتك أو اختر مهمة للبدء."
         AppLanguage.PORTUGUESE -> "Descreva sua ideia ou escolha uma tarefa inicial."
         AppLanguage.SPANISH -> "Describe tu idea o elige una tarea para empezar."
@@ -5327,7 +5657,8 @@ object StringsB {
     }
     val agentHomeRecentTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最近的会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Recent sessions"
+        AppLanguage.TURKISH -> "Son oturumlar"
+        AppLanguage.ENGLISH -> "Recent sessions"
         AppLanguage.ARABIC -> "الجلسات الأخيرة"
         AppLanguage.PORTUGUESE -> "Sessões recentes"
         AppLanguage.SPANISH -> "Sesiones recientes"
@@ -5339,7 +5670,8 @@ object StringsB {
     }
     val agentHomeRecentSeeAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看全部"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "See all"
+        AppLanguage.TURKISH -> "Tümünü gör"
+        AppLanguage.ENGLISH -> "See all"
         AppLanguage.ARABIC -> "عرض الكل"
         AppLanguage.PORTUGUESE -> "Ver tudo"
         AppLanguage.SPANISH -> "Ver todo"
@@ -5351,7 +5683,8 @@ object StringsB {
     }
     val agentHomeUntitledSession: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未命名会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Untitled session"
+        AppLanguage.TURKISH -> "Adsız oturum"
+        AppLanguage.ENGLISH -> "Untitled session"
         AppLanguage.ARABIC -> "جلسة بدون عنوان"
         AppLanguage.PORTUGUESE -> "Sessão sem título"
         AppLanguage.SPANISH -> "Sesión sin título"
@@ -5363,7 +5696,8 @@ object StringsB {
     }
     val agentHomeStartersTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "快捷任务"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Starter tasks"
+        AppLanguage.TURKISH -> "Başlangıç görevleri"
+        AppLanguage.ENGLISH -> "Starter tasks"
         AppLanguage.ARABIC -> "مهام للبدء"
         AppLanguage.PORTUGUESE -> "Tarefas iniciais"
         AppLanguage.SPANISH -> "Tareas iniciales"
@@ -5375,7 +5709,8 @@ object StringsB {
     }
     val agentStarterTodoLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "待办应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Todo app"
+        AppLanguage.TURKISH -> "Yapılacaklar uygulaması"
+        AppLanguage.ENGLISH -> "Todo app"
         AppLanguage.ARABIC -> "تطبيق المهام"
         AppLanguage.PORTUGUESE -> "Lista de tarefas"
         AppLanguage.SPANISH -> "Lista de tareas"
@@ -5387,7 +5722,8 @@ object StringsB {
     }
     val agentStarterPortfolioLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "个人作品集"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Portfolio"
+        AppLanguage.TURKISH -> "Portfolyo"
+        AppLanguage.ENGLISH -> "Portfolio"
         AppLanguage.ARABIC -> "معرض أعمال"
         AppLanguage.PORTUGUESE -> "Portfólio"
         AppLanguage.SPANISH -> "Portafolio"
@@ -5399,7 +5735,8 @@ object StringsB {
     }
     val agentStarterHtmlLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTML 页面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTML page"
+        AppLanguage.TURKISH -> "HTML sayfası"
+        AppLanguage.ENGLISH -> "HTML page"
         AppLanguage.ARABIC -> "صفحة HTML"
         AppLanguage.PORTUGUESE -> "Página HTML"
         AppLanguage.SPANISH -> "Página HTML"
@@ -5411,7 +5748,8 @@ object StringsB {
     }
     val agentStarterLandingLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "移动端落地页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mobile landing page"
+        AppLanguage.TURKISH -> "Mobil açılış sayfası"
+        AppLanguage.ENGLISH -> "Mobile landing page"
         AppLanguage.ARABIC -> "صفحة هبوط للجوال"
         AppLanguage.PORTUGUESE -> "Página para celular"
         AppLanguage.SPANISH -> "Página de destino móvil"
@@ -5423,7 +5761,8 @@ object StringsB {
     }
     val agentStarterPrompt1: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "做一个简洁的待办清单网页应用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build a clean todo list web app"
+        AppLanguage.TURKISH -> "Sade bir yapılacaklar listesi web uygulaması derle"
+        AppLanguage.ENGLISH -> "Build a clean todo list web app"
         AppLanguage.ARABIC -> "أنشئ تطبيق قائمة مهام ويب أنيق"
         AppLanguage.PORTUGUESE -> "Crie um app web limpo de lista de tarefas"
         AppLanguage.SPANISH -> "Crea una app web limpia de lista de tareas"
@@ -5435,7 +5774,8 @@ object StringsB {
     }
     val agentStarterPrompt2: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "做一个带暗色模式的个人作品集主页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Make a personal portfolio homepage with dark mode"
+        AppLanguage.TURKISH -> "Koyu modlu kişisel bir portfolyo ana sayfası yap"
+        AppLanguage.ENGLISH -> "Make a personal portfolio homepage with dark mode"
         AppLanguage.ARABIC -> "اصنع صفحة محفظة شخصية مع الوضع الداكن"
         AppLanguage.PORTUGUESE -> "Faça uma homepage de portfólio com modo escuro"
         AppLanguage.SPANISH -> "Haz una homepage de portafolio con modo oscuro"
@@ -5447,7 +5787,8 @@ object StringsB {
     }
     val agentStarterPrompt3: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "把这段需求变成可预览的 HTML 页面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Turn this idea into a previewable HTML page"
+        AppLanguage.TURKISH -> "Bu fikri önizlenebilir bir HTML sayfasına dönüştür"
+        AppLanguage.ENGLISH -> "Turn this idea into a previewable HTML page"
         AppLanguage.ARABIC -> "حوّل هذه الفكرة إلى صفحة HTML قابلة للمعاينة"
         AppLanguage.PORTUGUESE -> "Transforme esta ideia em uma página HTML pré-visualizável"
         AppLanguage.SPANISH -> "Convierte esta idea en una página HTML previsualizable"
@@ -5459,7 +5800,8 @@ object StringsB {
     }
     val agentStarterPrompt4: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "帮我搭建一个移动端优先的落地页"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Help me scaffold a mobile-first landing page"
+        AppLanguage.TURKISH -> "Mobil öncelikli bir açılış sayfası iskeleti kurmama yardım et"
+        AppLanguage.ENGLISH -> "Help me scaffold a mobile-first landing page"
         AppLanguage.ARABIC -> "ساعدني في بناء صفحة هبوط مخصصة للجوال"
         AppLanguage.PORTUGUESE -> "Ajude-me a montar uma landing page mobile-first"
         AppLanguage.SPANISH -> "Ayúdame a armar una landing page mobile-first"
@@ -5471,7 +5813,8 @@ object StringsB {
     }
     val agentPreviewToolbarPrefix: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "预览 · %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preview · %s"
+        AppLanguage.TURKISH -> "Önizleme · %s"
+        AppLanguage.ENGLISH -> "Preview · %s"
         AppLanguage.ARABIC -> "معاينة · %s"
         AppLanguage.PORTUGUESE -> "Pré-visualização · %s"
         AppLanguage.SPANISH -> "Vista previa · %s"
@@ -5483,7 +5826,8 @@ object StringsB {
     }
     val agentPreviewNoFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "（未选择文件）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "(no file)"
+        AppLanguage.TURKISH -> "(dosya yok)"
+        AppLanguage.ENGLISH -> "(no file)"
         AppLanguage.ARABIC -> "(لا يوجد ملف)"
         AppLanguage.PORTUGUESE -> "(sem arquivo)"
         AppLanguage.SPANISH -> "(sin archivo)"
@@ -5496,7 +5840,8 @@ object StringsB {
 
     val agentPreviewSwitchHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "切换预览文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Switch preview file"
+        AppLanguage.TURKISH -> "Önizleme dosyasını değiştir"
+        AppLanguage.ENGLISH -> "Switch preview file"
         AppLanguage.ARABIC -> "تبديل ملف المعاينة"
         AppLanguage.PORTUGUESE -> "Trocar arquivo de pré-visualização"
         AppLanguage.SPANISH -> "Cambiar archivo de vista previa"
@@ -5509,7 +5854,8 @@ object StringsB {
 
     val agentPreviewSwitchEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "本次会话还没有 HTML / 图片可以预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No HTML / image files in this session yet"
+        AppLanguage.TURKISH -> "Bu oturumda henüz HTML / görsel dosyası yok"
+        AppLanguage.ENGLISH -> "No HTML / image files in this session yet"
         AppLanguage.ARABIC -> "لا توجد ملفات HTML / صور في هذه الجلسة بعد"
         AppLanguage.PORTUGUESE -> "Ainda não há arquivos HTML / imagens nesta sessão"
         AppLanguage.SPANISH -> "Aún no hay archivos HTML / imágenes en esta sesión"
@@ -5522,7 +5868,8 @@ object StringsB {
 
     val agentPreviewSwitchTooltip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "切换文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Switch file"
+        AppLanguage.TURKISH -> "Dosya değiştir"
+        AppLanguage.ENGLISH -> "Switch file"
         AppLanguage.ARABIC -> "تبديل الملف"
         AppLanguage.PORTUGUESE -> "Trocar arquivo"
         AppLanguage.SPANISH -> "Cambiar archivo"
@@ -5534,7 +5881,8 @@ object StringsB {
     }
     val agentPreviewErrorsCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 错误"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d err"
+        AppLanguage.TURKISH -> "%d hata"
+        AppLanguage.ENGLISH -> "%d err"
         AppLanguage.ARABIC -> "%d خطأ"
         AppLanguage.PORTUGUESE -> "%d erros"
         AppLanguage.SPANISH -> "%d errores"
@@ -5546,7 +5894,8 @@ object StringsB {
     }
     val agentPreviewWarningsCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 警告"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d warn"
+        AppLanguage.TURKISH -> "%d uyarı"
+        AppLanguage.ENGLISH -> "%d warn"
         AppLanguage.ARABIC -> "%d تحذير"
         AppLanguage.PORTUGUESE -> "%d avisos"
         AppLanguage.SPANISH -> "%d aviso"
@@ -5558,7 +5907,8 @@ object StringsB {
     }
     val agentPreviewRefresh: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "刷新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Refresh"
+        AppLanguage.TURKISH -> "Yenile"
+        AppLanguage.ENGLISH -> "Refresh"
         AppLanguage.ARABIC -> "تحديث"
         AppLanguage.PORTUGUESE -> "Atualizar"
         AppLanguage.SPANISH -> "Actualizar"
@@ -5570,7 +5920,8 @@ object StringsB {
     }
     val agentSessionPin: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "置顶"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pin"
+        AppLanguage.TURKISH -> "Sabitle"
+        AppLanguage.ENGLISH -> "Pin"
         AppLanguage.ARABIC -> "تثبيت"
         AppLanguage.PORTUGUESE -> "Fixar"
         AppLanguage.SPANISH -> "Fijar"
@@ -5582,7 +5933,8 @@ object StringsB {
     }
     val agentSessionUnpin: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "取消置顶"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unpin"
+        AppLanguage.TURKISH -> "Sabitlemeyi kaldır"
+        AppLanguage.ENGLISH -> "Unpin"
         AppLanguage.ARABIC -> "إلغاء التثبيت"
         AppLanguage.PORTUGUESE -> "Desafixar"
         AppLanguage.SPANISH -> "Desfijar"
@@ -5594,7 +5946,8 @@ object StringsB {
     }
     val agentDrawerPinned: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "置顶"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pinned"
+        AppLanguage.TURKISH -> "Sabitlendi"
+        AppLanguage.ENGLISH -> "Pinned"
         AppLanguage.ARABIC -> "مثبتة"
         AppLanguage.PORTUGUESE -> "Fixadas"
         AppLanguage.SPANISH -> "Fijadas"
@@ -5619,7 +5972,8 @@ object StringsB {
     }
     val agentSessionMessagesShort: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 条"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d msgs"
+        AppLanguage.TURKISH -> "%d mesaj"
+        AppLanguage.ENGLISH -> "%d msgs"
         AppLanguage.ARABIC -> "%d رسالة"
         AppLanguage.PORTUGUESE -> "%d msgs"
         AppLanguage.SPANISH -> "%d mens."
@@ -5631,7 +5985,8 @@ object StringsB {
     }
     val agentToolDenied: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "工具被拒绝：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tool denied: %s"
+        AppLanguage.TURKISH -> "Araç reddedildi: %s"
+        AppLanguage.ENGLISH -> "Tool denied: %s"
         AppLanguage.ARABIC -> "تم رفض الأداة: %s"
         AppLanguage.PORTUGUESE -> "Ferramenta negada: %s"
         AppLanguage.SPANISH -> "Herramienta denegada: %s"
@@ -5643,7 +5998,8 @@ object StringsB {
     }
     val agentErrorPrefix: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[错误] %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[Error] %s"
+        AppLanguage.TURKISH -> "[Hata] %s"
+        AppLanguage.ENGLISH -> "[Error] %s"
         AppLanguage.ARABIC -> "[خطأ] %s"
         AppLanguage.PORTUGUESE -> "[Erro] %s"
         AppLanguage.SPANISH -> "[Error] %s"
@@ -5656,7 +6012,8 @@ object StringsB {
 
     val agentSlashHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "命令"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Commands"
+        AppLanguage.TURKISH -> "Komutlar"
+        AppLanguage.ENGLISH -> "Commands"
         AppLanguage.ARABIC -> "الأوامر"
         AppLanguage.PORTUGUESE -> "Comandos"
         AppLanguage.SPANISH -> "Comandos"
@@ -5668,7 +6025,8 @@ object StringsB {
     }
     val agentMentionHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Project files"
+        AppLanguage.TURKISH -> "Proje dosyaları"
+        AppLanguage.ENGLISH -> "Project files"
         AppLanguage.ARABIC -> "ملفات المشروع"
         AppLanguage.PORTUGUESE -> "Arquivos do projeto"
         AppLanguage.SPANISH -> "Archivos del proyecto"
@@ -5680,7 +6038,8 @@ object StringsB {
     }
     val agentMentionEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有匹配的文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No matching files"
+        AppLanguage.TURKISH -> "Eşleşen dosya yok"
+        AppLanguage.ENGLISH -> "No matching files"
         AppLanguage.ARABIC -> "لا توجد ملفات مطابقة"
         AppLanguage.PORTUGUESE -> "Nenhum arquivo correspondente"
         AppLanguage.SPANISH -> "Sin archivos coincidentes"
@@ -5692,7 +6051,8 @@ object StringsB {
     }
     val agentPreviewEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目里还没有可预览的页面"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Nothing to preview yet"
+        AppLanguage.TURKISH -> "Henüz önizlenecek bir şey yok"
+        AppLanguage.ENGLISH -> "Nothing to preview yet"
         AppLanguage.ARABIC -> "لا يوجد شيء للمعاينة بعد"
         AppLanguage.PORTUGUESE -> "Nada para pré-visualizar ainda"
         AppLanguage.SPANISH -> "Nada que previsualizar aún"
@@ -5704,7 +6064,8 @@ object StringsB {
     }
     val agentPreviewTabIdle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preview"
+        AppLanguage.TURKISH -> "Önizleme"
+        AppLanguage.ENGLISH -> "Preview"
         AppLanguage.ARABIC -> "معاينة"
         AppLanguage.PORTUGUESE -> "Pré-visualização"
         AppLanguage.SPANISH -> "Vista previa"
@@ -5716,7 +6077,8 @@ object StringsB {
     }
     val agentPhaseToolRunning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "执行工具…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Running tool…"
+        AppLanguage.TURKISH -> "Araç çalıştırılıyor…"
+        AppLanguage.ENGLISH -> "Running tool…"
         AppLanguage.ARABIC -> "تشغيل الأداة…"
         AppLanguage.PORTUGUESE -> "Executando ferramenta…"
         AppLanguage.SPANISH -> "Ejecutando herramienta…"
@@ -5728,7 +6090,8 @@ object StringsB {
     }
     val agentPhaseThinking: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "思考中…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Thinking…"
+        AppLanguage.TURKISH -> "Düşünüyor…"
+        AppLanguage.ENGLISH -> "Thinking…"
         AppLanguage.ARABIC -> "تفكير…"
         AppLanguage.PORTUGUESE -> "Pensando…"
         AppLanguage.SPANISH -> "Pensando…"
@@ -5740,7 +6103,8 @@ object StringsB {
     }
     val agentThinkingHeaderLive: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "思考中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Thinking"
+        AppLanguage.TURKISH -> "Düşünme"
+        AppLanguage.ENGLISH -> "Thinking"
         AppLanguage.ARABIC -> "يفكر"
         AppLanguage.PORTUGUESE -> "Pensando"
         AppLanguage.SPANISH -> "Pensando"
@@ -5752,7 +6116,8 @@ object StringsB {
     }
     val agentThinkingDoneSeconds: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已思考 %.1fs"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Thought for %.1fs"
+        AppLanguage.TURKISH -> "%.1fs düşündü"
+        AppLanguage.ENGLISH -> "Thought for %.1fs"
         AppLanguage.ARABIC -> "فكر لمدة %.1f ث"
         AppLanguage.PORTUGUESE -> "Pensou por %.1fs"
         AppLanguage.SPANISH -> "Pensó durante %.1fs"
@@ -5764,7 +6129,8 @@ object StringsB {
     }
     val agentThinkingTapToExpand: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击展开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tap to expand"
+        AppLanguage.TURKISH -> "Genişletmek için dokunun"
+        AppLanguage.ENGLISH -> "Tap to expand"
         AppLanguage.ARABIC -> "اضغط للتوسيع"
         AppLanguage.PORTUGUESE -> "Toque para expandir"
         AppLanguage.SPANISH -> "Toca para expandir"
@@ -5776,7 +6142,8 @@ object StringsB {
     }
     val agentThinkingTapToCollapse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击收起"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tap to collapse"
+        AppLanguage.TURKISH -> "Daraltmak için dokunun"
+        AppLanguage.ENGLISH -> "Tap to collapse"
         AppLanguage.ARABIC -> "اضغط للطي"
         AppLanguage.PORTUGUESE -> "Toque para recolher"
         AppLanguage.SPANISH -> "Toca para contraer"
@@ -5788,7 +6155,8 @@ object StringsB {
     }
     val agentMessageActionCopy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copy"
+        AppLanguage.TURKISH -> "Kopyala"
+        AppLanguage.ENGLISH -> "Copy"
         AppLanguage.ARABIC -> "نسخ"
         AppLanguage.PORTUGUESE -> "Copiar"
         AppLanguage.SPANISH -> "Copiar"
@@ -5800,7 +6168,8 @@ object StringsB {
     }
     val agentMessageActionCopyOutput: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制输出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copy output"
+        AppLanguage.TURKISH -> "Çıktıyı kopyala"
+        AppLanguage.ENGLISH -> "Copy output"
         AppLanguage.ARABIC -> "نسخ المخرجات"
         AppLanguage.PORTUGUESE -> "Copiar saída"
         AppLanguage.SPANISH -> "Copiar salida"
@@ -5812,7 +6181,8 @@ object StringsB {
     }
     val agentMessageActionCopyAll: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制全部(含思考与工具)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copy all (with thinking & tools)"
+        AppLanguage.TURKISH -> "Tümünü kopyala (düşünme ve araçlarla)"
+        AppLanguage.ENGLISH -> "Copy all (with thinking & tools)"
         AppLanguage.ARABIC -> "نسخ الكل (مع التفكير والأدوات)"
         AppLanguage.PORTUGUESE -> "Copiar tudo (com raciocínio e ferramentas)"
         AppLanguage.SPANISH -> "Copiar todo (con razonamiento y herramientas)"
@@ -5824,7 +6194,8 @@ object StringsB {
     }
     val agentMessageActionEdit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑并重发"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit & resend"
+        AppLanguage.TURKISH -> "Düzenle ve yeniden gönder"
+        AppLanguage.ENGLISH -> "Edit & resend"
         AppLanguage.ARABIC -> "تعديل وإعادة الإرسال"
         AppLanguage.PORTUGUESE -> "Editar e reenviar"
         AppLanguage.SPANISH -> "Editar y reenviar"
@@ -5836,7 +6207,8 @@ object StringsB {
     }
     val agentMessageActionRegenerate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重新生成"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Regenerate"
+        AppLanguage.TURKISH -> "Yeniden üret"
+        AppLanguage.ENGLISH -> "Regenerate"
         AppLanguage.ARABIC -> "إعادة إنشاء"
         AppLanguage.PORTUGUESE -> "Regenerar"
         AppLanguage.SPANISH -> "Regenerar"
@@ -5848,7 +6220,8 @@ object StringsB {
     }
     val agentMessageActionDelete: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除以下对话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete from here"
+        AppLanguage.TURKISH -> "Buradan itibaren sil"
+        AppLanguage.ENGLISH -> "Delete from here"
         AppLanguage.ARABIC -> "حذف من هنا"
         AppLanguage.PORTUGUESE -> "Excluir a partir daqui"
         AppLanguage.SPANISH -> "Eliminar desde aquí"
@@ -5860,7 +6233,8 @@ object StringsB {
     }
     val agentMessageCopied: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已复制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copied"
+        AppLanguage.TURKISH -> "Kopyalandı"
+        AppLanguage.ENGLISH -> "Copied"
         AppLanguage.ARABIC -> "تم النسخ"
         AppLanguage.PORTUGUESE -> "Copiado"
         AppLanguage.SPANISH -> "Copiado"
@@ -5872,7 +6246,8 @@ object StringsB {
     }
     val agentJumpToLatest: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跳到最新"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Jump to latest"
+        AppLanguage.TURKISH -> "En sona git"
+        AppLanguage.ENGLISH -> "Jump to latest"
         AppLanguage.ARABIC -> "اقفز إلى الأحدث"
         AppLanguage.PORTUGUESE -> "Ir para o mais recente"
         AppLanguage.SPANISH -> "Ir al más reciente"
@@ -5884,7 +6259,8 @@ object StringsB {
     }
     val agentEditingHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑后将替换之后的对话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Editing — later messages will be replaced"
+        AppLanguage.TURKISH -> "Düzenleniyor — sonraki mesajlar değiştirilecek"
+        AppLanguage.ENGLISH -> "Editing — later messages will be replaced"
         AppLanguage.ARABIC -> "التعديل — سيتم استبدال الرسائل اللاحقة"
         AppLanguage.PORTUGUESE -> "Editando — mensagens posteriores serão substituídas"
         AppLanguage.SPANISH -> "Editando — los mensajes posteriores serán reemplazados"
@@ -5896,7 +6272,8 @@ object StringsB {
     }
     val agentEditingCancel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "取消编辑"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cancel edit"
+        AppLanguage.TURKISH -> "Düzenlemeyi iptal et"
+        AppLanguage.ENGLISH -> "Cancel edit"
         AppLanguage.ARABIC -> "إلغاء التعديل"
         AppLanguage.PORTUGUESE -> "Cancelar edição"
         AppLanguage.SPANISH -> "Cancelar edición"
@@ -5908,7 +6285,8 @@ object StringsB {
     }
     val agentNewSessionAlreadyEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前已是空会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Already in an empty session"
+        AppLanguage.TURKISH -> "Zaten boş bir oturumdasınız"
+        AppLanguage.ENGLISH -> "Already in an empty session"
         AppLanguage.ARABIC -> "أنت بالفعل في جلسة فارغة"
         AppLanguage.PORTUGUESE -> "Já está em uma sessão vazia"
         AppLanguage.SPANISH -> "Ya estás en una sesión vacía"
@@ -5920,7 +6298,8 @@ object StringsB {
     }
     val agentPreviewOpen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "实时预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Live preview"
+        AppLanguage.TURKISH -> "Canlı önizleme"
+        AppLanguage.ENGLISH -> "Live preview"
         AppLanguage.ARABIC -> "معاينة مباشرة"
         AppLanguage.PORTUGUESE -> "Pré-visualização ao vivo"
         AppLanguage.SPANISH -> "Vista previa en vivo"
@@ -5932,7 +6311,8 @@ object StringsB {
     }
     val agentPreviewClose: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Close preview"
+        AppLanguage.TURKISH -> "Önizlemeyi kapat"
+        AppLanguage.ENGLISH -> "Close preview"
         AppLanguage.ARABIC -> "إغلاق المعاينة"
         AppLanguage.PORTUGUESE -> "Fechar pré-visualização"
         AppLanguage.SPANISH -> "Cerrar vista previa"
@@ -5944,7 +6324,8 @@ object StringsB {
     }
     val agentToolCallCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 次工具调用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tool calls · %d"
+        AppLanguage.TURKISH -> "Araç çağrıları · %d"
+        AppLanguage.ENGLISH -> "Tool calls · %d"
         AppLanguage.ARABIC -> "استدعاءات الأدوات · %d"
         AppLanguage.PORTUGUESE -> "Chamadas de ferramentas · %d"
         AppLanguage.SPANISH -> "Llamadas a herramientas · %d"
@@ -5956,7 +6337,8 @@ object StringsB {
     }
     val agentToolReadFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "读取文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Read file"
+        AppLanguage.TURKISH -> "Dosya oku"
+        AppLanguage.ENGLISH -> "Read file"
         AppLanguage.ARABIC -> "قراءة ملف"
         AppLanguage.PORTUGUESE -> "Ler arquivo"
         AppLanguage.SPANISH -> "Leer archivo"
@@ -5968,7 +6350,8 @@ object StringsB {
     }
     val agentToolWriteFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "写入文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Write file"
+        AppLanguage.TURKISH -> "Dosya yaz"
+        AppLanguage.ENGLISH -> "Write file"
         AppLanguage.ARABIC -> "كتابة ملف"
         AppLanguage.PORTUGUESE -> "Gravar arquivo"
         AppLanguage.SPANISH -> "Escribir archivo"
@@ -5980,7 +6363,8 @@ object StringsB {
     }
     val agentToolEditFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit file"
+        AppLanguage.TURKISH -> "Dosya düzenle"
+        AppLanguage.ENGLISH -> "Edit file"
         AppLanguage.ARABIC -> "تحرير ملف"
         AppLanguage.PORTUGUESE -> "Editar arquivo"
         AppLanguage.SPANISH -> "Editar archivo"
@@ -5992,7 +6376,8 @@ object StringsB {
     }
     val agentToolDeleteFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Delete file"
+        AppLanguage.TURKISH -> "Dosya sil"
+        AppLanguage.ENGLISH -> "Delete file"
         AppLanguage.ARABIC -> "حذف ملف"
         AppLanguage.PORTUGUESE -> "Excluir arquivo"
         AppLanguage.SPANISH -> "Eliminar archivo"
@@ -6004,7 +6389,8 @@ object StringsB {
     }
     val agentToolFindFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查找文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Find files"
+        AppLanguage.TURKISH -> "Dosya bul"
+        AppLanguage.ENGLISH -> "Find files"
         AppLanguage.ARABIC -> "العثور على ملفات"
         AppLanguage.PORTUGUESE -> "Encontrar arquivos"
         AppLanguage.SPANISH -> "Buscar archivos"
@@ -6016,7 +6402,8 @@ object StringsB {
     }
     val agentToolSearchContent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索内容"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search contents"
+        AppLanguage.TURKISH -> "İçeriklerde ara"
+        AppLanguage.ENGLISH -> "Search contents"
         AppLanguage.ARABIC -> "البحث في المحتوى"
         AppLanguage.PORTUGUESE -> "Pesquisar conteúdo"
         AppLanguage.SPANISH -> "Buscar contenido"
@@ -6028,7 +6415,8 @@ object StringsB {
     }
     val agentToolListFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "列出文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "List files"
+        AppLanguage.TURKISH -> "Dosyaları listele"
+        AppLanguage.ENGLISH -> "List files"
         AppLanguage.ARABIC -> "عرض قائمة الملفات"
         AppLanguage.PORTUGUESE -> "Listar arquivos"
         AppLanguage.SPANISH -> "Listar archivos"
@@ -6040,7 +6428,8 @@ object StringsB {
     }
     val agentToolSubmitPlan: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "提交计划审阅"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Submit plan for review"
+        AppLanguage.TURKISH -> "Planı incelemeye gönder"
+        AppLanguage.ENGLISH -> "Submit plan for review"
         AppLanguage.ARABIC -> "إرسال الخطة للمراجعة"
         AppLanguage.PORTUGUESE -> "Enviar plano para revisão"
         AppLanguage.SPANISH -> "Enviar plan a revisión"
@@ -6052,7 +6441,8 @@ object StringsB {
     }
     val agentToolArgsLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "参数"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Arguments"
+        AppLanguage.TURKISH -> "Bağımsız değişkenler"
+        AppLanguage.ENGLISH -> "Arguments"
         AppLanguage.ARABIC -> "المعطيات"
         AppLanguage.PORTUGUESE -> "Argumentos"
         AppLanguage.SPANISH -> "Argumentos"
@@ -6064,7 +6454,8 @@ object StringsB {
     }
     val agentToolResultLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "结果"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Result"
+        AppLanguage.TURKISH -> "Sonuç"
+        AppLanguage.ENGLISH -> "Result"
         AppLanguage.ARABIC -> "النتيجة"
         AppLanguage.PORTUGUESE -> "Resultado"
         AppLanguage.SPANISH -> "Resultado"
@@ -6077,7 +6468,8 @@ object StringsB {
 
     val agentCodeCopy: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制代码"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copy code"
+        AppLanguage.TURKISH -> "Kodu kopyala"
+        AppLanguage.ENGLISH -> "Copy code"
         AppLanguage.ARABIC -> "نسخ الكود"
         AppLanguage.PORTUGUESE -> "Copiar código"
         AppLanguage.SPANISH -> "Copiar código"
@@ -6089,7 +6481,8 @@ object StringsB {
     }
     val agentTodoListHeader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "任务清单"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Checklist"
+        AppLanguage.TURKISH -> "Kontrol listesi"
+        AppLanguage.ENGLISH -> "Checklist"
         AppLanguage.ARABIC -> "قائمة المهام"
         AppLanguage.PORTUGUESE -> "Lista de verificação"
         AppLanguage.SPANISH -> "Lista de verificación"
@@ -6101,7 +6494,8 @@ object StringsB {
     }
     val agentNoOutput: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "(无输出)"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "(no output)"
+        AppLanguage.TURKISH -> "(çıktı yok)"
+        AppLanguage.ENGLISH -> "(no output)"
         AppLanguage.ARABIC -> "(لا يوجد ناتج)"
         AppLanguage.PORTUGUESE -> "(sem saída)"
         AppLanguage.SPANISH -> "(sin salida)"
@@ -6113,7 +6507,8 @@ object StringsB {
     }
     val agentEmptyResponse: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型返回了空响应（无文本、未调用工具）。若持续出现，请检查接口地址与模型名称是否匹配。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The model returned an empty response (no text, no tool calls). If this persists, check that the endpoint and model name match."
+        AppLanguage.TURKISH -> "Model boş bir yanıt döndürdü (metin yok, araç çağrısı yok). Sorun sürerse uç noktanın ve model adının eşleştiğini kontrol edin."
+        AppLanguage.ENGLISH -> "The model returned an empty response (no text, no tool calls). If this persists, check that the endpoint and model name match."
         AppLanguage.ARABIC -> "أعاد النموذج استجابة فارغة (لا نص ولا استدعاءات أدوات). إذا تكرر ذلك، تحقق من تطابق نقطة النهاية واسم النموذج."
         AppLanguage.PORTUGUESE -> "O modelo retornou uma resposta vazia (sem texto e sem chamadas de ferramentas). Se persistir, verifique se o endpoint e o nome do modelo correspondem."
         AppLanguage.SPANISH -> "El modelo devolvió una respuesta vacía (sin texto ni llamadas a herramientas). Si persiste, comprueba que el endpoint y el nombre del modelo coincidan."
@@ -6125,7 +6520,8 @@ object StringsB {
     }
     val agentAbortedHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[已中断]"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[Interrupted]"
+        AppLanguage.TURKISH -> "[Kesildi]"
+        AppLanguage.ENGLISH -> "[Interrupted]"
         AppLanguage.ARABIC -> "[تمت المقاطعة]"
         AppLanguage.PORTUGUESE -> "[Interrompido]"
         AppLanguage.SPANISH -> "[Interrumpido]"
@@ -6137,7 +6533,8 @@ object StringsB {
     }
     val agentMissingTextModel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请先在 AI 设置中配置一个可编程模型"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Configure a coding model in AI settings first"
+        AppLanguage.TURKISH -> "Önce yapay zekâ ayarlarından bir kodlama modeli yapılandırın"
+        AppLanguage.ENGLISH -> "Configure a coding model in AI settings first"
         AppLanguage.ARABIC -> "قم بإعداد نموذج برمجة في إعدادات الذكاء الاصطناعي أولاً"
         AppLanguage.PORTUGUESE -> "Configure um modelo de codificação nas configurações de IA primeiro"
         AppLanguage.SPANISH -> "Configura un modelo de codificación en la configuración de IA primero"
@@ -6149,7 +6546,8 @@ object StringsB {
     }
     val agentMissingApiKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "找不到所选模型的 API Key"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API key for the selected model is missing"
+        AppLanguage.TURKISH -> "Seçili modelin API anahtarı eksik"
+        AppLanguage.ENGLISH -> "API key for the selected model is missing"
         AppLanguage.ARABIC -> "مفتاح API للنموذج المحدد مفقود"
         AppLanguage.PORTUGUESE -> "A chave de API para o modelo selecionado está faltando"
         AppLanguage.SPANISH -> "Falta la clave de API para el modelo seleccionado"
@@ -6161,7 +6559,8 @@ object StringsB {
     }
     val agentModelSwitched: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已切换到模型：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Switched to model: %s"
+        AppLanguage.TURKISH -> "Modele geçildi: %s"
+        AppLanguage.ENGLISH -> "Switched to model: %s"
         AppLanguage.ARABIC -> "تم التبديل إلى النموذج: %s"
         AppLanguage.PORTUGUESE -> "Modelo trocado para: %s"
         AppLanguage.SPANISH -> "Modelo cambiado a: %s"
@@ -6173,7 +6572,8 @@ object StringsB {
     }
     val agentModelPickerTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择模型"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select model"
+        AppLanguage.TURKISH -> "Model seç"
+        AppLanguage.ENGLISH -> "Select model"
         AppLanguage.ARABIC -> "اختر النموذج"
         AppLanguage.PORTUGUESE -> "Selecionar modelo"
         AppLanguage.SPANISH -> "Seleccionar modelo"
@@ -6185,7 +6585,8 @@ object StringsB {
     }
     val agentModelChipLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Model"
+        AppLanguage.TURKISH -> "Model"
+        AppLanguage.ENGLISH -> "Model"
         AppLanguage.ARABIC -> "النموذج"
         AppLanguage.PORTUGUESE -> "Modelo"
         AppLanguage.SPANISH -> "Modelo"
@@ -6197,7 +6598,8 @@ object StringsB {
     }
     val agentModelSearchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索模型…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search models…"
+        AppLanguage.TURKISH -> "Model ara…"
+        AppLanguage.ENGLISH -> "Search models…"
         AppLanguage.ARABIC -> "البحث في النماذج…"
         AppLanguage.PORTUGUESE -> "Pesquisar modelos…"
         AppLanguage.SPANISH -> "Buscar modelos…"
@@ -6209,7 +6611,8 @@ object StringsB {
     }
     val agentModelPickerProviders: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "供应商"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Providers"
+        AppLanguage.TURKISH -> "Sağlayıcılar"
+        AppLanguage.ENGLISH -> "Providers"
         AppLanguage.ARABIC -> "المزوّدون"
         AppLanguage.PORTUGUESE -> "Provedores"
         AppLanguage.SPANISH -> "Proveedores"
@@ -6221,7 +6624,8 @@ object StringsB {
     }
     val agentModelPickerModels: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Models"
+        AppLanguage.TURKISH -> "Modeller"
+        AppLanguage.ENGLISH -> "Models"
         AppLanguage.ARABIC -> "النماذج"
         AppLanguage.PORTUGUESE -> "Modelos"
         AppLanguage.SPANISH -> "Modelos"
@@ -6233,7 +6637,8 @@ object StringsB {
     }
     val agentServiceNotConnected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI 服务未连接"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI service is not connected"
+        AppLanguage.TURKISH -> "Yapay zekâ hizmeti bağlı değil"
+        AppLanguage.ENGLISH -> "AI service is not connected"
         AppLanguage.ARABIC -> "خدمة الذكاء الاصطناعي غير متصلة"
         AppLanguage.PORTUGUESE -> "Serviço de IA não está conectado"
         AppLanguage.SPANISH -> "El servicio de IA no está conectado"
@@ -6245,7 +6650,8 @@ object StringsB {
     }
     val agentTurnDoneToolCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "完成（%d 次工具调用）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Done (%d tool call(s))"
+        AppLanguage.TURKISH -> "Tamamlandı (%d araç çağrısı)"
+        AppLanguage.ENGLISH -> "Done (%d tool call(s))"
         AppLanguage.ARABIC -> "تم (%d استدعاء أداة)"
         AppLanguage.PORTUGUESE -> "Concluído (%d chamada(s) de ferramenta)"
         AppLanguage.SPANISH -> "Hecho (%d llamada(s) a herramienta)"
@@ -6257,7 +6663,8 @@ object StringsB {
     }
     val agentPlanEntered: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已进入 Plan 模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Entered plan mode"
+        AppLanguage.TURKISH -> "Plan moduna girildi"
+        AppLanguage.ENGLISH -> "Entered plan mode"
         AppLanguage.ARABIC -> "تم الدخول إلى وضع التخطيط"
         AppLanguage.PORTUGUESE -> "Entrou no modo Plan"
         AppLanguage.SPANISH -> "Entró al modo Plan"
@@ -6269,7 +6676,8 @@ object StringsB {
     }
     val agentPlanAlreadyActive: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已经在 Plan 模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Already in plan mode"
+        AppLanguage.TURKISH -> "Zaten plan modunda"
+        AppLanguage.ENGLISH -> "Already in plan mode"
         AppLanguage.ARABIC -> "أنت بالفعل في وضع التخطيط"
         AppLanguage.PORTUGUESE -> "Já está no modo Plan"
         AppLanguage.SPANISH -> "Ya estás en modo Plan"
@@ -6282,7 +6690,8 @@ object StringsB {
 
     val agentPlanEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Plan 文件还是空的，先写完再退出"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plan file is empty — write the plan before exiting"
+        AppLanguage.TURKISH -> "Plan dosyası boş — çıkmadan önce planı yazın"
+        AppLanguage.ENGLISH -> "Plan file is empty — write the plan before exiting"
         AppLanguage.ARABIC -> "ملف الخطة فارغ — اكتب الخطة قبل الخروج"
         AppLanguage.PORTUGUESE -> "O arquivo do plano está vazio — escreva o plano antes de sair"
         AppLanguage.SPANISH -> "El archivo del plan está vacío — escribe el plan antes de salir"
@@ -6294,7 +6703,8 @@ object StringsB {
     }
     val agentPlanAwaitingReview: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "计划已提交，等待审阅"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plan submitted for review"
+        AppLanguage.TURKISH -> "Plan incelemeye gönderildi"
+        AppLanguage.ENGLISH -> "Plan submitted for review"
         AppLanguage.ARABIC -> "تم تقديم الخطة للمراجعة"
         AppLanguage.PORTUGUESE -> "Plano enviado para revisão"
         AppLanguage.SPANISH -> "Plan enviado para revisión"
@@ -6306,7 +6716,8 @@ object StringsB {
     }
     val agentPlanApprove: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "批准并开始实现"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Approve"
+        AppLanguage.TURKISH -> "Onayla"
+        AppLanguage.ENGLISH -> "Approve"
         AppLanguage.ARABIC -> "موافقة"
         AppLanguage.PORTUGUESE -> "Aprovar"
         AppLanguage.SPANISH -> "Aprobar"
@@ -6318,7 +6729,8 @@ object StringsB {
     }
     val agentPlanApprovedMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "计划已批准，请开始实现。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plan approved. Proceed with implementation."
+        AppLanguage.TURKISH -> "Plan onaylandı. Uygulamaya geçin."
+        AppLanguage.ENGLISH -> "Plan approved. Proceed with implementation."
         AppLanguage.ARABIC -> "تمت الموافقة على الخطة. ابدأ التنفيذ."
         AppLanguage.PORTUGUESE -> "Plano aprovado. Inicie a implementação."
         AppLanguage.SPANISH -> "Plan aprobado. Empieza la implementación."
@@ -6330,7 +6742,8 @@ object StringsB {
     }
     val agentPlanRequestRevisions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要修改"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Request revisions"
+        AppLanguage.TURKISH -> "Revizyon iste"
+        AppLanguage.ENGLISH -> "Request revisions"
         AppLanguage.ARABIC -> "طلب تعديلات"
         AppLanguage.PORTUGUESE -> "Solicitar revisões"
         AppLanguage.SPANISH -> "Solicitar revisiones"
@@ -6342,7 +6755,8 @@ object StringsB {
     }
     val agentCompacting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩中…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compacting…"
+        AppLanguage.TURKISH -> "Sıkıştırılıyor…"
+        AppLanguage.ENGLISH -> "Compacting…"
         AppLanguage.ARABIC -> "جارٍ الضغط…"
         AppLanguage.PORTUGUESE -> "Compactando…"
         AppLanguage.SPANISH -> "Compactando…"
@@ -6354,7 +6768,8 @@ object StringsB {
     }
     val agentCompactedManual: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "对话已压缩（%d -> %d 条）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compacted conversation (%d -> %d messages)"
+        AppLanguage.TURKISH -> "Konuşma sıkıştırıldı (%d -> %d mesaj)"
+        AppLanguage.ENGLISH -> "Compacted conversation (%d -> %d messages)"
         AppLanguage.ARABIC -> "تم ضغط المحادثة (%d -> %d رسالة)"
         AppLanguage.PORTUGUESE -> "Conversa compactada (%d -> %d mensagens)"
         AppLanguage.SPANISH -> "Conversación compactada (%d -> %d mensajes)"
@@ -6366,7 +6781,8 @@ object StringsB {
     }
     val agentCompactedAuto: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已自动压缩历史对话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-compacted older messages"
+        AppLanguage.TURKISH -> "Eski mesajlar otomatik olarak sıkıştırıldı"
+        AppLanguage.ENGLISH -> "Auto-compacted older messages"
         AppLanguage.ARABIC -> "تم ضغط الرسائل القديمة تلقائيًا"
         AppLanguage.PORTUGUESE -> "Mensagens antigas compactadas automaticamente"
         AppLanguage.SPANISH -> "Mensajes antiguos compactados automáticamente"
@@ -6378,7 +6794,8 @@ object StringsB {
     }
     val agentCompactSkipped: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未压缩：%s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compact skipped: %s"
+        AppLanguage.TURKISH -> "Sıkıştırma atlandı: %s"
+        AppLanguage.ENGLISH -> "Compact skipped: %s"
         AppLanguage.ARABIC -> "تم تخطي الضغط: %s"
         AppLanguage.PORTUGUESE -> "Compactação ignorada: %s"
         AppLanguage.SPANISH -> "Compactación omitida: %s"
@@ -6391,7 +6808,8 @@ object StringsB {
 
     val agentContextOverflowCompacting: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上下文超限，正在压缩历史并重试…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Context limit reached — compacting history and retrying…"
+        AppLanguage.TURKISH -> "Bağlam sınırına ulaşıldı — geçmiş sıkıştırılıp yeniden deneniyor…"
+        AppLanguage.ENGLISH -> "Context limit reached — compacting history and retrying…"
         AppLanguage.ARABIC -> "تم بلوغ حد السياق — جارٍ ضغط السجل وإعادة المحاولة…"
         AppLanguage.PORTUGUESE -> "Limite de contexto atingido — compactando histórico e tentando de novo…"
         AppLanguage.SPANISH -> "Límite de contexto alcanzado — compactando historial y reintentando…"
@@ -6404,7 +6822,8 @@ object StringsB {
 
     val agentContextCapacity: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上下文容量"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Context Capacity"
+        AppLanguage.TURKISH -> "Bağlam Kapasitesi"
+        AppLanguage.ENGLISH -> "Context Capacity"
         AppLanguage.ARABIC -> "سعة السياق"
         AppLanguage.PORTUGUESE -> "Capacidade de contexto"
         AppLanguage.SPANISH -> "Capacidad de contexto"
@@ -6417,7 +6836,8 @@ object StringsB {
 
     val agentContextCapacityHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型支持的最大上下文 token 数（留空使用默认值 %d）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Max context tokens the model supports (leave empty for default %d)"
+        AppLanguage.TURKISH -> "Modelin desteklediği en fazla bağlam belirteci (varsayılan %d için boş bırakın)"
+        AppLanguage.ENGLISH -> "Max context tokens the model supports (leave empty for default %d)"
         AppLanguage.ARABIC -> "الحد الأقصى لرموز السياق التي يدعمها النموذج (اتركه فارغًا للافتراضي %d)"
         AppLanguage.PORTUGUESE -> "Máximo de tokens de contexto que o modelo suporta (deixe vazio para padrão %d)"
         AppLanguage.SPANISH -> "Máximo de tokens de contexto que soporta el modelo (dejar vacío para predeterminado %d)"
@@ -6430,7 +6850,8 @@ object StringsB {
 
     val agentCompactNow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "压缩上下文"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compact Context"
+        AppLanguage.TURKISH -> "Bağlamı Sıkıştır"
+        AppLanguage.ENGLISH -> "Compact Context"
         AppLanguage.ARABIC -> "ضغط السياق"
         AppLanguage.PORTUGUESE -> "Compactar contexto"
         AppLanguage.SPANISH -> "Compactar contexto"
@@ -6443,7 +6864,8 @@ object StringsB {
 
     val agentPermissionRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI 想运行工具"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI wants to run a tool"
+        AppLanguage.TURKISH -> "Yapay zekâ bir araç çalıştırmak istiyor"
+        AppLanguage.ENGLISH -> "AI wants to run a tool"
         AppLanguage.ARABIC -> "يريد الذكاء الاصطناعي تشغيل أداة"
         AppLanguage.PORTUGUESE -> "A IA quer executar uma ferramenta"
         AppLanguage.SPANISH -> "La IA quiere ejecutar una herramienta"
@@ -6455,7 +6877,8 @@ object StringsB {
     }
     val agentPermissionAlways: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "总是允许"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Always allow"
+        AppLanguage.TURKISH -> "Her zaman izin ver"
+        AppLanguage.ENGLISH -> "Always allow"
         AppLanguage.ARABIC -> "السماح دائمًا"
         AppLanguage.PORTUGUESE -> "Sempre permitir"
         AppLanguage.SPANISH -> "Permitir siempre"
@@ -6467,7 +6890,8 @@ object StringsB {
     }
     val agentPermissionAllow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow"
+        AppLanguage.TURKISH -> "İzin ver"
+        AppLanguage.ENGLISH -> "Allow"
         AppLanguage.ARABIC -> "السماح"
         AppLanguage.PORTUGUESE -> "Permitir"
         AppLanguage.SPANISH -> "Permitir"
@@ -6479,7 +6903,8 @@ object StringsB {
     }
     val agentPermissionDeny: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拒绝"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Deny"
+        AppLanguage.TURKISH -> "Reddet"
+        AppLanguage.ENGLISH -> "Deny"
         AppLanguage.ARABIC -> "رفض"
         AppLanguage.PORTUGUESE -> "Negar"
         AppLanguage.SPANISH -> "Denegar"
@@ -6491,7 +6916,8 @@ object StringsB {
     }
     val agentChoiceTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI 需要你来选择"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI needs your input"
+        AppLanguage.TURKISH -> "Yapay zekâ girdinizi bekliyor"
+        AppLanguage.ENGLISH -> "AI needs your input"
         AppLanguage.ARABIC -> "يحتاج الذكاء الاصطناعي إلى مدخلاتك"
         AppLanguage.PORTUGUESE -> "A IA precisa de sua entrada"
         AppLanguage.SPANISH -> "La IA necesita tu entrada"
@@ -6503,7 +6929,8 @@ object StringsB {
     }
     val agentChoiceOtherHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "其他…（自由输入）"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Other (free text)…"
+        AppLanguage.TURKISH -> "Diğer (serbest metin)…"
+        AppLanguage.ENGLISH -> "Other (free text)…"
         AppLanguage.ARABIC -> "أخرى (نص حر)…"
         AppLanguage.PORTUGUESE -> "Outro (texto livre)…"
         AppLanguage.SPANISH -> "Otro (texto libre)…"
@@ -6515,7 +6942,8 @@ object StringsB {
     }
     val agentActionSubmit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "提交"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Submit"
+        AppLanguage.TURKISH -> "Gönder"
+        AppLanguage.ENGLISH -> "Submit"
         AppLanguage.ARABIC -> "إرسال"
         AppLanguage.PORTUGUESE -> "Enviar"
         AppLanguage.SPANISH -> "Enviar"
@@ -6540,7 +6968,8 @@ object StringsB {
     }
     val agentSendTooltip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "发送"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Send"
+        AppLanguage.TURKISH -> "Gönder"
+        AppLanguage.ENGLISH -> "Send"
         AppLanguage.ARABIC -> "إرسال"
         AppLanguage.PORTUGUESE -> "Enviar"
         AppLanguage.SPANISH -> "Enviar"
@@ -6552,7 +6981,8 @@ object StringsB {
     }
     val agentStopTooltip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "停止"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Stop"
+        AppLanguage.TURKISH -> "Durdur"
+        AppLanguage.ENGLISH -> "Stop"
         AppLanguage.ARABIC -> "إيقاف"
         AppLanguage.PORTUGUESE -> "Parar"
         AppLanguage.SPANISH -> "Detener"
@@ -6564,7 +6994,8 @@ object StringsB {
     }
     val agentSlashClose: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Close"
+        AppLanguage.TURKISH -> "Kapat"
+        AppLanguage.ENGLISH -> "Close"
         AppLanguage.ARABIC -> "إغلاق"
         AppLanguage.PORTUGUESE -> "Fechar"
         AppLanguage.SPANISH -> "Cerrar"
@@ -6576,7 +7007,8 @@ object StringsB {
     }
     val agentEmptySessions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无会话"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No sessions yet"
+        AppLanguage.TURKISH -> "Henüz oturum yok"
+        AppLanguage.ENGLISH -> "No sessions yet"
         AppLanguage.ARABIC -> "لا توجد جلسات بعد"
         AppLanguage.PORTUGUESE -> "Nenhuma sessão ainda"
         AppLanguage.SPANISH -> "Sin sesiones aún"
@@ -6588,7 +7020,8 @@ object StringsB {
     }
     val agentEmptySessionsHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "新建一个会话开始"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Create a new session to begin"
+        AppLanguage.TURKISH -> "Başlamak için yeni bir oturum oluşturun"
+        AppLanguage.ENGLISH -> "Create a new session to begin"
         AppLanguage.ARABIC -> "أنشئ جلسة جديدة للبدء"
         AppLanguage.PORTUGUESE -> "Crie uma nova sessão para começar"
         AppLanguage.SPANISH -> "Crea una nueva sesión para comenzar"
@@ -6600,7 +7033,8 @@ object StringsB {
     }
     val agentEmptyFiles: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "项目还没有文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No files yet"
+        AppLanguage.TURKISH -> "Henüz dosya yok"
+        AppLanguage.ENGLISH -> "No files yet"
         AppLanguage.ARABIC -> "لا توجد ملفات بعد"
         AppLanguage.PORTUGUESE -> "Nenhum arquivo ainda"
         AppLanguage.SPANISH -> "Sin archivos aún"
@@ -6612,7 +7046,8 @@ object StringsB {
     }
     val agentEmptyFilesHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "和 AI 聊天后会自动出现"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Files appear after talking with the AI"
+        AppLanguage.TURKISH -> "Dosyalar yapay zekâ ile konuştuktan sonra görünür"
+        AppLanguage.ENGLISH -> "Files appear after talking with the AI"
         AppLanguage.ARABIC -> "تظهر الملفات بعد التحدث مع الذكاء الاصطناعي"
         AppLanguage.PORTUGUESE -> "Os arquivos aparecem após conversar com a IA"
         AppLanguage.SPANISH -> "Los archivos aparecen después de hablar con la IA"
@@ -6624,7 +7059,8 @@ object StringsB {
     }
     val agentBuiltApks: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建产物"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build Artifacts"
+        AppLanguage.TURKISH -> "Derleme Çıktıları"
+        AppLanguage.ENGLISH -> "Build Artifacts"
         AppLanguage.ARABIC -> "مخرجات البناء"
         AppLanguage.PORTUGUESE -> "Artefatos de Build"
         AppLanguage.SPANISH -> "Artefactos de compilación"
@@ -6636,7 +7072,8 @@ object StringsB {
     }
     val agentApkInstall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "安装"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Install"
+        AppLanguage.TURKISH -> "Yükle"
+        AppLanguage.ENGLISH -> "Install"
         AppLanguage.ARABIC -> "تثبيت"
         AppLanguage.PORTUGUESE -> "Instalar"
         AppLanguage.SPANISH -> "Instalar"
@@ -6648,7 +7085,8 @@ object StringsB {
     }
     val agentApkShare: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Share"
+        AppLanguage.TURKISH -> "Paylaş"
+        AppLanguage.ENGLISH -> "Share"
         AppLanguage.ARABIC -> "مشاركة"
         AppLanguage.PORTUGUESE -> "Compartilhar"
         AppLanguage.SPANISH -> "Compartir"
@@ -6660,7 +7098,8 @@ object StringsB {
     }
     val agentApkPackage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包名"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package"
+        AppLanguage.TURKISH -> "Paket"
+        AppLanguage.ENGLISH -> "Package"
         AppLanguage.ARABIC -> "الحزمة"
         AppLanguage.PORTUGUESE -> "Pacote"
         AppLanguage.SPANISH -> "Paquete"
@@ -6672,7 +7111,8 @@ object StringsB {
     }
     val agentApkVersion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "版本"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Version"
+        AppLanguage.TURKISH -> "Sürüm"
+        AppLanguage.ENGLISH -> "Version"
         AppLanguage.ARABIC -> "الإصدار"
         AppLanguage.PORTUGUESE -> "Versão"
         AppLanguage.SPANISH -> "Versión"
@@ -6684,7 +7124,8 @@ object StringsB {
     }
     val agentApkBuildMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建模式"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build mode"
+        AppLanguage.TURKISH -> "Derleme modu"
+        AppLanguage.ENGLISH -> "Build mode"
         AppLanguage.ARABIC -> "وضع البناء"
         AppLanguage.PORTUGUESE -> "Modo de build"
         AppLanguage.SPANISH -> "Modo de compilación"
@@ -6696,7 +7137,8 @@ object StringsB {
     }
     val agentApkSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "大小"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Size"
+        AppLanguage.TURKISH -> "Boyut"
+        AppLanguage.ENGLISH -> "Size"
         AppLanguage.ARABIC -> "الحجم"
         AppLanguage.PORTUGUESE -> "Tamanho"
         AppLanguage.SPANISH -> "Tamaño"
@@ -6708,7 +7150,8 @@ object StringsB {
     }
     val agentNotifIdle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Agent 已就绪"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Agent ready"
+        AppLanguage.TURKISH -> "Aracı hazır"
+        AppLanguage.ENGLISH -> "Agent ready"
         AppLanguage.ARABIC -> "Agent جاهز"
         AppLanguage.PORTUGUESE -> "Agent pronto"
         AppLanguage.SPANISH -> "Agent listo"
@@ -6720,7 +7163,8 @@ object StringsB {
     }
     val agentNotifRunning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Agent 进行中…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Agent in progress…"
+        AppLanguage.TURKISH -> "Aracı çalışıyor…"
+        AppLanguage.ENGLISH -> "Agent in progress…"
         AppLanguage.ARABIC -> "Agent قيد التنفيذ…"
         AppLanguage.PORTUGUESE -> "Agent em andamento…"
         AppLanguage.SPANISH -> "Agent en progreso…"
@@ -6732,7 +7176,8 @@ object StringsB {
     }
     val agentOutputTruncated: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "本轮输出达到模型单次最大长度,内容可能被截断。让 AI 继续以补全剩余部分。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This turn hit the model's max output length, so the content may be truncated. Ask the AI to continue to finish the rest."
+        AppLanguage.TURKISH -> "Bu yanıt modelin en yüksek çıktı uzunluğuna ulaştı, bu nedenle içerik kesilmiş olabilir. Kalanını tamamlamak için yapay zekâdan devam etmesini isteyin."
+        AppLanguage.ENGLISH -> "This turn hit the model's max output length, so the content may be truncated. Ask the AI to continue to finish the rest."
         AppLanguage.ARABIC -> "بلغ هذا الرد الحد الأقصى لطول مخرجات النموذج، لذا قد يكون المحتوى مقتطعًا. اطلب من الذكاء الاصطناعي المتابعة لإكمال الباقي."
         AppLanguage.PORTUGUESE -> "Este turno atingiu o comprimento máximo de saída do modelo, então o conteúdo pode estar truncado. Peça à IA para continuar e completar o restante."
         AppLanguage.SPANISH -> "Este turno alcanzó la longitud máxima de salida del modelo, por lo que el contenido puede estar truncado. Pide a la IA que continúe para terminar el resto."
@@ -6745,7 +7190,8 @@ object StringsB {
 
     val agentContinuing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输出达到长度限制，正在自动续写…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Output hit length limit, auto-continuing…"
+        AppLanguage.TURKISH -> "Çıktı uzunluk sınırına ulaştı, otomatik devam ediliyor…"
+        AppLanguage.ENGLISH -> "Output hit length limit, auto-continuing…"
         AppLanguage.ARABIC -> "بلغ الإخراج حد الطول، يتابع تلقائيًا…"
         AppLanguage.PORTUGUESE -> "Saída atingiu o limite de comprimento, continuando automaticamente…"
         AppLanguage.SPANISH -> "La salida alcanzó el límite de longitud, continuando automáticamente…"
@@ -6797,7 +7243,8 @@ object StringsB {
 
     val agentNoReadyApiKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "这组密钥现在都不可用"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "None of the API keys for this model can be used right now"
+        AppLanguage.TURKISH -> "Bu modelin API anahtarlarının hiçbiri şu anda kullanılamıyor"
+        AppLanguage.ENGLISH -> "None of the API keys for this model can be used right now"
         AppLanguage.ARABIC -> "لا يمكن استخدام أي مفتاح API لهذا النموذج الآن"
         AppLanguage.PORTUGUESE -> "Nenhuma chave de API deste modelo pode ser usada agora"
         AppLanguage.SPANISH -> "Ninguna clave de API de este modelo se puede usar ahora"
@@ -6810,7 +7257,8 @@ object StringsB {
 
     val agentFileSaved: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已保存 %s"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Saved %s"
+        AppLanguage.TURKISH -> "%s kaydedildi"
+        AppLanguage.ENGLISH -> "Saved %s"
         AppLanguage.ARABIC -> "تم حفظ %s"
         AppLanguage.PORTUGUESE -> "%s salvo"
         AppLanguage.SPANISH -> "%s guardado"
@@ -6822,7 +7270,8 @@ object StringsB {
     }
     val agentFileOpen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打开"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open"
+        AppLanguage.TURKISH -> "Aç"
+        AppLanguage.ENGLISH -> "Open"
         AppLanguage.ARABIC -> "فتح"
         AppLanguage.PORTUGUESE -> "Abrir"
         AppLanguage.SPANISH -> "Abrir"
@@ -6834,7 +7283,8 @@ object StringsB {
     }
     val agentFileCopyPath: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "复制路径"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copy path"
+        AppLanguage.TURKISH -> "Yolu kopyala"
+        AppLanguage.ENGLISH -> "Copy path"
         AppLanguage.ARABIC -> "نسخ المسار"
         AppLanguage.PORTUGUESE -> "Copiar caminho"
         AppLanguage.SPANISH -> "Copiar ruta"
@@ -6846,7 +7296,8 @@ object StringsB {
     }
     val agentPathCopied: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "路径已复制"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Path copied"
+        AppLanguage.TURKISH -> "Yol kopyalandı"
+        AppLanguage.ENGLISH -> "Path copied"
         AppLanguage.ARABIC -> "تم نسخ المسار"
         AppLanguage.PORTUGUESE -> "Caminho copiado"
         AppLanguage.SPANISH -> "Ruta copiada"
@@ -6858,7 +7309,8 @@ object StringsB {
     }
     val agentFileOpenWith: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "打开方式…"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Open with…"
+        AppLanguage.TURKISH -> "Birlikte aç…"
+        AppLanguage.ENGLISH -> "Open with…"
         AppLanguage.ARABIC -> "فتح باستخدام…"
         AppLanguage.PORTUGUESE -> "Abrir com…"
         AppLanguage.SPANISH -> "Abrir con…"
@@ -6870,7 +7322,8 @@ object StringsB {
     }
     val agentFileNotFound: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件不存在"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File not found"
+        AppLanguage.TURKISH -> "Dosya bulunamadı"
+        AppLanguage.ENGLISH -> "File not found"
         AppLanguage.ARABIC -> "الملف غير موجود"
         AppLanguage.PORTUGUESE -> "Arquivo não encontrado"
         AppLanguage.SPANISH -> "Archivo no encontrado"
@@ -6882,7 +7335,8 @@ object StringsB {
     }
     val agentFileOpenFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法打开此文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot open this file"
+        AppLanguage.TURKISH -> "Bu dosya açılamıyor"
+        AppLanguage.ENGLISH -> "Cannot open this file"
         AppLanguage.ARABIC -> "تعذر فتح هذا الملف"
         AppLanguage.PORTUGUESE -> "Não é possível abrir este arquivo"
         AppLanguage.SPANISH -> "No se puede abrir este archivo"
@@ -6894,7 +7348,8 @@ object StringsB {
     }
     val agentFileBinaryPreview: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "二进制文件（%s），无文本预览"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Binary file (%s) — no text preview"
+        AppLanguage.TURKISH -> "İkili dosya (%s) — metin önizlemesi yok"
+        AppLanguage.ENGLISH -> "Binary file (%s) — no text preview"
         AppLanguage.ARABIC -> "ملف ثنائي (%s) — لا معاينة نصية"
         AppLanguage.PORTUGUESE -> "Arquivo binário (%s) — sem pré-visualização de texto"
         AppLanguage.SPANISH -> "Archivo binario (%s) — sin vista previa de texto"
@@ -6907,7 +7362,8 @@ object StringsB {
 
     val lrcGenerationDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI 生成 LRC 歌词文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI-generated LRC lyrics files"
+        AppLanguage.TURKISH -> "Yapay zekâ ile oluşturulan LRC şarkı sözü dosyaları"
+        AppLanguage.ENGLISH -> "AI-generated LRC lyrics files"
         AppLanguage.ARABIC -> "ملفات كلمات LRC المُنشأة بالذكاء الاصطناعي"
         AppLanguage.PORTUGUESE -> "Arquivos de letras LRC gerados por IA"
         AppLanguage.SPANISH -> "Archivos de letras LRC generados por IA"
@@ -6920,7 +7376,8 @@ object StringsB {
 
     val translationDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页内容翻译"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Web content translation"
+        AppLanguage.TURKISH -> "Web içeriği çevirisi"
+        AppLanguage.ENGLISH -> "Web content translation"
         AppLanguage.ARABIC -> "ترجمة محتوى الويب"
         AppLanguage.PORTUGUESE -> "Tradução de conteúdo web"
         AppLanguage.SPANISH -> "Traducción de contenido web"
@@ -6933,7 +7390,8 @@ object StringsB {
 
     val generalChatDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通用 AI 对话功能"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "General AI chat functionality"
+        AppLanguage.TURKISH -> "Genel yapay zekâ sohbet işlevi"
+        AppLanguage.ENGLISH -> "General AI chat functionality"
         AppLanguage.ARABIC -> "وظيفة الدردشة العامة بالذكاء الاصطناعي"
         AppLanguage.PORTUGUESE -> "Funcionalidade geral de chat por IA"
         AppLanguage.SPANISH -> "Funcionalidad general de chat por IA"
@@ -6960,7 +7418,8 @@ object StringsB {
 
     val dataBackupDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出或导入所有应用数据，包括配置、图标、启动画面、BGM等资源文件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export or import all app data including config, icons, splash screens, BGM and other resources"
+        AppLanguage.TURKISH -> "Yapılandırma, simgeler, açılış ekranları, fon müziği ve diğer kaynaklar dahil tüm uygulama verilerini dışa veya içe aktarın"
+        AppLanguage.ENGLISH -> "Export or import all app data including config, icons, splash screens, BGM and other resources"
         AppLanguage.ARABIC -> "تصدير أو استيراد جميع بيانات التطبيق"
         AppLanguage.PORTUGUESE -> "Exportar ou importar todos os dados do app, incluindo config, ícones, telas splash, BGM e outros recursos"
         AppLanguage.SPANISH -> "Exportar o importar todos los datos de la app, incluyendo config, iconos, pantallas de inicio, BGM y otros recursos"
@@ -6973,7 +7432,8 @@ object StringsB {
 
     val dataBackupUninstallWarning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "卸载 WebToApp 会永久删除所有项目与源码，本应用未开启系统备份。请定期导出备份并妥善保存。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Uninstalling WebToApp permanently deletes every project and its source files — system backup is disabled. Export a backup regularly and keep it somewhere safe."
+        AppLanguage.TURKISH -> "WebToApp'i kaldırmak tüm projeleri ve kaynak dosyalarını kalıcı olarak siler — sistem yedeklemesi devre dışıdır. Düzenli olarak yedek dışa aktarın ve güvenli bir yerde saklayın."
+        AppLanguage.ENGLISH -> "Uninstalling WebToApp permanently deletes every project and its source files — system backup is disabled. Export a backup regularly and keep it somewhere safe."
         AppLanguage.ARABIC -> "إلغاء تثبيت WebToApp يحذف جميع المشاريع وملفاتها المصدرية نهائياً، والنسخ الاحتياطي للنظام معطّل. صدّر نسخة احتياطية بانتظام واحتفظ بها في مكان آمن."
         AppLanguage.PORTUGUESE -> "Desinstalar o WebToApp exclui permanentemente todos os projetos e seus arquivos de origem, pois o backup do sistema está desativado. Exporte um backup regularmente e guarde-o em local seguro."
         AppLanguage.SPANISH -> "Desinstalar WebToApp borra permanentemente todos los proyectos y sus archivos de código, ya que la copia de seguridad del sistema está desactivada. Exporta una copia con regularidad y guárdala en un lugar seguro."
@@ -6986,7 +7446,8 @@ object StringsB {
 
     val dataBackupNote: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入数据会添加新应用，不会覆盖现有数据。建议在更新应用前先导出备份。"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Importing data adds new apps without overwriting existing data. It's recommended to export backup before updating."
+        AppLanguage.TURKISH -> "Veri içe aktarmak mevcut verilerin üzerine yazmadan yeni uygulamalar ekler. Güncellemeden önce yedek dışa aktarmanız önerilir."
+        AppLanguage.ENGLISH -> "Importing data adds new apps without overwriting existing data. It's recommended to export backup before updating."
         AppLanguage.ARABIC -> "استيراد البيانات يضيف تطبيقات جديدة دون الكتابة فوق البيانات الموجودة."
         AppLanguage.PORTUGUESE -> "Importar dados adiciona novos apps sem sobrescrever os existentes. Recomenda-se exportar o backup antes de atualizar."
         AppLanguage.SPANISH -> "Importar datos añade nuevas apps sin sobrescribir las existentes. Se recomienda exportar la copia de seguridad antes de actualizar."
@@ -6999,7 +7460,8 @@ object StringsB {
 
     val legalDisclaimer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "法律声明与免责条款"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Legal Disclaimer"
+        AppLanguage.TURKISH -> "Yasal Uyarı"
+        AppLanguage.ENGLISH -> "Legal Disclaimer"
         AppLanguage.ARABIC -> "إخلاء المسؤولية القانونية"
         AppLanguage.PORTUGUESE -> "Aviso legal"
         AppLanguage.SPANISH -> "Aviso legal"

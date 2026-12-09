@@ -95,7 +95,8 @@ import kotlin.math.roundToInt
 private val pluginsTitle: String
     @Composable get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Plugins"
+        AppLanguage.TURKISH -> "Eklentiler"
+        AppLanguage.ENGLISH -> "Plugins"
         AppLanguage.ARABIC -> "الإضافات"
         AppLanguage.PORTUGUESE -> "Plugins"
         AppLanguage.SPANISH -> "Plugins"
@@ -109,7 +110,8 @@ private val pluginsTitle: String
 private val activeOnPage: String
     @Composable get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "此页面运行中"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Active on this page"
+        AppLanguage.TURKISH -> "Bu sayfada etkin"
+        AppLanguage.ENGLISH -> "Active on this page"
         AppLanguage.ARABIC -> "نشط على هذه الصفحة"
         AppLanguage.PORTUGUESE -> "Ativo nesta página"
         AppLanguage.SPANISH -> "Activo en esta página"
@@ -123,7 +125,8 @@ private val activeOnPage: String
 private val inactiveOnPage: String
     @Composable get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面不匹配"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Does not match this page"
+        AppLanguage.TURKISH -> "Bu sayfayla eşleşmiyor"
+        AppLanguage.ENGLISH -> "Does not match this page"
         AppLanguage.ARABIC -> "لا يطابق هذه الصفحة"
         AppLanguage.PORTUGUESE -> "Não corresponde a esta página"
         AppLanguage.SPANISH -> "No coincide con esta página"
@@ -137,7 +140,8 @@ private val inactiveOnPage: String
 private val closeLabel: String
     @Composable get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Close"
+        AppLanguage.TURKISH -> "Kapat"
+        AppLanguage.ENGLISH -> "Close"
         AppLanguage.ARABIC -> "إغلاق"
         AppLanguage.PORTUGUESE -> "Fechar"
         AppLanguage.SPANISH -> "Cerrar"
@@ -151,7 +155,8 @@ private val closeLabel: String
 private val noPluginsInstalled: String
     @Composable get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有已启用的插件"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No enabled plugins"
+        AppLanguage.TURKISH -> "Etkin eklenti yok"
+        AppLanguage.ENGLISH -> "No enabled plugins"
         AppLanguage.ARABIC -> "لا توجد إضافات مفعّلة"
         AppLanguage.PORTUGUESE -> "Nenhum plugin ativo"
         AppLanguage.SPANISH -> "No hay plugins activos"
@@ -165,7 +170,8 @@ private val noPluginsInstalled: String
 private val pluginsUnsupportedByKernel: String
     @Composable get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "这个内核只运行页面插件。Chrome 扩展请改用系统 WebView"
-        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This kernel runs page plugins only. Chrome extensions need System WebView"
+        AppLanguage.TURKISH -> "Bu çekirdek yalnızca sayfa eklentilerini çalıştırır. Chrome uzantıları System WebView gerektirir"
+        AppLanguage.ENGLISH -> "This kernel runs page plugins only. Chrome extensions need System WebView"
         AppLanguage.ARABIC -> "هذا المحرك يشغّل إضافات الصفحة فقط. إضافات Chrome تحتاج WebView النظام"
         AppLanguage.PORTUGUESE -> "Este núcleo só executa plugins de página. Extensões Chrome precisam do WebView do sistema"
         AppLanguage.SPANISH -> "Este núcleo solo ejecuta plugins de página. Las extensiones de Chrome necesitan el WebView del sistema"
