@@ -463,10 +463,48 @@ fun AdBlockCard(
         adBlocker.hydrateSourcesMetadata(context)
         hostsEpoch += 1
     }
-    val downloadedSources = remember(allSources) {
+    // hostsEpoch is a key too: a finished download leaves the source list itself unchanged
+    val downloadedSources = remember(allSources, hostsEpoch) {
         allSources.filter { adBlocker.isHostsSourceDownloaded(it.url) }
     }
     val validSubscriptions = subscriptions.filter { url -> downloadedSources.any { it.url == url } }
+    val downloadScope = rememberCoroutineScope()
+    var downloadingName by remember { mutableStateOf<String?>(null) }
+    val latestSubscriptions by rememberUpdatedState(subscriptions)
+    val recommendedSources = com.webtoapp.core.adblock.AdBlocker.getPopularHostsSources().take(2)
+    val missingRecommended = recommendedSources.filter { source -> downloadedSources.none { it.url == source.url } }
+
+    // Download the recommended lists right here and select the ones that succeed
+    fun downloadRecommended() {
+        if (downloadingName != null) return
+        downloadScope.launch {
+            val added = mutableListOf<String>()
+            try {
+                for (source in missingRecommended) {
+                    downloadingName = source.name
+                    adBlocker.importHostsFromUrl(source.url, context, forceNetwork = true).fold(
+                        onSuccess = {
+                            adBlocker.saveHostsRules(context)
+                            added += source.url
+                        },
+                        onFailure = { error ->
+                            android.widget.Toast.makeText(
+                                context,
+                                "${Strings.importHostsFailed} (${source.name}): ${error.message}",
+                                android.widget.Toast.LENGTH_LONG
+                            ).show()
+                        }
+                    )
+                }
+                if (added.isNotEmpty()) {
+                    hostsEpoch += 1
+                    onSubscriptionsChange((latestSubscriptions + added).distinct())
+                }
+            } finally {
+                downloadingName = null
+            }
+        }
+    }
 
     EnhancedElevatedCard(modifier = Modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp)) {
@@ -631,6 +669,17 @@ fun AdBlockCard(
                                 }
                             }
                         }
+                    }
+
+                    if (missingRecommended.isNotEmpty()) {
+                        WtaButton(
+                            onClick = { downloadRecommended() },
+                            leadingIcon = Icons.Outlined.Download,
+                            text = "${Strings.download}: ${downloadingName ?: missingRecommended.joinToString(" + ") { it.name }}" +
+                                if (downloadingName != null) "…" else "",
+                            enabled = downloadingName == null,
+                            modifier = Modifier.fillMaxWidth()
+                        )
                     }
 
                     if (downloadedSources.isNotEmpty()) {
@@ -883,13 +932,18 @@ private fun CustomRulesSection(
                 value = newRule,
                 onValueChange = onNewRuleChange,
                 placeholder = Strings.adBlockRuleHint,
-                singleLine = true,
+                singleLine = false,
+                maxLines = 6,
                 modifier = Modifier.weight(1f)
             )
             WtaButton(
                 onClick = {
                     if (newRule.isNotBlank()) {
-                        onRulesChange(rules + newRule.trim())
+                        // A pasted list becomes one rule per line
+                        val added = newRule.lines()
+                            .map { it.trim() }
+                            .filter { it.isNotEmpty() && !it.startsWith("!") }
+                        onRulesChange((rules + added).distinct())
                         onNewRuleChange("")
                     }
                 },
