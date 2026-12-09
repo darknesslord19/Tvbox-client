@@ -74,6 +74,8 @@ fun defaultPenConfigs(): Map<PenType, PenConfig> = PenType.entries.associateWith
     if (type.isEraser) {
         val w = if (type == PenType.StrokeEraser) 50f else 30f
         PenConfig(penType = type, width = w, color = Color.LightGray)
+    } else if (type == PenType.Cover) {
+        PenConfig(penType = type, color = Color.Black)
     } else {
         PenConfig(penType = type)
     }

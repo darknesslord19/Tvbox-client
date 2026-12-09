@@ -49,6 +49,20 @@ object RectRenderer : Renderer {
     }
 }
 
+/** Fully opaque filled rectangle that hides whatever is underneath. */
+object CoverRenderer : Renderer {
+    override fun render(stroke: Stroke, canvas: Canvas, paint: Paint, now: Long) {
+        val pts = stroke.points
+        if (pts.size < 2) return
+        val (p0, p1) = pts[0] to pts[1]
+        val style = paint.style
+        paint.style = Paint.Style.FILL
+        paint.alpha = 255   // ignore pen and color alpha: nothing may show through
+        canvas.drawRect(minOf(p0.x, p1.x), minOf(p0.y, p1.y), maxOf(p0.x, p1.x), maxOf(p0.y, p1.y), paint)
+        paint.style = style
+    }
+}
+
 object OvalRenderer : Renderer {
     override fun render(stroke: Stroke, canvas: Canvas, paint: Paint, now: Long) {
         val pts = stroke.points
@@ -97,6 +111,17 @@ object SegmentHitTester : HitTester {
         val pts = stroke.points
         if (pts.size == 1) return distance(pts[0], point) <= radius
         return pts.zipWithNext().any { (a, b) -> distancePointToLineSegment(point, a, b) <= radius }
+    }
+}
+
+/** Hit anywhere inside the rectangle, not only on its edge. */
+object AreaHitTester : HitTester {
+    override fun hitTest(stroke: Stroke, point: Offset, radius: Float): Boolean {
+        val pts = stroke.points
+        if (pts.size < 2) return false
+        val p0 = pts[0]; val p1 = pts[1]
+        return point.x >= minOf(p0.x, p1.x) && point.x <= maxOf(p0.x, p1.x) &&
+                point.y >= minOf(p0.y, p1.y) && point.y <= maxOf(p0.y, p1.y)
     }
 }
 

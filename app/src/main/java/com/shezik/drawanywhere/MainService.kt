@@ -36,6 +36,7 @@ import androidx.compose.ui.platform.ComposeView
 import androidx.compose.ui.unit.round
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
+import com.shezik.drawanywhere.view.CoverOverlays
 import com.shezik.drawanywhere.view.DismissTargetView
 import com.shezik.drawanywhere.view.ToolbarLifecycleOwner
 import com.shezik.drawanywhere.view.canvas.NativeDrawCanvasView
@@ -44,6 +45,8 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 
@@ -63,6 +66,7 @@ class MainService : Service() {
     private lateinit var dismissTargetView: DismissTargetView
     private lateinit var preferencesManager: PreferencesManager
     private lateinit var viewModel: DrawViewModel
+    private lateinit var coverOverlays: CoverOverlays
     private val serviceScope = CoroutineScope(Dispatchers.Main + SupervisorJob())
 
     override fun onCreate() {
@@ -91,7 +95,12 @@ class MainService : Service() {
 
         // -------- Setup native canvas --------
         canvasView = NativeDrawCanvasView(this, drawController, viewModel)
-        drawController.onStrokesChanged = { canvasView.invalidate() }
+        coverOverlays = CoverOverlays(this, windowManager)
+        drawController.onStrokesChanged = {
+            canvasView.invalidate()
+            // Undo / redo / clear can be used while passthrough is on
+            syncCoverOverlays()
+        }
 
         val canvasParams = LayoutParams(
             LayoutParams.MATCH_PARENT,
@@ -151,6 +160,14 @@ class MainService : Service() {
             windowManager.updateViewLayout(toolbarView, toolbarParams)
         }
 
+        // Show or hide cover windows when passthrough / visibility changes
+        serviceScope.launch {
+            viewModel.uiState
+                .map { it.canvasPassthrough to it.canvasVisible }
+                .distinctUntilChanged()
+                .collect { syncCoverOverlays() }
+        }
+
         // Observe UI state changes
         serviceScope.launch {
             viewModel.uiState.collect { state ->
@@ -190,6 +207,28 @@ class MainService : Service() {
         isRunning = true
     }
 
+    private fun syncCoverOverlays() {
+        // Posted: the toolbar may be re-added below, which must not happen mid-click
+        canvasView.post {
+            if (!isRunning) return@post
+            val state = viewModel.uiState.value
+            if (!state.canvasPassthrough || !state.canvasVisible) {
+                coverOverlays.clear()
+            } else if (coverOverlays.show(drawController.strokeList, viewModel.viewport.value)) {
+                // Keep the dismiss target and toolbar above the cover windows
+                raise(dismissTargetView)
+                raise(toolbarView)
+            }
+        }
+    }
+
+    private fun raise(view: View) {
+        if (!view.isAttachedToWindow) return
+        val params = view.layoutParams
+        windowManager.removeViewImmediate(view)
+        windowManager.addView(view, params)
+    }
+
     private fun applyCanvasPassthrough(params: LayoutParams, passthrough: Boolean) {
         params.flags = if (passthrough)
             params.flags or LayoutParams.FLAG_NOT_TOUCHABLE
@@ -224,6 +263,7 @@ class MainService : Service() {
         super.onDestroy()
         isRunning = false
         serviceScope.cancel()
+        if (::coverOverlays.isInitialized) coverOverlays.clear()
         if (::toolbarView.isInitialized && toolbarView.isAttachedToWindow)
             windowManager.removeView(toolbarView)
         if (::canvasView.isInitialized && canvasView.isAttachedToWindow)
