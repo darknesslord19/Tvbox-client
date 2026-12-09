@@ -1,0 +1,274 @@
+package com.webtoapp.ui.components
+
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.*
+import androidx.compose.material.icons.outlined.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
+import coil.compose.AsyncImage
+import com.webtoapp.core.i18n.Strings
+import com.webtoapp.ui.design.WtaAlertDialog
+import com.webtoapp.ui.design.WtaIdleFloat
+import com.webtoapp.ui.design.WtaKawaiiBox
+import com.webtoapp.ui.design.WtaSectionDivider
+import com.webtoapp.ui.design.WtaSettingRow
+import com.webtoapp.ui.theme.ifDescriptionsShown
+import com.webtoapp.util.IconLibraryItem
+import com.webtoapp.util.IconLibraryStorage
+import kotlinx.coroutines.launch
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun IconLibraryDialog(
+    onDismiss: () -> Unit,
+    onSelectIcon: (String) -> Unit
+) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val icons by IconLibraryStorage.iconsFlow.collectAsState(initial = emptyList())
+    var showEditor by rememberSaveable { mutableStateOf(false) }
+
+    LaunchedEffect(Unit) {
+        IconLibraryStorage.initialize(context)
+    }
+
+    val uploadImageLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.PickVisualMedia()
+    ) { uri ->
+        if (uri != null) {
+            scope.launch {
+                val item = IconLibraryStorage.saveFromUri(context, uri)
+                if (item != null) {
+                    onSelectIcon(item.path)
+                } else {
+                    Toast.makeText(context, Strings.saveFailed, Toast.LENGTH_SHORT).show()
+                }
+            }
+        }
+    }
+
+    if (showEditor) {
+        MaterialIconEditorDialog(
+            onBack = { showEditor = false },
+            onIconSaved = onSelectIcon
+        )
+        return
+    }
+
+    Dialog(onDismissRequest = onDismiss) {
+        Surface(
+            shape = MaterialTheme.shapes.extraLarge,
+            color = MaterialTheme.colorScheme.surface,
+            tonalElevation = 6.dp,
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(
+                modifier = Modifier.padding(24.dp)
+            ) {
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Box(
+                            modifier = Modifier
+                                .size(40.dp)
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(MaterialTheme.colorScheme.primary.copy(alpha = 0.1f)),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(
+                                Icons.Outlined.Collections,
+                                null,
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(22.dp)
+                            )
+                        }
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Text(Strings.iconLibrary, style = MaterialTheme.typography.headlineSmall)
+                    }
+                    IconButton(onClick = onDismiss) {
+                        Icon(Icons.Default.Close, Strings.closeDialog)
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(8.dp))
+
+                OutlinedCard(
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    WtaSettingRow(
+                        title = Strings.createLibraryIcon,
+                        icon = Icons.Outlined.Brush,
+                        onClick = { showEditor = true }
+                    ) {
+                        Icon(Icons.Default.ChevronRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    WtaSectionDivider()
+                    WtaSettingRow(
+                        title = Strings.uploadToLibrary,
+                        subtitle = Strings.uploadToLibraryDesc.ifDescriptionsShown(),
+                        icon = Icons.Outlined.AddPhotoAlternate,
+                        onClick = {
+                            uploadImageLauncher.launch(
+                                PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+                            )
+                        }
+                    ) {
+                        Icon(Icons.Default.ChevronRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(16.dp))
+
+                if (icons.isEmpty()) {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(200.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            WtaIdleFloat {
+                                WtaKawaiiBox(modifier = Modifier.size(72.dp))
+                            }
+                            Spacer(modifier = Modifier.height(8.dp))
+                            Text(
+                                Strings.iconLibraryEmpty,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                } else {
+                    Text(
+                        "${Strings.savedIcons} (${icons.size})",
+                        style = MaterialTheme.typography.labelMedium
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+
+                    LazyVerticalGrid(
+                        columns = GridCells.Fixed(4),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(max = 300.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        items(icons, key = { it.id }) { icon ->
+                            IconGridItem(
+                                icon = icon,
+                                onClick = { onSelectIcon(icon.path) },
+                                onDelete = {
+                                    scope.launch {
+                                        IconLibraryStorage.delete(icon)
+                                    }
+                                },
+                                modifier = Modifier.animateItem(),
+                            )
+                        }
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(16.dp))
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.End
+                ) {
+                    TextButton(onClick = onDismiss) {
+                        Text(Strings.btnCancel)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun IconGridItem(
+    icon: IconLibraryItem,
+    onClick: () -> Unit,
+    onDelete: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var showDeleteConfirm by remember { mutableStateOf(false) }
+
+    Box(
+        modifier = modifier
+            .aspectRatio(1f)
+            .clip(RoundedCornerShape(12.dp))
+            .border(
+                1.dp,
+                MaterialTheme.colorScheme.outline.copy(alpha = 0.3f),
+                RoundedCornerShape(12.dp)
+            )
+    ) {
+        AsyncImage(
+            model = icon.path,
+            contentDescription = icon.name,
+            modifier = Modifier.fillMaxSize().clickable(role = Role.Button, onClick = onClick),
+            contentScale = ContentScale.Crop
+        )
+
+        IconButton(
+            onClick = { showDeleteConfirm = true },
+            modifier = Modifier
+                .align(Alignment.TopEnd)
+                .size(24.dp)
+        ) {
+            Icon(
+                Icons.Default.Close,
+                Strings.deleteAction,
+                modifier = Modifier.size(14.dp),
+                tint = MaterialTheme.colorScheme.error
+            )
+        }
+    }
+
+    if (showDeleteConfirm) {
+        WtaAlertDialog(
+            onDismissRequest = { showDeleteConfirm = false },
+            title = Strings.deleteIcon,
+            text = Strings.deleteIconConfirm,
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        onDelete()
+                        showDeleteConfirm = false
+                    }
+                ) {
+                    Text(Strings.deleteAction, color = MaterialTheme.colorScheme.error)
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDeleteConfirm = false }) {
+                    Text(Strings.btnCancel)
+                }
+            }
+        )
+    }
+}
