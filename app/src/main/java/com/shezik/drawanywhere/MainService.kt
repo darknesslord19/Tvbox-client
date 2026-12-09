@@ -222,11 +222,16 @@ class MainService : Service() {
             if (!isRunning) return@post
             val state = viewModel.uiState.value
             if (!state.canvasPassthrough || !state.canvasVisible) {
+                canvasView.hideBlurStrokes = false
                 coverOverlays.clear()
-            } else if (coverOverlays.show(drawController.strokeList, viewModel.viewport.value)) {
-                // Keep the dismiss target and toolbar above the cover windows
-                raise(dismissTargetView)
-                raise(toolbarView)
+            } else {
+                val shown = coverOverlays.show(drawController.strokeList, viewModel.viewport.value)
+                canvasView.hideBlurStrokes = shown
+                if (shown) {
+                    // Keep the dismiss target and toolbar above the cover windows
+                    raise(dismissTargetView)
+                    raise(toolbarView)
+                }
             }
         }
     }

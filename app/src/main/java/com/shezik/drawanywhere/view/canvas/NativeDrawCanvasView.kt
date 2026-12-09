@@ -25,6 +25,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.toArgb
 import com.shezik.drawanywhere.DrawController
 import com.shezik.drawanywhere.DrawViewModel
+import com.shezik.drawanywhere.model.PenType
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.cancel
@@ -45,6 +46,16 @@ class NativeDrawCanvasView(
         private const val HUD_TEXT_COLOR = 0xCC_FFFFFF.toInt()
         private const val HUD_BG_COLOR = 0x80_000000.toInt()
     }
+
+    /**
+     * Set while the blur windows are shown. The placeholder must not be drawn then,
+     * or the blur would only blur the gray box instead of the app behind it.
+     */
+    var hideBlurStrokes = false
+        set(value) {
+            field = value
+            invalidate()
+        }
 
     // ── Touch input (delegated) ───────────────────────────────────
 
@@ -123,6 +134,7 @@ class NativeDrawCanvasView(
         canvas.scale(vp.zoom, vp.zoom)
 
         for (stroke in drawController.strokeList) {
+            if (hideBlurStrokes && stroke.penType == PenType.Blur) continue
             stroke.render(canvas, pathPaint)
         }
         canvas.restore()

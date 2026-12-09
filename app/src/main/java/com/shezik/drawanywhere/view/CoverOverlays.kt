@@ -2,8 +2,11 @@ package com.shezik.drawanywhere.view
 
 import android.app.Dialog
 import android.content.Context
+import android.graphics.Bitmap
 import android.graphics.Color
 import android.graphics.PixelFormat
+import android.graphics.Shader
+import android.graphics.drawable.BitmapDrawable
 import android.graphics.drawable.ColorDrawable
 import android.os.Build
 import android.view.Gravity
@@ -18,6 +21,7 @@ import com.shezik.drawanywhere.model.Stroke
 import com.shezik.drawanywhere.view.canvas.CanvasViewport
 import kotlin.math.ceil
 import kotlin.math.floor
+import kotlin.random.Random
 
 /**
  * In passthrough mode the full-screen canvas is not touchable, and Android 12+ does not
@@ -85,7 +89,7 @@ class CoverOverlays(
         val dialog = Dialog(context, android.R.style.Theme_DeviceDefault_Dialog)
         dialog.requestWindowFeature(Window.FEATURE_NO_TITLE)
         dialog.setCancelable(false)
-        dialog.setContentView(View(context))
+        dialog.setContentView(View(context).apply { background = frostGrain() })
         val window = dialog.window!!
         window.setType(LayoutParams.TYPE_APPLICATION_OVERLAY)
         window.clearFlags(LayoutParams.FLAG_DIM_BEHIND)
@@ -110,6 +114,19 @@ class CoverOverlays(
         return { dialog.dismiss() }
     }
 
+    /** Tiled light and dark speckles that give the blur a frosted-glass texture. */
+    private fun frostGrain(): BitmapDrawable {
+        val random = Random(GRAIN_SEED)
+        val pixels = IntArray(GRAIN_SIZE_PX * GRAIN_SIZE_PX) {
+            val shade = if (random.nextBoolean()) 0x00FFFFFF else 0x00000000
+            (random.nextInt(GRAIN_MAX_ALPHA) shl 24) or shade
+        }
+        val bitmap = Bitmap.createBitmap(pixels, GRAIN_SIZE_PX, GRAIN_SIZE_PX, Bitmap.Config.ARGB_8888)
+        return BitmapDrawable(context.resources, bitmap).apply {
+            setTileModeXY(Shader.TileMode.REPEAT, Shader.TileMode.REPEAT)
+        }
+    }
+
     fun clear() {
         windows.forEach { it() }
         windows.clear()
@@ -118,6 +135,9 @@ class CoverOverlays(
     private companion object {
         const val OPAQUE = 0xFF000000.toInt()
         const val BLUR_RADIUS_PX = 120
-        const val BLUR_TINT = 0x55808080
+        const val BLUR_TINT = 0x40FFFFFF
+        const val GRAIN_SIZE_PX = 96
+        const val GRAIN_MAX_ALPHA = 60
+        const val GRAIN_SEED = 1
     }
 }
