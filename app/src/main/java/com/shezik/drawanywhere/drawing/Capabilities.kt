@@ -63,16 +63,13 @@ object CoverRenderer : Renderer {
     }
 }
 
-/**
- * What the canvas shows for a blur area while drawing. It is opaque so nothing leaks;
- * the live blur window replaces it in passthrough mode.
- */
-object BlurPlaceholderRenderer : Renderer {
-    private const val GRAY = 0xFF808080.toInt()
-
+/** Opaque frosted-glass rectangle. */
+object FrostedRenderer : Renderer {
     override fun render(stroke: Stroke, canvas: Canvas, paint: Paint, now: Long) {
-        paint.color = GRAY
-        CoverRenderer.render(stroke, canvas, paint, now)
+        val pts = stroke.points
+        if (pts.size < 2) return
+        val (p0, p1) = pts[0] to pts[1]
+        canvas.drawRect(minOf(p0.x, p1.x), minOf(p0.y, p1.y), maxOf(p0.x, p1.x), maxOf(p0.y, p1.y), FrostedGlass.paint)
     }
 }
 

@@ -12,7 +12,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.shezik.drawanywhere.R
 import com.shezik.drawanywhere.drawing.AreaHitTester
-import com.shezik.drawanywhere.drawing.BlurPlaceholderRenderer
+import com.shezik.drawanywhere.drawing.FrostedRenderer
 import com.shezik.drawanywhere.drawing.CoverRenderer
 import com.shezik.drawanywhere.drawing.EdgeHitTester
 import com.shezik.drawanywhere.drawing.FreehandTool
@@ -43,7 +43,7 @@ enum class PenType(
     Rectangle(R.string.rectangle, Icons.Default.CropSquare, RectRenderer, EdgeHitTester),
     Ellipse(R.string.ellipse, Icons.Default.RadioButtonUnchecked, OvalRenderer, EdgeHitTester),
     Cover(R.string.cover, Icons.Default.VisibilityOff, CoverRenderer, AreaHitTester),
-    Blur(R.string.blur, Icons.Default.BlurCircular, BlurPlaceholderRenderer, AreaHitTester),
+    Blur(R.string.blur, Icons.Default.BlurCircular, FrostedRenderer, AreaHitTester),
     StrokeEraser(R.string.stroke_eraser, InkEraser24Px, PenRenderer, SegmentHitTester, isEraser = true),
     PixelEraser(R.string.pixel_eraser, Icons.Default.BlurOn, PenRenderer, SegmentHitTester, isEraser = true);
 

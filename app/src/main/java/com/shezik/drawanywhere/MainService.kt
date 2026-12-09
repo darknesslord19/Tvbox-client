@@ -49,7 +49,6 @@ import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
-import java.util.function.Consumer
 
 class MainService : Service() {
     companion object {
@@ -68,7 +67,6 @@ class MainService : Service() {
     private lateinit var preferencesManager: PreferencesManager
     private lateinit var viewModel: DrawViewModel
     private lateinit var coverOverlays: CoverOverlays
-    private var blurListener: Consumer<Boolean>? = null
     private val serviceScope = CoroutineScope(Dispatchers.Main + SupervisorJob())
 
     override fun onCreate() {
@@ -162,13 +160,6 @@ class MainService : Service() {
             windowManager.updateViewLayout(toolbarView, toolbarParams)
         }
 
-        // Blur can be switched off at runtime; rebuild so areas fall back to black
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            val listener = Consumer<Boolean> { syncCoverOverlays() }
-            blurListener = listener
-            windowManager.addCrossWindowBlurEnabledListener(listener)
-        }
-
         // Show or hide cover windows when passthrough / visibility changes
         serviceScope.launch {
             viewModel.uiState
@@ -222,16 +213,11 @@ class MainService : Service() {
             if (!isRunning) return@post
             val state = viewModel.uiState.value
             if (!state.canvasPassthrough || !state.canvasVisible) {
-                canvasView.hideBlurStrokes = false
                 coverOverlays.clear()
-            } else {
-                val shown = coverOverlays.show(drawController.strokeList, viewModel.viewport.value)
-                canvasView.hideBlurStrokes = shown
-                if (shown) {
-                    // Keep the dismiss target and toolbar above the cover windows
-                    raise(dismissTargetView)
-                    raise(toolbarView)
-                }
+            } else if (coverOverlays.show(drawController.strokeList, viewModel.viewport.value)) {
+                // Keep the dismiss target and toolbar above the cover windows
+                raise(dismissTargetView)
+                raise(toolbarView)
             }
         }
     }
@@ -277,9 +263,6 @@ class MainService : Service() {
         super.onDestroy()
         isRunning = false
         serviceScope.cancel()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            blurListener?.let { windowManager.removeCrossWindowBlurEnabledListener(it) }
-        }
         if (::coverOverlays.isInitialized) coverOverlays.clear()
         if (::toolbarView.isInitialized && toolbarView.isAttachedToWindow)
             windowManager.removeView(toolbarView)

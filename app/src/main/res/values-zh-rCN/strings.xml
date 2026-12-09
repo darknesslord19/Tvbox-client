@@ -42,5 +42,5 @@
     <string name="copyright">© 2025–2026 shezik, 采用 AGPLv3 协议或其更高版本授权。</string>
     <string name="licenses">应用图标来自 Solar Icons, 采用 CC BY 4.0 协议授权。</string>
     <string name="cover">遮挡区域</string>
-    <string name="blur">模糊区域</string>
+    <string name="blur">磨砂玻璃</string>
 </resources>
