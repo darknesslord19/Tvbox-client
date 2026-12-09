@@ -1,6 +1,7 @@
 package com.shezik.drawanywhere.model
 
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.BlurCircular
 import androidx.compose.material.icons.filled.BlurOn
 import androidx.compose.material.icons.filled.VisibilityOff
 import androidx.compose.material.icons.filled.CropSquare
@@ -11,6 +12,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.shezik.drawanywhere.R
 import com.shezik.drawanywhere.drawing.AreaHitTester
+import com.shezik.drawanywhere.drawing.BlurPlaceholderRenderer
 import com.shezik.drawanywhere.drawing.CoverRenderer
 import com.shezik.drawanywhere.drawing.EdgeHitTester
 import com.shezik.drawanywhere.drawing.FreehandTool
@@ -41,6 +43,7 @@ enum class PenType(
     Rectangle(R.string.rectangle, Icons.Default.CropSquare, RectRenderer, EdgeHitTester),
     Ellipse(R.string.ellipse, Icons.Default.RadioButtonUnchecked, OvalRenderer, EdgeHitTester),
     Cover(R.string.cover, Icons.Default.VisibilityOff, CoverRenderer, AreaHitTester),
+    Blur(R.string.blur, Icons.Default.BlurCircular, BlurPlaceholderRenderer, AreaHitTester),
     StrokeEraser(R.string.stroke_eraser, InkEraser24Px, PenRenderer, SegmentHitTester, isEraser = true),
     PixelEraser(R.string.pixel_eraser, Icons.Default.BlurOn, PenRenderer, SegmentHitTester, isEraser = true);
 
@@ -48,7 +51,7 @@ enum class PenType(
 
     fun createTool(ctx: ToolContext): StrokeTool = when (this) {
         Pen, Laser -> FreehandTool(ctx)
-        Rectangle, Ellipse, Cover -> ShapeTool(ctx)
+        Rectangle, Ellipse, Cover, Blur -> ShapeTool(ctx)
         StrokeEraser -> StrokeEraserTool(ctx)
         PixelEraser -> PixelEraserTool(ctx)
     }

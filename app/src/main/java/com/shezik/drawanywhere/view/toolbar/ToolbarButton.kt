@@ -106,15 +106,15 @@ internal fun createAllToolbarButtons(
         contentDescription = stringResource(R.string.tool_controls),
         popupPages = listOf(
             { PenTypeSelector(currentPenType = uiState.currentPenType, onPenTypeSwitch = onPenTypeSwitch) },
-            { PenControls(penConfig = uiState.currentPenConfig, onStrokeWidthChange = onStrokeWidthChange, onAlphaChange = onAlphaChange, alphaEnabled = !uiState.currentPenType.isEraser && uiState.currentPenType != PenType.Cover) }
+            { PenControls(penConfig = uiState.currentPenConfig, onStrokeWidthChange = onStrokeWidthChange, onAlphaChange = onAlphaChange, alphaEnabled = !uiState.currentPenType.isEraser && uiState.currentPenType != PenType.Cover && uiState.currentPenType != PenType.Blur) }
         )
     ),
     ToolbarButton(
         id = "color_picker",
         icon = Icons.Default.Palette,
-        color = if (!uiState.currentPenType.isEraser) uiState.currentPenConfig.color else null,
+        color = if (!uiState.currentPenType.isEraser && uiState.currentPenType != PenType.Blur) uiState.currentPenConfig.color else null,
         contentDescription = stringResource(R.string.color_picker),
-        isEnabled = !uiState.currentPenType.isEraser,
+        isEnabled = !uiState.currentPenType.isEraser && uiState.currentPenType != PenType.Blur,
         popupPages = listOf(
             { ColorPicker(
                 selectedColor = uiState.currentPenConfig.color,

@@ -63,6 +63,19 @@ object CoverRenderer : Renderer {
     }
 }
 
+/**
+ * What the canvas shows for a blur area while drawing. It is opaque so nothing leaks;
+ * the live blur window replaces it in passthrough mode.
+ */
+object BlurPlaceholderRenderer : Renderer {
+    private const val GRAY = 0xFF808080.toInt()
+
+    override fun render(stroke: Stroke, canvas: Canvas, paint: Paint, now: Long) {
+        paint.color = GRAY
+        CoverRenderer.render(stroke, canvas, paint, now)
+    }
+}
+
 object OvalRenderer : Renderer {
     override fun render(stroke: Stroke, canvas: Canvas, paint: Paint, now: Long) {
         val pts = stroke.points
