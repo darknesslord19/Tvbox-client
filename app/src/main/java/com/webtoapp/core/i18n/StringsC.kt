@@ -8,7 +8,7 @@ object StringsC {
 
     val tagAuto: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动"
-        AppLanguage.ENGLISH -> "Auto"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto"
         AppLanguage.ARABIC -> "تلقائي"
         AppLanguage.PORTUGUESE -> "Automático"
         AppLanguage.SPANISH -> "Automático"
@@ -21,7 +21,7 @@ object StringsC {
 
     val builtinMediaDownloader: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体下载"
-        AppLanguage.ENGLISH -> "Media Downloader"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media Downloader"
         AppLanguage.ARABIC -> "تحميل الوسائط"
         AppLanguage.PORTUGUESE -> "Download de Mídia"
         AppLanguage.SPANISH -> "Descarga de Medios"
@@ -33,7 +33,7 @@ object StringsC {
     }
     val builtinMediaDownloaderDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动检测并下载网页视频、图片。支持 YouTube、B站、抖音、小红书、Instagram、Facebook、TikTok，以及通用网页视频检测"
-        AppLanguage.ENGLISH -> "Auto-detect and download web videos and images. Supports YouTube, Bilibili, Douyin, Xiaohongshu, Instagram, Facebook, TikTok, and generic web video detection"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-detect and download web videos and images. Supports YouTube, Bilibili, Douyin, Xiaohongshu, Instagram, Facebook, TikTok, and generic web video detection"
         AppLanguage.ARABIC -> "الكشف التلقائي وتحميل فيديوهات وصور الويب. يدعم يوتيوب وبيليبيلي ودوين وشياوهونغشو وإنستغرام وفيسبوك وتيك توك والكشف العام عن الفيديو"
         AppLanguage.PORTUGUESE -> "Detectar e baixar automaticamente vídeos e imagens da web. Suporta YouTube, Bilibili, Douyin, Xiaohongshu, Instagram, Facebook, TikTok, e detecção genérica de vídeos web"
         AppLanguage.SPANISH -> "Detectar y descargar automáticamente vídeos e imágenes web. Soporta YouTube, Bilibili, Douyin, Xiaohongshu, Instagram, Facebook, TikTok, y detección genérica de vídeos web"
@@ -45,7 +45,7 @@ object StringsC {
     }
     val builtinVideoEnhancer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频增强"
-        AppLanguage.ENGLISH -> "Video Enhancer"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Video Enhancer"
         AppLanguage.ARABIC -> "تحسين الفيديو"
         AppLanguage.PORTUGUESE -> "Aprimoramento de Vídeo"
         AppLanguage.SPANISH -> "Mejora de Vídeo"
@@ -57,7 +57,7 @@ object StringsC {
     }
     val builtinVideoEnhancerDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "倍速播放、画中画、循环、跳转，以及 YouTube 净化"
-        AppLanguage.ENGLISH -> "Playback speed, picture-in-picture, loop, seek, plus YouTube cleanup"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Playback speed, picture-in-picture, loop, seek, plus YouTube cleanup"
         AppLanguage.ARABIC -> "سرعة التشغيل، صورة داخل صورة، تكرار، انتقال، بالإضافة إلى تنظيف يوتيوب"
         AppLanguage.PORTUGUESE -> "Velocidade de reprodução, picture-in-picture, loop, busca, além da limpeza do YouTube"
         AppLanguage.SPANISH -> "Velocidad de reproducción, imagen en imagen, bucle, salto, más limpieza de YouTube"
@@ -69,7 +69,7 @@ object StringsC {
     }
     val builtinWebAnalyzer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页分析"
-        AppLanguage.ENGLISH -> "Web Analyzer"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Web Analyzer"
         AppLanguage.ARABIC -> "محلل الويب"
         AppLanguage.PORTUGUESE -> "Analisador Web"
         AppLanguage.SPANISH -> "Analizador Web"
@@ -81,7 +81,7 @@ object StringsC {
     }
     val builtinWebAnalyzerDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看页面信息、加载性能和元素统计"
-        AppLanguage.ENGLISH -> "Inspect page info, load performance and element statistics"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Inspect page info, load performance and element statistics"
         AppLanguage.ARABIC -> "فحص معلومات الصفحة وأداء التحميل وإحصاءات العناصر"
         AppLanguage.PORTUGUESE -> "Inspecionar informações da página, desempenho de carregamento e estatísticas de elementos"
         AppLanguage.SPANISH -> "Inspeccionar información de la página, rendimiento de carga y estadísticas de elementos"
@@ -93,7 +93,7 @@ object StringsC {
     }
     val builtinFindInPage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页内查找"
-        AppLanguage.ENGLISH -> "Find in Page"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Find in Page"
         AppLanguage.ARABIC -> "بحث في الصفحة"
         AppLanguage.PORTUGUESE -> "Encontrar na Página"
         AppLanguage.SPANISH -> "Buscar en la Página"
@@ -105,7 +105,7 @@ object StringsC {
     }
     val builtinFindInPageDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "像浏览器一样在当前页面搜索关键词，支持高亮、上一个和下一个"
-        AppLanguage.ENGLISH -> "Search the current page like a browser, with highlight, previous and next"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search the current page like a browser, with highlight, previous and next"
         AppLanguage.ARABIC -> "ابحث في الصفحة الحالية مثل المتصفح، مع التمييز والتنقل بين النتائج"
         AppLanguage.PORTUGUESE -> "Pesquisar a página atual como um navegador, com destaque, anterior e próximo"
         AppLanguage.SPANISH -> "Buscar en la página actual como un navegador, con resaltado, anterior y siguiente"
@@ -117,7 +117,7 @@ object StringsC {
     }
     val builtinDarkMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深色模式"
-        AppLanguage.ENGLISH -> "Dark Mode"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark Mode"
         AppLanguage.ARABIC -> "الوضع الداكن"
         AppLanguage.PORTUGUESE -> "Modo Escuro"
         AppLanguage.SPANISH -> "Modo Oscuro"
@@ -129,7 +129,7 @@ object StringsC {
     }
     val builtinDarkModeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "智能反色，适用于任意页面，可从工具栏或面板开关"
-        AppLanguage.ENGLISH -> "Smart inversion for any page. Toggle from the toolbar or the panel"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Smart inversion for any page. Toggle from the toolbar or the panel"
         AppLanguage.ARABIC -> "عكس ذكي لأي صفحة. التبديل من شريط الأدوات أو اللوحة"
         AppLanguage.PORTUGUESE -> "Inversão inteligente para qualquer página. Alterne pela barra de ferramentas ou pelo painel"
         AppLanguage.SPANISH -> "Inversión inteligente para cualquier página. Actívalo desde la barra o el panel"
@@ -141,7 +141,7 @@ object StringsC {
     }
     val builtinPrivacyProtection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "隐私保护"
-        AppLanguage.ENGLISH -> "Privacy Protection"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Privacy Protection"
         AppLanguage.ARABIC -> "حماية الخصوصية"
         AppLanguage.PORTUGUESE -> "Proteção de Privacidade"
         AppLanguage.SPANISH -> "Protección de Privacidad"
@@ -153,7 +153,7 @@ object StringsC {
     }
     val builtinPrivacyProtectionDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "阻止追踪、模糊指纹信号，退出时清除 Cookie"
-        AppLanguage.ENGLISH -> "Block trackers, blur fingerprint signals, clear cookies on exit"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Block trackers, blur fingerprint signals, clear cookies on exit"
         AppLanguage.ARABIC -> "حظر المتعقبات، طمس إشارات البصمة، مسح ملفات تعريف الارتباط عند الخروج"
         AppLanguage.PORTUGUESE -> "Bloquear rastreadores, ofuscar sinais de impressão digital, limpar cookies ao sair"
         AppLanguage.SPANISH -> "Bloquear rastreadores, difuminar señales de huella digital, borrar cookies al salir"
@@ -165,7 +165,7 @@ object StringsC {
     }
     val builtinContentEnhancer: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内容增强"
-        AppLanguage.ENGLISH -> "Content Enhancer"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Content Enhancer"
         AppLanguage.ARABIC -> "تحسين المحتوى"
         AppLanguage.PORTUGUESE -> "Aprimoramento de Conteúdo"
         AppLanguage.SPANISH -> "Mejora de Contenido"
@@ -177,7 +177,7 @@ object StringsC {
     }
     val builtinContentEnhancerDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "解除复制限制，复制页面文本或 HTML，快速滚到顶部或底部"
-        AppLanguage.ENGLISH -> "Unlock copy, copy page text or HTML, jump to the top or bottom"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unlock copy, copy page text or HTML, jump to the top or bottom"
         AppLanguage.ARABIC -> "إلغاء قيود النسخ، نسخ نص الصفحة أو HTML، الانتقال إلى الأعلى أو الأسفل"
         AppLanguage.PORTUGUESE -> "Liberar cópia, copiar texto ou HTML da página, ir ao topo ou ao fim"
         AppLanguage.SPANISH -> "Desbloquear copia, copiar texto o HTML de la página, ir al inicio o al final"
@@ -189,7 +189,7 @@ object StringsC {
     }
     val builtinElementBlocker: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "元素屏蔽器"
-        AppLanguage.ENGLISH -> "Element Blocker"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Element Blocker"
         AppLanguage.ARABIC -> "مانع العناصر"
         AppLanguage.PORTUGUESE -> "Bloqueador de Elementos"
         AppLanguage.SPANISH -> "Bloqueador de Elementos"
@@ -201,7 +201,7 @@ object StringsC {
     }
     val builtinElementBlockerDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "单击选择、双击屏蔽烦人元素，规则按网站保存"
-        AppLanguage.ENGLISH -> "Click to select, double-click to hide elements. Rules persist per site"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Click to select, double-click to hide elements. Rules persist per site"
         AppLanguage.ARABIC -> "انقر للتحديد، انقر مرتين لإخفاء العناصر. تُحفظ القواعد لكل موقع"
         AppLanguage.PORTUGUESE -> "Clique para selecionar, clique duplo para ocultar. As regras persistem por site"
         AppLanguage.SPANISH -> "Clic para seleccionar, doble clic para ocultar. Las reglas se conservan por sitio"
@@ -214,7 +214,7 @@ object StringsC {
 
     val builtinPageMenu: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面菜单"
-        AppLanguage.ENGLISH -> "Page Menu"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Page Menu"
         AppLanguage.ARABIC -> "قائمة الصفحة"
         AppLanguage.PORTUGUESE -> "Menu da Página"
         AppLanguage.SPANISH -> "Menú de la Página"
@@ -226,7 +226,7 @@ object StringsC {
     }
     val builtinPageMenuDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浮动页面工具：刷新、前进后退、跳转网址、分享链接、外部打开、清除数据、隐藏菜单、退出"
-        AppLanguage.ENGLISH -> "Floating page tools: refresh, back/forward, jump to a URL, share, open externally, clear data, hide menu, exit"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating page tools: refresh, back/forward, jump to a URL, share, open externally, clear data, hide menu, exit"
         AppLanguage.ARABIC -> "أدوات صفحة عائمة: تحديث، رجوع/تقدم، الانتقال إلى رابط، مشاركة، فتح خارجيًا، مسح البيانات، إخفاء القائمة، خروج"
         AppLanguage.PORTUGUESE -> "Ferramentas flutuantes: atualizar, voltar/avançar, ir a um URL, compartilhar, abrir externamente, limpar dados, ocultar menu, sair"
         AppLanguage.SPANISH -> "Herramientas flotantes: actualizar, atrás/adelante, ir a una URL, compartir, abrir externamente, borrar datos, ocultar menú, salir"
@@ -239,7 +239,7 @@ object StringsC {
 
     val builtinUrlSwitcher: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网址切换"
-        AppLanguage.ENGLISH -> "URL Switcher"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "URL Switcher"
         AppLanguage.ARABIC -> "تبديل الروابط"
         AppLanguage.PORTUGUESE -> "Alternar URL"
         AppLanguage.SPANISH -> "Cambiar URL"
@@ -251,7 +251,7 @@ object StringsC {
     }
     val builtinUrlSwitcherDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存网址并在任意应用里切换，不占用页面高度"
-        AppLanguage.ENGLISH -> "Save URLs and switch between them in any app without taking page space"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save URLs and switch between them in any app without taking page space"
         AppLanguage.ARABIC -> "احفظ الروابط وبدّل بينها في أي تطبيق دون شغل الصفحة"
         AppLanguage.PORTUGUESE -> "Salve URLs e alterne entre eles em qualquer app sem ocupar a página"
         AppLanguage.SPANISH -> "Guarda URLs y cámbiate entre ellas en cualquier app sin ocupar la página"
@@ -292,7 +292,7 @@ object StringsC {
 
     val lrcThemeDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认"
-        AppLanguage.ENGLISH -> "Default"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default"
         AppLanguage.ARABIC -> "افتراضي"
         AppLanguage.PORTUGUESE -> "Padrão"
         AppLanguage.SPANISH -> "Predeterminado"
@@ -304,7 +304,7 @@ object StringsC {
     }
     val lrcThemeKaraoke: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "卡拉OK"
-        AppLanguage.ENGLISH -> "Karaoke"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Karaoke"
         AppLanguage.ARABIC -> "كاريوكي"
         AppLanguage.PORTUGUESE -> "Karaokê"
         AppLanguage.SPANISH -> "Karaoke"
@@ -316,7 +316,7 @@ object StringsC {
     }
     val lrcThemeNeon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "霓虹"
-        AppLanguage.ENGLISH -> "Neon"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Neon"
         AppLanguage.ARABIC -> "نيون"
         AppLanguage.PORTUGUESE -> "Neon"
         AppLanguage.SPANISH -> "Neón"
@@ -328,7 +328,7 @@ object StringsC {
     }
     val lrcThemeMinimal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "极简"
-        AppLanguage.ENGLISH -> "Minimal"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minimal"
         AppLanguage.ARABIC -> "بسيط"
         AppLanguage.PORTUGUESE -> "Minimalista"
         AppLanguage.SPANISH -> "Minimalista"
@@ -340,7 +340,7 @@ object StringsC {
     }
     val lrcThemeClassic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "经典"
-        AppLanguage.ENGLISH -> "Classic"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Classic"
         AppLanguage.ARABIC -> "كلاسيكي"
         AppLanguage.PORTUGUESE -> "Clássico"
         AppLanguage.SPANISH -> "Clásico"
@@ -352,7 +352,7 @@ object StringsC {
     }
     val lrcThemeDark: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暗夜"
-        AppLanguage.ENGLISH -> "Dark"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark"
         AppLanguage.ARABIC -> "داكن"
         AppLanguage.PORTUGUESE -> "Escuro"
         AppLanguage.SPANISH -> "Oscuro"
@@ -364,7 +364,7 @@ object StringsC {
     }
     val lrcThemeRomantic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浪漫"
-        AppLanguage.ENGLISH -> "Romantic"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Romantic"
         AppLanguage.ARABIC -> "رومانسي"
         AppLanguage.PORTUGUESE -> "Romântico"
         AppLanguage.SPANISH -> "Romántico"
@@ -376,7 +376,7 @@ object StringsC {
     }
     val lrcThemeEnergetic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "活力"
-        AppLanguage.ENGLISH -> "Energetic"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Energetic"
         AppLanguage.ARABIC -> "نشط"
         AppLanguage.PORTUGUESE -> "Energético"
         AppLanguage.SPANISH -> "Enérgico"
@@ -389,7 +389,7 @@ object StringsC {
 
     val featureAgent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Agent"
-        AppLanguage.ENGLISH -> "Agent"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Agent"
         AppLanguage.ARABIC -> "Agent"
         AppLanguage.PORTUGUESE -> "Agent"
         AppLanguage.SPANISH -> "Agent"
@@ -401,7 +401,7 @@ object StringsC {
     }
     val featureAgentDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用 AI 直接构建网页、模块、应用 — 在手机上"
-        AppLanguage.ENGLISH -> "Build pages, modules, and apps with AI — directly on your phone"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build pages, modules, and apps with AI — directly on your phone"
         AppLanguage.ARABIC -> "بناء الصفحات والوحدات والتطبيقات باستخدام الذكاء الاصطناعي — مباشرة على هاتفك"
         AppLanguage.PORTUGUESE -> "Crie páginas, módulos e apps com IA — diretamente no seu telefone"
         AppLanguage.SPANISH -> "Crea páginas, módulos y apps con IA — directamente en tu teléfono"
@@ -413,7 +413,7 @@ object StringsC {
     }
     val featureAgentImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Agent（图像）"
-        AppLanguage.ENGLISH -> "Agent (Image)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Agent (Image)"
         AppLanguage.ARABIC -> "Agent (صورة)"
         AppLanguage.PORTUGUESE -> "Agent (Imagem)"
         AppLanguage.SPANISH -> "Agent (Imagen)"
@@ -425,7 +425,7 @@ object StringsC {
     }
     val featureAgentImageDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在 Agent 会话中生成、查看、迭代图像"
-        AppLanguage.ENGLISH -> "Generate, view, and iterate on images during Agent sessions"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Generate, view, and iterate on images during Agent sessions"
         AppLanguage.ARABIC -> "إنشاء الصور وعرضها وتحسينها أثناء جلسات Agent"
         AppLanguage.PORTUGUESE -> "Gerar, visualizar e iterar imagens durante sessões do Agent"
         AppLanguage.SPANISH -> "Generar, ver e iterar imágenes durante sesiones de Agent"
@@ -437,7 +437,7 @@ object StringsC {
     }
     val featureModuleDev: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模块开发"
-        AppLanguage.ENGLISH -> "Module Development"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Module Development"
         AppLanguage.ARABIC -> "تطوير الوحدات"
         AppLanguage.PORTUGUESE -> "Desenvolvimento de Módulos"
         AppLanguage.SPANISH -> "Desarrollo de Módulos"
@@ -449,7 +449,7 @@ object StringsC {
     }
     val featureModuleDevDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI Agent 辅助开发扩展模块"
-        AppLanguage.ENGLISH -> "AI Agent-assisted extension module development"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI Agent-assisted extension module development"
         AppLanguage.ARABIC -> "تطوير وحدات الامتداد بمساعدة وكيل الذكاء الاصطناعي"
         AppLanguage.PORTUGUESE -> "Desenvolvimento de módulos de extensão assistido por Agente de IA"
         AppLanguage.SPANISH -> "Desarrollo de módulos de extensión asistido por Agente de IA"
@@ -461,7 +461,7 @@ object StringsC {
     }
     val featureLrcGen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "歌词生成"
-        AppLanguage.ENGLISH -> "LRC Generation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "LRC Generation"
         AppLanguage.ARABIC -> "إنشاء كلمات الأغاني"
         AppLanguage.PORTUGUESE -> "Geração de LRC"
         AppLanguage.SPANISH -> "Generación de LRC"
@@ -473,7 +473,7 @@ object StringsC {
     }
     val featureLrcGenDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI 生成 LRC 歌词文件"
-        AppLanguage.ENGLISH -> "AI-generated LRC lyrics files"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI-generated LRC lyrics files"
         AppLanguage.ARABIC -> "ملفات كلمات LRC بالذكاء الاصطناعي"
         AppLanguage.PORTUGUESE -> "Arquivos de letras LRC gerados por IA"
         AppLanguage.SPANISH -> "Archivos de letras LRC generados por IA"
@@ -485,7 +485,7 @@ object StringsC {
     }
     val featureTranslate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "翻译"
-        AppLanguage.ENGLISH -> "Translation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Translation"
         AppLanguage.ARABIC -> "ترجمة"
         AppLanguage.PORTUGUESE -> "Tradução"
         AppLanguage.SPANISH -> "Traducción"
@@ -497,7 +497,7 @@ object StringsC {
     }
     val featureTranslateDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页内容翻译"
-        AppLanguage.ENGLISH -> "Web content translation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Web content translation"
         AppLanguage.ARABIC -> "ترجمة محتوى الويب"
         AppLanguage.PORTUGUESE -> "Tradução de conteúdo web"
         AppLanguage.SPANISH -> "Traducción de contenido web"
@@ -509,7 +509,7 @@ object StringsC {
     }
     val featureGeneral: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通用对话"
-        AppLanguage.ENGLISH -> "General Chat"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "General Chat"
         AppLanguage.ARABIC -> "محادثة عامة"
         AppLanguage.PORTUGUESE -> "Chat Geral"
         AppLanguage.SPANISH -> "Chat General"
@@ -521,7 +521,7 @@ object StringsC {
     }
     val featureGeneralDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通用 AI 对话功能"
-        AppLanguage.ENGLISH -> "General AI chat functionality"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "General AI chat functionality"
         AppLanguage.ARABIC -> "وظيفة محادثة الذكاء الاصطناعي العامة"
         AppLanguage.PORTUGUESE -> "Funcionalidade geral de chat com IA"
         AppLanguage.SPANISH -> "Funcionalidad general de chat con IA"
@@ -534,7 +534,7 @@ object StringsC {
 
     val capabilityText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文本生成"
-        AppLanguage.ENGLISH -> "Text Generation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Text Generation"
         AppLanguage.ARABIC -> "إنشاء النص"
         AppLanguage.PORTUGUESE -> "Geração de Texto"
         AppLanguage.SPANISH -> "Generación de Texto"
@@ -546,7 +546,7 @@ object StringsC {
     }
     val capabilityTextDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "基础文本对话和生成"
-        AppLanguage.ENGLISH -> "Basic text dialogue and generation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Basic text dialogue and generation"
         AppLanguage.ARABIC -> "حوار وإنشاء النص الأساسي"
         AppLanguage.PORTUGUESE -> "Diálogo e geração de texto básicos"
         AppLanguage.SPANISH -> "Diálogo y generación de texto básicos"
@@ -558,7 +558,7 @@ object StringsC {
     }
     val capabilityMultimodal: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "多模态"
-        AppLanguage.ENGLISH -> "Multimodal"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Multimodal"
         AppLanguage.ARABIC -> "متعدد الوسائط"
         AppLanguage.PORTUGUESE -> "Multimodal"
         AppLanguage.SPANISH -> "Multimodal"
@@ -570,7 +570,7 @@ object StringsC {
     }
     val capabilityMultimodalDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "支持文本、图像、音频等多种输入"
-        AppLanguage.ENGLISH -> "Supports text, image, audio and other input modalities"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Supports text, image, audio and other input modalities"
         AppLanguage.ARABIC -> "يدعم النص والصور والصوت وغيرها من أنواع الإدخال"
         AppLanguage.PORTUGUESE -> "Suporta texto, imagem, áudio e outras modalidades de entrada"
         AppLanguage.SPANISH -> "Soporta texto, imagen, audio y otras modalidades de entrada"
@@ -582,7 +582,7 @@ object StringsC {
     }
     val modelCategory: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型分类"
-        AppLanguage.ENGLISH -> "Model Category"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Model Category"
         AppLanguage.ARABIC -> "فئة النموذج"
         AppLanguage.PORTUGUESE -> "Categoria de Modelo"
         AppLanguage.SPANISH -> "Categoría de Modelo"
@@ -594,7 +594,7 @@ object StringsC {
     }
     val multimodalModel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "多模态模型"
-        AppLanguage.ENGLISH -> "Multimodal Model"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Multimodal Model"
         AppLanguage.ARABIC -> "نموذج متعدد الوسائط"
         AppLanguage.PORTUGUESE -> "Modelo Multimodal"
         AppLanguage.SPANISH -> "Modelo Multimodal"
@@ -606,7 +606,7 @@ object StringsC {
     }
     val multimodalModelDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "支持文本、图像、音频等多种输入"
-        AppLanguage.ENGLISH -> "Supports text, image, audio and other input modalities"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Supports text, image, audio and other input modalities"
         AppLanguage.ARABIC -> "يدعم النص والصور والصوت وغيرها من أنواع الإدخال"
         AppLanguage.PORTUGUESE -> "Suporta texto, imagem, áudio e outras modalidades de entrada"
         AppLanguage.SPANISH -> "Soporta texto, imagen, audio y otras modalidades de entrada"
@@ -618,7 +618,7 @@ object StringsC {
     }
     val capabilityImageGen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图像生成"
-        AppLanguage.ENGLISH -> "Image Generation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image Generation"
         AppLanguage.ARABIC -> "إنشاء الصور"
         AppLanguage.PORTUGUESE -> "Geração de Imagem"
         AppLanguage.SPANISH -> "Generación de Imágenes"
@@ -630,7 +630,7 @@ object StringsC {
     }
     val capabilityImageGenDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "生成图像和图标"
-        AppLanguage.ENGLISH -> "Generate images and icons"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Generate images and icons"
         AppLanguage.ARABIC -> "إنشاء الصور والأيقونات"
         AppLanguage.PORTUGUESE -> "Gerar imagens e ícones"
         AppLanguage.SPANISH -> "Generar imágenes e iconos"
@@ -643,7 +643,7 @@ object StringsC {
 
     val allowSkip: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许点击跳过"
-        AppLanguage.ENGLISH -> "Allow Skip"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow Skip"
         AppLanguage.ARABIC -> "السماح بالتخطي"
         AppLanguage.PORTUGUESE -> "Permitir Pular"
         AppLanguage.SPANISH -> "Permitir Saltar"
@@ -656,7 +656,7 @@ object StringsC {
 
     val splashShowCountdownLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示倒计时"
-        AppLanguage.ENGLISH -> "Show countdown"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show countdown"
         AppLanguage.ARABIC -> "إظهار العد التنازلي"
         AppLanguage.PORTUGUESE -> "Mostrar contagem regressiva"
         AppLanguage.SPANISH -> "Mostrar cuenta atrás"
@@ -669,7 +669,7 @@ object StringsC {
 
     val splashShowCountdownHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在启动画面右上角显示剩余秒数"
-        AppLanguage.ENGLISH -> "Show remaining seconds in the top-right corner of the splash screen"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show remaining seconds in the top-right corner of the splash screen"
         AppLanguage.ARABIC -> "عرض الثواني المتبقية في الزاوية العلوية اليمنى لشاشة البداية"
         AppLanguage.PORTUGUESE -> "Mostrar segundos restantes no canto superior direito da tela inicial"
         AppLanguage.SPANISH -> "Mostrar los segundos restantes en la esquina superior derecha de la pantalla de inicio"
@@ -682,7 +682,7 @@ object StringsC {
 
     val allowSkipHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户可点击屏幕跳过启动画面"
-        AppLanguage.ENGLISH -> "User can tap screen to skip splash"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "User can tap screen to skip splash"
         AppLanguage.ARABIC -> "يمكن للمستخدم النقر على الشاشة لتخطي شاشة البداية"
         AppLanguage.PORTUGUESE -> "O usuário pode tocar na tela para pular a splash"
         AppLanguage.SPANISH -> "El usuario puede tocar la pantalla para saltar la splash"
@@ -695,6 +695,7 @@ object StringsC {
 
     val showTranslateButton: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示翻译按钮"
+        AppLanguage.TURKISH -> "Çeviri Düğmesini Göster"
         AppLanguage.ENGLISH -> "Show Translate Button"
         AppLanguage.ARABIC -> "إظهار زر الترجمة"
         AppLanguage.PORTUGUESE -> "Mostrar Botão de Tradução"
@@ -708,6 +709,7 @@ object StringsC {
 
     val showTranslateButtonHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在页面右下角显示可拖拽的翻译悬浮按钮"
+        AppLanguage.TURKISH -> "Sağ altta sürüklenebilir bir çeviri düğmesi gösterir"
         AppLanguage.ENGLISH -> "Show a draggable translate FAB at bottom right"
         AppLanguage.ARABIC -> "إظهار زر ترجمة عائم قابل للسحب في أسفل اليمين"
         AppLanguage.PORTUGUESE -> "Mostrar um FAB de tradução arrastável no canto inferior direito"
@@ -721,6 +723,7 @@ object StringsC {
 
     val translateEngine: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "翻译引擎"
+        AppLanguage.TURKISH -> "Çeviri Motoru"
         AppLanguage.ENGLISH -> "Translation Engine"
         AppLanguage.ARABIC -> "محرك الترجمة"
         AppLanguage.PORTUGUESE -> "Motor de Tradução"
@@ -734,6 +737,7 @@ object StringsC {
 
     val autoTranslateOnLoad: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面加载后自动翻译"
+        AppLanguage.TURKISH -> "Yüklenince Otomatik Çevir"
         AppLanguage.ENGLISH -> "Auto Translate on Load"
         AppLanguage.ARABIC -> "ترجمة تلقائية عند التحميل"
         AppLanguage.PORTUGUESE -> "Tradução Automática ao Carregar"
@@ -747,6 +751,7 @@ object StringsC {
 
     val autoTranslateOnLoadHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面加载完成后自动执行翻译，无需手动点击按钮"
+        AppLanguage.TURKISH -> "Sayfa yüklenince dokunmaya gerek kalmadan otomatik çevirir"
         AppLanguage.ENGLISH -> "Automatically translate after page loads without manual click"
         AppLanguage.ARABIC -> "ترجمة تلقائية بعد تحميل الصفحة بدون نقر يدوي"
         AppLanguage.PORTUGUESE -> "Traduzir automaticamente após o carregamento da página sem clique manual"
@@ -760,7 +765,7 @@ object StringsC {
 
     val displayCutoutModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "刘海 / 挖孔区域"
-        AppLanguage.ENGLISH -> "Display cutout"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Display cutout"
         AppLanguage.ARABIC -> "تجنب منطقة القطع في الشاشة"
         AppLanguage.PORTUGUESE -> "Área do entalhe da tela"
         AppLanguage.SPANISH -> "Área del notch de pantalla"
@@ -773,7 +778,7 @@ object StringsC {
 
     val displayCutoutModeShortEdges: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "延伸到刘海区"
-        AppLanguage.ENGLISH -> "Extend into cutout"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extend into cutout"
         AppLanguage.ARABIC -> "التمدد إلى منطقة القطع"
         AppLanguage.PORTUGUESE -> "Estender até o entalhe"
         AppLanguage.SPANISH -> "Extender hasta el notch"
@@ -786,7 +791,7 @@ object StringsC {
 
     val displayCutoutModeDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跟随系统默认"
-        AppLanguage.ENGLISH -> "Use system default"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use system default"
         AppLanguage.ARABIC -> "استخدام إعداد النظام الافتراضي"
         AppLanguage.PORTUGUESE -> "Usar padrão do sistema"
         AppLanguage.SPANISH -> "Usar valor predeterminado del sistema"
@@ -799,7 +804,7 @@ object StringsC {
 
     val displayCutoutModeNever: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "避开刘海区"
-        AppLanguage.ENGLISH -> "Avoid cutout area"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Avoid cutout area"
         AppLanguage.ARABIC -> "تجنب منطقة القطع"
         AppLanguage.PORTUGUESE -> "Evitar área do entalhe"
         AppLanguage.SPANISH -> "Evitar área del notch"
@@ -812,7 +817,7 @@ object StringsC {
 
     val displayCutoutModeShortEdgesDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "画面铺满整屏，沉浸感最强"
-        AppLanguage.ENGLISH -> "Fills the whole screen for full immersion"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fills the whole screen for full immersion"
         AppLanguage.ARABIC -> "يملأ الشاشة بالكامل لأقصى اندماج"
         AppLanguage.PORTUGUESE -> "Preenche toda a tela para imersão total"
         AppLanguage.SPANISH -> "Llena toda la pantalla para máxima inmersión"
@@ -825,7 +830,7 @@ object StringsC {
 
     val displayCutoutModeDefaultDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "按系统默认规则处理刘海区"
-        AppLanguage.ENGLISH -> "Let the system handle the cutout area"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Let the system handle the cutout area"
         AppLanguage.ARABIC -> "دع النظام يتعامل مع منطقة القطع"
         AppLanguage.PORTUGUESE -> "Deixe o sistema tratar a área do entalhe"
         AppLanguage.SPANISH -> "Deja que el sistema gestione el notch"
@@ -838,7 +843,7 @@ object StringsC {
 
     val displayCutoutModeNeverDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "避开刘海区，顶部按钮不被遮挡"
-        AppLanguage.ENGLISH -> "Avoids the cutout so top buttons stay clear"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Avoids the cutout so top buttons stay clear"
         AppLanguage.ARABIC -> "يتجنب منطقة القطع لتبقى الأزرار العلوية ظاهرة"
         AppLanguage.PORTUGUESE -> "Evita o entalhe para manter os botões superiores livres"
         AppLanguage.SPANISH -> "Evita el notch para que los botones superiores queden libres"
@@ -851,7 +856,7 @@ object StringsC {
 
     val showStatusBar: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "状态栏常驻"
-        AppLanguage.ENGLISH -> "Always show status bar"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Always show status bar"
         AppLanguage.ARABIC -> "إبقاء شريط الحالة ظاهرًا دائمًا"
         AppLanguage.PORTUGUESE -> "Manter barra de status sempre visível"
         AppLanguage.SPANISH -> "Mantener siempre visible la barra de estado"
@@ -864,7 +869,7 @@ object StringsC {
 
     val showStatusBarHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全屏时状态栏始终显示，不会自动隐藏"
-        AppLanguage.ENGLISH -> "Status bar stays visible in fullscreen and never auto-hides"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Status bar stays visible in fullscreen and never auto-hides"
         AppLanguage.ARABIC -> "يبقى شريط الحالة ظاهرًا في ملء الشاشة ولا يختفي تلقائيًا"
         AppLanguage.PORTUGUESE -> "A barra de status permanece visível em tela cheia e nunca se oculta sozinha"
         AppLanguage.SPANISH -> "La barra de estado permanece visible en pantalla completa y nunca se oculta sola"
@@ -877,7 +882,7 @@ object StringsC {
 
     val showNavigationBar: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示导航栏"
-        AppLanguage.ENGLISH -> "Show Navigation Bar"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Navigation Bar"
         AppLanguage.ARABIC -> "إظهار شريط التنقل"
         AppLanguage.PORTUGUESE -> "Mostrar Barra de Navegação"
         AppLanguage.SPANISH -> "Mostrar Barra de Navegación"
@@ -890,7 +895,7 @@ object StringsC {
 
     val showNavigationBarHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全屏模式下仍显示底部导航栏（返回、主页、最近任务）"
-        AppLanguage.ENGLISH -> "Keep bottom navigation bar visible in fullscreen mode (Back, Home, Recents)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep bottom navigation bar visible in fullscreen mode (Back, Home, Recents)"
         AppLanguage.ARABIC -> "إبقاء شريط التنقل السفلي مرئيًا في وضع ملء الشاشة (رجوع، الرئيسية، الأخيرة)"
         AppLanguage.PORTUGUESE -> "Manter a barra de navegação inferior visível no modo tela cheia (Voltar, Início, Recentes)"
         AppLanguage.SPANISH -> "Mantener la barra de navegación inferior visible en modo pantalla completa (Atrás, Inicio, Recientes)"
@@ -903,7 +908,7 @@ object StringsC {
 
     val fullscreenContentPadding: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "内容内边距"
-        AppLanguage.ENGLISH -> "Content Padding"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Content Padding"
         AppLanguage.ARABIC -> "هامش المحتوى"
         AppLanguage.PORTUGUESE -> "Preenchimento de Conteúdo"
         AppLanguage.SPANISH -> "Relleno de Contenido"
@@ -916,7 +921,7 @@ object StringsC {
 
     val fullscreenContentPaddingHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全屏时给内容留边，角落按钮更好点，也能缓解返回手势冲突"
-        AppLanguage.ENGLISH -> "Pad content in fullscreen: easier corner taps, fewer edge-gesture conflicts"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Pad content in fullscreen: easier corner taps, fewer edge-gesture conflicts"
         AppLanguage.ARABIC -> "هامش حول المحتوى في ملء الشاشة: نقر أسهل على أزرار الزوايا وتعاوض أقل مع إيماءات الحافة"
         AppLanguage.PORTUGUESE -> "Margem no conteúdo em tela cheia: cantos mais fáceis de tocar, menos conflito com gestos de borda"
         AppLanguage.SPANISH -> "Margen en pantalla completa: esquinas más fáciles y menos conflicto con gestos de borde"
@@ -929,7 +934,7 @@ object StringsC {
 
     val fullscreenPaddingPerSide: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分别设置四边"
-        AppLanguage.ENGLISH -> "Set each side separately"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Set each side separately"
         AppLanguage.ARABIC -> "ضبط كل جانب على حدة"
         AppLanguage.PORTUGUESE -> "Definir cada lado separadamente"
         AppLanguage.SPANISH -> "Ajustar cada lado por separado"
@@ -942,7 +947,7 @@ object StringsC {
 
     val paddingSideTop: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "上"
-        AppLanguage.ENGLISH -> "Top"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Top"
         AppLanguage.ARABIC -> "أعلى"
         AppLanguage.PORTUGUESE -> "Superior"
         AppLanguage.SPANISH -> "Superior"
@@ -955,7 +960,7 @@ object StringsC {
 
     val paddingSideBottom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下"
-        AppLanguage.ENGLISH -> "Bottom"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bottom"
         AppLanguage.ARABIC -> "أسفل"
         AppLanguage.PORTUGUESE -> "Inferior"
         AppLanguage.SPANISH -> "Inferior"
@@ -968,7 +973,7 @@ object StringsC {
 
     val paddingSideLeft: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "左"
-        AppLanguage.ENGLISH -> "Left"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Left"
         AppLanguage.ARABIC -> "يسار"
         AppLanguage.PORTUGUESE -> "Esquerda"
         AppLanguage.SPANISH -> "Izquierda"
@@ -981,7 +986,7 @@ object StringsC {
 
     val paddingSideRight: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "右"
-        AppLanguage.ENGLISH -> "Right"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Right"
         AppLanguage.ARABIC -> "يمين"
         AppLanguage.PORTUGUESE -> "Direita"
         AppLanguage.SPANISH -> "Derecha"
@@ -994,7 +999,7 @@ object StringsC {
 
     val statusBarCustomizeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "状态栏自定义"
-        AppLanguage.ENGLISH -> "Customize status bar"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Customize status bar"
         AppLanguage.ARABIC -> "تخصيص شريط الحالة"
         AppLanguage.PORTUGUESE -> "Personalizar barra de status"
         AppLanguage.SPANISH -> "Personalizar barra de estado"
@@ -1007,7 +1012,7 @@ object StringsC {
 
     val statusBarLightModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浅色模式"
-        AppLanguage.ENGLISH -> "Light Mode"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Light Mode"
         AppLanguage.ARABIC -> "الوضع الفاتح"
         AppLanguage.PORTUGUESE -> "Modo Claro"
         AppLanguage.SPANISH -> "Modo Claro"
@@ -1020,7 +1025,7 @@ object StringsC {
 
     val statusBarDarkModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深色模式"
-        AppLanguage.ENGLISH -> "Dark Mode"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark Mode"
         AppLanguage.ARABIC -> "الوضع الداكن"
         AppLanguage.PORTUGUESE -> "Modo Escuro"
         AppLanguage.SPANISH -> "Modo Oscuro"
@@ -1033,7 +1038,7 @@ object StringsC {
 
     val statusBarIconsLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "状态栏图标"
-        AppLanguage.ENGLISH -> "Status bar icons"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Status bar icons"
         AppLanguage.ARABIC -> "أيقونات شريط الحالة"
         AppLanguage.PORTUGUESE -> "Ícones da barra de status"
         AppLanguage.SPANISH -> "Iconos de la barra de estado"
@@ -1046,7 +1051,7 @@ object StringsC {
 
     val statusBarIconsAuto: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动"
-        AppLanguage.ENGLISH -> "Auto"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto"
         AppLanguage.ARABIC -> "تلقائي"
         AppLanguage.PORTUGUESE -> "Automático"
         AppLanguage.SPANISH -> "Automático"
@@ -1059,7 +1064,7 @@ object StringsC {
 
     val statusBarIconsDark: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深色"
-        AppLanguage.ENGLISH -> "Dark"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark"
         AppLanguage.ARABIC -> "داكن"
         AppLanguage.PORTUGUESE -> "Escuros"
         AppLanguage.SPANISH -> "Oscuros"
@@ -1072,7 +1077,7 @@ object StringsC {
 
     val statusBarIconsLight: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浅色"
-        AppLanguage.ENGLISH -> "Light"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Light"
         AppLanguage.ARABIC -> "فاتح"
         AppLanguage.PORTUGUESE -> "Claros"
         AppLanguage.SPANISH -> "Claros"
@@ -1085,7 +1090,7 @@ object StringsC {
 
     val browserToolbarLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "工具栏"
-        AppLanguage.ENGLISH -> "Toolbar"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Toolbar"
         AppLanguage.ARABIC -> "شريط الأدوات"
         AppLanguage.PORTUGUESE -> "Barra de Ferramentas"
         AppLanguage.SPANISH -> "Barra de Herramientas"
@@ -1098,7 +1103,7 @@ object StringsC {
 
     val toolbarShowTitleLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示标题"
-        AppLanguage.ENGLISH -> "Show Title"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Title"
         AppLanguage.ARABIC -> "إظهار العنوان"
         AppLanguage.PORTUGUESE -> "Mostrar Título"
         AppLanguage.SPANISH -> "Mostrar Título"
@@ -1111,7 +1116,7 @@ object StringsC {
 
     val toolbarShowTitleHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在工具栏显示页面标题或应用名称"
-        AppLanguage.ENGLISH -> "Show the page title or app name in the toolbar"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show the page title or app name in the toolbar"
         AppLanguage.ARABIC -> "إظهار عنوان الصفحة أو اسم التطبيق في شريط الأدوات"
         AppLanguage.PORTUGUESE -> "Mostrar o título da página ou nome do app na barra de ferramentas"
         AppLanguage.SPANISH -> "Mostrar el título de la página o nombre de la app en la barra de herramientas"
@@ -1124,7 +1129,7 @@ object StringsC {
 
     val toolbarShowUrlLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示网址"
-        AppLanguage.ENGLISH -> "Show URL"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show URL"
         AppLanguage.ARABIC -> "إظهار العنوان URL"
         AppLanguage.PORTUGUESE -> "Mostrar URL"
         AppLanguage.SPANISH -> "Mostrar URL"
@@ -1137,7 +1142,7 @@ object StringsC {
 
     val toolbarShowUrlHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在工具栏标题下方显示当前网址"
-        AppLanguage.ENGLISH -> "Show the current URL below the toolbar title"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show the current URL below the toolbar title"
         AppLanguage.ARABIC -> "إظهار العنوان URL الحالي أسفل عنوان شريط الأدوات"
         AppLanguage.PORTUGUESE -> "Mostrar o URL atual abaixo do título da barra de ferramentas"
         AppLanguage.SPANISH -> "Mostrar el URL actual debajo del título de la barra de herramientas"
@@ -1150,7 +1155,7 @@ object StringsC {
 
     val toolbarShowBackLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示后退按钮"
-        AppLanguage.ENGLISH -> "Show Back Button"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Back Button"
         AppLanguage.ARABIC -> "إظهار زر الرجوع"
         AppLanguage.PORTUGUESE -> "Mostrar Botão Voltar"
         AppLanguage.SPANISH -> "Mostrar Botón Atrás"
@@ -1163,7 +1168,7 @@ object StringsC {
 
     val toolbarShowForwardLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示前进按钮"
-        AppLanguage.ENGLISH -> "Show Forward Button"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Forward Button"
         AppLanguage.ARABIC -> "إظهار زر التقدم"
         AppLanguage.PORTUGUESE -> "Mostrar Botão Avançar"
         AppLanguage.SPANISH -> "Mostrar Botón Adelante"
@@ -1176,7 +1181,7 @@ object StringsC {
 
     val toolbarShowRefreshLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示刷新按钮"
-        AppLanguage.ENGLISH -> "Show Refresh Button"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Refresh Button"
         AppLanguage.ARABIC -> "إظهار زر التحديث"
         AppLanguage.PORTUGUESE -> "Mostrar Botão Atualizar"
         AppLanguage.SPANISH -> "Mostrar Botón Actualizar"
@@ -1189,7 +1194,7 @@ object StringsC {
 
     val toolbarShowConsoleLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示控制台按钮"
-        AppLanguage.ENGLISH -> "Show Console Button"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Console Button"
         AppLanguage.ARABIC -> "إظهار زر وحدة التحكم"
         AppLanguage.PORTUGUESE -> "Mostrar Botão do Console"
         AppLanguage.SPANISH -> "Mostrar Botón de Consola"
@@ -1202,7 +1207,7 @@ object StringsC {
 
     val toolbarShowFindLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示页内查找按钮"
-        AppLanguage.ENGLISH -> "Show Find in Page Button"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Find in Page Button"
         AppLanguage.ARABIC -> "إظهار زر البحث في الصفحة"
         AppLanguage.PORTUGUESE -> "Mostrar Botão de Localizar na Página"
         AppLanguage.SPANISH -> "Mostrar Botón de Buscar en Página"
@@ -1215,7 +1220,7 @@ object StringsC {
 
     val clickToSelectImageOrVideo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击下方按钮选择图片或视频"
-        AppLanguage.ENGLISH -> "Click button below to select image or video"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Click button below to select image or video"
         AppLanguage.ARABIC -> "انقر على الزر أدناه لاختيار صورة أو فيديو"
         AppLanguage.PORTUGUESE -> "Clique no botão abaixo para selecionar imagem ou vídeo"
         AppLanguage.SPANISH -> "Haga clic en el botón de abajo para seleccionar imagen o video"
@@ -1228,7 +1233,7 @@ object StringsC {
 
     val displayDuration: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示时长"
-        AppLanguage.ENGLISH -> "Display Duration"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Display Duration"
         AppLanguage.ARABIC -> "مدة العرض"
         AppLanguage.PORTUGUESE -> "Duração de Exibição"
         AppLanguage.SPANISH -> "Duración de Visualización"
@@ -1241,7 +1246,7 @@ object StringsC {
 
     val displayDurationSeconds: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示时长：%d 秒"
-        AppLanguage.ENGLISH -> "Display duration: %d seconds"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Display duration: %d seconds"
         AppLanguage.ARABIC -> "مدة العرض: %d ثانية"
         AppLanguage.PORTUGUESE -> "Duração de exibição: %d segundos"
         AppLanguage.SPANISH -> "Duración de visualización: %d segundos"
@@ -1254,6 +1259,7 @@ object StringsC {
 
     val autoTranslateHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面加载完成后自动翻译为指定语言，支持多引擎自动降级（Google / MyMemory / LibreTranslate / Lingva）"
+        AppLanguage.TURKISH -> "Sayfa yüklendikten sonra seçilen dile otomatik çevirir; birden çok motoru yedek olarak kullanır (Google / MyMemory / LibreTranslate / Lingva)"
         AppLanguage.ENGLISH -> "Auto translate to specified language after page loads with multi-engine fallback (Google / MyMemory / LibreTranslate / Lingva)"
         AppLanguage.ARABIC -> "ترجمة تلقائية إلى اللغة المحددة بعد تحميل الصفحة مع دعم محركات متعددة (Google / MyMemory / LibreTranslate / Lingva)"
         AppLanguage.PORTUGUESE -> "Traduzir automaticamente para o idioma especificado após o carregamento da página com fallback de vários motores (Google / MyMemory / LibreTranslate / Lingva)"
@@ -1267,7 +1273,7 @@ object StringsC {
 
     val videoCrop: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频裁剪"
-        AppLanguage.ENGLISH -> "Video Crop"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Video Crop"
         AppLanguage.ARABIC -> "قص الفيديو"
         AppLanguage.PORTUGUESE -> "Recortar Vídeo"
         AppLanguage.SPANISH -> "Recortar Video"
@@ -1280,7 +1286,7 @@ object StringsC {
 
     val splashPreview: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动画面预览"
-        AppLanguage.ENGLISH -> "Splash Screen Preview"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Splash Screen Preview"
         AppLanguage.ARABIC -> "معاينة شاشة البداية"
         AppLanguage.PORTUGUESE -> "Pré-visualização da Tela Inicial"
         AppLanguage.SPANISH -> "Vista Previa de Pantalla de Inicio"
@@ -1293,7 +1299,7 @@ object StringsC {
 
     val landscapeDisplay: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "横屏显示"
-        AppLanguage.ENGLISH -> "Landscape Display"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Landscape Display"
         AppLanguage.ARABIC -> "عرض أفقي"
         AppLanguage.PORTUGUESE -> "Exibição em Paisagem"
         AppLanguage.SPANISH -> "Visualización en Paisaje"
@@ -1306,7 +1312,7 @@ object StringsC {
 
     val landscapeDisplayHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动画面以横屏方式展示"
-        AppLanguage.ENGLISH -> "Display splash screen in landscape orientation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Display splash screen in landscape orientation"
         AppLanguage.ARABIC -> "عرض شاشة البداية بالاتجاه الأفقي"
         AppLanguage.PORTUGUESE -> "Exibir tela inicial em orientação paisagem"
         AppLanguage.SPANISH -> "Mostrar pantalla de inicio en orientación paisaje"
@@ -1319,7 +1325,7 @@ object StringsC {
 
     val autoStartSettings: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自启动设置"
-        AppLanguage.ENGLISH -> "Auto Start Settings"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto Start Settings"
         AppLanguage.ARABIC -> "إعدادات التشغيل التلقائي"
         AppLanguage.PORTUGUESE -> "Configurações de Início Automático"
         AppLanguage.SPANISH -> "Configuración de Inicio Automático"
@@ -1332,7 +1338,7 @@ object StringsC {
 
     val configured: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已配置"
-        AppLanguage.ENGLISH -> "Configured"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Configured"
         AppLanguage.ARABIC -> "تم التكوين"
         AppLanguage.PORTUGUESE -> "Configurado"
         AppLanguage.SPANISH -> "Configurado"
@@ -1345,7 +1351,7 @@ object StringsC {
 
     val common: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "常用"
-        AppLanguage.ENGLISH -> "Common"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Common"
         AppLanguage.ARABIC -> "شائع"
         AppLanguage.PORTUGUESE -> "Comum"
         AppLanguage.SPANISH -> "Común"
@@ -1358,7 +1364,7 @@ object StringsC {
 
     val lab: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Lab"
-        AppLanguage.ENGLISH -> "Lab"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lab"
         AppLanguage.ARABIC -> "مختبر"
         AppLanguage.PORTUGUESE -> "Lab"
         AppLanguage.SPANISH -> "Lab"
@@ -1371,7 +1377,7 @@ object StringsC {
 
     val capabilityBasicInfo: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "基础信息"
-        AppLanguage.ENGLISH -> "Basic Info"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Basic Info"
         AppLanguage.ARABIC -> "المعلومات الأساسية"
         AppLanguage.PORTUGUESE -> "Informações Básicas"
         AppLanguage.SPANISH -> "Información Básica"
@@ -1384,7 +1390,7 @@ object StringsC {
 
     val capabilityBasicInfoHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "名称、URL、图标和应用类型"
-        AppLanguage.ENGLISH -> "Name, URL, icon, and app type"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Name, URL, icon, and app type"
         AppLanguage.ARABIC -> "الاسم والرابط والأيقونة ونوع التطبيق"
         AppLanguage.PORTUGUESE -> "Nome, URL, ícone e tipo de app"
         AppLanguage.SPANISH -> "Nombre, URL, icono y tipo de app"
@@ -1397,7 +1403,7 @@ object StringsC {
 
     val capabilityAdBlock: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "广告拦截"
-        AppLanguage.ENGLISH -> "Ad Block"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ad Block"
         AppLanguage.ARABIC -> "حظر الإعلانات"
         AppLanguage.PORTUGUESE -> "Bloqueio de Anúncios"
         AppLanguage.SPANISH -> "Bloqueo de Anuncios"
@@ -1410,7 +1416,7 @@ object StringsC {
 
     val capabilityAdBlockHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拦截规则和运行时开关"
-        AppLanguage.ENGLISH -> "Blocking rules and runtime toggles"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Blocking rules and runtime toggles"
         AppLanguage.ARABIC -> "قواعد الحظر ومفاتيح التشغيل أثناء运行"
         AppLanguage.PORTUGUESE -> "Regras de bloqueio e alternadores de tempo de execução"
         AppLanguage.SPANISH -> "Reglas de bloqueo y interruptores en tiempo de ejecución"
@@ -1423,7 +1429,7 @@ object StringsC {
 
     val capabilityBrowserBehavior: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览器行为"
-        AppLanguage.ENGLISH -> "Browser Behavior"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browser Behavior"
         AppLanguage.ARABIC -> "سلوك المتصفح"
         AppLanguage.PORTUGUESE -> "Comportamento do Navegador"
         AppLanguage.SPANISH -> "Comportamiento del Navegador"
@@ -1436,7 +1442,7 @@ object StringsC {
 
     val capabilityBrowserBehaviorHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "工具栏、全屏、横屏、长按菜单、UA"
-        AppLanguage.ENGLISH -> "Toolbar, fullscreen, landscape, long-press menu, UA"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Toolbar, fullscreen, landscape, long-press menu, UA"
         AppLanguage.ARABIC -> "شريط الأدوات وملء الشاشة والوضع الأفقي وقائمة الضغط المطول ووكيل المستخدم"
         AppLanguage.PORTUGUESE -> "Barra de ferramentas, tela cheia, paisagem, menu de toque longo, UA"
         AppLanguage.SPANISH -> "Barra de herramientas, pantalla completa, paisaje, menú de pulsación larga, UA"
@@ -1449,7 +1455,7 @@ object StringsC {
 
     val capabilitySplash: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动页"
-        AppLanguage.ENGLISH -> "Splash"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Splash"
         AppLanguage.ARABIC -> "شاشة البداية"
         AppLanguage.PORTUGUESE -> "Tela Inicial"
         AppLanguage.SPANISH -> "Pantalla de Inicio"
@@ -1462,7 +1468,7 @@ object StringsC {
 
     val capabilitySplashHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动图片、视频、时长和跳过行为"
-        AppLanguage.ENGLISH -> "Launch image, video, duration, and skip behavior"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Launch image, video, duration, and skip behavior"
         AppLanguage.ARABIC -> "صورة وفيديو البدء والمدة وطريقة التخطي"
         AppLanguage.PORTUGUESE -> "Imagem de inicialização, vídeo, duração e comportamento de skip"
         AppLanguage.SPANISH -> "Imagen de inicio, video, duración y comportamiento de omisión"
@@ -1475,7 +1481,7 @@ object StringsC {
 
     val capabilityAnnouncement: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "弹窗公告"
-        AppLanguage.ENGLISH -> "Announcements"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Announcements"
         AppLanguage.ARABIC -> "إعلانات منبثقة"
         AppLanguage.PORTUGUESE -> "Anúncios"
         AppLanguage.SPANISH -> "Anuncios"
@@ -1488,7 +1494,7 @@ object StringsC {
 
     val capabilityAnnouncementHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动后的提示弹窗、公告内容和展示频率"
-        AppLanguage.ENGLISH -> "Launch prompts, announcement content, and display frequency"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Launch prompts, announcement content, and display frequency"
         AppLanguage.ARABIC -> "رسائل البدء ومحتوى الإعلانات وتكرار العرض"
         AppLanguage.PORTUGUESE -> "Prompts de inicialização, conteúdo de anúncios e frequência de exibição"
         AppLanguage.SPANISH -> "Mensajes de inicio, contenido de anuncios y frecuencia de visualización"
@@ -1501,7 +1507,7 @@ object StringsC {
 
     val capabilityRuntimeControl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行控制"
-        AppLanguage.ENGLISH -> "Runtime Control"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime Control"
         AppLanguage.ARABIC -> "التحكم أثناء التشغيل"
         AppLanguage.PORTUGUESE -> "Controle de Tempo de Execução"
         AppLanguage.SPANISH -> "Control en Tiempo de Ejecución"
@@ -1514,7 +1520,7 @@ object StringsC {
 
     val capabilityRuntimeControlHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "常亮、亮度、悬浮窗、自启动"
-        AppLanguage.ENGLISH -> "Keep-awake, brightness, floating window, auto start"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep-awake, brightness, floating window, auto start"
         AppLanguage.ARABIC -> "إبقاء الشاشة مضاءة والسطوع والنافذة العائمة والتشغيل التلقائي"
         AppLanguage.PORTUGUESE -> "Manter acordado, brilho, janela flutuante, início automático"
         AppLanguage.SPANISH -> "Mantener despierto, brillo, ventana flotante, inicio automático"
@@ -1527,7 +1533,7 @@ object StringsC {
 
     val capabilityActivation: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "激活码"
-        AppLanguage.ENGLISH -> "Activation"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Activation"
         AppLanguage.ARABIC -> "رمز التفعيل"
         AppLanguage.PORTUGUESE -> "Ativação"
         AppLanguage.SPANISH -> "Activación"
@@ -1540,7 +1546,7 @@ object StringsC {
 
     val capabilityActivationHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "访问验证、授权码和验证弹窗"
-        AppLanguage.ENGLISH -> "Access validation, license codes, and verification dialogs"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Access validation, license codes, and verification dialogs"
         AppLanguage.ARABIC -> "التحقق من الوصول ورموز الترخيص ونوافذ التحقق"
         AppLanguage.PORTUGUESE -> "Validação de acesso, códigos de licença e diálogos de verificação"
         AppLanguage.SPANISH -> "Validación de acceso, códigos de licencia y diálogos de verificación"
@@ -1553,6 +1559,7 @@ object StringsC {
 
     val capabilityPermissions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "权限配置"
+        AppLanguage.TURKISH -> "İzinler"
         AppLanguage.ENGLISH -> "Permissions"
         AppLanguage.ARABIC -> "إعدادات الأذونات"
         AppLanguage.PORTUGUESE -> "Permissões"
@@ -1566,7 +1573,7 @@ object StringsC {
 
     val capabilityPermissionsHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时权限声明和权限方案"
-        AppLanguage.ENGLISH -> "Runtime permissions and permission presets"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime permissions and permission presets"
         AppLanguage.ARABIC -> "أذونات وقت التشغيل وخطط الأذونات"
         AppLanguage.PORTUGUESE -> "Permissões de tempo de execução e predefinições de permissão"
         AppLanguage.SPANISH -> "Permisos en tiempo de ejecución y preajustes de permisos"
@@ -1579,7 +1586,7 @@ object StringsC {
 
     val capabilityNetworkTrust: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络信任 / CA"
-        AppLanguage.ENGLISH -> "Network Trust / CA"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network Trust / CA"
         AppLanguage.ARABIC -> "ثقة الشبكة / CA"
         AppLanguage.PORTUGUESE -> "Confiança de Rede / CA"
         AppLanguage.SPANISH -> "Confianza de Red / CA"
@@ -1592,7 +1599,7 @@ object StringsC {
 
     val capabilityNetworkTrustHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户 CA、自定义证书、明文流量"
-        AppLanguage.ENGLISH -> "User CA, custom certificates, and cleartext traffic"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "User CA, custom certificates, and cleartext traffic"
         AppLanguage.ARABIC -> "شهادات CA للمستخدم والشهادات المخصصة وحركة المرور النصية"
         AppLanguage.PORTUGUESE -> "CA do usuário, certificados personalizados e tráfego de texto claro"
         AppLanguage.SPANISH -> "CA de usuario, certificados personalizados y tráfico de texto claro"
@@ -1605,7 +1612,7 @@ object StringsC {
 
     val capabilityApkExport: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 导出"
-        AppLanguage.ENGLISH -> "APK Export"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK Export"
         AppLanguage.ARABIC -> "تصدير APK"
         AppLanguage.PORTUGUESE -> "Exportação de APK"
         AppLanguage.SPANISH -> "Exportación de APK"
@@ -1618,7 +1625,7 @@ object StringsC {
 
     val capabilityApkExportHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包名、版本、架构、签名和构建优化"
-        AppLanguage.ENGLISH -> "Package name, version, ABI, signing, and build optimization"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package name, version, ABI, signing, and build optimization"
         AppLanguage.ARABIC -> "اسم الحزمة والإصدار والبنية والتوقيع وتحسينات البناء"
         AppLanguage.PORTUGUESE -> "Nome do pacote, versão, ABI, assinatura e otimização de build"
         AppLanguage.SPANISH -> "Nombre del paquete, versión, ABI, firma y optimización de build"
@@ -1631,7 +1638,7 @@ object StringsC {
 
     val capabilityLab: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Lab 能力"
-        AppLanguage.ENGLISH -> "Lab Features"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lab Features"
         AppLanguage.ARABIC -> "ميزات المختبر"
         AppLanguage.PORTUGUESE -> "Recursos Lab"
         AppLanguage.SPANISH -> "Funciones Lab"
@@ -1644,7 +1651,7 @@ object StringsC {
 
     val capabilityLabHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "伪装和设备特征"
-        AppLanguage.ENGLISH -> "Disguise, advanced controls, and device traits"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disguise, advanced controls, and device traits"
         AppLanguage.ARABIC -> "التخفي والميزات المتقدمة وخصائص الجهاز"
         AppLanguage.PORTUGUESE -> "Disfarce, controles avançados e características do dispositivo"
         AppLanguage.SPANISH -> "Disfraz, controles avanzados y rasgos del dispositivo"
@@ -1657,7 +1664,7 @@ object StringsC {
 
     val capabilityExtension: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "扩展模块"
-        AppLanguage.ENGLISH -> "Extensions"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Extensions"
         AppLanguage.ARABIC -> "الوحدات الإضافية"
         AppLanguage.PORTUGUESE -> "Extensões"
         AppLanguage.SPANISH -> "Extensiones"
@@ -1670,7 +1677,7 @@ object StringsC {
 
     val capabilityExtensionHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "脚本、模块和浏览器增强能力"
-        AppLanguage.ENGLISH -> "Scripts, modules, and browser enhancements"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scripts, modules, and browser enhancements"
         AppLanguage.ARABIC -> "البرامج النصية والوحدات وتحسينات المتصفح"
         AppLanguage.PORTUGUESE -> "Scripts, módulos e aprimoramentos do navegador"
         AppLanguage.SPANISH -> "Scripts, módulos y mejoras del navegador"
@@ -1683,7 +1690,7 @@ object StringsC {
 
     val capabilityAppearanceMedia: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "外观与媒体"
-        AppLanguage.ENGLISH -> "Appearance & Media"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Appearance & Media"
         AppLanguage.ARABIC -> "المظهر والوسائط"
         AppLanguage.PORTUGUESE -> "Aparência e Mídia"
         AppLanguage.SPANISH -> "Apariencia y Medios"
@@ -1696,7 +1703,7 @@ object StringsC {
 
     val capabilityAppearanceMediaHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "背景音乐、翻译按钮和视觉配置"
-        AppLanguage.ENGLISH -> "BGM, translate button, and visual settings"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "BGM, translate button, and visual settings"
         AppLanguage.ARABIC -> "الموسيقى الخلفية وزر الترجمة والإعدادات المرئية"
         AppLanguage.PORTUGUESE -> "BGM, botão de tradução e configurações visuais"
         AppLanguage.SPANISH -> "BGM, botón de traducción y configuraciones visuales"
@@ -1709,7 +1716,7 @@ object StringsC {
 
     val networkTrustTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网络信任"
-        AppLanguage.ENGLISH -> "Network Trust"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Network Trust"
         AppLanguage.ARABIC -> "ثقة الشبكة"
         AppLanguage.PORTUGUESE -> "Confiança de Rede"
         AppLanguage.SPANISH -> "Confianza de Red"
@@ -1722,7 +1729,7 @@ object StringsC {
 
     val trustSystemCa: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "信任系统 CA"
-        AppLanguage.ENGLISH -> "Trust System CA"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Trust System CA"
         AppLanguage.ARABIC -> "الثقة في CA النظام"
         AppLanguage.PORTUGUESE -> "Confiar em CA do Sistema"
         AppLanguage.SPANISH -> "Confiar en CA del Sistema"
@@ -1735,7 +1742,7 @@ object StringsC {
 
     val trustSystemCaHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保留 Android 系统内置证书信任链"
-        AppLanguage.ENGLISH -> "Keep Android system certificate trust chain"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep Android system certificate trust chain"
         AppLanguage.ARABIC -> "الاحتفاظ بسلسلة الثقة لشهادات نظام Android"
         AppLanguage.PORTUGUESE -> "Manter a cadeia de confiança de certificados do sistema Android"
         AppLanguage.SPANISH -> "Mantener la cadena de confianza de certificados del sistema Android"
@@ -1748,7 +1755,7 @@ object StringsC {
 
     val trustUserCa: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "信任用户安装 CA"
-        AppLanguage.ENGLISH -> "Trust User-installed CA"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Trust User-installed CA"
         AppLanguage.ARABIC -> "الثقة في CA المثبتة من المستخدم"
         AppLanguage.PORTUGUESE -> "Confiar em CA Instalada pelo Usuário"
         AppLanguage.SPANISH -> "Confiar en CA Instalada por el Usuario"
@@ -1761,7 +1768,7 @@ object StringsC {
 
     val trustUserCaHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "适用于已在手机系统中安装内网或开发 CA 的环境"
-        AppLanguage.ENGLISH -> "For environments with intranet or development CA installed in system settings"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "For environments with intranet or development CA installed in system settings"
         AppLanguage.ARABIC -> "مناسب للبيئات التي ثُبِّتت فيها شهادات CA داخلية أو تطويرية في إعدادات النظام"
         AppLanguage.PORTUGUESE -> "Para ambientes com CA de intranet ou desenvolvimento instalada nas configurações do sistema"
         AppLanguage.SPANISH -> "Para entornos con CA de intranet o desarrollo instalada en la configuración del sistema"
@@ -1774,7 +1781,7 @@ object StringsC {
 
     val clientCertificateAuthTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "客户端证书认证 (mTLS)"
-        AppLanguage.ENGLISH -> "Client Certificate Authentication (mTLS)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Client Certificate Authentication (mTLS)"
         AppLanguage.ARABIC -> "مصادقة شهادة العميل (mTLS)"
         AppLanguage.PORTUGUESE -> "Autenticação por certificado do cliente (mTLS)"
         AppLanguage.SPANISH -> "Autenticación con certificado de cliente (mTLS)"
@@ -1787,7 +1794,7 @@ object StringsC {
 
     val clientCertificateAuthDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "服务器请求客户端证书时，打开 Android 系统证书选择器并使用设备上安装的身份凭据。这不同于信任服务器 CA。选定的身份会在后续连接同一服务器时自动复用。"
-        AppLanguage.ENGLISH -> "When a server requests a client certificate, open Android's system certificate picker and use the selected device-installed identity. This is different from trusting a server CA. The selected identity is reused for later connections to the same server."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When a server requests a client certificate, open Android's system certificate picker and use the selected device-installed identity. This is different from trusting a server CA. The selected identity is reused for later connections to the same server."
         AppLanguage.ARABIC -> "عندما يطلب الخادم شهادة عميل، يفتح منتقي شهادات Android ويستخدم هوية مثبتة على الجهاز. يختلف هذا عن الوثوق بشهادة CA للخادم. تُعاد استخدام الهوية المختارة للاتصالات اللاحقة بنفس الخادم."
         AppLanguage.PORTUGUESE -> "Quando um servidor solicita um certificado de cliente, abre o seletor do Android e usa uma identidade instalada no dispositivo. Isso é diferente de confiar na CA do servidor. A identidade selecionada é reutilizada para conexões posteriores ao mesmo servidor."
         AppLanguage.SPANISH -> "Cuando un servidor solicita un certificado de cliente, abre el selector de Android y usa una identidad instalada en el dispositivo. Esto es distinto de confiar en la CA del servidor. La identidad seleccionada se reutiliza para conexiones posteriores al mismo servidor."
@@ -1800,7 +1807,7 @@ object StringsC {
 
     val cleartextTrafficAllowed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许明文流量"
-        AppLanguage.ENGLISH -> "Allow Cleartext Traffic"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Allow Cleartext Traffic"
         AppLanguage.ARABIC -> "السماح بحركة مرور غير مشفرة"
         AppLanguage.PORTUGUESE -> "Permitir Tráfego de Texto Claro"
         AppLanguage.SPANISH -> "Permitir Tráfico de Texto Claro"
@@ -1813,7 +1820,7 @@ object StringsC {
 
     val cleartextTrafficAllowedHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保留 localhost、内网调试与旧站点兼容性"
-        AppLanguage.ENGLISH -> "Keep compatibility for localhost, intranet debugging, and legacy sites"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep compatibility for localhost, intranet debugging, and legacy sites"
         AppLanguage.ARABIC -> "الحفاظ على التوافق مع localhost وتصحيح الشبكات الداخلية والمواقع القديمة"
         AppLanguage.PORTUGUESE -> "Manter compatibilidade para localhost, depuração de intranet e sites legados"
         AppLanguage.SPANISH -> "Mantener compatibilidad para localhost, depuración de intranet y sitios heredados"
@@ -1826,7 +1833,7 @@ object StringsC {
 
     val importCustomCa: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入自定义 CA"
-        AppLanguage.ENGLISH -> "Import Custom CA"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import Custom CA"
         AppLanguage.ARABIC -> "استيراد CA مخصصة"
         AppLanguage.PORTUGUESE -> "Importar CA Personalizada"
         AppLanguage.SPANISH -> "Importar CA Personalizada"
@@ -1839,7 +1846,7 @@ object StringsC {
 
     val importCustomCaHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "支持 PEM、CRT、CER 格式的 X.509 证书"
-        AppLanguage.ENGLISH -> "Supports X.509 certificates in PEM, CRT, and CER formats"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Supports X.509 certificates in PEM, CRT, and CER formats"
         AppLanguage.ARABIC -> "يدعم شهادات X.509 بصيغ PEM وCRT وCER"
         AppLanguage.PORTUGUESE -> "Suporta certificados X.509 nos formatos PEM, CRT e CER"
         AppLanguage.SPANISH -> "Soporta certificados X.509 en formatos PEM, CRT y CER"
@@ -1852,7 +1859,7 @@ object StringsC {
 
     val importedCertificatesCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已导入 %d 个证书"
-        AppLanguage.ENGLISH -> "%d certificates imported"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d certificates imported"
         AppLanguage.ARABIC -> "تم استيراد %d شهادات"
         AppLanguage.PORTUGUESE -> "%d certificados importados"
         AppLanguage.SPANISH -> "%d certificados importados"
@@ -1865,7 +1872,7 @@ object StringsC {
 
     val saveNetworkPreset: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存为网络方案"
-        AppLanguage.ENGLISH -> "Save as Network Preset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save as Network Preset"
         AppLanguage.ARABIC -> "حفظ كإعداد شبكة"
         AppLanguage.PORTUGUESE -> "Salvar como Predefinição de Rede"
         AppLanguage.SPANISH -> "Guardar como Preajuste de Red"
@@ -1878,7 +1885,7 @@ object StringsC {
 
     val saveNetworkPresetHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "将当前 CA、用户证书和明文流量策略保存为可复用方案"
-        AppLanguage.ENGLISH -> "Save current CA, user certificate, and cleartext strategy as a reusable preset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save current CA, user certificate, and cleartext strategy as a reusable preset"
         AppLanguage.ARABIC -> "حفظ إعدادات CA الحالية وشهادات المستخدم وسياسة النص الصريح كإعداد قابل لإعادة الاستخدام"
         AppLanguage.PORTUGUESE -> "Salvar CA atual, certificado de usuário e estratégia de texto claro como uma predefinição reutilizável"
         AppLanguage.SPANISH -> "Guardar CA actual, certificado de usuario y estrategia de texto claro como un preajuste reutilizable"
@@ -1891,7 +1898,7 @@ object StringsC {
 
     val sha256Prefix: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "SHA-256"
-        AppLanguage.ENGLISH -> "SHA-256"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "SHA-256"
         AppLanguage.ARABIC -> "SHA-256"
         AppLanguage.PORTUGUESE -> "SHA-256"
         AppLanguage.SPANISH -> "SHA-256"
@@ -1904,7 +1911,7 @@ object StringsC {
 
     val applySavedNetworkPreset: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "套用已保存的网络信任方案"
-        AppLanguage.ENGLISH -> "Apply saved network trust preset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Apply saved network trust preset"
         AppLanguage.ARABIC -> "تطبيق إعداد ثقة الشبكة المحفوظ"
         AppLanguage.PORTUGUESE -> "Aplicar predefinição de confiança de rede salva"
         AppLanguage.SPANISH -> "Aplicar preajuste de confianza de red guardado"
@@ -1917,7 +1924,7 @@ object StringsC {
 
     val saveNetworkPresetTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保存网络方案"
-        AppLanguage.ENGLISH -> "Save Network Preset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Save Network Preset"
         AppLanguage.ARABIC -> "حفظ إعداد الشبكة"
         AppLanguage.PORTUGUESE -> "Salvar Predefinição de Rede"
         AppLanguage.SPANISH -> "Guardar Preajuste de Red"
@@ -1930,7 +1937,7 @@ object StringsC {
 
     val presetName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "方案名称"
-        AppLanguage.ENGLISH -> "Preset Name"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Preset Name"
         AppLanguage.ARABIC -> "اسم الإعداد"
         AppLanguage.PORTUGUESE -> "Nome da Predefinição"
         AppLanguage.SPANISH -> "Nombre del Preajuste"
@@ -1943,7 +1950,7 @@ object StringsC {
 
     val invalidCertificate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "证书无效"
-        AppLanguage.ENGLISH -> "Invalid certificate"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Invalid certificate"
         AppLanguage.ARABIC -> "شهادة غير صالحة"
         AppLanguage.PORTUGUESE -> "Certificado inválido"
         AppLanguage.SPANISH -> "Certificado inválido"
@@ -1956,7 +1963,7 @@ object StringsC {
 
     val invalidCertificatePrivateKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "这是私钥,不是证书。请只导出证书部分(.crt/.cer/.pem)"
-        AppLanguage.ENGLISH -> "This is a private key, not a certificate. Export only the certificate (.crt/.cer/.pem)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This is a private key, not a certificate. Export only the certificate (.crt/.cer/.pem)"
         AppLanguage.ARABIC -> "هذا مفتاح خاص وليس شهادة. صدّر الشهادة فقط (.crt/.cer/.pem)"
         AppLanguage.PORTUGUESE -> "Esta é uma chave privada, não um certificado. Exporte apenas o certificado (.crt/.cer/.pem)"
         AppLanguage.SPANISH -> "Esta es una clave privada, no un certificado. Exporta solo el certificado (.crt/.cer/.pem)"
@@ -1969,7 +1976,7 @@ object StringsC {
 
     val invalidCertificateUnrecognized: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法识别该证书格式。常见原因:PKCS#12/.pfx 密钥库、证书签名请求(CSR)、缺少 PEM 头的 Base64、或编码异常。请导出为 X.509 证书(PEM 或 DER)"
-        AppLanguage.ENGLISH -> "Unrecognized certificate format. Common causes: a PKCS#12/.pfx keystore, a signing request (CSR), Base64 without PEM headers, or an odd encoding. Export it as an X.509 certificate (PEM or DER)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unrecognized certificate format. Common causes: a PKCS#12/.pfx keystore, a signing request (CSR), Base64 without PEM headers, or an odd encoding. Export it as an X.509 certificate (PEM or DER)"
         AppLanguage.ARABIC -> "تنسيق شهادة غير معروف. الأسباب الشائعة: مستودع مفاتيح PKCS#12/.pfx، أو طلب توقيع (CSR)، أو Base64 بدون ترويسات PEM، أو ترميز غير معتاد. صدّرها كشهادة X.509 (PEM أو DER)"
         AppLanguage.PORTUGUESE -> "Formato de certificado não reconhecido. Causas comuns: keystore PKCS#12/.pfx, solicitação de assinatura (CSR), Base64 sem cabeçalhos PEM ou codificação incomum. Exporte como certificado X.509 (PEM ou DER)"
         AppLanguage.SPANISH -> "Formato de certificado no reconocido. Causas comunes: almacén PKCS#12/.pfx, solicitud de firma (CSR), Base64 sin cabeceras PEM o codificación inusual. Expórtalo como certificado X.509 (PEM o DER)"
@@ -1982,7 +1989,7 @@ object StringsC {
 
     val preflightPackageAutoTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包名将自动生成"
-        AppLanguage.ENGLISH -> "Package Name Will Be Auto-generated"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Package Name Will Be Auto-generated"
         AppLanguage.ARABIC -> "سيتم إنشاء اسم الحزمة تلقائيًا"
         AppLanguage.PORTUGUESE -> "O Nome do Pacote Será Gerado Automaticamente"
         AppLanguage.SPANISH -> "El Nombre del Paquete Se Generará Automáticamente"
@@ -1995,7 +2002,7 @@ object StringsC {
 
     val preflightPackageAutoMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出时会根据应用名称生成包名。正式分发前建议设置稳定包名。"
-        AppLanguage.ENGLISH -> "The package name will be generated from the app name during export. Set a stable package name before distribution."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The package name will be generated from the app name during export. Set a stable package name before distribution."
         AppLanguage.ARABIC -> "سيتم إنشاء اسم الحزمة من اسم التطبيق أثناء التصدير. يوصى بتحديد اسم حزمة ثابت قبل التوزيع."
         AppLanguage.PORTUGUESE -> "O nome do pacote será gerado a partir do nome do app durante a exportação. Defina um nome de pacote estável antes da distribuição."
         AppLanguage.SPANISH -> "El nombre del paquete se generará a partir del nombre de la app durante la exportación. Establezca un nombre de paquete estable antes de la distribución."
@@ -2008,7 +2015,7 @@ object StringsC {
 
     val preflightIconMissingTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "未设置图标"
-        AppLanguage.ENGLISH -> "Icon Missing"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Icon Missing"
         AppLanguage.ARABIC -> "لا توجد أيقونة"
         AppLanguage.PORTUGUESE -> "Ícone Ausente"
         AppLanguage.SPANISH -> "Icono Faltante"
@@ -2021,7 +2028,7 @@ object StringsC {
 
     val preflightIconMissingMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出会使用默认图标。正式分发前建议配置应用图标。"
-        AppLanguage.ENGLISH -> "Export will use the default icon. Configure an app icon before distribution."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export will use the default icon. Configure an app icon before distribution."
         AppLanguage.ARABIC -> "سيستخدم التصدير الأيقونة الافتراضية. يوصى بتعيين أيقونة للتطبيق قبل التوزيع."
         AppLanguage.PORTUGUESE -> "A exportação usará o ícone padrão. Configure um ícone de app antes da distribuição."
         AppLanguage.SPANISH -> "La exportación usará el icono predeterminado. Configure un icono de app antes de la distribución."
@@ -2034,7 +2041,7 @@ object StringsC {
 
     val preflightOverlayPermissionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "包含悬浮窗权限"
-        AppLanguage.ENGLISH -> "Overlay Permission Included"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Overlay Permission Included"
         AppLanguage.ARABIC -> "يتضمن إذن النافذة العائمة"
         AppLanguage.PORTUGUESE -> "Permissão de Sobreposição Incluída"
         AppLanguage.SPANISH -> "Permiso de Superposición Incluido"
@@ -2047,7 +2054,7 @@ object StringsC {
 
     val preflightOverlayPermissionMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "部分设备会要求用户手动授权，导出前请确认这是必要能力。"
-        AppLanguage.ENGLISH -> "Some devices require users to grant this manually. Confirm that this capability is necessary."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Some devices require users to grant this manually. Confirm that this capability is necessary."
         AppLanguage.ARABIC -> "تتطلب بعض الأجهزة منح هذا الإذن يدويًا. تأكد من أن هذه القدرة ضرورية قبل التصدير."
         AppLanguage.PORTUGUESE -> "Alguns dispositivos exigem que os usuários concedam isso manualmente. Confirme que essa capacidade é necessária."
         AppLanguage.SPANISH -> "Algunos dispositivos requieren que los usuarios concedan esto manualmente. Confirme que esta capacidad es necesaria."
@@ -2060,7 +2067,7 @@ object StringsC {
 
     val preflightNoCaAnchorTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有可用 CA 信任锚"
-        AppLanguage.ENGLISH -> "No Available CA Trust Anchor"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No Available CA Trust Anchor"
         AppLanguage.ARABIC -> "لا يوجد مرساة ثقة CA متاحة"
         AppLanguage.PORTUGUESE -> "Nenhuma Âncora de Confiança CA Disponível"
         AppLanguage.SPANISH -> "Sin Ancla de Confianza CA Disponible"
@@ -2073,7 +2080,7 @@ object StringsC {
 
     val preflightNoCaAnchorMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "至少需要信任系统 CA、用户安装 CA 或导入一个自定义 CA。"
-        AppLanguage.ENGLISH -> "At least one trust anchor is required: system CA, user-installed CA, or an imported custom CA."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "At least one trust anchor is required: system CA, user-installed CA, or an imported custom CA."
         AppLanguage.ARABIC -> "يلزم وجود مرساة ثقة واحدة على الأقل: CA النظام أو CA المثبتة من المستخدم أو CA مخصصة مستوردة."
         AppLanguage.PORTUGUESE -> "Pelo menos uma âncora de confiança é necessária: CA do sistema, CA instalada pelo usuário ou CA personalizada importada."
         AppLanguage.SPANISH -> "Se requiere al menos un ancla de confianza: CA del sistema, CA instalada por el usuario o CA personalizada importada."
@@ -2086,7 +2093,7 @@ object StringsC {
 
     val preflightCleartextTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "允许明文流量"
-        AppLanguage.ENGLISH -> "Cleartext Traffic Enabled"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cleartext Traffic Enabled"
         AppLanguage.ARABIC -> "تمكين حركة المرور غير المشفرة"
         AppLanguage.PORTUGUESE -> "Tráfego de Texto Claro Ativado"
         AppLanguage.SPANISH -> "Tráfico de Texto Claro Habilitado"
@@ -2099,7 +2106,7 @@ object StringsC {
 
     val preflightCleartextMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "该设置兼容内网、localhost 和旧站点，但正式发布时建议关闭。"
-        AppLanguage.ENGLISH -> "This keeps compatibility with intranet, localhost, and legacy sites, but should be disabled for production releases."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "This keeps compatibility with intranet, localhost, and legacy sites, but should be disabled for production releases."
         AppLanguage.ARABIC -> "يوفر هذا الإعداد التوافق مع الشبكات الداخلية وlocalhost والمواقع القديمة، لكن يُنصح بتعطيله في الإصدارات الرسمية."
         AppLanguage.PORTUGUESE -> "Isso mantém compatibilidade com intranet, localhost e sites legados, mas deve ser desativado para releases de produção."
         AppLanguage.SPANISH -> "Esto mantiene compatibilidad con intranet, localhost y sitios heredados, pero debe desactivarse para releases de producción."
@@ -2112,7 +2119,7 @@ object StringsC {
 
     val preflightCustomCaUnavailable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 CA 不可用"
-        AppLanguage.ENGLISH -> "Custom CA Unavailable"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom CA Unavailable"
         AppLanguage.ARABIC -> "CA المخصصة غير متاحة"
         AppLanguage.PORTUGUESE -> "CA Personalizada Indisponível"
         AppLanguage.SPANISH -> "CA Personalizada No Disponible"
@@ -2125,7 +2132,7 @@ object StringsC {
 
     val preflightEntryFileIssue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "入口文件异常"
-        AppLanguage.ENGLISH -> "Entry File Issue"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Entry File Issue"
         AppLanguage.ARABIC -> "مشكلة في ملف الدخول"
         AppLanguage.PORTUGUESE -> "Problema no Arquivo de Entrada"
         AppLanguage.SPANISH -> "Problema en Archivo de Entrada"
@@ -2138,7 +2145,7 @@ object StringsC {
 
     val preflightHtmlFileIssue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "HTML 文件异常"
-        AppLanguage.ENGLISH -> "HTML File Issue"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "HTML File Issue"
         AppLanguage.ARABIC -> "مشكلة في ملف HTML"
         AppLanguage.PORTUGUESE -> "Problema no Arquivo HTML"
         AppLanguage.SPANISH -> "Problema en Archivo HTML"
@@ -2151,7 +2158,7 @@ object StringsC {
 
     val preflightGalleryIssue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图库资源异常"
-        AppLanguage.ENGLISH -> "Gallery Resource Issue"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Gallery Resource Issue"
         AppLanguage.ARABIC -> "مشكلة في موارد المعرض"
         AppLanguage.PORTUGUESE -> "Problema em Recursos da Galeria"
         AppLanguage.SPANISH -> "Problema en Recursos de Galería"
@@ -2164,7 +2171,7 @@ object StringsC {
 
     val preflightRuntimeProjectIssue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行时项目目录异常"
-        AppLanguage.ENGLISH -> "Runtime Project Directory Issue"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Runtime Project Directory Issue"
         AppLanguage.ARABIC -> "مشكلة في مجلد مشروع وقت التشغيل"
         AppLanguage.PORTUGUESE -> "Problema no Diretório do Projeto de Runtime"
         AppLanguage.SPANISH -> "Problema en Directorio de Proyecto de Runtime"
@@ -2177,7 +2184,7 @@ object StringsC {
 
     val preflightMediaFileIssue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体文件异常"
-        AppLanguage.ENGLISH -> "Media File Issue"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media File Issue"
         AppLanguage.ARABIC -> "مشكلة في ملف الوسائط"
         AppLanguage.PORTUGUESE -> "Problema no Arquivo de Mídia"
         AppLanguage.SPANISH -> "Problema en Archivo de Medios"
@@ -2190,7 +2197,7 @@ object StringsC {
 
     val preflightInputIssue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出输入异常"
-        AppLanguage.ENGLISH -> "Export Input Issue"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export Input Issue"
         AppLanguage.ARABIC -> "مشكلة في مدخلات التصدير"
         AppLanguage.PORTUGUESE -> "Problema na Entrada de Exportação"
         AppLanguage.SPANISH -> "Problema en Entrada de Exportación"
@@ -2203,7 +2210,7 @@ object StringsC {
 
     val bootAutoStart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开机自启动"
-        AppLanguage.ENGLISH -> "Boot Auto Start"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Boot Auto Start"
         AppLanguage.ARABIC -> "التشغيل التلقائي عند الإقلاع"
         AppLanguage.PORTUGUESE -> "Início Automático no Boot"
         AppLanguage.SPANISH -> "Inicio Automático en Arranque"
@@ -2216,7 +2223,7 @@ object StringsC {
 
     val scheduledAutoStart: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "定时自启动"
-        AppLanguage.ENGLISH -> "Scheduled Auto Start"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Scheduled Auto Start"
         AppLanguage.ARABIC -> "التشغيل التلقائي المجدول"
         AppLanguage.PORTUGUESE -> "Início Automático Programado"
         AppLanguage.SPANISH -> "Inicio Automático Programado"
@@ -2229,7 +2236,7 @@ object StringsC {
 
     val scheduledRepeat: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重复启动"
-        AppLanguage.ENGLISH -> "Repeat"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Repeat"
         AppLanguage.ARABIC -> "تكرار"
         AppLanguage.PORTUGUESE -> "Repetir"
         AppLanguage.SPANISH -> "Repetir"
@@ -2242,7 +2249,7 @@ object StringsC {
 
     val launchDate: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动日期"
-        AppLanguage.ENGLISH -> "Launch Date"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Launch Date"
         AppLanguage.ARABIC -> "تاريخ التشغيل"
         AppLanguage.PORTUGUESE -> "Data de Início"
         AppLanguage.SPANISH -> "Fecha de Inicio"
@@ -2255,7 +2262,7 @@ object StringsC {
 
     val today: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "今天"
-        AppLanguage.ENGLISH -> "Today"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Today"
         AppLanguage.ARABIC -> "اليوم"
         AppLanguage.PORTUGUESE -> "Hoje"
         AppLanguage.SPANISH -> "Hoy"
@@ -2268,7 +2275,7 @@ object StringsC {
 
     val tomorrow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "明天"
-        AppLanguage.ENGLISH -> "Tomorrow"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tomorrow"
         AppLanguage.ARABIC -> "غداً"
         AppLanguage.PORTUGUESE -> "Amanhã"
         AppLanguage.SPANISH -> "Mañana"
@@ -2281,7 +2288,7 @@ object StringsC {
 
     val nextLaunchTime: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下次启动"
-        AppLanguage.ENGLISH -> "Next Launch"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Next Launch"
         AppLanguage.ARABIC -> "التشغيل التالي"
         AppLanguage.PORTUGUESE -> "Próximo Início"
         AppLanguage.SPANISH -> "Próximo Inicio"
@@ -2294,7 +2301,7 @@ object StringsC {
 
     val exactAlarmPermissionHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要精确闹钟权限才能准时启动，点击前往设置"
-        AppLanguage.ENGLISH -> "Exact alarm permission required for on-time launch, tap to open settings"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exact alarm permission required for on-time launch, tap to open settings"
         AppLanguage.ARABIC -> "يلزم إذن المنبه الدقيق للتشغيل في الوقت المحدد، انقر لفتح الإعدادات"
         AppLanguage.PORTUGUESE -> "Permissão de alarme exato necessária para início pontual, toque para abrir as configurações"
         AppLanguage.SPANISH -> "Se requiere permiso de alarma exacta para inicio puntual, toque para abrir configuración"
@@ -2307,7 +2314,7 @@ object StringsC {
 
     val batteryOptimizationHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "建议关闭电池优化以保证自启动可靠触发，点击前往设置"
-        AppLanguage.ENGLISH -> "Disable battery optimization for reliable auto start, tap to open settings"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disable battery optimization for reliable auto start, tap to open settings"
         AppLanguage.ARABIC -> "قم بتعطيل تحسين البطارية لضمان التشغيل التلقائي الموثوق، انقر لفتح الإعدادات"
         AppLanguage.PORTUGUESE -> "Desative a otimização de bateria para início automático confiável, toque para abrir as configurações"
         AppLanguage.SPANISH -> "Desactive la optimización de batería para inicio automático confiable, toque para abrir configuración"
@@ -2320,7 +2327,7 @@ object StringsC {
 
     val bootDelay: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开机延迟"
-        AppLanguage.ENGLISH -> "Boot Delay"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Boot Delay"
         AppLanguage.ARABIC -> "تأخير التشغيل"
         AppLanguage.PORTUGUESE -> "Atraso de Boot"
         AppLanguage.SPANISH -> "Retraso de Arranque"
@@ -2333,7 +2340,7 @@ object StringsC {
 
     val oemAutoStartHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "检测到 %s 系统，请在手机管家中将本应用加入自启动白名单，否则系统可能阻止自启动"
-        AppLanguage.ENGLISH -> "%s system detected. Please add this app to auto-start whitelist in phone manager to prevent system from blocking auto start"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%s system detected. Please add this app to auto-start whitelist in phone manager to prevent system from blocking auto start"
         AppLanguage.ARABIC -> "تم اكتشاف نظام %s. يرجى إضافة هذا التطبيق إلى القائمة البيضاء للتشغيل التلقائي في مدير الهاتف"
         AppLanguage.PORTUGUESE -> "Sistema %s detectado. Adicione este app à lista branca de início automático no gerenciador do telefone para evitar que o sistema bloqueie o início automático"
         AppLanguage.SPANISH -> "Sistema %s detectado. Agregue esta app a la lista blanca de inicio automático en el administrador del teléfono para evitar que el sistema bloquee el inicio automático"
@@ -2346,7 +2353,7 @@ object StringsC {
 
     val selectAnnouncementStyle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择公告风格"
-        AppLanguage.ENGLISH -> "Select announcement style"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select announcement style"
         AppLanguage.ARABIC -> "اختيار نمط الإعلان"
         AppLanguage.PORTUGUESE -> "Selecionar estilo de anúncio"
         AppLanguage.SPANISH -> "Seleccionar estilo de anuncio"
@@ -2359,7 +2366,7 @@ object StringsC {
 
     val announcementStyleClean: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浅色"
-        AppLanguage.ENGLISH -> "Light"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Light"
         AppLanguage.ARABIC -> "فاتح"
         AppLanguage.PORTUGUESE -> "Claro"
         AppLanguage.SPANISH -> "Claro"
@@ -2372,7 +2379,7 @@ object StringsC {
 
     val announcementStyleCleanDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清爽明亮，适合常规提示"
-        AppLanguage.ENGLISH -> "Bright and clean for routine notices"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bright and clean for routine notices"
         AppLanguage.ARABIC -> "مشرق وواضح للإشعارات العادية"
         AppLanguage.PORTUGUESE -> "Brilhante e limpo para avisos rotineiros"
         AppLanguage.SPANISH -> "Brillante y limpio para avisos rutinarios"
@@ -2385,7 +2392,7 @@ object StringsC {
 
     val announcementStyleDark: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "深色"
-        AppLanguage.ENGLISH -> "Dark"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Dark"
         AppLanguage.ARABIC -> "داكن"
         AppLanguage.PORTUGUESE -> "Escuro"
         AppLanguage.SPANISH -> "Oscuro"
@@ -2398,7 +2405,7 @@ object StringsC {
 
     val announcementStyleDarkDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "高对比，适合重要提醒"
-        AppLanguage.ENGLISH -> "High contrast for important alerts"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "High contrast for important alerts"
         AppLanguage.ARABIC -> "تباين عالٍ للتنبيهات المهمة"
         AppLanguage.PORTUGUESE -> "Alto contraste para alertas importantes"
         AppLanguage.SPANISH -> "Alto contraste para alertas importantes"
@@ -2411,7 +2418,7 @@ object StringsC {
 
     val announcementShowIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示图标"
-        AppLanguage.ENGLISH -> "Show Icon"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Icon"
         AppLanguage.ARABIC -> "إظهار الأيقونة"
         AppLanguage.PORTUGUESE -> "Mostrar Ícone"
         AppLanguage.SPANISH -> "Mostrar Icono"
@@ -2424,7 +2431,7 @@ object StringsC {
 
     val announcementShowIconHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在弹窗左上角显示图标"
-        AppLanguage.ENGLISH -> "Show icon in the top-left of the popup"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show icon in the top-left of the popup"
         AppLanguage.ARABIC -> "إظهار الأيقونة في أعلى يسار النافذة"
         AppLanguage.PORTUGUESE -> "Mostrar ícone no canto superior esquerdo"
         AppLanguage.SPANISH -> "Mostrar icono en la esquina superior izquierda"
@@ -2437,7 +2444,7 @@ object StringsC {
 
     val announcementCustomIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义图标"
-        AppLanguage.ENGLISH -> "Custom Icon"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom Icon"
         AppLanguage.ARABIC -> "أيقونة مخصصة"
         AppLanguage.PORTUGUESE -> "Ícone Personalizado"
         AppLanguage.SPANISH -> "Icono Personalizado"
@@ -2450,7 +2457,7 @@ object StringsC {
 
     val announcementRemoveCustomIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "移除自定义图标"
-        AppLanguage.ENGLISH -> "Remove Custom Icon"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remove Custom Icon"
         AppLanguage.ARABIC -> "إزالة الأيقونة المخصصة"
         AppLanguage.PORTUGUESE -> "Remover Ícone Personalizado"
         AppLanguage.SPANISH -> "Eliminar Icono Personalizado"
@@ -2463,7 +2470,7 @@ object StringsC {
 
     val langEnglish: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "英文"
-        AppLanguage.ENGLISH -> "English"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "English"
         AppLanguage.ARABIC -> "الإنجليزية"
         AppLanguage.PORTUGUESE -> "Inglês"
         AppLanguage.SPANISH -> "Inglés"
@@ -2476,7 +2483,7 @@ object StringsC {
 
     val langJapanese: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "日文"
-        AppLanguage.ENGLISH -> "Japanese"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Japanese"
         AppLanguage.ARABIC -> "اليابانية"
         AppLanguage.PORTUGUESE -> "Japonês"
         AppLanguage.SPANISH -> "Japonés"
@@ -2489,7 +2496,7 @@ object StringsC {
 
     val langArabic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "阿拉伯语"
-        AppLanguage.ENGLISH -> "Arabic"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Arabic"
         AppLanguage.ARABIC -> "العربية"
         AppLanguage.PORTUGUESE -> "Árabe"
         AppLanguage.SPANISH -> "Árabe"
@@ -2502,7 +2509,7 @@ object StringsC {
 
     val details: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "详情"
-        AppLanguage.ENGLISH -> "Details"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Details"
         AppLanguage.ARABIC -> "التفاصيل"
         AppLanguage.PORTUGUESE -> "Detalhes"
         AppLanguage.SPANISH -> "Detalles"
@@ -2515,7 +2522,7 @@ object StringsC {
 
     val aiSettings: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AI 设置"
-        AppLanguage.ENGLISH -> "AI Settings"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AI Settings"
         AppLanguage.ARABIC -> "إعدادات AI"
         AppLanguage.PORTUGUESE -> "Configurações de AI"
         AppLanguage.SPANISH -> "Configuración de AI"
@@ -2528,7 +2535,7 @@ object StringsC {
 
     val apiKeys: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "API 密钥"
-        AppLanguage.ENGLISH -> "API Keys"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API Keys"
         AppLanguage.ARABIC -> "مفاتيح API"
         AppLanguage.PORTUGUESE -> "Chaves de API"
         AppLanguage.SPANISH -> "Claves de API"
@@ -2541,7 +2548,7 @@ object StringsC {
 
     val noApiKeysHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无 API 密钥，点击右上角添加"
-        AppLanguage.ENGLISH -> "No API keys yet, click top right to add"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No API keys yet, click top right to add"
         AppLanguage.ARABIC -> "لا توجد مفاتيح API بعد، انقر في الأعلى للإضافة"
         AppLanguage.PORTUGUESE -> "Nenhuma chave de API ainda, clique no canto superior direito para adicionar"
         AppLanguage.SPANISH -> "Aún no hay claves de API, haga clic arriba a la derecha para agregar"
@@ -2554,7 +2561,7 @@ object StringsC {
 
     val testing: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "测试中..."
-        AppLanguage.ENGLISH -> "Testing..."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Testing..."
         AppLanguage.ARABIC -> "جاري الاختبار..."
         AppLanguage.PORTUGUESE -> "Testando..."
         AppLanguage.SPANISH -> "Probando..."
@@ -2567,7 +2574,7 @@ object StringsC {
 
     val connectionSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[OK] 连接成功"
-        AppLanguage.ENGLISH -> "[OK] Connection successful"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[OK] Connection successful"
         AppLanguage.ARABIC -> "[OK] الاتصال ناجح"
         AppLanguage.PORTUGUESE -> "[OK] Conexão bem-sucedida"
         AppLanguage.SPANISH -> "[OK] Conexión exitosa"
@@ -2579,7 +2586,7 @@ object StringsC {
     }
     val connectionFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "[FAIL] 连接失败: %s"
-        AppLanguage.ENGLISH -> "[FAIL] Connection failed: %s"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "[FAIL] Connection failed: %s"
         AppLanguage.ARABIC -> "[FAIL] فشل الاتصال: %s"
         AppLanguage.PORTUGUESE -> "[FAIL] Falha na conexão: %s"
         AppLanguage.SPANISH -> "[FAIL] Error de conexión: %s"
@@ -2591,7 +2598,7 @@ object StringsC {
     }
     val chineseSeparator: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "、"
-        AppLanguage.ENGLISH -> ", "
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> ", "
         AppLanguage.ARABIC -> "، "
         AppLanguage.PORTUGUESE -> ", "
         AppLanguage.SPANISH -> ", "
@@ -2604,7 +2611,7 @@ object StringsC {
 
     val test: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "测试"
-        AppLanguage.ENGLISH -> "Test"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Test"
         AppLanguage.ARABIC -> "اختبار"
         AppLanguage.PORTUGUESE -> "Testar"
         AppLanguage.SPANISH -> "Probar"
@@ -2617,7 +2624,7 @@ object StringsC {
 
     val savedModels: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已保存的模型"
-        AppLanguage.ENGLISH -> "Saved Models"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Saved Models"
         AppLanguage.ARABIC -> "النماذج المحفوظة"
         AppLanguage.PORTUGUESE -> "Modelos Salvos"
         AppLanguage.SPANISH -> "Modelos Guardados"
@@ -2630,7 +2637,7 @@ object StringsC {
 
     val aiModelCatalog: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型目录"
-        AppLanguage.ENGLISH -> "Model Catalog"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Model Catalog"
         AppLanguage.ARABIC -> "كتالوج النماذج"
         AppLanguage.PORTUGUESE -> "Catálogo de Modelos"
         AppLanguage.SPANISH -> "Catálogo de Modelos"
@@ -2642,7 +2649,7 @@ object StringsC {
     }
     val aiCatalogSource: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "数据来源：models.dev"
-        AppLanguage.ENGLISH -> "Source: models.dev"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Source: models.dev"
         AppLanguage.ARABIC -> "المصدر: models.dev"
         AppLanguage.PORTUGUESE -> "Fonte: models.dev"
         AppLanguage.SPANISH -> "Fuente: models.dev"
@@ -2654,7 +2661,7 @@ object StringsC {
     }
     val aiCatalogCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 个模型"
-        AppLanguage.ENGLISH -> "%d models"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d models"
         AppLanguage.ARABIC -> "%d نموذج"
         AppLanguage.PORTUGUESE -> "%d modelos"
         AppLanguage.SPANISH -> "%d modelos"
@@ -2666,7 +2673,7 @@ object StringsC {
     }
     val aiCatalogRefresh: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "刷新"
-        AppLanguage.ENGLISH -> "Refresh"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Refresh"
         AppLanguage.ARABIC -> "تحديث"
         AppLanguage.PORTUGUESE -> "Atualizar"
         AppLanguage.SPANISH -> "Actualizar"
@@ -2678,7 +2685,7 @@ object StringsC {
     }
     val aiCatalogSearchHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索模型…"
-        AppLanguage.ENGLISH -> "Search models…"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search models…"
         AppLanguage.ARABIC -> "البحث عن نماذج…"
         AppLanguage.PORTUGUESE -> "Buscar modelos…"
         AppLanguage.SPANISH -> "Buscar modelos…"
@@ -2690,7 +2697,7 @@ object StringsC {
     }
     val aiCatalogAllProviders: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "全部"
-        AppLanguage.ENGLISH -> "All"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "All"
         AppLanguage.ARABIC -> "الكل"
         AppLanguage.PORTUGUESE -> "Todos"
         AppLanguage.SPANISH -> "Todos"
@@ -2702,7 +2709,7 @@ object StringsC {
     }
     val aiCatalogLoading: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加载目录…"
-        AppLanguage.ENGLISH -> "Loading catalog…"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Loading catalog…"
         AppLanguage.ARABIC -> "جارٍ تحميل الكتالوج…"
         AppLanguage.PORTUGUESE -> "Carregando catálogo…"
         AppLanguage.SPANISH -> "Cargando catálogo…"
@@ -2714,7 +2721,7 @@ object StringsC {
     }
     val aiCatalogEmpty: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有匹配的模型。"
-        AppLanguage.ENGLISH -> "No models match."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No models match."
         AppLanguage.ARABIC -> "لا توجد نماذج مطابقة."
         AppLanguage.PORTUGUESE -> "Nenhum modelo corresponde."
         AppLanguage.SPANISH -> "No hay modelos que coincidan."
@@ -2726,7 +2733,7 @@ object StringsC {
     }
     val aiCatalogAdd: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加"
-        AppLanguage.ENGLISH -> "Add"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add"
         AppLanguage.ARABIC -> "إضافة"
         AppLanguage.PORTUGUESE -> "Adicionar"
         AppLanguage.SPANISH -> "Añadir"
@@ -2738,7 +2745,7 @@ object StringsC {
     }
     val aiCatalogAdded: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已添加 %s"
-        AppLanguage.ENGLISH -> "Added %s"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Added %s"
         AppLanguage.ARABIC -> "تمت إضافة %s"
         AppLanguage.PORTUGUESE -> "Adicionado %s"
         AppLanguage.SPANISH -> "Añadido %s"
@@ -2750,7 +2757,7 @@ object StringsC {
     }
     val aiCatalogBadgeVision: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视觉"
-        AppLanguage.ENGLISH -> "Vision"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Vision"
         AppLanguage.ARABIC -> "رؤية"
         AppLanguage.PORTUGUESE -> "Visão"
         AppLanguage.SPANISH -> "Visión"
@@ -2762,7 +2769,7 @@ object StringsC {
     }
     val aiCatalogBadgeReasoning: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "推理"
-        AppLanguage.ENGLISH -> "Reasoning"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reasoning"
         AppLanguage.ARABIC -> "استدلال"
         AppLanguage.PORTUGUESE -> "Raciocínio"
         AppLanguage.SPANISH -> "Razonamiento"
@@ -2774,7 +2781,7 @@ object StringsC {
     }
     val aiCatalogBadgeToolCall: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "工具"
-        AppLanguage.ENGLISH -> "Tools"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tools"
         AppLanguage.ARABIC -> "أدوات"
         AppLanguage.PORTUGUESE -> "Ferramentas"
         AppLanguage.SPANISH -> "Herramientas"
@@ -2786,7 +2793,7 @@ object StringsC {
     }
     val aiCatalogBadgeImageGen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图像"
-        AppLanguage.ENGLISH -> "Image"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Image"
         AppLanguage.ARABIC -> "صورة"
         AppLanguage.PORTUGUESE -> "Imagem"
         AppLanguage.SPANISH -> "Imagen"
@@ -2798,7 +2805,7 @@ object StringsC {
     }
     val aiCatalogContext: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 上下文"
-        AppLanguage.ENGLISH -> "%d ctx"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d ctx"
         AppLanguage.ARABIC -> "%d سياق"
         AppLanguage.PORTUGUESE -> "%d ctx"
         AppLanguage.SPANISH -> "%d ctx"
@@ -2810,7 +2817,7 @@ object StringsC {
     }
     val aiCatalogPrice: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "$%.2f/$%.2f 每百万"
-        AppLanguage.ENGLISH -> "$%.2f/$%.2f per M"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "$%.2f/$%.2f per M"
         AppLanguage.ARABIC -> "$%.2f/$%.2f لكل مليون"
         AppLanguage.PORTUGUESE -> "$%.2f/$%.2f por M"
         AppLanguage.SPANISH -> "$%.2f/$%.2f por M"
@@ -2822,7 +2829,7 @@ object StringsC {
     }
     val aiCatalogAddTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加模型"
-        AppLanguage.ENGLISH -> "Add model"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add model"
         AppLanguage.ARABIC -> "إضافة نموذج"
         AppLanguage.PORTUGUESE -> "Adicionar modelo"
         AppLanguage.SPANISH -> "Añadir modelo"
@@ -2834,7 +2841,7 @@ object StringsC {
     }
     val aiCatalogPickKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择 API 密钥"
-        AppLanguage.ENGLISH -> "Choose an API key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose an API key"
         AppLanguage.ARABIC -> "اختر مفتاح API"
         AppLanguage.PORTUGUESE -> "Escolha uma chave de API"
         AppLanguage.SPANISH -> "Elige una clave de API"
@@ -2846,7 +2853,7 @@ object StringsC {
     }
     val aiCatalogAliasHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "别名（可选）"
-        AppLanguage.ENGLISH -> "Alias (optional)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Alias (optional)"
         AppLanguage.ARABIC -> "الاسم المستعار (اختياري)"
         AppLanguage.PORTUGUESE -> "Apelido (opcional)"
         AppLanguage.SPANISH -> "Alias (opcional)"
@@ -2859,7 +2866,7 @@ object StringsC {
 
     val configModelCapabilities: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "配置模型能力标签，用于不同场景"
-        AppLanguage.ENGLISH -> "Configure model capability tags for different scenarios"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Configure model capability tags for different scenarios"
         AppLanguage.ARABIC -> "تكوين علامات قدرات النموذج لسيناريوهات مختلفة"
         AppLanguage.PORTUGUESE -> "Configurar tags de capacidade do modelo para diferentes cenários"
         AppLanguage.SPANISH -> "Configurar etiquetas de capacidad del modelo para diferentes escenarios"
@@ -2872,7 +2879,7 @@ object StringsC {
 
     val pleaseAddApiKeyFirst: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请先添加 API 密钥"
-        AppLanguage.ENGLISH -> "Please add API key first"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Please add API key first"
         AppLanguage.ARABIC -> "يرجى إضافة مفتاح API أولاً"
         AppLanguage.PORTUGUESE -> "Adicione a chave de API primeiro"
         AppLanguage.SPANISH -> "Agregue la clave de API primero"
@@ -2885,7 +2892,7 @@ object StringsC {
 
     val noSavedModelsHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "暂无已保存的模型，点击右上角添加"
-        AppLanguage.ENGLISH -> "No saved models yet, click top right to add"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No saved models yet, click top right to add"
         AppLanguage.ARABIC -> "لا توجد نماذج محفوظة بعد، انقر في الأعلى للإضافة"
         AppLanguage.PORTUGUESE -> "Nenhum modelo salvo ainda, clique no canto superior direito para adicionar"
         AppLanguage.SPANISH -> "Aún no hay modelos guardados, haga clic arriba a la derecha para agregar"
@@ -2898,7 +2905,7 @@ object StringsC {
 
     val defaultLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认"
-        AppLanguage.ENGLISH -> "Default"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default"
         AppLanguage.ARABIC -> "افتراضي"
         AppLanguage.PORTUGUESE -> "Padrão"
         AppLanguage.SPANISH -> "Predeterminado"
@@ -2911,7 +2918,7 @@ object StringsC {
 
     val setAsDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设为默认"
-        AppLanguage.ENGLISH -> "Set as Default"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Set as Default"
         AppLanguage.ARABIC -> "تعيين كافتراضي"
         AppLanguage.PORTUGUESE -> "Definir como Padrão"
         AppLanguage.SPANISH -> "Establecer como Predeterminado"
@@ -2924,7 +2931,7 @@ object StringsC {
 
     val editApiKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑 API 密钥"
-        AppLanguage.ENGLISH -> "Edit API Key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit API Key"
         AppLanguage.ARABIC -> "تعديل مفتاح API"
         AppLanguage.PORTUGUESE -> "Editar Chave de API"
         AppLanguage.SPANISH -> "Editar Clave de API"
@@ -2937,7 +2944,7 @@ object StringsC {
 
     val addApiKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加 API 密钥"
-        AppLanguage.ENGLISH -> "Add API Key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add API Key"
         AppLanguage.ARABIC -> "إضافة مفتاح API"
         AppLanguage.PORTUGUESE -> "Adicionar Chave de API"
         AppLanguage.SPANISH -> "Agregar Clave de API"
@@ -2950,7 +2957,7 @@ object StringsC {
 
     val getApiKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "获取 API Key"
-        AppLanguage.ENGLISH -> "Get API Key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Get API Key"
         AppLanguage.ARABIC -> "الحصول على مفتاح API"
         AppLanguage.PORTUGUESE -> "Obter Chave de API"
         AppLanguage.SPANISH -> "Obtener Clave de API"
@@ -2963,7 +2970,7 @@ object StringsC {
 
     val customBaseUrlHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "API 根地址，不含 /v1 等路径"
-        AppLanguage.ENGLISH -> "API base URL, without the /v1 path"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API base URL, without the /v1 path"
         AppLanguage.ARABIC -> "عنوان URL الأساسي لواجهة برمجة التطبيقات، بدون المسار /v1"
         AppLanguage.PORTUGUESE -> "URL base da API, sem o caminho /v1"
         AppLanguage.SPANISH -> "URL base de la API, sin la ruta /v1"
@@ -2976,7 +2983,7 @@ object StringsC {
 
     fun chatEndpointDefaultHint(defaultEndpoint: String): String = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认：$defaultEndpoint"
-        AppLanguage.ENGLISH -> "Default: $defaultEndpoint"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default: $defaultEndpoint"
         AppLanguage.ARABIC -> "الافتراضي: $defaultEndpoint"
         AppLanguage.PORTUGUESE -> "Padrão: $defaultEndpoint"
         AppLanguage.SPANISH -> "Predeterminado: $defaultEndpoint"
@@ -2989,7 +2996,7 @@ object StringsC {
 
     val apiFormat: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "API 格式"
-        AppLanguage.ENGLISH -> "API Format"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "API Format"
         AppLanguage.ARABIC -> "تنسيق API"
         AppLanguage.PORTUGUESE -> "Formato de API"
         AppLanguage.SPANISH -> "Formato de API"
@@ -3002,7 +3009,7 @@ object StringsC {
 
     val apiKeyAliasPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "例如：我的 GPT-4 Key"
-        AppLanguage.ENGLISH -> "e.g. My GPT-4 Key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "e.g. My GPT-4 Key"
         AppLanguage.ARABIC -> "مثال: مفتاح GPT-4 الخاص بي"
         AppLanguage.PORTUGUESE -> "ex. Minha Chave GPT-4"
         AppLanguage.SPANISH -> "ej. Mi Clave GPT-4"
@@ -3015,7 +3022,7 @@ object StringsC {
 
     val apiKeyMultiHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "多把密钥用英文逗号或换行隔开。某一把被限额后会自动换下一把，冷却结束再回来。同一个 Google 项目里的密钥共用额度。"
-        AppLanguage.ENGLISH -> "Separate extra keys with a comma or a new line. A rate-limited key steps aside until its cooldown ends. Keys from the same Google project share one quota."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Separate extra keys with a comma or a new line. A rate-limited key steps aside until its cooldown ends. Keys from the same Google project share one quota."
         AppLanguage.ARABIC -> "افصل المفاتيح الإضافية بفاصلة أو سطر جديد. المفتاح الذي بلغ الحد يتنحى حتى تنتهي فترة التبريد. مفاتيح مشروع Google الواحد تشترك في الحصة."
         AppLanguage.PORTUGUESE -> "Separe chaves extras com vírgula ou uma nova linha. A chave limitada sai de cena até o cooldown acabar. Chaves do mesmo projeto Google compartilham a cota."
         AppLanguage.SPANISH -> "Separa las claves extra con una coma o un salto de línea. La clave limitada se aparta hasta que termina la pausa. Las claves del mismo proyecto de Google comparten la cuota."
@@ -3028,7 +3035,7 @@ object StringsC {
 
     val modelsEndpoint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "模型列表端点"
-        AppLanguage.ENGLISH -> "Models Endpoint"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Models Endpoint"
         AppLanguage.ARABIC -> "نقطة نهاية النماذج"
         AppLanguage.PORTUGUESE -> "Endpoint de Modelos"
         AppLanguage.SPANISH -> "Endpoint de Modelos"
@@ -3041,7 +3048,7 @@ object StringsC {
 
     val modelsEndpointHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认: /v1/models"
-        AppLanguage.ENGLISH -> "Default: /v1/models"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default: /v1/models"
         AppLanguage.ARABIC -> "الافتراضي: /v1/models"
         AppLanguage.PORTUGUESE -> "Padrão: /v1/models"
         AppLanguage.SPANISH -> "Predeterminado: /v1/models"
@@ -3054,7 +3061,7 @@ object StringsC {
 
     val chatEndpoint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "聊天端点"
-        AppLanguage.ENGLISH -> "Chat Endpoint"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Chat Endpoint"
         AppLanguage.ARABIC -> "نقطة نهاية الدردشة"
         AppLanguage.PORTUGUESE -> "Endpoint de Chat"
         AppLanguage.SPANISH -> "Endpoint de Chat"
@@ -3067,7 +3074,7 @@ object StringsC {
 
     val selectApiKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择 API Key"
-        AppLanguage.ENGLISH -> "Select API Key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select API Key"
         AppLanguage.ARABIC -> "اختر مفتاح API"
         AppLanguage.PORTUGUESE -> "Selecionar Chave de API"
         AppLanguage.SPANISH -> "Seleccionar Clave de API"
@@ -3080,7 +3087,7 @@ object StringsC {
 
     val batchSelectModels: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "批量选择模型"
-        AppLanguage.ENGLISH -> "Batch Select Models"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Batch Select Models"
         AppLanguage.ARABIC -> "تحديد النماذج دفعة واحدة"
         AppLanguage.PORTUGUESE -> "Selecionar Modelos em Lote"
         AppLanguage.SPANISH -> "Seleccionar Modelos en Lote"
@@ -3093,7 +3100,7 @@ object StringsC {
 
     val selectedModelsCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选择 %d 个模型"
-        AppLanguage.ENGLISH -> "%d models selected"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d models selected"
         AppLanguage.ARABIC -> "تم تحديد %d نماذج"
         AppLanguage.PORTUGUESE -> "%d modelos selecionados"
         AppLanguage.SPANISH -> "%d modelos seleccionados"
@@ -3106,7 +3113,7 @@ object StringsC {
 
     val addSelectedModels: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加所选模型"
-        AppLanguage.ENGLISH -> "Add Selected Models"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add Selected Models"
         AppLanguage.ARABIC -> "إضافة النماذج المحددة"
         AppLanguage.PORTUGUESE -> "Adicionar Modelos Selecionados"
         AppLanguage.SPANISH -> "Añadir Modelos Seleccionados"
@@ -3119,7 +3126,7 @@ object StringsC {
 
     val searchModels: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "搜索模型名称或 ID..."
-        AppLanguage.ENGLISH -> "Search model name or ID..."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Search model name or ID..."
         AppLanguage.ARABIC -> "ابحث عن اسم النموذج أو المعرف..."
         AppLanguage.PORTUGUESE -> "Pesquisar nome ou ID do modelo..."
         AppLanguage.SPANISH -> "Buscar nombre o ID del modelo..."
@@ -3132,7 +3139,7 @@ object StringsC {
 
     val noSearchResults: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "没有找到匹配的模型"
-        AppLanguage.ENGLISH -> "No matching models found"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No matching models found"
         AppLanguage.ARABIC -> "لم يتم العثور على نماذج مطابقة"
         AppLanguage.PORTUGUESE -> "Nenhum modelo correspondente encontrado"
         AppLanguage.SPANISH -> "No se encontraron modelos coincidentes"
@@ -3145,7 +3152,7 @@ object StringsC {
 
     val addModel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "添加模型"
-        AppLanguage.ENGLISH -> "Add Model"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Add Model"
         AppLanguage.ARABIC -> "إضافة نموذج"
         AppLanguage.PORTUGUESE -> "Adicionar Modelo"
         AppLanguage.SPANISH -> "Añadir Modelo"
@@ -3158,7 +3165,7 @@ object StringsC {
 
     val orManualInputModelId: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "或手动输入模型 ID"
-        AppLanguage.ENGLISH -> "Or manually input model ID"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Or manually input model ID"
         AppLanguage.ARABIC -> "أو أدخل معرف النموذج يدويًا"
         AppLanguage.PORTUGUESE -> "Ou insira o ID do modelo manualmente"
         AppLanguage.SPANISH -> "O introduzca el ID del modelo manualmente"
@@ -3171,7 +3178,7 @@ object StringsC {
 
     val modelIdPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "例如: gpt-4o-mini"
-        AppLanguage.ENGLISH -> "e.g. gpt-4o-mini"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "e.g. gpt-4o-mini"
         AppLanguage.ARABIC -> "مثال: gpt-4o-mini"
         AppLanguage.PORTUGUESE -> "ex.: gpt-4o-mini"
         AppLanguage.SPANISH -> "ej.: gpt-4o-mini"
@@ -3184,7 +3191,7 @@ object StringsC {
 
     val editModel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "编辑模型"
-        AppLanguage.ENGLISH -> "Edit Model"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edit Model"
         AppLanguage.ARABIC -> "تعديل النموذج"
         AppLanguage.PORTUGUESE -> "Editar Modelo"
         AppLanguage.SPANISH -> "Editar Modelo"
@@ -3197,7 +3204,7 @@ object StringsC {
 
     val bgmTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "背景音乐"
-        AppLanguage.ENGLISH -> "Background Music"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Background Music"
         AppLanguage.ARABIC -> "موسيقى الخلفية"
         AppLanguage.PORTUGUESE -> "Música de Fundo"
         AppLanguage.SPANISH -> "Música de Fondo"
@@ -3210,7 +3217,7 @@ object StringsC {
 
     val andMoreTracks: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "还有 %d 首..."
-        AppLanguage.ENGLISH -> "and %d more..."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "and %d more..."
         AppLanguage.ARABIC -> "و %d أخرى..."
         AppLanguage.PORTUGUESE -> "e mais %d..."
         AppLanguage.SPANISH -> "y %d más..."
@@ -3223,7 +3230,7 @@ object StringsC {
 
     val bgmLibraryTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "音乐库"
-        AppLanguage.ENGLISH -> "Music Library"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Music Library"
         AppLanguage.ARABIC -> "مكتبة الموسيقى"
         AppLanguage.PORTUGUESE -> "Biblioteca de Música"
         AppLanguage.SPANISH -> "Biblioteca de Música"
@@ -3236,7 +3243,7 @@ object StringsC {
 
     val bgmTrackCount: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%d 首"
-        AppLanguage.ENGLISH -> "%d tracks"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%d tracks"
         AppLanguage.ARABIC -> "%d مقاطع"
         AppLanguage.PORTUGUESE -> "%d faixas"
         AppLanguage.SPANISH -> "%d pistas"
@@ -3249,7 +3256,7 @@ object StringsC {
 
     val moreOptions: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "更多选项"
-        AppLanguage.ENGLISH -> "More options"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "More options"
         AppLanguage.ARABIC -> "خيارات أكثر"
         AppLanguage.PORTUGUESE -> "Mais opções"
         AppLanguage.SPANISH -> "Más opciones"
@@ -3262,7 +3269,7 @@ object StringsC {
 
     val sampleProjects: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "示例项目"
-        AppLanguage.ENGLISH -> "Sample Projects"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sample Projects"
         AppLanguage.ARABIC -> "مشاريع نموذجية"
         AppLanguage.PORTUGUESE -> "Projetos de Exemplo"
         AppLanguage.SPANISH -> "Proyectos de Ejemplo"
@@ -3275,7 +3282,7 @@ object StringsC {
 
     val quickExperienceFrontend: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "一键导入前端示例"
-        AppLanguage.ENGLISH -> "Import a frontend sample to try"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import a frontend sample to try"
         AppLanguage.ARABIC -> "استيراد مثال واجهة أمامية"
         AppLanguage.PORTUGUESE -> "Importe um exemplo frontend"
         AppLanguage.SPANISH -> "Importa un ejemplo frontend"
@@ -3288,7 +3295,7 @@ object StringsC {
 
     val quickExperience: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "快速体验"
-        AppLanguage.ENGLISH -> "Try Now"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Try Now"
         AppLanguage.ARABIC -> "تجربة"
         AppLanguage.PORTUGUESE -> "Testar"
         AppLanguage.SPANISH -> "Probar"
@@ -3301,7 +3308,7 @@ object StringsC {
 
     val run: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "运行"
-        AppLanguage.ENGLISH -> "Run"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Run"
         AppLanguage.ARABIC -> "تشغيل"
         AppLanguage.PORTUGUESE -> "Executar"
         AppLanguage.SPANISH -> "Ejecutar"
@@ -3314,7 +3321,7 @@ object StringsC {
 
     val cannotParseImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法解析图片"
-        AppLanguage.ENGLISH -> "Cannot parse image"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot parse image"
         AppLanguage.ARABIC -> "لا يمكن تحليل الصورة"
         AppLanguage.PORTUGUESE -> "Não foi possível analisar a imagem"
         AppLanguage.SPANISH -> "No se puede analizar la imagen"
@@ -3327,7 +3334,7 @@ object StringsC {
 
     val cannotOpenImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法打开图片"
-        AppLanguage.ENGLISH -> "Cannot open image"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Cannot open image"
         AppLanguage.ARABIC -> "لا يمكن فتح الصورة"
         AppLanguage.PORTUGUESE -> "Não foi possível abrir a imagem"
         AppLanguage.SPANISH -> "No se puede abrir la imagen"
@@ -3340,7 +3347,7 @@ object StringsC {
 
     val loadImageFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加载图片失败: %s"
-        AppLanguage.ENGLISH -> "Failed to load image: %s"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Failed to load image: %s"
         AppLanguage.ARABIC -> "فشل تحميل الصورة: %s"
         AppLanguage.PORTUGUESE -> "Falha ao carregar imagem: %s"
         AppLanguage.SPANISH -> "Error al cargar imagen: %s"
@@ -3353,7 +3360,7 @@ object StringsC {
 
     val originalImage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "原始图片"
-        AppLanguage.ENGLISH -> "Original Image"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Original Image"
         AppLanguage.ARABIC -> "الصورة الأصلية"
         AppLanguage.PORTUGUESE -> "Imagem Original"
         AppLanguage.SPANISH -> "Imagen Original"
@@ -3366,7 +3373,7 @@ object StringsC {
 
     val videoFileNotExist: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频文件不存在"
-        AppLanguage.ENGLISH -> "Video file does not exist"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Video file does not exist"
         AppLanguage.ARABIC -> "ملف الفيديو غير موجود"
         AppLanguage.PORTUGUESE -> "Arquivo de vídeo não existe"
         AppLanguage.SPANISH -> "El archivo de vídeo no existe"
@@ -3379,7 +3386,7 @@ object StringsC {
 
     val videoPreview: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "视频预览"
-        AppLanguage.ENGLISH -> "Video Preview"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Video Preview"
         AppLanguage.ARABIC -> "معاينة الفيديو"
         AppLanguage.PORTUGUESE -> "Pré-visualização do Vídeo"
         AppLanguage.SPANISH -> "Vista Previa del Vídeo"
@@ -3392,7 +3399,7 @@ object StringsC {
 
     val selectedDuration: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已选：%.1f 秒"
-        AppLanguage.ENGLISH -> "Selected: %.1f seconds"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Selected: %.1f seconds"
         AppLanguage.ARABIC -> "المحدد: %.1f ثانية"
         AppLanguage.PORTUGUESE -> "Selecionado: %.1f segundos"
         AppLanguage.SPANISH -> "Seleccionado: %.1f segundos"
@@ -3405,7 +3412,7 @@ object StringsC {
 
     val totalDuration: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "总时长：%.1f 秒"
-        AppLanguage.ENGLISH -> "Total duration: %.1f seconds"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Total duration: %.1f seconds"
         AppLanguage.ARABIC -> "المدة الإجمالية: %.1f ثانية"
         AppLanguage.PORTUGUESE -> "Duração total: %.1f segundos"
         AppLanguage.SPANISH -> "Duración total: %.1f segundos"
@@ -3418,7 +3425,7 @@ object StringsC {
 
     val trimRangeHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拖动选择裁剪范围"
-        AppLanguage.ENGLISH -> "Trim range (drag to select playback segment)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Trim range (drag to select playback segment)"
         AppLanguage.ARABIC -> "نطاق القص (اسحب لتحديد مقطع التشغيل)"
         AppLanguage.PORTUGUESE -> "Faixa de corte (arraste para selecionar o segmento de reprodução)"
         AppLanguage.SPANISH -> "Rango de recorte (arrastra para seleccionar el segmento de reproducción)"
@@ -3431,6 +3438,7 @@ object StringsC {
 
     val apkExportConfig: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 导出配置"
+        AppLanguage.TURKISH -> "APK Dışa Aktarma Ayarları"
         AppLanguage.ENGLISH -> "APK Export Config"
         AppLanguage.ARABIC -> "إعدادات تصدير APK"
         AppLanguage.PORTUGUESE -> "Configuração de Exportação APK"
@@ -3444,7 +3452,7 @@ object StringsC {
 
     val apkIdentityBuildSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用标识"
-        AppLanguage.ENGLISH -> "App Identity"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App Identity"
         AppLanguage.ARABIC -> "هوية التطبيق"
         AppLanguage.PORTUGUESE -> "Identidade do App"
         AppLanguage.SPANISH -> "Identidad de la app"
@@ -3457,7 +3465,7 @@ object StringsC {
 
     val apkBuildOptionsSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建选项"
-        AppLanguage.ENGLISH -> "Build Options"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Build Options"
         AppLanguage.ARABIC -> "خيارات البناء"
         AppLanguage.PORTUGUESE -> "Opções de Build"
         AppLanguage.SPANISH -> "Opciones de compilación"
@@ -3470,7 +3478,7 @@ object StringsC {
 
     val signingSectionTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名"
-        AppLanguage.ENGLISH -> "Signing"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signing"
         AppLanguage.ARABIC -> "التوقيع"
         AppLanguage.PORTUGUESE -> "Assinatura"
         AppLanguage.SPANISH -> "Firma"
@@ -3483,7 +3491,7 @@ object StringsC {
 
     val apkArchitecture: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "APK 架构"
-        AppLanguage.ENGLISH -> "APK Architecture"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "APK Architecture"
         AppLanguage.ARABIC -> "بنية APK"
         AppLanguage.PORTUGUESE -> "Arquitetura do APK"
         AppLanguage.SPANISH -> "Arquitectura del APK"
@@ -3496,7 +3504,7 @@ object StringsC {
 
     val apkLoggingTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "诊断日志"
-        AppLanguage.ENGLISH -> "Diagnostic Logging"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Diagnostic Logging"
         AppLanguage.ARABIC -> "سجل التشخيص"
         AppLanguage.PORTUGUESE -> "Registro de Diagnóstico"
         AppLanguage.SPANISH -> "Registro de Diagnóstico"
@@ -3509,7 +3517,7 @@ object StringsC {
 
     val apkLoggingHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "开启后，生成的应用会把运行日志写入其数据目录，便于排查问题；关闭则不产生任何日志文件。默认关闭。"
-        AppLanguage.ENGLISH -> "When enabled, the generated app writes runtime logs to its data directory for troubleshooting; when off, no log files are created. Off by default."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "When enabled, the generated app writes runtime logs to its data directory for troubleshooting; when off, no log files are created. Off by default."
         AppLanguage.ARABIC -> "عند التفعيل، يكتب التطبيق المُنشأ سجلات التشغيل في دليل بياناته لتسهيل تتبع المشكلات؛ وعند الإيقاف لا يتم إنشاء أي ملفات سجل. مُعطّل افتراضيًا."
         AppLanguage.PORTUGUESE -> "Quando ativado, o app gerado grava logs de execução em seu diretório de dados para solução de problemas; quando desativado, nenhum arquivo de log é criado. Desativado por padrão."
         AppLanguage.SPANISH -> "Cuando está activado, la app generada escribe registros de ejecución en su directorio de datos para resolución de problemas; cuando está desactivado, no se crea ningún archivo de registro. Desactivado por defecto."
@@ -3522,7 +3530,7 @@ object StringsC {
 
     val targetSdkOverrideTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 targetSdk"
-        AppLanguage.ENGLISH -> "Override targetSdk"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Override targetSdk"
         AppLanguage.ARABIC -> "تجاوز targetSdk"
         AppLanguage.PORTUGUESE -> "Substituir targetSdk"
         AppLanguage.SPANISH -> "Sobrescribir targetSdk"
@@ -3535,7 +3543,7 @@ object StringsC {
 
     val targetSdkOverrideOffHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认 targetSdk 35（Android 15）。开启后可为生成的 APK 固定其他 API 级别，用于兼容旧设备行为或满足渠道要求。上架 Google Play 请改用「更多 → Google Play」的 AAB 导出。"
-        AppLanguage.ENGLISH -> "Defaults to targetSdk 35 (Android 15). Turn on to pin a different API level for the generated APK — useful for legacy behavior or channel requirements. For Google Play use the AAB export under More → Google Play."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Defaults to targetSdk 35 (Android 15). Turn on to pin a different API level for the generated APK — useful for legacy behavior or channel requirements. For Google Play use the AAB export under More → Google Play."
         AppLanguage.ARABIC -> "الافتراضي targetSdk 35 (Android 15). فعّل هذا لتثبيت مستوى API مختلف للتطبيق المُنشأ — مفيد للسلوك القديم أو متطلبات القنوات. للنشر على Google Play استخدم تصدير AAB ضمن المزيد → Google Play."
         AppLanguage.PORTUGUESE -> "O padrão é targetSdk 35 (Android 15). Ative para fixar outro nível de API no APK gerado — útil para comportamento legado ou requisitos de canais. Para a Google Play, use a exportação AAB em Mais → Google Play."
         AppLanguage.SPANISH -> "El valor predeterminado es targetSdk 35 (Android 15). Actívalo para fijar otro nivel de API en el APK generado: útil para comportamiento heredado o requisitos de canales. Para Google Play usa la exportación AAB en Más → Google Play."
@@ -3548,7 +3556,7 @@ object StringsC {
 
     val targetSdkOverrideOnHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "生成的 APK 将使用所选 targetSdk。运行时已适配现代 Android 行为（通知权限、前台服务类型、精确闹钟兜底等）。上架 Google Play 请用「更多 → Google Play」的 AAB 导出；此处用于侧载或第三方分发渠道。"
-        AppLanguage.ENGLISH -> "The generated APK will use the selected targetSdk. The runtime already handles modern Android behavior (notification permission, foreground-service types, exact-alarm fallback). Use AAB export for Google Play; this is for sideload or third-party distribution."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The generated APK will use the selected targetSdk. The runtime already handles modern Android behavior (notification permission, foreground-service types, exact-alarm fallback). Use AAB export for Google Play; this is for sideload or third-party distribution."
         AppLanguage.ARABIC -> "سيستخدم التطبيق المُنشأ targetSdk المحدد. وقت التشغيل يتعامل مع سلوك Android الحديث (إذن الإشعارات، أنواع الخدمات الأمامية، تراجع المنبه الدقيق). استخدم تصدير AAB لـ Google Play؛ هذا مخصص للتثبيت الجانبي أو قنوات الطرف الثالث."
         AppLanguage.PORTUGUESE -> "O APK gerado usará o targetSdk selecionado. O runtime já lida com o comportamento moderno do Android (permissão de notificação, tipos de serviço em primeiro plano, fallback de alarme exato). Use a exportação AAB para a Google Play; isto é para sideload ou canais de terceiros."
         AppLanguage.SPANISH -> "El APK generado usará el targetSdk seleccionado. El runtime ya maneja el comportamiento moderno de Android (permiso de notificaciones, tipos de servicios en primer plano, fallback de alarma exacta). Usa la exportación AAB para Google Play; esto es para sideload o canales de terceros."
@@ -3561,7 +3569,7 @@ object StringsC {
 
     val minSdkOverrideTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 minSdk"
-        AppLanguage.ENGLISH -> "Override minSdk"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Override minSdk"
         AppLanguage.ARABIC -> "تجاوز minSdk"
         AppLanguage.PORTUGUESE -> "Substituir minSdk"
         AppLanguage.SPANISH -> "Sobrescribir minSdk"
@@ -3574,7 +3582,7 @@ object StringsC {
 
     val minSdkOverrideOffHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认 minSdk 23（Android 6）。开启后可提高最低系统版本，用于排除旧设备或满足渠道要求。不能低于 23，也不能高于当前 targetSdk。"
-        AppLanguage.ENGLISH -> "Defaults to minSdk 23 (Android 6). Turn on to raise the floor so older devices are excluded or a store requirement is met. Cannot go below 23 or above the current targetSdk."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Defaults to minSdk 23 (Android 6). Turn on to raise the floor so older devices are excluded or a store requirement is met. Cannot go below 23 or above the current targetSdk."
         AppLanguage.ARABIC -> "الافتراضي minSdk 23 (أندرويد 6). فعّل لرفع الحد الأدنى لاستبعاد الأجهزة القديمة أو تلبية متطلبات المتجر. لا يمكن أن يقل عن 23 أو يتجاوز targetSdk الحالي."
         AppLanguage.PORTUGUESE -> "O padrão é minSdk 23 (Android 6). Ative para elevar o piso, excluindo dispositivos antigos ou atendendo a um requisito de loja. Não pode ficar abaixo de 23 nem acima do targetSdk atual."
         AppLanguage.SPANISH -> "El valor predeterminado es minSdk 23 (Android 6). Actívalo para subir el mínimo, excluir dispositivos antiguos o cumplir un requisito de tienda. No puede bajar de 23 ni superar el targetSdk actual."
@@ -3587,7 +3595,7 @@ object StringsC {
 
     val minSdkOverrideOnHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "生成的 APK 将使用所选 minSdk。运行时按 API 23 编译，无法安装到更低系统。选择不能超过当前 targetSdk。"
-        AppLanguage.ENGLISH -> "The generated APK will use the selected minSdk. The runtime is compiled for API 23, so it cannot install below that. The choice cannot exceed the current targetSdk."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The generated APK will use the selected minSdk. The runtime is compiled for API 23, so it cannot install below that. The choice cannot exceed the current targetSdk."
         AppLanguage.ARABIC -> "سيستخدم التطبيق المُنشأ minSdk المحدد. وقت التشغيل مُجمَّع لـ API 23 لذا لا يمكن التثبيت أدنى من ذلك. لا يمكن أن يتجاوز الاختيار targetSdk الحالي."
         AppLanguage.PORTUGUESE -> "O APK gerado usará o minSdk selecionado. O runtime é compilado para API 23, então não instala abaixo disso. A escolha não pode exceder o targetSdk atual."
         AppLanguage.SPANISH -> "El APK generado usará el minSdk seleccionado. El runtime está compilado para API 23, así que no se instala por debajo. La elección no puede superar el targetSdk actual."
@@ -3600,7 +3608,7 @@ object StringsC {
 
     val signingTypeAutoGenerated: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动生成的证书"
-        AppLanguage.ENGLISH -> "Auto-generated certificate"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-generated certificate"
         AppLanguage.ARABIC -> "شهادة مولدة تلقائيًا"
         AppLanguage.PORTUGUESE -> "Certificado gerado automaticamente"
         AppLanguage.SPANISH -> "Certificado generado automáticamente"
@@ -3613,7 +3621,7 @@ object StringsC {
 
     val signingTypeCustom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义证书"
-        AppLanguage.ENGLISH -> "Custom certificate"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom certificate"
         AppLanguage.ARABIC -> "شهادة مخصصة"
         AppLanguage.PORTUGUESE -> "Certificado personalizado"
         AppLanguage.SPANISH -> "Certificado personalizado"
@@ -3626,7 +3634,7 @@ object StringsC {
 
     val signingTypeAndroidKeyStore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Android 系统密钥库"
-        AppLanguage.ENGLISH -> "Android KeyStore"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Android KeyStore"
         AppLanguage.ARABIC -> "مخزن مفاتيح أندرويد"
         AppLanguage.PORTUGUESE -> "Armazenamento de Chaves do Android"
         AppLanguage.SPANISH -> "Almacén de Claves de Android"
@@ -3639,7 +3647,7 @@ object StringsC {
 
     val importKeystore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导入签名文件"
-        AppLanguage.ENGLISH -> "Import Keystore"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import Keystore"
         AppLanguage.ARABIC -> "استيراد ملف التوقيع"
         AppLanguage.PORTUGUESE -> "Importar Keystore"
         AppLanguage.SPANISH -> "Importar Keystore"
@@ -3652,7 +3660,7 @@ object StringsC {
 
     val exportKeystore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出签名文件"
-        AppLanguage.ENGLISH -> "Export Keystore"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export Keystore"
         AppLanguage.ARABIC -> "تصدير ملف التوقيع"
         AppLanguage.PORTUGUESE -> "Exportar Keystore"
         AppLanguage.SPANISH -> "Exportar Keystore"
@@ -3665,7 +3673,7 @@ object StringsC {
 
     val removeCustomKeystore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "删除自定义证书"
-        AppLanguage.ENGLISH -> "Remove Custom Certificate"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remove Custom Certificate"
         AppLanguage.ARABIC -> "إزالة الشهادة المخصصة"
         AppLanguage.PORTUGUESE -> "Remover Certificado Personalizado"
         AppLanguage.SPANISH -> "Eliminar Certificado Personalizado"
@@ -3678,7 +3686,7 @@ object StringsC {
 
     val keystorePassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密钥库密码"
-        AppLanguage.ENGLISH -> "Keystore Password"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keystore Password"
         AppLanguage.ARABIC -> "كلمة مرور مخزن المفاتيح"
         AppLanguage.PORTUGUESE -> "Senha do Keystore"
         AppLanguage.SPANISH -> "Contraseña del Keystore"
@@ -3691,7 +3699,7 @@ object StringsC {
 
     val keystorePasswordHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请输入签名文件的密码"
-        AppLanguage.ENGLISH -> "Enter keystore password"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter keystore password"
         AppLanguage.ARABIC -> "أدخل كلمة مرور مخزن المفاتيح"
         AppLanguage.PORTUGUESE -> "Digite a senha do keystore"
         AppLanguage.SPANISH -> "Introduce la contraseña del keystore"
@@ -3704,7 +3712,7 @@ object StringsC {
 
     val keyPasswordOptional: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密钥密码（可选）"
-        AppLanguage.ENGLISH -> "Key Password (optional)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Key Password (optional)"
         AppLanguage.ARABIC -> "كلمة مرور المفتاح (اختياري)"
         AppLanguage.PORTUGUESE -> "Senha da Chave (opcional)"
         AppLanguage.SPANISH -> "Contraseña de Clave (opcional)"
@@ -3717,7 +3725,7 @@ object StringsC {
 
     val keyPasswordHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "若 key 密码与 keystore 密码不同时填写；留空表示一致"
-        AppLanguage.ENGLISH -> "Fill in only if the key password differs from the keystore password; leave blank if they are the same"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fill in only if the key password differs from the keystore password; leave blank if they are the same"
         AppLanguage.ARABIC -> "املأ هذا الحقل فقط إذا كانت كلمة مرور المفتاح تختلف عن كلمة مرور مخزن المفاتيح؛ اتركه فارغًا إذا كانا متطابقين"
         AppLanguage.PORTUGUESE -> "Preencha apenas se a senha da chave for diferente da senha do keystore; deixe em branco se forem iguais"
         AppLanguage.SPANISH -> "Rellena solo si la contraseña de la clave difiere de la del keystore; déjalo en blanco si son iguales"
@@ -3730,7 +3738,7 @@ object StringsC {
 
     val exportPassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "导出密码"
-        AppLanguage.ENGLISH -> "Export Password"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Export Password"
         AppLanguage.ARABIC -> "كلمة مرور التصدير"
         AppLanguage.PORTUGUESE -> "Senha de Exportação"
         AppLanguage.SPANISH -> "Contraseña de Exportación"
@@ -3743,7 +3751,7 @@ object StringsC {
 
     val exportPasswordHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设置导出文件的密码"
-        AppLanguage.ENGLISH -> "Set password for exported file"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Set password for exported file"
         AppLanguage.ARABIC -> "تعيين كلمة مرور للملف المصدر"
         AppLanguage.PORTUGUESE -> "Definir senha para o arquivo exportado"
         AppLanguage.SPANISH -> "Establecer contraseña para el archivo exportado"
@@ -3756,7 +3764,7 @@ object StringsC {
 
     val keystoreImportSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名证书导入成功"
-        AppLanguage.ENGLISH -> "Keystore imported successfully"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keystore imported successfully"
         AppLanguage.ARABIC -> "تم استيراد مخزن المفاتيح بنجاح"
         AppLanguage.PORTUGUESE -> "Keystore importado com sucesso"
         AppLanguage.SPANISH -> "Keystore importado correctamente"
@@ -3769,7 +3777,7 @@ object StringsC {
 
     val keystoreImportFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名证书导入失败。请检查 keystore 密码；若你的 keystore 是 JKS 且 key 密码与 store 密码不同，请同时填写「密钥密码」字段"
-        AppLanguage.ENGLISH -> "Keystore import failed. Check the keystore password; if your keystore is JKS with a separate key password, also fill in the Key Password field"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keystore import failed. Check the keystore password; if your keystore is JKS with a separate key password, also fill in the Key Password field"
         AppLanguage.ARABIC -> "فشل استيراد مخزن المفاتيح. تحقق من كلمة مرور مخزن المفاتيح؛ إذا كان مخزن المفاتيح من نوع JKS بكلمة مرور مفتاح منفصلة، املأ أيضًا حقل كلمة مرور المفتاح"
         AppLanguage.PORTUGUESE -> "Falha na importação do keystore. Verifique a senha do keystore; se o seu keystore for JKS com senha de chave separada, preencha também o campo Senha da Chave"
         AppLanguage.SPANISH -> "Error al importar el keystore. Verifica la contraseña del keystore; si tu keystore es JKS con contraseña de clave independiente, rellena también el campo Contraseña de Clave"
@@ -3782,7 +3790,7 @@ object StringsC {
 
     val keystoreStorePasswordRejected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Keystore 密码被拒绝。文件格式已识别，请仔细核对「Keystore 密码」是否输入正确"
-        AppLanguage.ENGLISH -> "The keystore password was rejected. The file format was recognized — double-check the Keystore Password field for typos"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The keystore password was rejected. The file format was recognized — double-check the Keystore Password field for typos"
         AppLanguage.ARABIC -> "تم رفض كلمة مرور مخزن المفاتيح. تم التعرّف على تنسيق الملف — تحقق من حقل كلمة مرور مخزن المفاتيح بحثًا عن أخطاء كتابية"
         AppLanguage.PORTUGUESE -> "A senha do keystore foi rejeitada. O formato do arquivo foi reconhecido — verifique erros de digitação no campo Senha do Keystore"
         AppLanguage.SPANISH -> "La contraseña del keystore fue rechazada. El formato del archivo se reconoció correctamente — revisa si hay errores en el campo Contraseña del Keystore"
@@ -3795,7 +3803,7 @@ object StringsC {
 
     val keystoreKeyPasswordRejected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密钥密码被拒绝。该 keystore 的 key 密码与 store 密码不同——请正确填写或修正「密钥密码」字段"
-        AppLanguage.ENGLISH -> "The key password was rejected. This keystore's key password differs from the store password — correct the Key Password field"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The key password was rejected. This keystore's key password differs from the store password — correct the Key Password field"
         AppLanguage.ARABIC -> "تم رفض كلمة مرور المفتاح. كلمة مرور المفتاح في هذا المخزن تختلف عن كلمة مرور المخزن — صحّح حقل كلمة مرور المفتاح"
         AppLanguage.PORTUGUESE -> "A senha da chave foi rejeitada. A senha de chave deste keystore é diferente da senha do keystore — corrija o campo Senha da Chave"
         AppLanguage.SPANISH -> "La contraseña de la clave fue rechazada. La contraseña de clave de este keystore difiere de la del keystore — corrige el campo Contraseña de Clave"
@@ -3808,7 +3816,7 @@ object StringsC {
 
     val keystoreNoKeyEntry: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "keystore 中没有找到私钥条目。请导入包含密钥对的 keystore（例如通过 Android Studio 签名向导创建），而不是仅含证书的文件"
-        AppLanguage.ENGLISH -> "No private key entry was found in this keystore. Import a keystore that contains a key pair (e.g. one created via Android Studio's signed-APK wizard), not a certificate-only file"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "No private key entry was found in this keystore. Import a keystore that contains a key pair (e.g. one created via Android Studio's signed-APK wizard), not a certificate-only file"
         AppLanguage.ARABIC -> "لم يتم العثور على إدخال مفتاح خاص في مخزن المفاتيح هذا. استورد مخزن مفاتيح يحتوي على زوج مفاتيح (مثل الذي ينشئه معالج التوقيع في Android Studio)، وليس ملف شهادات فقط"
         AppLanguage.PORTUGUESE -> "Nenhuma entrada de chave privada foi encontrada neste keystore. Importe um keystore que contenha um par de chaves (ex.: criado pelo assistente de APK assinado do Android Studio), não um arquivo só de certificados"
         AppLanguage.SPANISH -> "No se encontró ninguna entrada de clave privada en este keystore. Importa un keystore que contenga un par de claves (p. ej., uno creado con el asistente de APK firmado de Android Studio), no un archivo de solo certificados"
@@ -3821,7 +3829,7 @@ object StringsC {
 
     val keystoreUnsupportedFormat: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无法识别的 keystore 格式。支持 PKCS12、JKS、JCEKS 和 BKS；若问题持续，请用原工具重新导出"
-        AppLanguage.ENGLISH -> "Unrecognized keystore format. Supported types: PKCS12, JKS, JCEKS and BKS. If the problem persists, re-export the keystore from your original tool"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Unrecognized keystore format. Supported types: PKCS12, JKS, JCEKS and BKS. If the problem persists, re-export the keystore from your original tool"
         AppLanguage.ARABIC -> "تنسيق مخزن مفاتيح غير معروف. الأنواع المدعومة: PKCS12 و JKS و JCEKS و BKS. إذا استمرت المشكلة، أعد تصدير مخزن المفاتيح من الأداة الأصلية"
         AppLanguage.PORTUGUESE -> "Formato de keystore não reconhecido. Tipos suportados: PKCS12, JKS, JCEKS e BKS. Se o problema persistir, exporte novamente o keystore a partir da ferramenta original"
         AppLanguage.SPANISH -> "Formato de keystore no reconocido. Tipos admitidos: PKCS12, JKS, JCEKS y BKS. Si el problema continúa, vuelve a exportar el keystore desde tu herramienta original"
@@ -3834,7 +3842,7 @@ object StringsC {
 
     val keystoreExportSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名证书导出成功"
-        AppLanguage.ENGLISH -> "Keystore exported successfully"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keystore exported successfully"
         AppLanguage.ARABIC -> "تم تصدير مخزن المفاتيح بنجاح"
         AppLanguage.PORTUGUESE -> "Keystore exportado com sucesso"
         AppLanguage.SPANISH -> "Keystore exportado correctamente"
@@ -3847,7 +3855,7 @@ object StringsC {
 
     val keystoreExportFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名证书导出失败"
-        AppLanguage.ENGLISH -> "Keystore export failed"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keystore export failed"
         AppLanguage.ARABIC -> "فشل تصدير مخزن المفاتيح"
         AppLanguage.PORTUGUESE -> "Falha na exportação do keystore"
         AppLanguage.SPANISH -> "Error al exportar el keystore"
@@ -3860,7 +3868,7 @@ object StringsC {
 
     val keystoreRemoveSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已删除自定义证书，将使用自动生成的证书"
-        AppLanguage.ENGLISH -> "Custom certificate removed, will use auto-generated certificate"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom certificate removed, will use auto-generated certificate"
         AppLanguage.ARABIC -> "تمت إزالة الشهادة المخصصة، سيتم استخدام الشهادة المولدة تلقائيًا"
         AppLanguage.PORTUGUESE -> "Certificado personalizado removido, será usado o certificado gerado automaticamente"
         AppLanguage.SPANISH -> "Certificado personalizado eliminado, se usará el certificado generado automáticamente"
@@ -3873,7 +3881,7 @@ object StringsC {
 
     val keystoreRemoveConfirm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "确定要删除自定义签名证书吗？删除后将使用自动生成的证书进行签名。"
-        AppLanguage.ENGLISH -> "Are you sure you want to remove the custom certificate? Auto-generated certificate will be used for signing."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Are you sure you want to remove the custom certificate? Auto-generated certificate will be used for signing."
         AppLanguage.ARABIC -> "هل أنت متأكد من إزالة الشهادة المخصصة؟ سيتم استخدام الشهادة المولدة تلقائيًا للتوقيع."
         AppLanguage.PORTUGUESE -> "Tem certeza de que deseja remover o certificado personalizado? O certificado gerado automaticamente será usado para assinatura."
         AppLanguage.SPANISH -> "¿Estás seguro de que quieres eliminar el certificado personalizado? Se usará el certificado generado automáticamente para firmar."
@@ -3886,7 +3894,7 @@ object StringsC {
 
     val supportedKeystoreFormats: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "支持 .p12 / .pfx / .jks / .keystore 格式"
-        AppLanguage.ENGLISH -> "Supports .p12 / .pfx / .jks / .keystore formats"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Supports .p12 / .pfx / .jks / .keystore formats"
         AppLanguage.ARABIC -> "يدعم صيغ .p12 / .pfx / .jks / .keystore"
         AppLanguage.PORTUGUESE -> "Suporta formatos .p12 / .pfx / .jks / .keystore"
         AppLanguage.SPANISH -> "Soporta formatos .p12 / .pfx / .jks / .keystore"
@@ -3899,7 +3907,7 @@ object StringsC {
 
     val customSigningNote: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义签名为全局设置，导入后所有新打包的 APK 都将使用此证书签名"
-        AppLanguage.ENGLISH -> "Custom signing is a global setting. All newly built APKs will use this certificate"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom signing is a global setting. All newly built APKs will use this certificate"
         AppLanguage.ARABIC -> "التوقيع المخصص إعداد عام. جميع ملفات APK المبنية حديثًا ستستخدم هذه الشهادة"
         AppLanguage.PORTUGUESE -> "A assinatura personalizada é uma configuração global. Todos os APKs recém-construídos usarão este certificado"
         AppLanguage.SPANISH -> "La firma personalizada es una configuración global. Todos los APK recién construidos usarán este certificado"
@@ -3912,7 +3920,7 @@ object StringsC {
 
     val signingSchemeTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名方案"
-        AppLanguage.ENGLISH -> "Signing Schemes"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signing Schemes"
         AppLanguage.ARABIC -> "مخططات التوقيع"
         AppLanguage.PORTUGUESE -> "Esquemas de Assinatura"
         AppLanguage.SPANISH -> "Esquemas de Firma"
@@ -3925,7 +3933,7 @@ object StringsC {
 
     val signingSchemeNote: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择要使用的 APK 签名方案。方案为全局设置，作用于所有新打包的 APK"
-        AppLanguage.ENGLISH -> "Choose which APK signature schemes to apply. This is a global setting affecting all newly built APKs"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose which APK signature schemes to apply. This is a global setting affecting all newly built APKs"
         AppLanguage.ARABIC -> "اختر مخططات توقيع APK المراد تطبيقها. هذا إعداد عام يؤثر على جميع ملفات APK المبنية حديثًا"
         AppLanguage.PORTUGUESE -> "Escolha quais esquemas de assinatura do APK aplicar. Esta é uma configuração global que afeta todos os APKs recém-construídos"
         AppLanguage.SPANISH -> "Elige qué esquemas de firma del APK aplicar. Esta es una configuración global que afecta a todos los APK recién construidos"
@@ -3938,7 +3946,7 @@ object StringsC {
 
     val signingSchemeV1Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "V1（JAR 签名）"
-        AppLanguage.ENGLISH -> "V1 (JAR Signature)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "V1 (JAR Signature)"
         AppLanguage.ARABIC -> "V1 (توقيع JAR)"
         AppLanguage.PORTUGUESE -> "V1 (Assinatura JAR)"
         AppLanguage.SPANISH -> "V1 (Firma JAR)"
@@ -3951,7 +3959,7 @@ object StringsC {
 
     val signingSchemeV1Desc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "兼容所有 Android 版本（API 7+）。关闭后低版本设备可能无法验证签名"
-        AppLanguage.ENGLISH -> "Compatible with all Android versions (API 7+). Disabling may break signature verification on older devices"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Compatible with all Android versions (API 7+). Disabling may break signature verification on older devices"
         AppLanguage.ARABIC -> "متوافق مع جميع إصدارات أندرويد (API 7+). تعطيله قد يعطل التحقق من التوقيع على الأجهزة القديمة"
         AppLanguage.PORTUGUESE -> "Compatível com todas as versões do Android (API 7+). Desativar pode quebrar a verificação de assinatura em dispositivos antigos"
         AppLanguage.SPANISH -> "Compatible con todas las versiones de Android (API 7+). Desactivarlo puede romper la verificación de firma en dispositivos antiguos"
@@ -3964,7 +3972,7 @@ object StringsC {
 
     val signingSchemeV2Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "V2（完整 APK 签名）"
-        AppLanguage.ENGLISH -> "V2 (Full APK Signature)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "V2 (Full APK Signature)"
         AppLanguage.ARABIC -> "V2 (توقيع APK الكامل)"
         AppLanguage.PORTUGUESE -> "V2 (Assinatura APK Completa)"
         AppLanguage.SPANISH -> "V2 (Firma APK Completa)"
@@ -3977,7 +3985,7 @@ object StringsC {
 
     val signingSchemeV2Desc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Android 7.0+ 引入，校验更快更安全"
-        AppLanguage.ENGLISH -> "Introduced in Android 7.0+, faster and more secure verification"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Introduced in Android 7.0+, faster and more secure verification"
         AppLanguage.ARABIC -> "ظهر في أندرويد 7.0+، تحقق أسرع وأكثر أمانًا"
         AppLanguage.PORTUGUESE -> "Introduzido no Android 7.0+, verificação mais rápida e segura"
         AppLanguage.SPANISH -> "Introducido en Android 7.0+, verificación más rápida y segura"
@@ -3990,7 +3998,7 @@ object StringsC {
 
     val signingSchemeV3Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "V3（密钥轮换）"
-        AppLanguage.ENGLISH -> "V3 (Key Rotation)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "V3 (Key Rotation)"
         AppLanguage.ARABIC -> "V3 (تدوير المفاتيح)"
         AppLanguage.PORTUGUESE -> "V3 (Rotação de Chaves)"
         AppLanguage.SPANISH -> "V3 (Rotación de Claves)"
@@ -4003,7 +4011,7 @@ object StringsC {
 
     val signingSchemeV3Desc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Android 9.0+ 引入，支持密钥轮换。部分旧证书算法与 V3 不兼容"
-        AppLanguage.ENGLISH -> "Introduced in Android 9.0+, supports key rotation. Some legacy certificate algorithms are incompatible with V3"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Introduced in Android 9.0+, supports key rotation. Some legacy certificate algorithms are incompatible with V3"
         AppLanguage.ARABIC -> "ظهر في أندرويد 9.0+، يدعم تدوير المفاتيح. بعض خوارزميات الشهادات القديمة غير متوافقة مع V3"
         AppLanguage.PORTUGUESE -> "Introduzido no Android 9.0+, suporta rotação de chaves. Alguns algoritmos de certificado legados são incompatíveis com o V3"
         AppLanguage.SPANISH -> "Introducido en Android 9.0+, soporta rotación de claves. Algunos algoritmos de certificado heredados son incompatibles con V3"
@@ -4016,7 +4024,7 @@ object StringsC {
 
     val signingSchemeAutoFallbackTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动回退"
-        AppLanguage.ENGLISH -> "Auto Fallback"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto Fallback"
         AppLanguage.ARABIC -> "التراجع التلقائي"
         AppLanguage.PORTUGUESE -> "Fallback Automático"
         AppLanguage.SPANISH -> "Alternativa Automática"
@@ -4029,7 +4037,7 @@ object StringsC {
 
     val signingSchemeAutoFallbackDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "若所选方案签名后校验失败，自动降级到更保守的方案以最大化兼容性。关闭则严格只用所选方案"
-        AppLanguage.ENGLISH -> "If the selected schemes fail verification, automatically fall back to more conservative ones for maximum compatibility. When off, strictly uses only the selected schemes"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "If the selected schemes fail verification, automatically fall back to more conservative ones for maximum compatibility. When off, strictly uses only the selected schemes"
         AppLanguage.ARABIC -> "إذا فشل التحقق من المخططات المحددة، يتم التراجع تلقائيًا إلى مخططات أكثر تحفظًا لأقصى توافق. عند الإيقاف، يستخدم المخططات المحددة فقط بصرامة"
         AppLanguage.PORTUGUESE -> "Se os esquemas selecionados falharem na verificação, recua automaticamente para esquemas mais conservadores para máxima compatibilidade. Quando desativado, usa estritamente apenas os esquemas selecionados"
         AppLanguage.SPANISH -> "Si los esquemas seleccionados fallan la verificación, retrocede automáticamente a esquemas más conservadores para máxima compatibilidad. Cuando está desactivado, usa estrictamente solo los esquemas seleccionados"
@@ -4042,7 +4050,7 @@ object StringsC {
 
     val signingSchemeAtLeastOne: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "至少需要启用一个签名方案"
-        AppLanguage.ENGLISH -> "At least one signing scheme must be enabled"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "At least one signing scheme must be enabled"
         AppLanguage.ARABIC -> "يجب تمكين مخطط توقيع واحد على الأقل"
         AppLanguage.PORTUGUESE -> "Pelo menos um esquema de assinatura deve ser ativado"
         AppLanguage.SPANISH -> "Al menos un esquema de firma debe estar activado"
@@ -4055,7 +4063,7 @@ object StringsC {
 
     val v1SignerNameTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "V1 签名文件名"
-        AppLanguage.ENGLISH -> "V1 Signature Filename"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "V1 Signature Filename"
         AppLanguage.ARABIC -> "اسم ملف توقيع V1"
         AppLanguage.PORTUGUESE -> "Nome do Arquivo de Assinatura V1"
         AppLanguage.SPANISH -> "Nombre del Archivo de Firma V1"
@@ -4068,7 +4076,7 @@ object StringsC {
 
     val v1SignerNameLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名文件基名"
-        AppLanguage.ENGLISH -> "Signature basename"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signature basename"
         AppLanguage.ARABIC -> "الاسم الأساسي للتوقيع"
         AppLanguage.PORTUGUESE -> "Nome base da assinatura"
         AppLanguage.SPANISH -> "Nombre base de la firma"
@@ -4081,7 +4089,7 @@ object StringsC {
 
     val v1SignerNameHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "即 META-INF/<名称>.SF 与 .RSA 中的名称。仅含 A-Z 0-9 _ -，最长 8 位。留空则自动从签名密钥派生"
-        AppLanguage.ENGLISH -> "The <name> in META-INF/<name>.SF and .RSA. Only A-Z 0-9 _ -, max 8 chars. Leave blank to auto-derive from the signing key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The <name> in META-INF/<name>.SF and .RSA. Only A-Z 0-9 _ -, max 8 chars. Leave blank to auto-derive from the signing key"
         AppLanguage.ARABIC -> "الاسم في META-INF/<name>.SF و .RSA. فقط A-Z 0-9 _ -، بحد أقصى 8 أحرف. اتركه فارغًا للاشتقاق التلقائي من مفتاح التوقيع"
         AppLanguage.PORTUGUESE -> "O <name> em META-INF/<name>.SF e .RSA. Apenas A-Z 0-9 _ -, máx. 8 caracteres. Deixe em branco para derivar automaticamente da chave de assinatura"
         AppLanguage.SPANISH -> "El <name> en META-INF/<name>.SF y .RSA. Solo A-Z 0-9 _ -, máx. 8 caracteres. Déjalo en blanco para derivar automáticamente de la clave de firma"
@@ -4094,7 +4102,7 @@ object StringsC {
 
     val v1SignerNameAutoPreview: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前生效名称"
-        AppLanguage.ENGLISH -> "Effective name"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Effective name"
         AppLanguage.ARABIC -> "الاسم الفعلي"
         AppLanguage.PORTUGUESE -> "Nome efetivo"
         AppLanguage.SPANISH -> "Nombre efectivo"
@@ -4107,7 +4115,7 @@ object StringsC {
 
     val signingSchemeSaved: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名方案已保存"
-        AppLanguage.ENGLISH -> "Signing schemes saved"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Signing schemes saved"
         AppLanguage.ARABIC -> "تم حفظ مخططات التوقيع"
         AppLanguage.PORTUGUESE -> "Esquemas de assinatura salvos"
         AppLanguage.SPANISH -> "Esquemas de firma guardados"
@@ -4120,7 +4128,7 @@ object StringsC {
 
     val createKeystore: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "新建签名"
-        AppLanguage.ENGLISH -> "Create Keystore"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Create Keystore"
         AppLanguage.ARABIC -> "إنشاء مخزن مفاتيح"
         AppLanguage.PORTUGUESE -> "Criar Keystore"
         AppLanguage.SPANISH -> "Crear Keystore"
@@ -4133,7 +4141,7 @@ object StringsC {
 
     val createKeystoreNote: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在本机生成一个全新的签名证书，无需电脑或 keytool"
-        AppLanguage.ENGLISH -> "Generate a brand-new signing certificate on-device, no PC or keytool needed"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Generate a brand-new signing certificate on-device, no PC or keytool needed"
         AppLanguage.ARABIC -> "أنشئ شهادة توقيع جديدة تمامًا على الجهاز، دون الحاجة إلى كمبيوتر أو keytool"
         AppLanguage.PORTUGUESE -> "Gere um certificado de assinatura novo no dispositivo, sem PC ou keytool"
         AppLanguage.SPANISH -> "Genera un certificado de firma nuevo en el dispositivo, sin PC ni keytool"
@@ -4146,7 +4154,7 @@ object StringsC {
 
     val certAlias: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密钥别名"
-        AppLanguage.ENGLISH -> "Key Alias"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Key Alias"
         AppLanguage.ARABIC -> "اسم المفتاح المستعار"
         AppLanguage.PORTUGUESE -> "Alias da Chave"
         AppLanguage.SPANISH -> "Alias de la Clave"
@@ -4159,7 +4167,7 @@ object StringsC {
 
     val certCommonName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通用名 (CN)"
-        AppLanguage.ENGLISH -> "Common Name (CN)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Common Name (CN)"
         AppLanguage.ARABIC -> "الاسم الشائع (CN)"
         AppLanguage.PORTUGUESE -> "Nome Comum (CN)"
         AppLanguage.SPANISH -> "Nombre Común (CN)"
@@ -4172,7 +4180,7 @@ object StringsC {
 
     val certOrganization: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "组织 (O)"
-        AppLanguage.ENGLISH -> "Organization (O)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Organization (O)"
         AppLanguage.ARABIC -> "المنظمة (O)"
         AppLanguage.PORTUGUESE -> "Organização (O)"
         AppLanguage.SPANISH -> "Organización (O)"
@@ -4185,7 +4193,7 @@ object StringsC {
 
     val certOrganizationUnit: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "组织单元 (OU)"
-        AppLanguage.ENGLISH -> "Organizational Unit (OU)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Organizational Unit (OU)"
         AppLanguage.ARABIC -> "الوحدة التنظيمية (OU)"
         AppLanguage.PORTUGUESE -> "Unidade Organizacional (OU)"
         AppLanguage.SPANISH -> "Unidad Organizativa (OU)"
@@ -4198,7 +4206,7 @@ object StringsC {
 
     val certLocality: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "城市 (L)"
-        AppLanguage.ENGLISH -> "City / Locality (L)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "City / Locality (L)"
         AppLanguage.ARABIC -> "المدينة (L)"
         AppLanguage.PORTUGUESE -> "Cidade / Localidade (L)"
         AppLanguage.SPANISH -> "Ciudad / Localidad (L)"
@@ -4211,7 +4219,7 @@ object StringsC {
 
     val certState: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "省/州 (ST)"
-        AppLanguage.ENGLISH -> "State / Province (ST)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "State / Province (ST)"
         AppLanguage.ARABIC -> "الولاية / المقاطعة (ST)"
         AppLanguage.PORTUGUESE -> "Estado / Província (ST)"
         AppLanguage.SPANISH -> "Estado / Provincia (ST)"
@@ -4224,7 +4232,7 @@ object StringsC {
 
     val certCountry: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "国家码 (C)"
-        AppLanguage.ENGLISH -> "Country Code (C)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Country Code (C)"
         AppLanguage.ARABIC -> "رمز الدولة (C)"
         AppLanguage.PORTUGUESE -> "Código do País (C)"
         AppLanguage.SPANISH -> "Código de País (C)"
@@ -4237,7 +4245,7 @@ object StringsC {
 
     val certValidityYears: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "有效期（年）"
-        AppLanguage.ENGLISH -> "Validity (years)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Validity (years)"
         AppLanguage.ARABIC -> "مدة الصلاحية (سنوات)"
         AppLanguage.PORTUGUESE -> "Validade (anos)"
         AppLanguage.SPANISH -> "Validez (años)"
@@ -4250,7 +4258,7 @@ object StringsC {
 
     val certKeySize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密钥长度"
-        AppLanguage.ENGLISH -> "Key Size"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Key Size"
         AppLanguage.ARABIC -> "حجم المفتاح"
         AppLanguage.PORTUGUESE -> "Tamanho da Chave"
         AppLanguage.SPANISH -> "Tamaño de Clave"
@@ -4263,7 +4271,7 @@ object StringsC {
 
     val certCreateSuccess: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名证书已生成并启用"
-        AppLanguage.ENGLISH -> "Certificate created and activated"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Certificate created and activated"
         AppLanguage.ARABIC -> "تم إنشاء الشهادة وتفعيلها"
         AppLanguage.PORTUGUESE -> "Certificado criado e ativado"
         AppLanguage.SPANISH -> "Certificado creado y activado"
@@ -4276,7 +4284,7 @@ object StringsC {
 
     val certCreateFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "签名证书生成失败，请检查别名与密码"
-        AppLanguage.ENGLISH -> "Certificate creation failed. Check the alias and password"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Certificate creation failed. Check the alias and password"
         AppLanguage.ARABIC -> "فشل إنشاء الشهادة. تحقق من الاسم المستعار وكلمة المرور"
         AppLanguage.PORTUGUESE -> "Falha na criação do certificado. Verifique o alias e a senha"
         AppLanguage.SPANISH -> "Error al crear el certificado. Verifica el alias y la contraseña"
@@ -4289,7 +4297,7 @@ object StringsC {
 
     val certAliasPasswordRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "别名和密码不能为空"
-        AppLanguage.ENGLISH -> "Alias and password are required"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Alias and password are required"
         AppLanguage.ARABIC -> "الاسم المستعار وكلمة المرور مطلوبان"
         AppLanguage.PORTUGUESE -> "Alias e senha são obrigatórios"
         AppLanguage.SPANISH -> "El alias y la contraseña son obligatorios"
@@ -4302,7 +4310,7 @@ object StringsC {
 
     val viewFingerprints: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "查看签名指纹"
-        AppLanguage.ENGLISH -> "View Fingerprints"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "View Fingerprints"
         AppLanguage.ARABIC -> "عرض البصمات"
         AppLanguage.PORTUGUESE -> "Ver Impressões Digitais"
         AppLanguage.SPANISH -> "Ver Huellas"
@@ -4315,7 +4323,7 @@ object StringsC {
 
     val fingerprintCopied: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已复制到剪贴板"
-        AppLanguage.ENGLISH -> "Copied to clipboard"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Copied to clipboard"
         AppLanguage.ARABIC -> "تم النسخ إلى الحافظة"
         AppLanguage.PORTUGUESE -> "Copiado para a área de transferência"
         AppLanguage.SPANISH -> "Copiado al portapapeles"
@@ -4328,7 +4336,7 @@ object StringsC {
 
     val userAgentMode: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览器伪装"
-        AppLanguage.ENGLISH -> "Browser Disguise"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browser Disguise"
         AppLanguage.ARABIC -> "تمويه المتصفح"
         AppLanguage.PORTUGUESE -> "Disfarce de Navegador"
         AppLanguage.SPANISH -> "Disfraz de Navegador"
@@ -4341,7 +4349,7 @@ object StringsC {
 
     val userAgentDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "系统默认"
-        AppLanguage.ENGLISH -> "System Default"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "System Default"
         AppLanguage.ARABIC -> "افتراضي النظام"
         AppLanguage.PORTUGUESE -> "Padrão do Sistema"
         AppLanguage.SPANISH -> "Predeterminado del Sistema"
@@ -4354,7 +4362,7 @@ object StringsC {
 
     val userAgentCustom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义"
-        AppLanguage.ENGLISH -> "Custom"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom"
         AppLanguage.ARABIC -> "مخصص"
         AppLanguage.PORTUGUESE -> "Personalizado"
         AppLanguage.SPANISH -> "Personalizado"
@@ -4367,7 +4375,7 @@ object StringsC {
 
     val userAgentCustomHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "输入自定义 User-Agent 字符串"
-        AppLanguage.ENGLISH -> "Enter custom User-Agent string"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter custom User-Agent string"
         AppLanguage.ARABIC -> "أدخل سلسلة User-Agent مخصصة"
         AppLanguage.PORTUGUESE -> "Digite a string personalizada de User-Agent"
         AppLanguage.SPANISH -> "Introduce la cadena personalizada de User-Agent"
@@ -4380,7 +4388,7 @@ object StringsC {
 
     val mobileVersion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "移动版"
-        AppLanguage.ENGLISH -> "Mobile"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mobile"
         AppLanguage.ARABIC -> "للجوال"
         AppLanguage.PORTUGUESE -> "Móvel"
         AppLanguage.SPANISH -> "Móvil"
@@ -4393,7 +4401,7 @@ object StringsC {
 
     val desktopVersion: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "桌面版"
-        AppLanguage.ENGLISH -> "Desktop"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Desktop"
         AppLanguage.ARABIC -> "للكمبيوتر"
         AppLanguage.PORTUGUESE -> "Área de trabalho"
         AppLanguage.SPANISH -> "Escritorio"
@@ -4406,7 +4414,7 @@ object StringsC {
 
     val desktopModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "桌面模式"
-        AppLanguage.ENGLISH -> "Desktop mode"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Desktop mode"
         AppLanguage.ARABIC -> "وضع سطح المكتب"
         AppLanguage.PORTUGUESE -> "Modo área de trabalho"
         AppLanguage.SPANISH -> "Modo de escritorio"
@@ -4419,7 +4427,7 @@ object StringsC {
 
     val currentUserAgent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当前 User-Agent"
-        AppLanguage.ENGLISH -> "Current User-Agent"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Current User-Agent"
         AppLanguage.ARABIC -> "User-Agent الحالي"
         AppLanguage.PORTUGUESE -> "User-Agent Atual"
         AppLanguage.SPANISH -> "User-Agent Actual"
@@ -4432,7 +4440,7 @@ object StringsC {
 
     val bypassWebViewDetection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "部分网站会检测 WebView 并阻止访问，选择浏览器伪装可绕过检测"
-        AppLanguage.ENGLISH -> "Some sites detect WebView and block access. Browser disguise can bypass detection"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Some sites detect WebView and block access. Browser disguise can bypass detection"
         AppLanguage.ARABIC -> "تكتشف بعض المواقع WebView وتحظر الوصول. يمكن لتمويه المتصفح تجاوز الاكتشاف"
         AppLanguage.PORTUGUESE -> "Alguns sites detectam o WebView e bloqueiam o acesso. O disfarce de navegador pode contornar a detecção"
         AppLanguage.SPANISH -> "Algunos sitios detectan el WebView y bloquean el acceso. El disfraz de navegador puede evitar la detección"
@@ -4445,7 +4453,7 @@ object StringsC {
 
     val fileLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "文件：%s"
-        AppLanguage.ENGLISH -> "File: %s"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "File: %s"
         AppLanguage.ARABIC -> "الملف: %s"
         AppLanguage.PORTUGUESE -> "Arquivo: %s"
         AppLanguage.SPANISH -> "Archivo: %s"
@@ -4458,7 +4466,7 @@ object StringsC {
 
     val clickToSelectFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击选择文件"
-        AppLanguage.ENGLISH -> "Click to select file"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Click to select file"
         AppLanguage.ARABIC -> "انقر لاختيار الملف"
         AppLanguage.PORTUGUESE -> "Clique para selecionar arquivo"
         AppLanguage.SPANISH -> "Haz clic para seleccionar archivo"
@@ -4471,7 +4479,7 @@ object StringsC {
 
     val clearFile: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "清除"
-        AppLanguage.ENGLISH -> "Clear"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Clear"
         AppLanguage.ARABIC -> "مسح"
         AppLanguage.PORTUGUESE -> "Limpar"
         AppLanguage.SPANISH -> "Borrar"
@@ -4484,7 +4492,7 @@ object StringsC {
 
     val dayMon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "一"
-        AppLanguage.ENGLISH -> "Mon"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mon"
         AppLanguage.ARABIC -> "الإثنين"
         AppLanguage.PORTUGUESE -> "Seg"
         AppLanguage.SPANISH -> "Lun"
@@ -4497,7 +4505,7 @@ object StringsC {
 
     val dayTue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "二"
-        AppLanguage.ENGLISH -> "Tue"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Tue"
         AppLanguage.ARABIC -> "الثلاثاء"
         AppLanguage.PORTUGUESE -> "Ter"
         AppLanguage.SPANISH -> "Mar"
@@ -4510,7 +4518,7 @@ object StringsC {
 
     val dayWed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "三"
-        AppLanguage.ENGLISH -> "Wed"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Wed"
         AppLanguage.ARABIC -> "الأربعاء"
         AppLanguage.PORTUGUESE -> "Qua"
         AppLanguage.SPANISH -> "Mié"
@@ -4523,7 +4531,7 @@ object StringsC {
 
     val dayThu: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "四"
-        AppLanguage.ENGLISH -> "Thu"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Thu"
         AppLanguage.ARABIC -> "الخميس"
         AppLanguage.PORTUGUESE -> "Qui"
         AppLanguage.SPANISH -> "Jue"
@@ -4536,7 +4544,7 @@ object StringsC {
 
     val dayFri: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "五"
-        AppLanguage.ENGLISH -> "Fri"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fri"
         AppLanguage.ARABIC -> "الجمعة"
         AppLanguage.PORTUGUESE -> "Sex"
         AppLanguage.SPANISH -> "Vie"
@@ -4549,7 +4557,7 @@ object StringsC {
 
     val daySat: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "六"
-        AppLanguage.ENGLISH -> "Sat"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sat"
         AppLanguage.ARABIC -> "السبت"
         AppLanguage.PORTUGUESE -> "Sáb"
         AppLanguage.SPANISH -> "Sáb"
@@ -4562,7 +4570,7 @@ object StringsC {
 
     val daySun: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "日"
-        AppLanguage.ENGLISH -> "Sun"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sun"
         AppLanguage.ARABIC -> "الأحد"
         AppLanguage.PORTUGUESE -> "Dom"
         AppLanguage.SPANISH -> "Dom"
@@ -4575,6 +4583,7 @@ object StringsC {
 
     val shareApk: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享 APK"
+        AppLanguage.TURKISH -> "APK Paylaş"
         AppLanguage.ENGLISH -> "Share APK"
         AppLanguage.ARABIC -> "مشاركة APK"
         AppLanguage.PORTUGUESE -> "Compartilhar APK"
@@ -4588,6 +4597,7 @@ object StringsC {
 
     val shareApkBuilding: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "正在构建 APK..."
+        AppLanguage.TURKISH -> "APK derleniyor..."
         AppLanguage.ENGLISH -> "Building APK..."
         AppLanguage.ARABIC -> "جاري بناء APK..."
         AppLanguage.PORTUGUESE -> "Construindo APK..."
@@ -4601,6 +4611,7 @@ object StringsC {
 
     val shareApkFailed: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "构建 APK 失败: %s"
+        AppLanguage.TURKISH -> "APK derlenemedi: %s"
         AppLanguage.ENGLISH -> "Failed to build APK: %s"
         AppLanguage.ARABIC -> "فشل بناء APK: %s"
         AppLanguage.PORTUGUESE -> "Falha ao construir APK: %s"
@@ -4614,6 +4625,7 @@ object StringsC {
 
     val shareApkTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分享 %s 应用"
+        AppLanguage.TURKISH -> "%s uygulamasını paylaş"
         AppLanguage.ENGLISH -> "Share %s app"
         AppLanguage.ARABIC -> "مشاركة تطبيق %s"
         AppLanguage.PORTUGUESE -> "Compartilhar app %s"
@@ -4627,7 +4639,7 @@ object StringsC {
 
     val minutesShort: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "分"
-        AppLanguage.ENGLISH -> "min"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "min"
         AppLanguage.ARABIC -> "د"
         AppLanguage.PORTUGUESE -> "min"
         AppLanguage.SPANISH -> "min"
@@ -4640,7 +4652,7 @@ object StringsC {
 
     val floatingWindowTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮小窗"
-        AppLanguage.ENGLISH -> "Floating Window"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating Window"
         AppLanguage.ARABIC -> "النافذة العائمة"
         AppLanguage.PORTUGUESE -> "Janela Flutuante"
         AppLanguage.SPANISH -> "Ventana Flotante"
@@ -4653,7 +4665,7 @@ object StringsC {
 
     val floatingWindowOpacity: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "透明度"
-        AppLanguage.ENGLISH -> "Opacity"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Opacity"
         AppLanguage.ARABIC -> "الشفافية"
         AppLanguage.PORTUGUESE -> "Opacidade"
         AppLanguage.SPANISH -> "Opacidad"
@@ -4666,7 +4678,7 @@ object StringsC {
 
     val floatingWindowShowTitleBar: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示标题栏"
-        AppLanguage.ENGLISH -> "Show Title Bar"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Title Bar"
         AppLanguage.ARABIC -> "عرض شريط العنوان"
         AppLanguage.PORTUGUESE -> "Mostrar Barra de Título"
         AppLanguage.SPANISH -> "Mostrar Barra de Título"
@@ -4679,7 +4691,7 @@ object StringsC {
 
     val floatingWindowShowTitleBarDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示标题栏，并提供后退、前进、全屏、最小化和关闭按钮"
-        AppLanguage.ENGLISH -> "Show the title bar with Back, Forward, Fullscreen, Minimize, and Close controls"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show the title bar with Back, Forward, Fullscreen, Minimize, and Close controls"
         AppLanguage.ARABIC -> "عرض شريط العنوان مع أزرار الرجوع والتقدم وملء الشاشة والتصغير والإغلاق"
         AppLanguage.PORTUGUESE -> "Mostrar barra de título com controles Voltar, Avançar, Tela cheia, Minimizar e Fechar"
         AppLanguage.SPANISH -> "Mostrar barra de título con controles Atrás, Adelante, Pantalla completa, Minimizar y Cerrar"
@@ -4692,7 +4704,7 @@ object StringsC {
 
     val floatingWindowStartMinimized: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动时最小化"
-        AppLanguage.ENGLISH -> "Start Minimized"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Start Minimized"
         AppLanguage.ARABIC -> "البدء مصغرًا"
         AppLanguage.PORTUGUESE -> "Iniciar Minimizado"
         AppLanguage.SPANISH -> "Iniciar Minimizado"
@@ -4705,7 +4717,7 @@ object StringsC {
 
     val floatingWindowStartMinimizedDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启动时自动最小化为悬浮按钮，点击展开"
-        AppLanguage.ENGLISH -> "Auto minimize to floating button on start, tap to expand"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto minimize to floating button on start, tap to expand"
         AppLanguage.ARABIC -> "تصغير تلقائي إلى زر عائم عند البدء، انقر للتوسيع"
         AppLanguage.PORTUGUESE -> "Minimizar automaticamente para botão flutuante ao iniciar, toque para expandir"
         AppLanguage.SPANISH -> "Minimizar automáticamente a botón flotante al iniciar, toca para expandir"
@@ -4718,7 +4730,7 @@ object StringsC {
 
     val floatingWindowRememberPosition: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "记住位置"
-        AppLanguage.ENGLISH -> "Remember Position"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Remember Position"
         AppLanguage.ARABIC -> "تذكر الموضع"
         AppLanguage.PORTUGUESE -> "Lembrar Posição"
         AppLanguage.SPANISH -> "Recordar Posición"
@@ -4731,7 +4743,7 @@ object StringsC {
 
     val floatingWindowRememberPositionDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "下次打开时恢复到上次窗口位置"
-        AppLanguage.ENGLISH -> "Restore to last window position on next open"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Restore to last window position on next open"
         AppLanguage.ARABIC -> "الاستعادة إلى آخر موضع للنافذة عند الفتح التالي"
         AppLanguage.PORTUGUESE -> "Restaurar para a última posição da janela na próxima abertura"
         AppLanguage.SPANISH -> "Restaurar a la última posición de la ventana en la próxima apertura"
@@ -4744,7 +4756,7 @@ object StringsC {
 
     val floatingWindowNotificationChannel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮窗服务"
-        AppLanguage.ENGLISH -> "Floating Window Service"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating Window Service"
         AppLanguage.ARABIC -> "خدمة النافذة العائمة"
         AppLanguage.PORTUGUESE -> "Serviço de Janela Flutuante"
         AppLanguage.SPANISH -> "Servicio de Ventana Flotante"
@@ -4757,7 +4769,7 @@ object StringsC {
 
     val floatingWindowNotificationChannelDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮小窗运行时的通知"
-        AppLanguage.ENGLISH -> "Notifications for floating window service"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications for floating window service"
         AppLanguage.ARABIC -> "إشعارات خدمة النافذة العائمة"
         AppLanguage.PORTUGUESE -> "Notificações do serviço de janela flutuante"
         AppLanguage.SPANISH -> "Notificaciones del servicio de ventana flotante"
@@ -4770,7 +4782,7 @@ object StringsC {
 
     val floatingWindowNotificationTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮窗运行中"
-        AppLanguage.ENGLISH -> "Floating Window Active"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating Window Active"
         AppLanguage.ARABIC -> "النافذة العائمة نشطة"
         AppLanguage.PORTUGUESE -> "Janela Flutuante Ativa"
         AppLanguage.SPANISH -> "Ventana Flotante Activa"
@@ -4783,7 +4795,7 @@ object StringsC {
 
     val floatingWindowNotificationContent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "%s 正在悬浮窗中运行"
-        AppLanguage.ENGLISH -> "%s is running in floating window"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "%s is running in floating window"
         AppLanguage.ARABIC -> "%s يعمل في النافذة العائمة"
         AppLanguage.PORTUGUESE -> "%s está rodando em janela flutuante"
         AppLanguage.SPANISH -> "%s se está ejecutando en ventana flotante"
@@ -4796,7 +4808,7 @@ object StringsC {
 
     val floatingWindowNotificationContentDefault: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用正在悬浮窗中运行"
-        AppLanguage.ENGLISH -> "App is running in floating window"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App is running in floating window"
         AppLanguage.ARABIC -> "التطبيق يعمل في النافذة العائمة"
         AppLanguage.PORTUGUESE -> "App está rodando em janela flutuante"
         AppLanguage.SPANISH -> "La app se está ejecutando en ventana flotante"
@@ -4809,7 +4821,7 @@ object StringsC {
 
     val floatingWindowClose: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "关闭"
-        AppLanguage.ENGLISH -> "Close"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Close"
         AppLanguage.ARABIC -> "إغلاق"
         AppLanguage.PORTUGUESE -> "Fechar"
         AppLanguage.SPANISH -> "Cerrar"
@@ -4822,7 +4834,7 @@ object StringsC {
 
     val floatingWindowMinimize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最小化"
-        AppLanguage.ENGLISH -> "Minimize"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minimize"
         AppLanguage.ARABIC -> "تصغير"
         AppLanguage.PORTUGUESE -> "Minimizar"
         AppLanguage.SPANISH -> "Minimizar"
@@ -4835,7 +4847,7 @@ object StringsC {
 
     val floatingWindowRestoreWindow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "恢复窗口"
-        AppLanguage.ENGLISH -> "Restore Window"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Restore Window"
         AppLanguage.ARABIC -> "استعادة النافذة"
         AppLanguage.PORTUGUESE -> "Restaurar Janela"
         AppLanguage.SPANISH -> "Restaurar Ventana"
@@ -4848,7 +4860,7 @@ object StringsC {
 
     val floatingWindowEnterFullscreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "进入全屏"
-        AppLanguage.ENGLISH -> "Enter Fullscreen"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enter Fullscreen"
         AppLanguage.ARABIC -> "دخول ملء الشاشة"
         AppLanguage.PORTUGUESE -> "Entrar em Tela Cheia"
         AppLanguage.SPANISH -> "Entrar en Pantalla Completa"
@@ -4861,7 +4873,7 @@ object StringsC {
 
     val floatingWindowExitFullscreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "退出全屏"
-        AppLanguage.ENGLISH -> "Exit Fullscreen"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Exit Fullscreen"
         AppLanguage.ARABIC -> "الخروج من ملء الشاشة"
         AppLanguage.PORTUGUESE -> "Sair de Tela Cheia"
         AppLanguage.SPANISH -> "Salir de Pantalla Completa"
@@ -4874,7 +4886,7 @@ object StringsC {
 
     val floatingWindowPermissionRequired: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "悬浮窗需要\"显示在其他应用上层\"权限"
-        AppLanguage.ENGLISH -> "Floating window requires \"Display over other apps\" permission"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Floating window requires \"Display over other apps\" permission"
         AppLanguage.ARABIC -> "تتطلب النافذة العائمة إذن \"العرض فوق التطبيقات الأخرى\""
         AppLanguage.PORTUGUESE -> "Janela flutuante requer permissão \"Exibir sobre outros apps\""
         AppLanguage.SPANISH -> "La ventana flotante requiere permiso \"Mostrar sobre otras apps\""
@@ -4887,7 +4899,7 @@ object StringsC {
 
     val httpAuthTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "需要身份验证"
-        AppLanguage.ENGLISH -> "Authentication Required"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Authentication Required"
         AppLanguage.ARABIC -> "المصادقة مطلوبة"
         AppLanguage.PORTUGUESE -> "Autenticação Necessária"
         AppLanguage.SPANISH -> "Autenticación Requerida"
@@ -4900,7 +4912,7 @@ object StringsC {
 
     val httpAuthMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "服务器 %s 要求输入用户名和密码"
-        AppLanguage.ENGLISH -> "The server %s requires a username and password"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The server %s requires a username and password"
         AppLanguage.ARABIC -> "يتطلب الخادم %s اسم مستخدم وكلمة مرور"
         AppLanguage.PORTUGUESE -> "O servidor %s requer usuário e senha"
         AppLanguage.SPANISH -> "El servidor %s requiere usuario y contraseña"
@@ -4913,7 +4925,7 @@ object StringsC {
 
     val httpAuthUsername: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "用户名"
-        AppLanguage.ENGLISH -> "Username"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Username"
         AppLanguage.ARABIC -> "اسم المستخدم"
         AppLanguage.PORTUGUESE -> "Usuário"
         AppLanguage.SPANISH -> "Usuario"
@@ -4926,7 +4938,7 @@ object StringsC {
 
     val httpAuthPassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "密码"
-        AppLanguage.ENGLISH -> "Password"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Password"
         AppLanguage.ARABIC -> "كلمة المرور"
         AppLanguage.PORTUGUESE -> "Senha"
         AppLanguage.SPANISH -> "Contraseña"
@@ -4939,7 +4951,7 @@ object StringsC {
 
     val httpAuthLogin: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "登录"
-        AppLanguage.ENGLISH -> "Sign In"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sign In"
         AppLanguage.ARABIC -> "تسجيل الدخول"
         AppLanguage.PORTUGUESE -> "Entrar"
         AppLanguage.SPANISH -> "Iniciar Sesión"
@@ -4952,7 +4964,7 @@ object StringsC {
 
     val httpAuthShowPassword: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示密码"
-        AppLanguage.ENGLISH -> "Show password"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show password"
         AppLanguage.ARABIC -> "إظهار كلمة المرور"
         AppLanguage.PORTUGUESE -> "Mostrar senha"
         AppLanguage.SPANISH -> "Mostrar contraseña"
@@ -4965,7 +4977,7 @@ object StringsC {
 
     val geckoPromptLeaveTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "离开此页面？"
-        AppLanguage.ENGLISH -> "Leave this page?"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Leave this page?"
         AppLanguage.ARABIC -> "مغادرة هذه الصفحة؟"
         AppLanguage.PORTUGUESE -> "Sair desta página?"
         AppLanguage.SPANISH -> "¿Salir de esta página?"
@@ -4978,7 +4990,7 @@ object StringsC {
 
     val geckoPromptLeaveMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "您所做的更改可能不会被保存。"
-        AppLanguage.ENGLISH -> "Changes you made may not be saved."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Changes you made may not be saved."
         AppLanguage.ARABIC -> "قد لا يتم حفظ التغييرات التي أجريتها."
         AppLanguage.PORTUGUESE -> "As alterações feitas podem não ser salvas."
         AppLanguage.SPANISH -> "Es posible que los cambios realizados no se guarden."
@@ -4991,7 +5003,7 @@ object StringsC {
 
     val geckoPromptBtnLeave: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "离开"
-        AppLanguage.ENGLISH -> "Leave"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Leave"
         AppLanguage.ARABIC -> "مغادرة"
         AppLanguage.PORTUGUESE -> "Sair"
         AppLanguage.SPANISH -> "Salir"
@@ -5004,7 +5016,7 @@ object StringsC {
 
     val geckoPromptRepostTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "重新提交表单？"
-        AppLanguage.ENGLISH -> "Resubmit the form?"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resubmit the form?"
         AppLanguage.ARABIC -> "إعادة إرسال النموذج؟"
         AppLanguage.PORTUGUESE -> "Reenviar o formulário?"
         AppLanguage.SPANISH -> "¿Reenviar el formulario?"
@@ -5017,7 +5029,7 @@ object StringsC {
 
     val geckoPromptRepostMessage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "页面将重新发送您提交的数据。"
-        AppLanguage.ENGLISH -> "The page will resend the data you submitted."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The page will resend the data you submitted."
         AppLanguage.ARABIC -> "سيتم إعادة إرسال البيانات التي أدخلتها."
         AppLanguage.PORTUGUESE -> "A página reenviará os dados que você enviou."
         AppLanguage.SPANISH -> "La página volverá a enviar los datos que enviaste."
@@ -5030,7 +5042,7 @@ object StringsC {
 
     val geckoPromptPickColor: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择颜色"
-        AppLanguage.ENGLISH -> "Choose a color"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose a color"
         AppLanguage.ARABIC -> "اختر لونًا"
         AppLanguage.PORTUGUESE -> "Escolha uma cor"
         AppLanguage.SPANISH -> "Elige un color"
@@ -5043,7 +5055,7 @@ object StringsC {
 
     val geckoPromptInvalidColor: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "颜色格式无效（应为 #RRGGBB）"
-        AppLanguage.ENGLISH -> "Invalid color format (expected #RRGGBB)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Invalid color format (expected #RRGGBB)"
         AppLanguage.ARABIC -> "تنسيق اللون غير صالح (المتوقع #RRGGBB)"
         AppLanguage.PORTUGUESE -> "Formato de cor inválido (esperado #RRGGBB)"
         AppLanguage.SPANISH -> "Formato de color no válido (se esperaba #RRGGBB)"
@@ -5056,7 +5068,7 @@ object StringsC {
 
     val geckoPromptPickValue: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请选择"
-        AppLanguage.ENGLISH -> "Select a value"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Select a value"
         AppLanguage.ARABIC -> "اختر قيمة"
         AppLanguage.PORTUGUESE -> "Selecione um valor"
         AppLanguage.SPANISH -> "Selecciona un valor"
@@ -5069,7 +5081,7 @@ object StringsC {
 
     val fwSectionSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "窗口尺寸"
-        AppLanguage.ENGLISH -> "Window Size"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Window Size"
         AppLanguage.ARABIC -> "حجم النافذة"
         AppLanguage.PORTUGUESE -> "Tamanho da Janela"
         AppLanguage.SPANISH -> "Tamaño de Ventana"
@@ -5082,7 +5094,7 @@ object StringsC {
 
     val fwWidthLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "宽度"
-        AppLanguage.ENGLISH -> "Width"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Width"
         AppLanguage.ARABIC -> "العرض"
         AppLanguage.PORTUGUESE -> "Largura"
         AppLanguage.SPANISH -> "Ancho"
@@ -5095,7 +5107,7 @@ object StringsC {
 
     val fwHeightLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "高度"
-        AppLanguage.ENGLISH -> "Height"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Height"
         AppLanguage.ARABIC -> "الارتفاع"
         AppLanguage.PORTUGUESE -> "Altura"
         AppLanguage.SPANISH -> "Alto"
@@ -5108,7 +5120,7 @@ object StringsC {
 
     val fwAspectRatio: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "默认比例"
-        AppLanguage.ENGLISH -> "Default Ratio"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Default Ratio"
         AppLanguage.ARABIC -> "النسبة الافتراضية"
         AppLanguage.PORTUGUESE -> "Proporção Padrão"
         AppLanguage.SPANISH -> "Proporción Predeterminada"
@@ -5121,7 +5133,7 @@ object StringsC {
 
     val fwAspectScreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "跟随屏幕"
-        AppLanguage.ENGLISH -> "Screen"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Screen"
         AppLanguage.ARABIC -> "الشاشة"
         AppLanguage.PORTUGUESE -> "Tela"
         AppLanguage.SPANISH -> "Pantalla"
@@ -5134,7 +5146,7 @@ object StringsC {
 
     val fwAspectFree: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自由"
-        AppLanguage.ENGLISH -> "Free"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Free"
         AppLanguage.ARABIC -> "حر"
         AppLanguage.PORTUGUESE -> "Livre"
         AppLanguage.SPANISH -> "Libre"
@@ -5147,7 +5159,7 @@ object StringsC {
 
     val fwAspectCustom: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义"
-        AppLanguage.ENGLISH -> "Custom"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom"
         AppLanguage.ARABIC -> "مخصص"
         AppLanguage.PORTUGUESE -> "Personalizado"
         AppLanguage.SPANISH -> "Personalizado"
@@ -5160,7 +5172,7 @@ object StringsC {
 
     val fwAspectWidth: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "比例宽"
-        AppLanguage.ENGLISH -> "Ratio Width"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ratio Width"
         AppLanguage.ARABIC -> "عرض النسبة"
         AppLanguage.PORTUGUESE -> "Largura da Proporção"
         AppLanguage.SPANISH -> "Ancho de Proporción"
@@ -5173,7 +5185,7 @@ object StringsC {
 
     val fwAspectHeight: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "比例高"
-        AppLanguage.ENGLISH -> "Ratio Height"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ratio Height"
         AppLanguage.ARABIC -> "ارتفاع النسبة"
         AppLanguage.PORTUGUESE -> "Altura da Proporção"
         AppLanguage.SPANISH -> "Alto de Proporción"
@@ -5186,7 +5198,7 @@ object StringsC {
 
     val fwSectionAppearance: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "外观样式"
-        AppLanguage.ENGLISH -> "Appearance"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Appearance"
         AppLanguage.ARABIC -> "المظهر"
         AppLanguage.PORTUGUESE -> "Aparência"
         AppLanguage.SPANISH -> "Apariencia"
@@ -5199,7 +5211,7 @@ object StringsC {
 
     val fwCornerRadius: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "圆角半径"
-        AppLanguage.ENGLISH -> "Corner Radius"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Corner Radius"
         AppLanguage.ARABIC -> "نصف قطر الزاوية"
         AppLanguage.PORTUGUESE -> "Raio do canto"
         AppLanguage.SPANISH -> "Radio de esquina"
@@ -5212,7 +5224,7 @@ object StringsC {
 
     val fwBorderStyle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "边框样式"
-        AppLanguage.ENGLISH -> "Border Style"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Border Style"
         AppLanguage.ARABIC -> "نمط الحدود"
         AppLanguage.PORTUGUESE -> "Estilo da borda"
         AppLanguage.SPANISH -> "Estilo de borde"
@@ -5225,7 +5237,7 @@ object StringsC {
 
     val fwBorderNone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "无"
-        AppLanguage.ENGLISH -> "None"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "None"
         AppLanguage.ARABIC -> "بدون"
         AppLanguage.PORTUGUESE -> "Nenhum"
         AppLanguage.SPANISH -> "Ninguno"
@@ -5238,7 +5250,7 @@ object StringsC {
 
     val fwBorderSubtle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "细微"
-        AppLanguage.ENGLISH -> "Subtle"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Subtle"
         AppLanguage.ARABIC -> "خفيف"
         AppLanguage.PORTUGUESE -> "Sutil"
         AppLanguage.SPANISH -> "Sutil"
@@ -5251,7 +5263,7 @@ object StringsC {
 
     val fwBorderGlow: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "发光"
-        AppLanguage.ENGLISH -> "Glow"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Glow"
         AppLanguage.ARABIC -> "توهج"
         AppLanguage.PORTUGUESE -> "Brilho"
         AppLanguage.SPANISH -> "Resplandor"
@@ -5264,7 +5276,7 @@ object StringsC {
 
     val fwBorderAccent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "主题色"
-        AppLanguage.ENGLISH -> "Accent"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Accent"
         AppLanguage.ARABIC -> "اللون المميز"
         AppLanguage.PORTUGUESE -> "Destaque"
         AppLanguage.SPANISH -> "Acento"
@@ -5277,7 +5289,7 @@ object StringsC {
 
     val fwMinimizedIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最小化图标"
-        AppLanguage.ENGLISH -> "Minimized Icon"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minimized Icon"
         AppLanguage.ARABIC -> "أيقونة التصغير"
         AppLanguage.PORTUGUESE -> "Ícone minimizado"
         AppLanguage.SPANISH -> "Icono minimizado"
@@ -5290,7 +5302,7 @@ object StringsC {
 
     val fwDefaultMinimizedIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用默认悬浮图标"
-        AppLanguage.ENGLISH -> "Use the default floating icon"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use the default floating icon"
         AppLanguage.ARABIC -> "استخدام الأيقونة العائمة الافتراضية"
         AppLanguage.PORTUGUESE -> "Usar ícone flutuante padrão"
         AppLanguage.SPANISH -> "Usar icono flotante predeterminado"
@@ -5303,7 +5315,7 @@ object StringsC {
 
     val fwCustomMinimizedIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "已使用自定义图片"
-        AppLanguage.ENGLISH -> "Custom image selected"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom image selected"
         AppLanguage.ARABIC -> "تم اختيار صورة مخصصة"
         AppLanguage.PORTUGUESE -> "Imagem personalizada selecionada"
         AppLanguage.SPANISH -> "Imagen personalizada seleccionada"
@@ -5316,7 +5328,7 @@ object StringsC {
 
     val fwSelectMinimizedIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "选择图片"
-        AppLanguage.ENGLISH -> "Choose Image"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose Image"
         AppLanguage.ARABIC -> "اختيار صورة"
         AppLanguage.PORTUGUESE -> "Escolher imagem"
         AppLanguage.SPANISH -> "Elegir imagen"
@@ -5329,7 +5341,7 @@ object StringsC {
 
     val fwClearMinimizedIcon: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "恢复默认"
-        AppLanguage.ENGLISH -> "Reset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Reset"
         AppLanguage.ARABIC -> "إعادة تعيين"
         AppLanguage.PORTUGUESE -> "Redefinir"
         AppLanguage.SPANISH -> "Restablecer"
@@ -5342,7 +5354,7 @@ object StringsC {
 
     val fwMinimizedIconSize: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "图标大小"
-        AppLanguage.ENGLISH -> "Icon Size"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Icon Size"
         AppLanguage.ARABIC -> "حجم الأيقونة"
         AppLanguage.PORTUGUESE -> "Tamanho do ícone"
         AppLanguage.SPANISH -> "Tamaño del icono"
@@ -5355,7 +5367,7 @@ object StringsC {
 
     val fwMinimizedIconEdgeDocking: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "收起后半隐藏"
-        AppLanguage.ENGLISH -> "Half-hide When Minimized"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Half-hide When Minimized"
         AppLanguage.ARABIC -> "إخفاء نصف الأيقونة عند التصغير"
         AppLanguage.PORTUGUESE -> "Meio-ocultar ao minimizar"
         AppLanguage.SPANISH -> "Ocultar media al minimizar"
@@ -5368,7 +5380,7 @@ object StringsC {
 
     val fwMinimizedIconEdgeDockingDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拖动收起图标后自动吸附到屏幕边缘，并露出一半方便再次展开"
-        AppLanguage.ENGLISH -> "After dragging, the minimized icon docks to the screen edge and leaves half visible for restore"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "After dragging, the minimized icon docks to the screen edge and leaves half visible for restore"
         AppLanguage.ARABIC -> "بعد السحب، تلتصق الأيقونة المصغرة بحافة الشاشة وتبقي نصفها ظاهرا للاستعادة"
         AppLanguage.PORTUGUESE -> "Após arrastar, o ícone minimizado se ancora à borda da tela e deixa metade visível para restauração"
         AppLanguage.SPANISH -> "Tras arrastrar, el icono minimizado se acopla al borde de la pantalla y deja la mitad visible para restaurar"
@@ -5381,7 +5393,7 @@ object StringsC {
 
     val fwSectionBehavior: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "行为控制"
-        AppLanguage.ENGLISH -> "Behavior"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Behavior"
         AppLanguage.ARABIC -> "السلوك"
         AppLanguage.PORTUGUESE -> "Comportamento"
         AppLanguage.SPANISH -> "Comportamiento"
@@ -5394,7 +5406,7 @@ object StringsC {
 
     val fwAutoHideTitleBar: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动隐藏标题栏"
-        AppLanguage.ENGLISH -> "Auto-hide Title Bar"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-hide Title Bar"
         AppLanguage.ARABIC -> "إخفاء شريط العنوان تلقائياً"
         AppLanguage.PORTUGUESE -> "Ocultar automaticamente a barra de título"
         AppLanguage.SPANISH -> "Ocultar automáticamente la barra de título"
@@ -5407,7 +5419,7 @@ object StringsC {
 
     val fwAutoHideTitleBarDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "3秒无操作后自动隐藏，触摸时恢复"
-        AppLanguage.ENGLISH -> "Auto-hides after 3s of inactivity, restores on touch"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auto-hides after 3s of inactivity, restores on touch"
         AppLanguage.ARABIC -> "يختفي بعد 3 ثوانٍ من عدم النشاط، ويعود عند اللمس"
         AppLanguage.PORTUGUESE -> "Oculta automaticamente após 3s de inatividade, restaura ao toque"
         AppLanguage.SPANISH -> "Se oculta automáticamente tras 3s de inactividad, se restaura al tocar"
@@ -5420,7 +5432,7 @@ object StringsC {
 
     val floatingWindowDragHandle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拖动以移动窗口"
-        AppLanguage.ENGLISH -> "Drag to move window"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Drag to move window"
         AppLanguage.ARABIC -> "اسحب لتحريك النافذة"
         AppLanguage.PORTUGUESE -> "Arraste para mover a janela"
         AppLanguage.SPANISH -> "Arrastra para mover la ventana"
@@ -5433,7 +5445,7 @@ object StringsC {
 
     val fwEdgeSnapping: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "边缘吸附"
-        AppLanguage.ENGLISH -> "Edge Snapping"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Edge Snapping"
         AppLanguage.ARABIC -> "الالتصاق بالحافة"
         AppLanguage.PORTUGUESE -> "Ajuste de borda"
         AppLanguage.SPANISH -> "Ajuste de borde"
@@ -5446,7 +5458,7 @@ object StringsC {
 
     val fwEdgeSnappingDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "拖拽到屏幕边缘时自动贴合"
-        AppLanguage.ENGLISH -> "Snaps to screen edges when dragged nearby"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Snaps to screen edges when dragged nearby"
         AppLanguage.ARABIC -> "ينجذب تلقائياً إلى حواف الشاشة عند السحب بالقرب منها"
         AppLanguage.PORTUGUESE -> "Ajusta-se às bordas da tela quando arrastado perto"
         AppLanguage.SPANISH -> "Se acopla a los bordes de la pantalla al arrastrar cerca"
@@ -5459,7 +5471,7 @@ object StringsC {
 
     val fwResizeHandle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "缩放手柄"
-        AppLanguage.ENGLISH -> "Resize Handle"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Resize Handle"
         AppLanguage.ARABIC -> "مقبض تغيير الحجم"
         AppLanguage.PORTUGUESE -> "Alça de redimensionamento"
         AppLanguage.SPANISH -> "Asa de redimensionamiento"
@@ -5472,7 +5484,7 @@ object StringsC {
 
     val fwResizeHandleDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在窗口右下角显示拖拽缩放手柄"
-        AppLanguage.ENGLISH -> "Shows a drag handle at the bottom-right corner"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Shows a drag handle at the bottom-right corner"
         AppLanguage.ARABIC -> "يعرض مقبض سحب في الزاوية السفلية اليمنى"
         AppLanguage.PORTUGUESE -> "Mostra uma alça de arrasto no canto inferior direito"
         AppLanguage.SPANISH -> "Muestra un asa de arrastre en la esquina inferior derecha"
@@ -5485,7 +5497,7 @@ object StringsC {
 
     val fwLockPosition: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "锁定位置"
-        AppLanguage.ENGLISH -> "Lock Position"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Lock Position"
         AppLanguage.ARABIC -> "قفل الموضع"
         AppLanguage.PORTUGUESE -> "Bloquear posição"
         AppLanguage.SPANISH -> "Bloquear posición"
@@ -5498,7 +5510,7 @@ object StringsC {
 
     val fwLockPositionDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "禁止拖拽移动窗口，防止误触"
-        AppLanguage.ENGLISH -> "Prevents window from being dragged"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Prevents window from being dragged"
         AppLanguage.ARABIC -> "يمنع سحب النافذة لتجنب اللمس العرضي"
         AppLanguage.PORTUGUESE -> "Impede que a janela seja arrastada"
         AppLanguage.SPANISH -> "Evita que la ventana sea arrastrada"
@@ -5511,7 +5523,7 @@ object StringsC {
 
     val backgroundRunTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "后台运行"
-        AppLanguage.ENGLISH -> "Background Run"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Background Run"
         AppLanguage.ARABIC -> "التشغيل في الخلفية"
         AppLanguage.PORTUGUESE -> "Execução em segundo plano"
         AppLanguage.SPANISH -> "Ejecución en segundo plano"
@@ -5524,7 +5536,7 @@ object StringsC {
 
     val backgroundRunChannelName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "后台运行"
-        AppLanguage.ENGLISH -> "Background Run"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Background Run"
         AppLanguage.ARABIC -> "التشغيل في الخلفية"
         AppLanguage.PORTUGUESE -> "Execução em segundo plano"
         AppLanguage.SPANISH -> "Ejecución en segundo plano"
@@ -5537,7 +5549,7 @@ object StringsC {
 
     val backgroundRunChannelDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "让应用在后台持续运行"
-        AppLanguage.ENGLISH -> "Keep app running in background"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep app running in background"
         AppLanguage.ARABIC -> "الحفاظ على تشغيل التطبيق في الخلفية"
         AppLanguage.PORTUGUESE -> "Manter o aplicativo em execução em segundo plano"
         AppLanguage.SPANISH -> "Mantener la aplicación ejecutándose en segundo plano"
@@ -5550,7 +5562,7 @@ object StringsC {
 
     val backgroundRunKeepCpuAwake: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "保持CPU唤醒"
-        AppLanguage.ENGLISH -> "Keep CPU Awake"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keep CPU Awake"
         AppLanguage.ARABIC -> "إبقاء المعالج نشطًا"
         AppLanguage.PORTUGUESE -> "Manter CPU ativo"
         AppLanguage.SPANISH -> "Mantener CPU activo"
@@ -5563,7 +5575,7 @@ object StringsC {
 
     val backgroundRunKeepCpuAwakeDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "屏幕关闭后继续运行，耗电增加"
-        AppLanguage.ENGLISH -> "Keeps running while the screen is off; higher battery drain"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Keeps running while the screen is off; higher battery drain"
         AppLanguage.ARABIC -> "يستمر التشغيل عند إطفاء الشاشة؛ استهلاك أعلى للبطارية"
         AppLanguage.PORTUGUESE -> "Continua executando com a tela desligada; maior consumo de bateria"
         AppLanguage.SPANISH -> "Sigue ejecutándose con la pantalla apagada; mayor consumo de batería"
@@ -5576,7 +5588,7 @@ object StringsC {
 
     val backgroundRunNotificationTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知标题"
-        AppLanguage.ENGLISH -> "Notification Title"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification Title"
         AppLanguage.ARABIC -> "عنوان الإشعار"
         AppLanguage.PORTUGUESE -> "Título da notificação"
         AppLanguage.SPANISH -> "Título de la notificación"
@@ -5589,7 +5601,7 @@ object StringsC {
 
     val backgroundRunNotificationTitlePlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "留空使用默认标题"
-        AppLanguage.ENGLISH -> "Leave empty for default title"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Leave empty for default title"
         AppLanguage.ARABIC -> "اتركه فارغًا للعنوان الافتراضي"
         AppLanguage.PORTUGUESE -> "Deixe vazio para o título padrão"
         AppLanguage.SPANISH -> "Dejar vacío para el título predeterminado"
@@ -5602,7 +5614,7 @@ object StringsC {
 
     val backgroundRunNotificationContent: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知内容"
-        AppLanguage.ENGLISH -> "Notification Content"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification Content"
         AppLanguage.ARABIC -> "محتوى الإشعار"
         AppLanguage.PORTUGUESE -> "Conteúdo da notificação"
         AppLanguage.SPANISH -> "Contenido de la notificación"
@@ -5615,7 +5627,7 @@ object StringsC {
 
     val backgroundRunNotificationContentPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "留空使用默认内容"
-        AppLanguage.ENGLISH -> "Leave empty for default content"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Leave empty for default content"
         AppLanguage.ARABIC -> "اتركه فارغًا للمحتوى الافتراضي"
         AppLanguage.PORTUGUESE -> "Deixe vazio para o conteúdo padrão"
         AppLanguage.SPANISH -> "Dejar vacío para el contenido predeterminado"
@@ -5628,7 +5640,7 @@ object StringsC {
 
     val backgroundRunStop: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "停止运行"
-        AppLanguage.ENGLISH -> "Stop"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Stop"
         AppLanguage.ARABIC -> "إيقاف"
         AppLanguage.PORTUGUESE -> "Parar"
         AppLanguage.SPANISH -> "Detener"
@@ -5641,7 +5653,7 @@ object StringsC {
 
     val backgroundRunBatteryAutoHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "生成的应用首次启动时会请求一次电池优化豁免，防止后台服务被系统回收"
-        AppLanguage.ENGLISH -> "The generated app asks once on first launch to be exempted from battery optimization, preventing the system from reclaiming it"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "The generated app asks once on first launch to be exempted from battery optimization, preventing the system from reclaiming it"
         AppLanguage.ARABIC -> "يطلب التطبيق المُنشأ مرة واحدة عند أول تشغيل إعفاءه من تحسين البطارية لمنع النظام من إنهائه"
         AppLanguage.PORTUGUESE -> "O app gerado solicita uma vez, no primeiro arranque, isenção da otimização de bateria para evitar que o sistema o encerre"
         AppLanguage.SPANISH -> "La app generada solicita una vez, en el primer inicio, la exención de optimización de batería para evitar que el sistema la cierre"
@@ -5654,7 +5666,7 @@ object StringsC {
 
     val backgroundRunActiveSummary: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "常驻服务 · 划卡自动重启"
-        AppLanguage.ENGLISH -> "Persistent service · auto-restarts"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Persistent service · auto-restarts"
         AppLanguage.ARABIC -> "خدمة دائمة · إعادة تشغيل تلقائية"
         AppLanguage.PORTUGUESE -> "Serviço persistente · reinício automático"
         AppLanguage.SPANISH -> "Servicio persistente · reinicio automático"
@@ -5667,7 +5679,7 @@ object StringsC {
 
     val backgroundRunNotificationSection: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "常驻通知"
-        AppLanguage.ENGLISH -> "Persistent notification"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Persistent notification"
         AppLanguage.ARABIC -> "الإشعار الدائم"
         AppLanguage.PORTUGUESE -> "Notificação persistente"
         AppLanguage.SPANISH -> "Notificación persistente"
@@ -5680,7 +5692,7 @@ object StringsC {
 
     val notificationConfigTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知"
-        AppLanguage.ENGLISH -> "Notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications"
         AppLanguage.ARABIC -> "الإشعارات"
         AppLanguage.PORTUGUESE -> "Notificações"
         AppLanguage.SPANISH -> "Notificaciones"
@@ -5693,7 +5705,7 @@ object StringsC {
 
     val notificationTypeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知类型"
-        AppLanguage.ENGLISH -> "Notification Type"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification Type"
         AppLanguage.ARABIC -> "نوع الإشعار"
         AppLanguage.PORTUGUESE -> "Tipo de notificação"
         AppLanguage.SPANISH -> "Tipo de notificación"
@@ -5706,7 +5718,7 @@ object StringsC {
 
     val notificationSelectChannel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请选择推送通道"
-        AppLanguage.ENGLISH -> "Choose a push channel"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Choose a push channel"
         AppLanguage.ARABIC -> "اختر قناة الدفع"
         AppLanguage.PORTUGUESE -> "Escolha um canal de push"
         AppLanguage.SPANISH -> "Elige un canal de push"
@@ -5719,7 +5731,7 @@ object StringsC {
 
     val notificationTypeWebApi: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页通知"
-        AppLanguage.ENGLISH -> "Web Notification"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Web Notification"
         AppLanguage.ARABIC -> "إشعار الويب"
         AppLanguage.PORTUGUESE -> "Notificação Web"
         AppLanguage.SPANISH -> "Notificación Web"
@@ -5732,7 +5744,7 @@ object StringsC {
 
     val notificationTypePolling: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "轮询通知"
-        AppLanguage.ENGLISH -> "Polling Notification"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Polling Notification"
         AppLanguage.ARABIC -> "إشعار الاستطلاع"
         AppLanguage.PORTUGUESE -> "Notificação por sondagem"
         AppLanguage.SPANISH -> "Notificación por sondeo"
@@ -5745,7 +5757,7 @@ object StringsC {
 
     val notificationTypeWebsocket: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebSocket 推送"
-        AppLanguage.ENGLISH -> "WebSocket Push"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebSocket Push"
         AppLanguage.ARABIC -> "دفع WebSocket"
         AppLanguage.PORTUGUESE -> "Push WebSocket"
         AppLanguage.SPANISH -> "Push WebSocket"
@@ -5757,7 +5769,7 @@ object StringsC {
     }
     val notificationWebApiDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页里的 new Notification() 直接映射为系统通知"
-        AppLanguage.ENGLISH -> "new Notification() in pages maps directly to system notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "new Notification() in pages maps directly to system notifications"
         AppLanguage.ARABIC -> "يتم تعيين new Notification() في الصفحات مباشرة إلى إشعارات النظام"
         AppLanguage.PORTUGUESE -> "new Notification() nas páginas mapeia diretamente para notificações do sistema"
         AppLanguage.SPANISH -> "new Notification() en páginas se mapea directamente a notificaciones del sistema"
@@ -5770,7 +5782,7 @@ object StringsC {
 
     val notificationTypeFcm: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "FCM 推送"
-        AppLanguage.ENGLISH -> "FCM Push"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "FCM Push"
         AppLanguage.ARABIC -> "دفع FCM"
         AppLanguage.PORTUGUESE -> "Push FCM"
         AppLanguage.SPANISH -> "Push FCM"
@@ -5782,7 +5794,7 @@ object StringsC {
     }
     val notificationPollUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "轮询 URL"
-        AppLanguage.ENGLISH -> "Poll URL"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Poll URL"
         AppLanguage.ARABIC -> "رابط الاستطلاع"
         AppLanguage.PORTUGUESE -> "URL de sondagem"
         AppLanguage.SPANISH -> "URL de sondeo"
@@ -5795,7 +5807,7 @@ object StringsC {
 
     val notificationPollUrlPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "https://example.com/api/notifications"
-        AppLanguage.ENGLISH -> "https://example.com/api/notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "https://example.com/api/notifications"
         AppLanguage.ARABIC -> "https://example.com/api/notifications"
         AppLanguage.PORTUGUESE -> "https://example.com/api/notifications"
         AppLanguage.SPANISH -> "https://example.com/api/notifications"
@@ -5808,7 +5820,7 @@ object StringsC {
 
     val notificationWebsocketDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "连接自定义 WebSocket 服务实时收推送，可选 Token 注册接口"
-        AppLanguage.ENGLISH -> "Real-time push from your own WebSocket server, optional token register endpoint"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Real-time push from your own WebSocket server, optional token register endpoint"
         AppLanguage.ARABIC -> "دفع فوري من خادم WebSocket الخاص بك، مع نقطة تسجيل رمز اختيارية"
         AppLanguage.PORTUGUESE -> "Push em tempo real do seu próprio servidor WebSocket, endpoint de registro de token opcional"
         AppLanguage.SPANISH -> "Push en tiempo real desde tu propio servidor WebSocket, con endpoint de registro de token opcional"
@@ -5820,7 +5832,7 @@ object StringsC {
     }
     val notificationWsUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebSocket URL"
-        AppLanguage.ENGLISH -> "WebSocket URL"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebSocket URL"
         AppLanguage.ARABIC -> "رابط WebSocket"
         AppLanguage.PORTUGUESE -> "URL do WebSocket"
         AppLanguage.SPANISH -> "URL de WebSocket"
@@ -5832,7 +5844,7 @@ object StringsC {
     }
     val notificationWsUrlPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "wss://example.com/ws/notifications"
-        AppLanguage.ENGLISH -> "wss://example.com/ws/notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "wss://example.com/ws/notifications"
         AppLanguage.ARABIC -> "wss://example.com/ws/notifications"
         AppLanguage.PORTUGUESE -> "wss://example.com/ws/notifications"
         AppLanguage.SPANISH -> "wss://example.com/ws/notifications"
@@ -5844,7 +5856,7 @@ object StringsC {
     }
     val notificationAuthToken: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "认证 Token（可选）"
-        AppLanguage.ENGLISH -> "Auth Token (optional)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Auth Token (optional)"
         AppLanguage.ARABIC -> "رمز المصادقة (اختياري)"
         AppLanguage.PORTUGUESE -> "Token de autenticação (opcional)"
         AppLanguage.SPANISH -> "Token de autenticación (opcional)"
@@ -5856,7 +5868,7 @@ object StringsC {
     }
     val notificationAuthTokenPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Bearer Token 或自定义密钥"
-        AppLanguage.ENGLISH -> "Bearer token or custom secret"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bearer token or custom secret"
         AppLanguage.ARABIC -> "رمز Bearer أو مفتاح مخصص"
         AppLanguage.PORTUGUESE -> "Token Bearer ou segredo personalizado"
         AppLanguage.SPANISH -> "Token Bearer o secreto personalizado"
@@ -5868,7 +5880,7 @@ object StringsC {
     }
     val notificationRegisterUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Token 注册接口（可选）"
-        AppLanguage.ENGLISH -> "Token Register URL (optional)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Token Register URL (optional)"
         AppLanguage.ARABIC -> "رابط تسجيل الرمز (اختياري)"
         AppLanguage.PORTUGUESE -> "URL de registro do token (opcional)"
         AppLanguage.SPANISH -> "URL de registro de token (opcional)"
@@ -5880,7 +5892,7 @@ object StringsC {
     }
     val notificationRegisterUrlPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "https://example.com/api/devices/register"
-        AppLanguage.ENGLISH -> "https://example.com/api/devices/register"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "https://example.com/api/devices/register"
         AppLanguage.ARABIC -> "https://example.com/api/devices/register"
         AppLanguage.PORTUGUESE -> "https://example.com/api/devices/register"
         AppLanguage.SPANISH -> "https://example.com/api/devices/register"
@@ -5892,7 +5904,7 @@ object StringsC {
     }
     val notificationWsHeaders: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebSocket 请求头"
-        AppLanguage.ENGLISH -> "WebSocket Headers"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebSocket Headers"
         AppLanguage.ARABIC -> "رؤوس WebSocket"
         AppLanguage.PORTUGUESE -> "Cabeçalhos WebSocket"
         AppLanguage.SPANISH -> "Encabezados WebSocket"
@@ -5904,7 +5916,7 @@ object StringsC {
     }
     val notificationWsHeadersPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Authorization: Bearer xxx\\nX-Custom: value"
-        AppLanguage.ENGLISH -> "Authorization: Bearer xxx\\nX-Custom: value"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Authorization: Bearer xxx\\nX-Custom: value"
         AppLanguage.ARABIC -> "Authorization: Bearer xxx\\nX-Custom: value"
         AppLanguage.PORTUGUESE -> "Authorization: Bearer xxx\\nX-Custom: value"
         AppLanguage.SPANISH -> "Authorization: Bearer xxx\\nX-Custom: value"
@@ -5916,7 +5928,7 @@ object StringsC {
     }
     val notificationRegisterHeaders: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "注册接口请求头"
-        AppLanguage.ENGLISH -> "Register Headers"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Register Headers"
         AppLanguage.ARABIC -> "رؤوس التسجيل"
         AppLanguage.PORTUGUESE -> "Cabeçalhos de registro"
         AppLanguage.SPANISH -> "Encabezados de registro"
@@ -5928,7 +5940,7 @@ object StringsC {
     }
     val notificationRegisterHeadersPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Content-Type: application/json\\nAuthorization: Bearer xxx"
-        AppLanguage.ENGLISH -> "Content-Type: application/json\\nAuthorization: Bearer xxx"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Content-Type: application/json\\nAuthorization: Bearer xxx"
         AppLanguage.ARABIC -> "Content-Type: application/json\\nAuthorization: Bearer xxx"
         AppLanguage.PORTUGUESE -> "Content-Type: application/json\\nAuthorization: Bearer xxx"
         AppLanguage.SPANISH -> "Content-Type: application/json\\nAuthorization: Bearer xxx"
@@ -5940,7 +5952,7 @@ object StringsC {
     }
     val notificationPollInterval: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "轮询间隔（分钟）"
-        AppLanguage.ENGLISH -> "Poll Interval (min)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Poll Interval (min)"
         AppLanguage.ARABIC -> "فترة الاستطلاع (دقيقة)"
         AppLanguage.PORTUGUESE -> "Intervalo de sondagem (min)"
         AppLanguage.SPANISH -> "Intervalo de sondeo (min)"
@@ -5953,7 +5965,7 @@ object StringsC {
 
     val notificationFcmDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "使用你自己的 Firebase 项目，粘贴 google-services.json 自动填充凭据"
-        AppLanguage.ENGLISH -> "Use your own Firebase project — paste google-services.json to auto-fill credentials"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Use your own Firebase project — paste google-services.json to auto-fill credentials"
         AppLanguage.ARABIC -> "استخدم مشروع Firebase الخاص بك — الصق google-services.json للتعبئة التلقائية"
         AppLanguage.PORTUGUESE -> "Use seu próprio projeto Firebase — cole o google-services.json para preencher as credenciais"
         AppLanguage.SPANISH -> "Usa tu propio proyecto Firebase — pega google-services.json para autocompletar las credenciales"
@@ -5965,7 +5977,7 @@ object StringsC {
     }
     val notificationFcmGoogleServicesJson: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "google-services.json（可选粘贴）"
-        AppLanguage.ENGLISH -> "google-services.json (optional paste)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "google-services.json (optional paste)"
         AppLanguage.ARABIC -> "google-services.json (لصق اختياري)"
         AppLanguage.PORTUGUESE -> "google-services.json (colar opcional)"
         AppLanguage.SPANISH -> "google-services.json (pegar opcional)"
@@ -5977,7 +5989,7 @@ object StringsC {
     }
     val notificationFcmGoogleServicesJsonPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "粘贴 Firebase google-services.json 内容"
-        AppLanguage.ENGLISH -> "Paste Firebase google-services.json content"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Paste Firebase google-services.json content"
         AppLanguage.ARABIC -> "الصق محتوى google-services.json"
         AppLanguage.PORTUGUESE -> "Cole o conteúdo do google-services.json"
         AppLanguage.SPANISH -> "Pega el contenido de google-services.json"
@@ -5989,7 +6001,7 @@ object StringsC {
     }
     val notificationFcmProjectId: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Firebase Project ID"
-        AppLanguage.ENGLISH -> "Firebase Project ID"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Firebase Project ID"
         AppLanguage.ARABIC -> "معرف مشروع Firebase"
         AppLanguage.PORTUGUESE -> "ID do projeto Firebase"
         AppLanguage.SPANISH -> "ID del proyecto Firebase"
@@ -6001,7 +6013,7 @@ object StringsC {
     }
     val notificationFcmProjectIdPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "my-firebase-project"
-        AppLanguage.ENGLISH -> "my-firebase-project"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "my-firebase-project"
         AppLanguage.ARABIC -> "my-firebase-project"
         AppLanguage.PORTUGUESE -> "my-firebase-project"
         AppLanguage.SPANISH -> "my-firebase-project"
@@ -6013,7 +6025,7 @@ object StringsC {
     }
     val notificationFcmApplicationId: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Mobile SDK App ID"
-        AppLanguage.ENGLISH -> "Mobile SDK App ID"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Mobile SDK App ID"
         AppLanguage.ARABIC -> "معرف تطبيق Mobile SDK"
         AppLanguage.PORTUGUESE -> "ID do app Mobile SDK"
         AppLanguage.SPANISH -> "ID de app Mobile SDK"
@@ -6025,7 +6037,7 @@ object StringsC {
     }
     val notificationFcmApplicationIdPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "1:1234567890:android:abcdef"
-        AppLanguage.ENGLISH -> "1:1234567890:android:abcdef"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "1:1234567890:android:abcdef"
         AppLanguage.ARABIC -> "1:1234567890:android:abcdef"
         AppLanguage.PORTUGUESE -> "1:1234567890:android:abcdef"
         AppLanguage.SPANISH -> "1:1234567890:android:abcdef"
@@ -6037,7 +6049,7 @@ object StringsC {
     }
     val notificationFcmApiKey: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Firebase API Key"
-        AppLanguage.ENGLISH -> "Firebase API Key"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Firebase API Key"
         AppLanguage.ARABIC -> "مفتاح API لـ Firebase"
         AppLanguage.PORTUGUESE -> "Chave de API do Firebase"
         AppLanguage.SPANISH -> "Clave API de Firebase"
@@ -6049,7 +6061,7 @@ object StringsC {
     }
     val notificationFcmApiKeyPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AIza..."
-        AppLanguage.ENGLISH -> "AIza..."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AIza..."
         AppLanguage.ARABIC -> "AIza..."
         AppLanguage.PORTUGUESE -> "AIza..."
         AppLanguage.SPANISH -> "AIza..."
@@ -6061,7 +6073,7 @@ object StringsC {
     }
     val notificationFcmSenderId: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Sender ID (project_number)"
-        AppLanguage.ENGLISH -> "Sender ID (project_number)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Sender ID (project_number)"
         AppLanguage.ARABIC -> "معرف المرسل (project_number)"
         AppLanguage.PORTUGUESE -> "Sender ID (project_number)"
         AppLanguage.SPANISH -> "Sender ID (project_number)"
@@ -6073,7 +6085,7 @@ object StringsC {
     }
     val notificationFcmSenderIdPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "1234567890"
-        AppLanguage.ENGLISH -> "1234567890"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "1234567890"
         AppLanguage.ARABIC -> "1234567890"
         AppLanguage.PORTUGUESE -> "1234567890"
         AppLanguage.SPANISH -> "1234567890"
@@ -6085,7 +6097,7 @@ object StringsC {
     }
     val notificationPollIntervalHint: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "最小 5 分钟，建议 15 分钟以上以减少耗电"
-        AppLanguage.ENGLISH -> "Minimum 5 minutes. 15+ minutes recommended to reduce battery usage."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Minimum 5 minutes. 15+ minutes recommended to reduce battery usage."
         AppLanguage.ARABIC -> "الحد الأدنى 5 دقائق. يُوصى بـ 15 دقيقة أو أكثر لتقليل استهلاك البطارية."
         AppLanguage.PORTUGUESE -> "Mínimo de 5 minutos. 15+ minutos recomendado para reduzir o uso da bateria."
         AppLanguage.SPANISH -> "Mínimo 5 minutos. Se recomiendan 15+ minutos para reducir el uso de batería."
@@ -6098,7 +6110,7 @@ object StringsC {
 
     val notificationPollMethod: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "请求方法"
-        AppLanguage.ENGLISH -> "Request Method"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Request Method"
         AppLanguage.ARABIC -> "طريقة الطلب"
         AppLanguage.PORTUGUESE -> "Método de solicitação"
         AppLanguage.SPANISH -> "Método de solicitud"
@@ -6111,7 +6123,7 @@ object StringsC {
 
     val notificationPollHeaders: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 Headers"
-        AppLanguage.ENGLISH -> "Custom Headers"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom Headers"
         AppLanguage.ARABIC -> "رؤوس مخصصة"
         AppLanguage.PORTUGUESE -> "Headers personalizados"
         AppLanguage.SPANISH -> "Headers personalizados"
@@ -6124,7 +6136,7 @@ object StringsC {
 
     val notificationPollHeadersPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> """{"Authorization": "Bearer xxx"}"""
-        AppLanguage.ENGLISH -> """{"Authorization": "Bearer xxx"}"""
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> """{"Authorization": "Bearer xxx"}"""
         AppLanguage.ARABIC -> """{"Authorization": "Bearer xxx"}"""
         AppLanguage.PORTUGUESE -> """{"Authorization": "Bearer xxx"}"""
         AppLanguage.SPANISH -> """{"Authorization": "Bearer xxx"}"""
@@ -6137,7 +6149,7 @@ object StringsC {
 
     val notificationClickUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "点击跳转路径"
-        AppLanguage.ENGLISH -> "Click URL Path"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Click URL Path"
         AppLanguage.ARABIC -> "مسار النقر"
         AppLanguage.PORTUGUESE -> "Caminho de URL de clique"
         AppLanguage.SPANISH -> "Ruta de URL de clic"
@@ -6150,7 +6162,7 @@ object StringsC {
 
     val notificationClickUrlPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "/chat（留空仅打开 app）"
-        AppLanguage.ENGLISH -> "/chat (leave empty to just open app)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "/chat (leave empty to just open app)"
         AppLanguage.ARABIC -> "/chat (اتركه فارغًا لفتح التطبيق فقط)"
         AppLanguage.PORTUGUESE -> "/chat (deixe vazio para apenas abrir o app)"
         AppLanguage.SPANISH -> "/chat (dejar vacío para solo abrir la app)"
@@ -6163,7 +6175,7 @@ object StringsC {
 
     val genericAppLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "应用"
-        AppLanguage.ENGLISH -> "App"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "App"
         AppLanguage.ARABIC -> "التطبيق"
         AppLanguage.PORTUGUESE -> "Aplicativo"
         AppLanguage.SPANISH -> "Aplicación"
@@ -6176,7 +6188,7 @@ object StringsC {
 
     val genericNotificationLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知"
-        AppLanguage.ENGLISH -> "Notification"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification"
         AppLanguage.ARABIC -> "إشعار"
         AppLanguage.PORTUGUESE -> "Notificação"
         AppLanguage.SPANISH -> "Notificación"
@@ -6189,7 +6201,7 @@ object StringsC {
 
     val pollingNotificationChannelName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "轮询通知"
-        AppLanguage.ENGLISH -> "Polling Notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Polling Notifications"
         AppLanguage.ARABIC -> "إشعارات الاستطلاع"
         AppLanguage.PORTUGUESE -> "Notificações por sondagem"
         AppLanguage.SPANISH -> "Notificaciones por sondeo"
@@ -6202,7 +6214,7 @@ object StringsC {
 
     val pollingNotificationChannelDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "来自轮询服务的通知"
-        AppLanguage.ENGLISH -> "Notifications from polling service"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications from polling service"
         AppLanguage.ARABIC -> "إشعارات واردة من خدمة الاستطلاع"
         AppLanguage.PORTUGUESE -> "Notificações do serviço de sondagem"
         AppLanguage.SPANISH -> "Notificaciones del servicio de sondeo"
@@ -6215,7 +6227,7 @@ object StringsC {
 
     val pollingNotificationServiceTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "通知服务"
-        AppLanguage.ENGLISH -> "Notification Service"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notification Service"
         AppLanguage.ARABIC -> "خدمة الإشعارات"
         AppLanguage.PORTUGUESE -> "Serviço de notificação"
         AppLanguage.SPANISH -> "Servicio de notificación"
@@ -6228,7 +6240,7 @@ object StringsC {
 
     val pollingNotificationForegroundText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "轮询：%s，每 %d 分钟一次"
-        AppLanguage.ENGLISH -> "Polling: %s every %d min"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Polling: %s every %d min"
         AppLanguage.ARABIC -> "استطلاع: %s كل %d دقيقة"
         AppLanguage.PORTUGUESE -> "Sondagem: %s a cada %d min"
         AppLanguage.SPANISH -> "Sondeo: %s cada %d min"
@@ -6241,7 +6253,7 @@ object StringsC {
 
     val websocketNotificationChannelName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebSocket 推送通知"
-        AppLanguage.ENGLISH -> "WebSocket Push Notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebSocket Push Notifications"
         AppLanguage.ARABIC -> "إشعارات دفع WebSocket"
         AppLanguage.PORTUGUESE -> "Notificações Push WebSocket"
         AppLanguage.SPANISH -> "Notificaciones Push WebSocket"
@@ -6253,7 +6265,7 @@ object StringsC {
     }
     val websocketNotificationChannelDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "来自 WebSocket 推送通道的通知"
-        AppLanguage.ENGLISH -> "Notifications from the WebSocket push channel"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications from the WebSocket push channel"
         AppLanguage.ARABIC -> "إشعارات من قناة دفع WebSocket"
         AppLanguage.PORTUGUESE -> "Notificações do canal push WebSocket"
         AppLanguage.SPANISH -> "Notificaciones del canal push WebSocket"
@@ -6265,7 +6277,7 @@ object StringsC {
     }
     val websocketNotificationServiceTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "推送服务"
-        AppLanguage.ENGLISH -> "Push Service"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Push Service"
         AppLanguage.ARABIC -> "خدمة الدفع"
         AppLanguage.PORTUGUESE -> "Serviço de push"
         AppLanguage.SPANISH -> "Servicio de push"
@@ -6277,7 +6289,7 @@ object StringsC {
     }
     val websocketNotificationForegroundText: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebSocket 连接中：%s"
-        AppLanguage.ENGLISH -> "Connecting WebSocket: %s"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Connecting WebSocket: %s"
         AppLanguage.ARABIC -> "جارٍ الاتصال بـ WebSocket: %s"
         AppLanguage.PORTUGUESE -> "Conectando WebSocket: %s"
         AppLanguage.SPANISH -> "Conectando WebSocket: %s"
@@ -6289,7 +6301,7 @@ object StringsC {
     }
     val websocketNotificationForegroundConnected: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebSocket 已连接：%s"
-        AppLanguage.ENGLISH -> "WebSocket connected: %s"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebSocket connected: %s"
         AppLanguage.ARABIC -> "تم الاتصال بـ WebSocket: %s"
         AppLanguage.PORTUGUESE -> "WebSocket conectado: %s"
         AppLanguage.SPANISH -> "WebSocket conectado: %s"
@@ -6301,7 +6313,7 @@ object StringsC {
     }
     val webAppNotificationChannelName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "网页通知"
-        AppLanguage.ENGLISH -> "WebApp Notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebApp Notifications"
         AppLanguage.ARABIC -> "إشعارات الويب"
         AppLanguage.PORTUGUESE -> "Notificações WebApp"
         AppLanguage.SPANISH -> "Notificaciones WebApp"
@@ -6314,7 +6326,7 @@ object StringsC {
 
     val fcmNotificationChannelName: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "FCM 推送通知"
-        AppLanguage.ENGLISH -> "FCM Push Notifications"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "FCM Push Notifications"
         AppLanguage.ARABIC -> "إشعارات دفع FCM"
         AppLanguage.PORTUGUESE -> "Notificações Push FCM"
         AppLanguage.SPANISH -> "Notificaciones Push FCM"
@@ -6326,7 +6338,7 @@ object StringsC {
     }
     val fcmNotificationChannelDescription: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "来自 Firebase Cloud Messaging 的通知"
-        AppLanguage.ENGLISH -> "Notifications from Firebase Cloud Messaging"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Notifications from Firebase Cloud Messaging"
         AppLanguage.ARABIC -> "إشعارات من Firebase Cloud Messaging"
         AppLanguage.PORTUGUESE -> "Notificações do Firebase Cloud Messaging"
         AppLanguage.SPANISH -> "Notificaciones de Firebase Cloud Messaging"
@@ -6338,7 +6350,7 @@ object StringsC {
     }
     val showAdvanced: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "显示高级设置"
-        AppLanguage.ENGLISH -> "Show Advanced"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Show Advanced"
         AppLanguage.ARABIC -> "عرض الإعدادات المتقدمة"
         AppLanguage.PORTUGUESE -> "Mostrar avançadas"
         AppLanguage.SPANISH -> "Mostrar avanzadas"
@@ -6351,7 +6363,7 @@ object StringsC {
 
     val hideAdvanced: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "隐藏高级设置"
-        AppLanguage.ENGLISH -> "Hide Advanced"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Hide Advanced"
         AppLanguage.ARABIC -> "إخفاء الإعدادات المتقدمة"
         AppLanguage.PORTUGUESE -> "Ocultar avançadas"
         AppLanguage.SPANISH -> "Ocultar avanzadas"
@@ -6364,7 +6376,7 @@ object StringsC {
 
     val dnsConfigTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 DNS"
-        AppLanguage.ENGLISH -> "Custom DNS"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom DNS"
         AppLanguage.ARABIC -> "DNS مخصص"
         AppLanguage.PORTUGUESE -> "DNS personalizado"
         AppLanguage.SPANISH -> "DNS personalizado"
@@ -6377,7 +6389,7 @@ object StringsC {
 
     val dnsProviderLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "DNS 提供商"
-        AppLanguage.ENGLISH -> "DNS Provider"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "DNS Provider"
         AppLanguage.ARABIC -> "مزود DNS"
         AppLanguage.PORTUGUESE -> "Provedor de DNS"
         AppLanguage.SPANISH -> "Proveedor de DNS"
@@ -6390,7 +6402,7 @@ object StringsC {
 
     val dnsCustomDohUrl: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自定义 DoH URL"
-        AppLanguage.ENGLISH -> "Custom DoH URL"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Custom DoH URL"
         AppLanguage.ARABIC -> "رابط DoH مخصص"
         AppLanguage.PORTUGUESE -> "URL DoH personalizado"
         AppLanguage.SPANISH -> "URL DoH personalizada"
@@ -6403,7 +6415,7 @@ object StringsC {
 
     val dnsCustomDohUrlPlaceholder: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "https://dns.example.com/dns-query"
-        AppLanguage.ENGLISH -> "https://dns.example.com/dns-query"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "https://dns.example.com/dns-query"
         AppLanguage.ARABIC -> "https://dns.example.com/dns-query"
         AppLanguage.PORTUGUESE -> "https://dns.example.com/dns-query"
         AppLanguage.SPANISH -> "https://dns.example.com/dns-query"
@@ -6416,7 +6428,7 @@ object StringsC {
 
     val dohModeLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "DoH 模式"
-        AppLanguage.ENGLISH -> "DoH Mode"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "DoH Mode"
         AppLanguage.ARABIC -> "وضع DoH"
         AppLanguage.PORTUGUESE -> "Modo DoH"
         AppLanguage.SPANISH -> "Modo DoH"
@@ -6429,7 +6441,7 @@ object StringsC {
 
     val dohModeAutomatic: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "自动"
-        AppLanguage.ENGLISH -> "Automatic"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Automatic"
         AppLanguage.ARABIC -> "تلقائي"
         AppLanguage.PORTUGUESE -> "Automático"
         AppLanguage.SPANISH -> "Automático"
@@ -6442,7 +6454,7 @@ object StringsC {
 
     val dohModeStrict: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "严格"
-        AppLanguage.ENGLISH -> "Strict"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Strict"
         AppLanguage.ARABIC -> "صارم"
         AppLanguage.PORTUGUESE -> "Estrito"
         AppLanguage.SPANISH -> "Estricto"
@@ -6455,7 +6467,7 @@ object StringsC {
 
     val dohModeAutomaticDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "当系统 DNS 响应缓慢或失败时，自动回退到 DoH。兼容性最佳。"
-        AppLanguage.ENGLISH -> "Automatically falls back to DoH when system DNS is slow or fails. Best compatibility."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Automatically falls back to DoH when system DNS is slow or fails. Best compatibility."
         AppLanguage.ARABIC -> "العودة تلقائيًا إلى DoH عندما يكون DNS بطيئًا أو يفشل. أفضل توافق."
         AppLanguage.PORTUGUESE -> "Recorre automaticamente ao DoH quando o DNS do sistema está lento ou falha. Melhor compatibilidade."
         AppLanguage.SPANISH -> "Recurre automáticamente a DoH cuando el DNS del sistema es lento o falla. Mejor compatibilidad."
@@ -6468,7 +6480,7 @@ object StringsC {
 
     val dohModeStrictDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "强制所有 DNS 请求通过 DoH，如果 DoH 不可用则解析失败。隐私性最强。"
-        AppLanguage.ENGLISH -> "Force all DNS queries through DoH. Fails if DoH is unavailable. Strongest privacy."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Force all DNS queries through DoH. Fails if DoH is unavailable. Strongest privacy."
         AppLanguage.ARABIC -> "فرض جميع استعلامات DNS عبر DoH. يفشل إذا كان DoH غير متاح. أقوى خصوصية."
         AppLanguage.PORTUGUESE -> "Força todas as consultas DNS através do DoH. Falha se o DoH não estiver disponível. Privacidade mais forte."
         AppLanguage.SPANISH -> "Fuerza todas las consultas DNS a través de DoH. Falla si DoH no está disponible. Privacidad más fuerte."
@@ -6481,7 +6493,7 @@ object StringsC {
 
     val dnsBypassSystemDns: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "绕过系统 DNS"
-        AppLanguage.ENGLISH -> "Bypass System DNS"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Bypass System DNS"
         AppLanguage.ARABIC -> "تجاوز DNS النظام"
         AppLanguage.PORTUGUESE -> "Ignorar DNS do sistema"
         AppLanguage.SPANISH -> "Omitir DNS del sistema"
@@ -6494,7 +6506,7 @@ object StringsC {
 
     val dnsBypassSystemDnsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "忽略系统 DNS 设置，仅使用 DoH 解析。可绕过 ISP DNS 污染/劫持。"
-        AppLanguage.ENGLISH -> "Ignore system DNS settings, use DoH only. Bypasses ISP DNS pollution/hijacking."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Ignore system DNS settings, use DoH only. Bypasses ISP DNS pollution/hijacking."
         AppLanguage.ARABIC -> "تجاهل إعدادات DNS للنظام، استخدم DoH فقط. يتجاوز تلوث/اختطاف DNS لمزود الخدمة."
         AppLanguage.PORTUGUESE -> "Ignorar configurações de DNS do sistema, usar apenas DoH. Contorna poluição/sequestro de DNS do ISP."
         AppLanguage.SPANISH -> "Ignorar la configuración de DNS del sistema, usar solo DoH. Evita la contaminación/secuestro de DNS del ISP."
@@ -6507,7 +6519,7 @@ object StringsC {
 
     val dnsEchLabel: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加密客户端问候 (ECH)"
-        AppLanguage.ENGLISH -> "Encrypted Client Hello (ECH)"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Encrypted Client Hello (ECH)"
         AppLanguage.ARABIC -> "تشفير ترحيب العميل (ECH)"
         AppLanguage.PORTUGUESE -> "Hello de Cliente Criptografado (ECH)"
         AppLanguage.SPANISH -> "Client Hello Cifrado (ECH)"
@@ -6520,7 +6532,7 @@ object StringsC {
 
     val dnsEchDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "加密 TLS 握手，隐藏你访问的网站域名，防止网络中间人看到你连了哪个站。两种引擎均支持；仅对支持 ECH 的网站生效。"
-        AppLanguage.ENGLISH -> "Encrypts the TLS handshake to hide which website domain you visit from on-path observers. Works on both engines; only effective for sites that support ECH."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Encrypts the TLS handshake to hide which website domain you visit from on-path observers. Works on both engines; only effective for sites that support ECH."
         AppLanguage.ARABIC -> "يشفّر مصافحة TLS لإخفاء اسم نطاق الموقع الذي تزوره عن المراقبين على المسار. يعمل على كلا المحركين؛ فعال فقط مع المواقع التي تدعم ECH."
         AppLanguage.PORTUGUESE -> "Criptografa o handshake TLS para ocultar o domínio do site que você visita de observadores no caminho. Funciona em ambos os motores; efetivo apenas para sites que suportam ECH."
         AppLanguage.SPANISH -> "Cifra el handshake TLS para ocultar el dominio del sitio web que visitas a observadores en ruta. Funciona en ambos motores; solo efectivo para sitios que soportan ECH."
@@ -6533,7 +6545,7 @@ object StringsC {
 
     val dnsEchGeckoBadge: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "SNI 加密"
-        AppLanguage.ENGLISH -> "Encrypted SNI"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Encrypted SNI"
         AppLanguage.ARABIC -> "SNI مشفّر"
         AppLanguage.PORTUGUESE -> "SNI criptografado"
         AppLanguage.SPANISH -> "SNI cifrado"
@@ -6545,7 +6557,7 @@ object StringsC {
     }
     val dnsEchEngineWarn: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "系统内核下 ECH 经本地桥接的 Chromium 网络组件实现：首次使用会自动下载组件（约 14MB），导出的 APK 将内置；与 SOCKS 上游代理互斥。若本地桥未启用，连接将回退为普通加密。"
-        AppLanguage.ENGLISH -> "On the system engine ECH rides the locally-bridged Chromium network component: first use auto-downloads it (~14 MB) and exported APKs embed it; mutually exclusive with a SOCKS upstream proxy. Without the component the connection falls back to ordinary encryption."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "On the system engine ECH rides the locally-bridged Chromium network component: first use auto-downloads it (~14 MB) and exported APKs embed it; mutually exclusive with a SOCKS upstream proxy. Without the component the connection falls back to ordinary encryption."
         AppLanguage.ARABIC -> "على محرك النظام يعمل ECH عبر مكوّن شبكة Chromium المتصل محليًا: الاستخدام الأول ينزّله تلقائيًا (حوالي 14 ميغابايت) وتُدمجه ملفات APK المصدَّرة؛ وهو حصري مع وكيل SOCKS. بدونه تعود الاتصالات إلى التشفير العادي."
         AppLanguage.PORTUGUESE -> "No motor do sistema, o ECH usa o componente de rede Chromium conectado localmente: o primeiro uso o baixa automaticamente (~14 MB) e os APKs exportados o incorporam; é mutuamente exclusivo com um proxy SOCKS upstream. Sem ele, a conexão volta à criptografia comum."
         AppLanguage.SPANISH -> "En el motor del sistema, ECH funciona mediante el componente de red Chromium conectado localmente: el primer uso lo descarga automáticamente (~14 MB) y los APK exportados lo incorporan; es mutuamente excluyente con un proxy SOCKS. Sin él, la conexión vuelve al cifrado ordinario."
@@ -6558,7 +6570,7 @@ object StringsC {
 
     val browserDisguiseTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "浏览器伪装"
-        AppLanguage.ENGLISH -> "Browser Disguise"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Browser Disguise"
         AppLanguage.ARABIC -> "تمويه المتصفح"
         AppLanguage.PORTUGUESE -> "Disfarce do navegador"
         AppLanguage.SPANISH -> "Disfraz del navegador"
@@ -6571,7 +6583,7 @@ object StringsC {
 
     val browserDisguiseEnable: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "启用浏览器伪装"
-        AppLanguage.ENGLISH -> "Enable Browser Disguise"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Enable Browser Disguise"
         AppLanguage.ARABIC -> "تفعيل تمويه المتصفح"
         AppLanguage.PORTUGUESE -> "Ativar disfarce do navegador"
         AppLanguage.SPANISH -> "Habilitar disfraz del navegador"
@@ -6584,7 +6596,7 @@ object StringsC {
 
     val browserDisguiseEnableDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "多层次反指纹技术，使 WebView 无法被网站检测"
-        AppLanguage.ENGLISH -> "Multi-layer anti-fingerprinting to make WebView undetectable"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Multi-layer anti-fingerprinting to make WebView undetectable"
         AppLanguage.ARABIC -> "تقنية متعددة الطبقات لمكافحة البصمات لجعل WebView غير قابل للكشف"
         AppLanguage.PORTUGUESE -> "Anti-impressão digital de múltiplas camadas para tornar o WebView indetectável"
         AppLanguage.SPANISH -> "Anti-huella digital de múltiples capas para hacer que WebView sea indetectable"
@@ -6597,7 +6609,7 @@ object StringsC {
 
     val browserDisguisePreset: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "伪装预设"
-        AppLanguage.ENGLISH -> "Disguise Preset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Disguise Preset"
         AppLanguage.ARABIC -> "إعداد مسبق للتمويه"
         AppLanguage.PORTUGUESE -> "Predefinição de disfarce"
         AppLanguage.SPANISH -> "Preset de disfraz"
@@ -6610,7 +6622,7 @@ object StringsC {
 
     val browserDisguiseCoverage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "覆盖率"
-        AppLanguage.ENGLISH -> "Coverage"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Coverage"
         AppLanguage.ARABIC -> "التغطية"
         AppLanguage.PORTUGUESE -> "Cobertura"
         AppLanguage.SPANISH -> "Cobertura"
@@ -6623,7 +6635,7 @@ object StringsC {
 
     val browserDisguiseCoverageTitle: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "指纹覆盖率"
-        AppLanguage.ENGLISH -> "Fingerprint Coverage"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Fingerprint Coverage"
         AppLanguage.ARABIC -> "تغطية البصمة"
         AppLanguage.PORTUGUESE -> "Cobertura de impressão digital"
         AppLanguage.SPANISH -> "Cobertura de huella digital"
@@ -6636,7 +6648,7 @@ object StringsC {
 
     val browserDisguiseActiveVectors: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "活跃向量"
-        AppLanguage.ENGLISH -> "Active Vectors"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Active Vectors"
         AppLanguage.ARABIC -> "المتجهات النشطة"
         AppLanguage.PORTUGUESE -> "Vetores ativos"
         AppLanguage.SPANISH -> "Vectores activos"
@@ -6649,7 +6661,7 @@ object StringsC {
 
     val browserDisguiseAdvanced: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "高级向量控制"
-        AppLanguage.ENGLISH -> "Advanced Vector Controls"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Advanced Vector Controls"
         AppLanguage.ARABIC -> "عناصر التحكم المتقدمة"
         AppLanguage.PORTUGUESE -> "Controles avançados de vetor"
         AppLanguage.SPANISH -> "Controles avanzados de vector"
@@ -6662,7 +6674,7 @@ object StringsC {
 
     val browserDisguiseL2Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Level 2 · 指纹向量伪装"
-        AppLanguage.ENGLISH -> "Level 2 · Fingerprint Spoofing"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Level 2 · Fingerprint Spoofing"
         AppLanguage.ARABIC -> "المستوى 2 · تزييف البصمات"
         AppLanguage.PORTUGUESE -> "Level 2 · Falsificação de impressão digital"
         AppLanguage.SPANISH -> "Level 2 · Falsificación de huella digital"
@@ -6675,7 +6687,7 @@ object StringsC {
 
     val browserDisguiseCanvasNoise: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Canvas 指纹噪声"
-        AppLanguage.ENGLISH -> "Canvas Fingerprint Noise"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Canvas Fingerprint Noise"
         AppLanguage.ARABIC -> "ضوضاء بصمة Canvas"
         AppLanguage.PORTUGUESE -> "Ruído de impressão digital Canvas"
         AppLanguage.SPANISH -> "Ruido de huella digital Canvas"
@@ -6687,7 +6699,7 @@ object StringsC {
     }
     val browserDisguiseCanvasNoiseDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在 toDataURL/getImageData 中注入亚像素噪声"
-        AppLanguage.ENGLISH -> "Inject sub-pixel noise into toDataURL/getImageData"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Inject sub-pixel noise into toDataURL/getImageData"
         AppLanguage.ARABIC -> "حقن ضوضاء دون البكسل في toDataURL/getImageData"
         AppLanguage.PORTUGUESE -> "Injetar ruído sub-pixel em toDataURL/getImageData"
         AppLanguage.SPANISH -> "Inyectar ruido sub-píxel en toDataURL/getImageData"
@@ -6700,7 +6712,7 @@ object StringsC {
 
     val browserDisguiseWebGL: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebGL 渲染器伪装"
-        AppLanguage.ENGLISH -> "WebGL Renderer Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebGL Renderer Spoof"
         AppLanguage.ARABIC -> "تزييف عارض WebGL"
         AppLanguage.PORTUGUESE -> "Falsificação de renderizador WebGL"
         AppLanguage.SPANISH -> "Falsificación de renderizador WebGL"
@@ -6712,7 +6724,7 @@ object StringsC {
     }
     val browserDisguiseWebGLDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "替换 GPU 渲染器/供应商信息为标准 PC 值"
-        AppLanguage.ENGLISH -> "Replace GPU renderer/vendor info with standard PC values"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Replace GPU renderer/vendor info with standard PC values"
         AppLanguage.ARABIC -> "استبدال معلومات GPU بقيم PC قياسية"
         AppLanguage.PORTUGUESE -> "Substituir informações de renderizador/fabricante da GPU por valores padrão de PC"
         AppLanguage.SPANISH -> "Reemplazar información de renderizador/fabricante de GPU por valores estándar de PC"
@@ -6725,7 +6737,7 @@ object StringsC {
 
     val browserDisguiseAudio: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "AudioContext 噪声"
-        AppLanguage.ENGLISH -> "AudioContext Noise"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "AudioContext Noise"
         AppLanguage.ARABIC -> "ضوضاء AudioContext"
         AppLanguage.PORTUGUESE -> "Ruído de AudioContext"
         AppLanguage.SPANISH -> "Ruido de AudioContext"
@@ -6737,7 +6749,7 @@ object StringsC {
     }
     val browserDisguiseAudioDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在音频分析数据中注入微小频率偏移"
-        AppLanguage.ENGLISH -> "Inject micro-frequency offsets into audio analysis data"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Inject micro-frequency offsets into audio analysis data"
         AppLanguage.ARABIC -> "حقن إزاحات تردد دقيقة في بيانات تحليل الصوت"
         AppLanguage.PORTUGUESE -> "Injetar deslocamentos de microfrequência nos dados de análise de áudio"
         AppLanguage.SPANISH -> "Inyectar desplazamientos de microfrecuencia en los datos de análisis de audio"
@@ -6750,7 +6762,7 @@ object StringsC {
 
     val browserDisguiseScreen: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "屏幕分辨率伪装"
-        AppLanguage.ENGLISH -> "Screen Resolution Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Screen Resolution Spoof"
         AppLanguage.ARABIC -> "تزييف دقة الشاشة"
         AppLanguage.PORTUGUESE -> "Falsificação de resolução de tela"
         AppLanguage.SPANISH -> "Falsificación de resolución de pantalla"
@@ -6762,7 +6774,7 @@ object StringsC {
     }
     val browserDisguiseScreenDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "伪装 screen.width/height 和 devicePixelRatio"
-        AppLanguage.ENGLISH -> "Spoof screen.width/height and devicePixelRatio"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Spoof screen.width/height and devicePixelRatio"
         AppLanguage.ARABIC -> "تزييف أبعاد الشاشة ونسبة البكسل"
         AppLanguage.PORTUGUESE -> "Falsificar screen.width/height e devicePixelRatio"
         AppLanguage.SPANISH -> "Falsificar screen.width/height y devicePixelRatio"
@@ -6775,7 +6787,7 @@ object StringsC {
 
     val browserDisguiseClientRects: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "ClientRects 微偏移"
-        AppLanguage.ENGLISH -> "ClientRects Micro-offset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "ClientRects Micro-offset"
         AppLanguage.ARABIC -> "إزاحة دقيقة لـ ClientRects"
         AppLanguage.PORTUGUESE -> "Microdeslocamento de ClientRects"
         AppLanguage.SPANISH -> "Microdesplazamiento de ClientRects"
@@ -6787,7 +6799,7 @@ object StringsC {
     }
     val browserDisguiseClientRectsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "防止 DOMRect 枚举指纹识别"
-        AppLanguage.ENGLISH -> "Prevent DOMRect enumeration fingerprinting"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Prevent DOMRect enumeration fingerprinting"
         AppLanguage.ARABIC -> "منع بصمات تعداد DOMRect"
         AppLanguage.PORTUGUESE -> "Evitar fingerprinting por enumeração de DOMRect"
         AppLanguage.SPANISH -> "Evitar fingerprinting por enumeración de DOMRect"
@@ -6800,7 +6812,7 @@ object StringsC {
 
     val browserDisguiseL3Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Level 3 · 环境伪装"
-        AppLanguage.ENGLISH -> "Level 3 · Environment Spoofing"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Level 3 · Environment Spoofing"
         AppLanguage.ARABIC -> "المستوى 3 · تزييف البيئة"
         AppLanguage.PORTUGUESE -> "Level 3 · Falsificação de Ambiente"
         AppLanguage.SPANISH -> "Level 3 · Falsificación de Entorno"
@@ -6813,7 +6825,7 @@ object StringsC {
 
     val browserDisguiseTimezone: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "时区伪装"
-        AppLanguage.ENGLISH -> "Timezone Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Timezone Spoof"
         AppLanguage.ARABIC -> "تزييف المنطقة الزمنية"
         AppLanguage.PORTUGUESE -> "Falsificação de Fuso Horário"
         AppLanguage.SPANISH -> "Falsificación de Zona Horaria"
@@ -6825,7 +6837,7 @@ object StringsC {
     }
     val browserDisguiseTimezoneDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "覆写 Intl.DateTimeFormat 和 Date.getTimezoneOffset"
-        AppLanguage.ENGLISH -> "Override Intl.DateTimeFormat and Date.getTimezoneOffset"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Override Intl.DateTimeFormat and Date.getTimezoneOffset"
         AppLanguage.ARABIC -> "تجاوز DateTimeFormat و getTimezoneOffset"
         AppLanguage.PORTUGUESE -> "Substituir Intl.DateTimeFormat e Date.getTimezoneOffset"
         AppLanguage.SPANISH -> "Sobrescribir Intl.DateTimeFormat y Date.getTimezoneOffset"
@@ -6838,7 +6850,7 @@ object StringsC {
 
     val browserDisguiseLanguage: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "语言伪装"
-        AppLanguage.ENGLISH -> "Language Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Language Spoof"
         AppLanguage.ARABIC -> "تزييف اللغة"
         AppLanguage.PORTUGUESE -> "Falsificação de Idioma"
         AppLanguage.SPANISH -> "Falsificación de Idioma"
@@ -6850,7 +6862,7 @@ object StringsC {
     }
     val browserDisguiseLanguageDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "覆写 navigator.language 和 navigator.languages"
-        AppLanguage.ENGLISH -> "Override navigator.language and navigator.languages"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Override navigator.language and navigator.languages"
         AppLanguage.ARABIC -> "تجاوز لغات المتصفح"
         AppLanguage.PORTUGUESE -> "Substituir navigator.language e navigator.languages"
         AppLanguage.SPANISH -> "Sobrescribir navigator.language y navigator.languages"
@@ -6863,7 +6875,7 @@ object StringsC {
 
     val browserDisguisePlatform: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "平台伪装"
-        AppLanguage.ENGLISH -> "Platform Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Platform Spoof"
         AppLanguage.ARABIC -> "تزييف المنصة"
         AppLanguage.PORTUGUESE -> "Falsificação de Plataforma"
         AppLanguage.SPANISH -> "Falsificación de Plataforma"
@@ -6875,7 +6887,7 @@ object StringsC {
     }
     val browserDisguisePlatformDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "伪装 navigator.platform 为 Win32/MacIntel 等"
-        AppLanguage.ENGLISH -> "Spoof navigator.platform to Win32/MacIntel etc."
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Spoof navigator.platform to Win32/MacIntel etc."
         AppLanguage.ARABIC -> "تزييف منصة المتصفح إلى Win32 أو MacIntel"
         AppLanguage.PORTUGUESE -> "Falsificar navigator.platform para Win32/MacIntel etc."
         AppLanguage.SPANISH -> "Falsificar navigator.platform a Win32/MacIntel etc."
@@ -6888,7 +6900,7 @@ object StringsC {
 
     val browserDisguiseHardware: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "CPU 核心数伪装"
-        AppLanguage.ENGLISH -> "CPU Cores Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "CPU Cores Spoof"
         AppLanguage.ARABIC -> "تزييف عدد أنوية المعالج"
         AppLanguage.PORTUGUESE -> "Falsificação de Núcleos de CPU"
         AppLanguage.SPANISH -> "Falsificación de Núcleos de CPU"
@@ -6900,7 +6912,7 @@ object StringsC {
     }
     val browserDisguiseHardwareDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "覆写 navigator.hardwareConcurrency"
-        AppLanguage.ENGLISH -> "Override navigator.hardwareConcurrency"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Override navigator.hardwareConcurrency"
         AppLanguage.ARABIC -> "تجاوز عدد الأنوية المتاحة"
         AppLanguage.PORTUGUESE -> "Substituir navigator.hardwareConcurrency"
         AppLanguage.SPANISH -> "Sobrescribir navigator.hardwareConcurrency"
@@ -6913,7 +6925,7 @@ object StringsC {
 
     val browserDisguiseMemory: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "设备内存伪装"
-        AppLanguage.ENGLISH -> "Device Memory Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Device Memory Spoof"
         AppLanguage.ARABIC -> "تزييف ذاكرة الجهاز"
         AppLanguage.PORTUGUESE -> "Falsificação de Memória do Dispositivo"
         AppLanguage.SPANISH -> "Falsificación de Memoria del Dispositivo"
@@ -6925,7 +6937,7 @@ object StringsC {
     }
     val browserDisguiseMemoryDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "覆写 navigator.deviceMemory"
-        AppLanguage.ENGLISH -> "Override navigator.deviceMemory"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Override navigator.deviceMemory"
         AppLanguage.ARABIC -> "تجاوز ذاكرة الجهاز المعلنة"
         AppLanguage.PORTUGUESE -> "Substituir navigator.deviceMemory"
         AppLanguage.SPANISH -> "Sobrescribir navigator.deviceMemory"
@@ -6938,7 +6950,7 @@ object StringsC {
 
     val browserDisguiseL4Title: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Level 4 · 深度伪装"
-        AppLanguage.ENGLISH -> "Level 4 · Deep Disguise"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Level 4 · Deep Disguise"
         AppLanguage.ARABIC -> "المستوى 4 · التمويه العميق"
         AppLanguage.PORTUGUESE -> "Level 4 · Disfarce Profundo"
         AppLanguage.SPANISH -> "Level 4 · Disfraz Profundo"
@@ -6951,7 +6963,7 @@ object StringsC {
 
     val browserDisguiseMediaDevices: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "媒体设备伪装"
-        AppLanguage.ENGLISH -> "Media Devices Spoof"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Media Devices Spoof"
         AppLanguage.ARABIC -> "تزييف أجهزة الوسائط"
         AppLanguage.PORTUGUESE -> "Falsificação de Dispositivos de Mídia"
         AppLanguage.SPANISH -> "Falsificación de Dispositivos de Medios"
@@ -6963,7 +6975,7 @@ object StringsC {
     }
     val browserDisguiseMediaDevicesDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "匿名化 enumerateDevices 返回结果"
-        AppLanguage.ENGLISH -> "Anonymize enumerateDevices results"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Anonymize enumerateDevices results"
         AppLanguage.ARABIC -> "إخفاء هوية نتائج الأجهزة"
         AppLanguage.PORTUGUESE -> "Anonimizar resultados de enumerateDevices"
         AppLanguage.SPANISH -> "Anonimizar resultados de enumerateDevices"
@@ -6976,7 +6988,7 @@ object StringsC {
 
     val browserDisguiseWebRTC: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "WebRTC IP 屏蔽"
-        AppLanguage.ENGLISH -> "WebRTC IP Shield"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "WebRTC IP Shield"
         AppLanguage.ARABIC -> "حجب IP عبر WebRTC"
         AppLanguage.PORTUGUESE -> "Blindagem de IP via WebRTC"
         AppLanguage.SPANISH -> "Blindaje de IP vía WebRTC"
@@ -6988,7 +7000,7 @@ object StringsC {
     }
     val browserDisguiseWebRTCDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "阻止 RTCPeerConnection 泄露本地 IP 地址"
-        AppLanguage.ENGLISH -> "Block RTCPeerConnection from leaking local IP addresses"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Block RTCPeerConnection from leaking local IP addresses"
         AppLanguage.ARABIC -> "منع تسريب عناوين IP المحلية عبر WebRTC"
         AppLanguage.PORTUGUESE -> "Bloquear RTCPeerConnection de vazar endereços IP locais"
         AppLanguage.SPANISH -> "Bloquear que RTCPeerConnection filtre direcciones IP locales"
@@ -7001,7 +7013,7 @@ object StringsC {
 
     val browserDisguiseFonts: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "字体枚举拦截"
-        AppLanguage.ENGLISH -> "Font Enumeration Block"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Font Enumeration Block"
         AppLanguage.ARABIC -> "حظر تعداد الخطوط"
         AppLanguage.PORTUGUESE -> "Bloqueio de Enumeração de Fontes"
         AppLanguage.SPANISH -> "Bloqueo de Enumeración de Fuentes"
@@ -7013,7 +7025,7 @@ object StringsC {
     }
     val browserDisguiseFontsDesc: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "在 measureText 中注入噪声防止字体指纹"
-        AppLanguage.ENGLISH -> "Inject noise into measureText to prevent font fingerprinting"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Inject noise into measureText to prevent font fingerprinting"
         AppLanguage.ARABIC -> "حقن ضوضاء في قياس النص لمنع bصمات الخطوط"
         AppLanguage.PORTUGUESE -> "Injetar ruído em measureText para evitar fingerprinting de fontes"
         AppLanguage.SPANISH -> "Inyectar ruido en measureText para prevenir fingerprinting de fuentes"
@@ -7026,7 +7038,7 @@ object StringsC {
 
     val browserDisguiseBattery: String get() = when (Strings.lang) {
         AppLanguage.CHINESE -> "Battery API 屏蔽"
-        AppLanguage.ENGLISH -> "Battery API Shield"
+        AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Battery API Shield"
         AppLanguage.ARABIC -> "حجب واجهة البطارية"
         AppLanguage.PORTUGUESE -> "Blindagem de API de Bateria"
         AppLanguage.SPANISH -> "Blindaje de API de Batería"

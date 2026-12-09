@@ -30,7 +30,8 @@ enum class AppLanguage(
     GERMAN("de", "German", "Deutsch", Locale("de")),
     RUSSIAN("ru", "Russian", "Русский", Locale("ru")),
     JAPANESE("ja", "Japanese", "日本語", Locale.JAPANESE),
-    KOREAN("ko", "Korean", "한국어", Locale.KOREAN);
+    KOREAN("ko", "Korean", "한국어", Locale.KOREAN),
+    TURKISH("tr", "Turkish", "Türkçe", Locale("tr"), translationInProgress = true);
 
     companion object {
         fun fromCode(code: String): AppLanguage {
@@ -81,6 +82,7 @@ class LanguageManager(private val context: Context) {
             "ru" -> "ru"
             "ja" -> "ja"
             "ko" -> "ko"
+            "tr" -> "tr"
             else -> "en"
         }
     }

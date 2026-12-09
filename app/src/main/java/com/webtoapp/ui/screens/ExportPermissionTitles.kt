@@ -19,7 +19,7 @@ private fun t(
     ko: String
 ): String = when (Strings.lang) {
     AppLanguage.CHINESE -> zh
-    AppLanguage.ENGLISH -> en
+    AppLanguage.ENGLISH, AppLanguage.TURKISH -> en
     AppLanguage.ARABIC -> ar
     AppLanguage.PORTUGUESE -> pt
     AppLanguage.SPANISH -> es

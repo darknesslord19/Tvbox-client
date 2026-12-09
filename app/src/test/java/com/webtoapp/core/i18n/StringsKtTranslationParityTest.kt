@@ -7,7 +7,7 @@ import java.io.File
 class StringsKtTranslationParityTest {
 
     @Test
-    fun `every when(lang) block covers all ten languages`() {
+    fun `every when(lang) block covers all eleven languages`() {
         val sources = readStringsSources()
         val problems = sources.flatMap { (file, source) ->
             analyse(source).map { "$file: $it" }
@@ -15,9 +15,9 @@ class StringsKtTranslationParityTest {
         assertWithMessage(
             buildString {
                 appendLine("Strings sources have when(lang) blocks that fail i18n parity rules.")
-                appendLine("Each block must list all ten branches explicitly:")
+                appendLine("Each block must list all eleven branches explicitly:")
                 appendLine("  CHINESE, ENGLISH, ARABIC, PORTUGUESE, SPANISH,")
-                appendLine("  FRENCH, GERMAN, RUSSIAN, JAPANESE, KOREAN")
+                appendLine("  FRENCH, GERMAN, RUSSIAN, JAPANESE, KOREAN, TURKISH")
                 appendLine()
                 appendLine("'else ->' branches are forbidden. A resource deferral")
                 appendLine("(else -> getString(R.string.*)) silently falls back to the")
@@ -126,7 +126,7 @@ class StringsKtTranslationParityTest {
 
     private val ALL_LANGUAGES = listOf(
         "CHINESE", "ENGLISH", "ARABIC", "PORTUGUESE", "SPANISH",
-        "FRENCH", "GERMAN", "RUSSIAN", "JAPANESE", "KOREAN"
+        "FRENCH", "GERMAN", "RUSSIAN", "JAPANESE", "KOREAN", "TURKISH"
     )
 
     private fun analyseBlock(source: String, openingBraceIndex: Int): Pair<BlockAnalysis, Int> {
@@ -277,7 +277,7 @@ class StringsKtTranslationParityTest {
         }
         if (analysis.anyElseAtTopLevel) {
             problems += "L$openerLine: when(lang) uses an 'else ->' branch. " +
-                "List all ten AppLanguage cases instead — 'else ->' (including resource " +
+                "List all eleven AppLanguage cases instead — 'else ->' (including resource " +
                 "deferrals via getString(R.string.*)) silently falls back to Chinese for " +
                 "locales without a values-*/ directory."
             return problems

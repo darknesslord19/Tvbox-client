@@ -37,6 +37,7 @@ import kotlinx.coroutines.launch
 
 private fun AppLanguage.monogram(): String = when (this) {
     AppLanguage.CHINESE -> "中"
+    AppLanguage.TURKISH -> "Tr"
     AppLanguage.ENGLISH -> "En"
     AppLanguage.ARABIC -> "ع"
     AppLanguage.PORTUGUESE -> "Pt"
@@ -336,6 +337,7 @@ fun FirstLaunchLanguageScreen() {
             Text(
                 text = when (selectedLanguage) {
                     AppLanguage.CHINESE -> "欢迎"
+                    AppLanguage.TURKISH -> "Hoş geldiniz"
                     AppLanguage.ENGLISH -> "Welcome"
                     AppLanguage.ARABIC -> "مرحبا"
                     AppLanguage.PORTUGUESE -> "Bem-vindo"
@@ -357,6 +359,7 @@ fun FirstLaunchLanguageScreen() {
             Text(
                 text = when (selectedLanguage) {
                     AppLanguage.CHINESE -> "选择语言"
+                    AppLanguage.TURKISH -> "Dil Seçin"
                     AppLanguage.ENGLISH -> "Select Language"
                     AppLanguage.ARABIC -> "اختر اللغة"
                     AppLanguage.PORTUGUESE -> "Selecione o Idioma"
@@ -410,6 +413,7 @@ fun FirstLaunchLanguageScreen() {
                 Text(
                     text = when (selectedLanguage) {
                         AppLanguage.CHINESE -> "确认"
+                        AppLanguage.TURKISH -> "Onayla"
                         AppLanguage.ENGLISH -> "Confirm"
                         AppLanguage.ARABIC -> "تأكيد"
                         AppLanguage.PORTUGUESE -> "Confirmar"

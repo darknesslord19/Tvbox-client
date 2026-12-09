@@ -57,7 +57,7 @@ internal fun NativeLaunchScenePicker(document: String?, onChange: (String?) -> U
         if (invalid) {
             Text(when (Strings.lang) {
                 AppLanguage.CHINESE -> "首屏 JSON 格式无效"
-                AppLanguage.ENGLISH -> "Invalid launch content JSON"
+                AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Invalid launch content JSON"
                 AppLanguage.ARABIC -> "تنسيق JSON لمحتوى البدء غير صالح"
                 AppLanguage.PORTUGUESE -> "JSON de conteúdo inicial inválido"
                 AppLanguage.SPANISH -> "JSON de contenido de inicio no válido"
@@ -73,7 +73,7 @@ internal fun NativeLaunchScenePicker(document: String?, onChange: (String?) -> U
 
 internal fun nativeLaunchSceneTitle(): String = when (Strings.lang) {
     AppLanguage.CHINESE -> "导入公开原生首屏"
-    AppLanguage.ENGLISH -> "Import public native launch content"
+    AppLanguage.ENGLISH, AppLanguage.TURKISH -> "Import public native launch content"
     AppLanguage.ARABIC -> "استيراد محتوى بدء أصلي عام"
     AppLanguage.PORTUGUESE -> "Importar conteúdo público da tela inicial nativa"
     AppLanguage.SPANISH -> "Importar contenido público de inicio nativo"

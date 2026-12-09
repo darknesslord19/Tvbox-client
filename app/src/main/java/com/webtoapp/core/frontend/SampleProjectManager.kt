@@ -14,7 +14,7 @@ object SampleProjectManager {
     private fun getLanguageSuffix(): String {
         return when (Strings.currentLanguage.value) {
             AppLanguage.CHINESE -> ""
-            AppLanguage.ENGLISH -> "-en"
+            AppLanguage.ENGLISH, AppLanguage.TURKISH -> "-en"
             AppLanguage.ARABIC -> "-ar"
             AppLanguage.PORTUGUESE -> "-en"
             AppLanguage.SPANISH -> "-en"

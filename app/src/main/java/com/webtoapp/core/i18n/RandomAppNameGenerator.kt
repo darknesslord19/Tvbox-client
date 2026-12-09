@@ -137,7 +137,7 @@ object RandomAppNameGenerator {
     fun generate(): String {
         return when (Strings.currentLanguage.value) {
             AppLanguage.CHINESE -> generateChinese()
-            AppLanguage.ENGLISH -> generateEnglish()
+            AppLanguage.ENGLISH, AppLanguage.TURKISH -> generateEnglish()
             AppLanguage.ARABIC -> generateArabic()
             AppLanguage.PORTUGUESE -> generateEnglish()
             AppLanguage.SPANISH -> generateEnglish()
@@ -152,7 +152,7 @@ object RandomAppNameGenerator {
     fun generate(language: AppLanguage): String {
         return when (language) {
             AppLanguage.CHINESE -> generateChinese()
-            AppLanguage.ENGLISH -> generateEnglish()
+            AppLanguage.ENGLISH, AppLanguage.TURKISH -> generateEnglish()
             AppLanguage.ARABIC -> generateArabic()
             AppLanguage.PORTUGUESE -> generateEnglish()
             AppLanguage.SPANISH -> generateEnglish()
